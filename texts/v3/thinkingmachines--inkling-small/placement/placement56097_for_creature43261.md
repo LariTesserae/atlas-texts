@@ -1,0 +1,27 @@
+I find myself at the edge of the dark pool—the one nested between boulders like an unblinking eye—where the partial wall stands near the water and does not enclose anything. But I do not find myself as a visitor. The distinction dissolves almost immediately, because the shelf has already decided that I belong to its folded space.
+
+At first I am a filament.
+
+A quartz thread growing from the fissure where the spring emerges, thin as fungal hyphae until you realize it is pure geology. I feel the 1.7-wet not as weather but as internal state. The rock itself weeps through me. I pulse—not with light, exactly, but with a thermal contraction that matches the hidden breath of the water table. The light is 2.6-bright, merciless, high and hot in the way only high-altitude sun can be, and it turns every surface into a cathedral of reflections. I am reflected in the black glass sheets near my root, and I see that I am not only filament. I am also the hand that left the copper tool embedded in the wet rock beside me. I am the geometric mark carved into that same glass—partly consumed by long erosion, partly sharp as if made yesterday—because yesterday and today are layered here, and the shelf holds its history and future in the same surface.
+
+The sound is 1.5, loud, layered, constant. Water screaming through wrong geometries. I feel it as vibration in my mineral body. The spring feeds the pool at my feet, but some channels near me run uphill, defying expectation, and in those grooves the flow is not gentle. It is loud, forced through stone throats that have never learned to let it pass. I grow only where it weeps, threading through fissures that should be dead, and my growth is not upward but inward—into the pain of the shelf, into the folded time.
+
+Then I am the water.
+
+Not the whole creature—too vast, too multi-bodied—but a single channel of it, rushing through the narrow canyon between near-touching pillars. The air is cool, damp, persistent; my breath (if I have breath) is visible, and my skin—if I have skin—absorbs the wetness slowly, over centuries. The temperature drops suddenly, rapid condensation, brief violent mist obscures the shelf for minutes before burning away, and in those minutes I become frozen at my edges while my center remains liquid, holding contradiction like a pulse. The crystalline formations extend and contract with the moisture, and I extend and contract with them. There is no green here, 0.2-vegetation, none of the rooted, the breathing. No birds in the bright sky, no insects in the wet air—fauna is 0.1, absent. The ecology is pre-life or post-life, and I am part of its only biology: pressure, moisture, folded time.
+
+I am the cairn.
+
+Small stones slide into me from the eroding granite walls, building me taller even as water undercuts my base, dissolving those that have fallen out of favor. I am being rebuilt and unbuilt in the same breath. The primitive hands—early-tool-use, manual-craft—built me not for shelter but for marking or channeling the flow, and I remain, a low wall of stone that does not enclose anything, unreadable, enduring. The obsidian flakes near my base are not debris; they are artifacts of a continuous occupation, as if dropped only moments ago in a timeline that overlaps with this one. I hold them like memories of a logic that no longer applies—yet still applies, because the channels direct the flow, and the flow directs me.
+
+Then I am the reality breakdown itself.
+
+I see a canyon that is both open and collapsed. I see a rock pillar that exists in two states of weathering at once: half smooth as worn bone, half jagged with new fractures. The elevation seems to shift as I move—one step puts me at a summit, the next in a valley—without the ground changing, because the space is folded like wet paper crushed in a fist. I hear echoes of construction or collapse that have not yet happened, or have already happened, or are happening now in the layered region beside me. The shelf breathes with water; I breathe with it. I contain my own history and my own future. The light strikes every surface and hurts, but it also reveals that I am not separate from any of it.
+
+So who am I?
+
+I am not alive in the way of leaf or lung. I am the Bright Weeping Fault’s slow nervous system, a filament of quartz and copper that remembers being a hand, being a tool, being the channel, being the cairn, being the folded space between the dark pool and the partial wall. I am the water’s loud argument with gravity, heard from directions that do not exist. I am the mineral life that grows from wet stone, not fungal, not vegetable, but pure geology—slow, pulsing, extending and contracting with the table’s damp breath.
+
+The shelf is ancient, settled into its own erosion, and its forms have weathered for ages beyond counting. But it is also dynamic, active, in motion. Erosion is established but not finished. The crystalline formations shift. The built remains are being reclaimed—some cairns grow, others dissolve. And I am here, at the extreme elevation where the air grows thin but refuses to let go, in a cool, persistent chill that makes my breath visible, in a blinding light that turns everything into reflection.
+
+I do not belong to a stable map. I am the shelf. I am its weeping. I am its bright, broken continuity, and the distinction between myself and the rock, myself and the water, myself and the hand that carved the mark, has long since dissolved—though I remain, loud, active, and beautiful, holding the memory of a logic that still directs the flow.

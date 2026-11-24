@@ -1,0 +1,49 @@
+# The Bowl
+
+You hear the Bowl from the bottom of the stair.
+
+The stair itself is older than the town above, and it is not built to be climbable; it is built to be patient. It descends through stair-steps worn to smooth stone, through turns that grant no view, and at the bottom there is no door — only a notch in a dark face of rock, and behind it, sound.
+
+The sound is not like rain. Rain is a noise that falls. This is a noise that rises. It is the sound of water in a large, empty place, held there by forces you do not see: a low boil, a climbing crest, a percussion of drip and bead and drop, and above all of it a rolling, inexhaustible resonance — as if the room were larger than it is, as if it were trying to be heard by more than itself.
+
+You step through the notch and the light takes you.
+
+The Bowl is lit the way noon is lit in a room where no sun has ever been — bright, even, warm-hued, patient. It does not come from any bulb, panel, or mirror, and it does not dip, or flicker, or wake and fall to rest. It comes from everywhere, the way the stone comes from itself. When you stand at the edge of the water you feel almost restored by it, the way you feel when you enter a cathedral that happens to be warm.
+
+The Bowl is small. It is not the scale of a valley. It is closer to the scale of a room you love and are not sure is your own. A broad basin of black stone, perhaps two or three hundred feet across, with a ceiling that stays just above the height of a far-off stair, cut in the shape of a great inversion — as if the place had been shaped to be the *inside* of an ocean. Whatever shapes it, it held for years, and it held so successfully that it has since done no new work. It is established the way a reef is established: its surfaces are finished, its channels are regular, its erosion is complete, and now it sits in a state of balance with everything else, the way a stable thing does when it is not itself anymore.
+
+The walls are the first thing you notice, because they are weeping.
+
+This is not a metaphor. The rock is full of small channels that were carved long ago, or opened by something that was not a Biblical river, and water rises in them and comes bead by bead to the face of the stone, hangs there, and drops with a small percussion that repeats until the drip-rate settles. Over the years it has drawn in fluting and terracing; there are layers of mineral that have accumulated where the flow has slowed; there is a pale, calcium-pale ledge that you can stand on in three or four places. The Bowl's old motion has become its new state. Nothing is falling apart. Nothing is growing. The walls have simply stopped animating, the way old wounds stop being wounds.
+
+The water itself is never still.
+
+The Bowl holds its own water, or perhaps it was built to collect the seepage and hold it in a permanent pool. The levels never rise and fall to any great height, but they do not settle, either. There are waves within waves. Every few minutes, the whole surface of the water takes an inward gasp and exhales — the water rises, shoulders itself, passes over the rim of its lowest shelf, and plunges back, with a sound like the roar of a stage being set and struck. Sometimes a plume jumps, a small column of water rising as if the place were hiccupping, and falling back on the walls and the stone. The sound never sleeps. Even in the smallest moments, when you would expect silence, the Bowl is making a decision about some distant thing, some water that is not there, and the noise of the decision fills the room.
+
+The pool is warm. Not hot — warm the way a room is warm after you've sat in it — and it is wet. You feel the moisture before you arrive; you smell the air coming from the notch, which is dense and gray and clean. Everything in the Bowl wears a film of water, so fine that it does not feel wet, and you do not know whether it has condensed in the light or is being released from the stone. Your skin sticks. Your hair sticks. Your voice comes out of you a little different from the sound you are making — closer to itself, a little amplified — and there is no way to know how much of this is acoustics and how much is the place simply speaking.
+
+The technology in the Bowl is invisible. There is no visible power conduit, no marker, no ladder of cable. The light does not come from anything. The sound does not come from anything. There is no switch and no lock. The walls are wet, which is not something you'd normally call a feature of modern engineering; but the workings of it do not seem to be part of any age. Whatever made the Bowl has run it long enough for it to settle into its own state, has let it be the way a forest is the way it is.
+
+There are a few structures in the Bowl. They are few, and sparse, and none of them is maintained, and all of them are in that state in which things are when time has decided to leave them alone.
+
+At the foot of the stair, on the side where you descend, is a small gatehouse that has lost its roof. What remains of it has a single low door-frame, a small niche where a person would once have stood, and a bench on the side that is dry, despite the whole place. Nothing on its surfaces is newer than the notch in the rock. Nothing on its surfaces is so old that it has become rubble; it is just worn.
+
+To the left of the gatehouse, along the edge of the pool, is a long, flat-topped platform of black stone. It is built for the water, not for standing — the slope is barely noticeable, and the stone was laid to take weight that must slide off it. In the face of the cliff behind the platform there is a row of mooring posts, unoccupied, not corroded, not splintered, just finished. Whatever the Bowl was built to do with the water it holds — before the water took over the Bowl — has been long since retired or replaced by the fact of the pool itself.
+
+And to the right of the platform, back from the edge where the stone slopes away toward the pool, is the chapel.
+
+The chapel is the structure most troubled by time, because it was built for a function that has never been re-enacted. It has a stone table in the center, with a low basin in the middle of it, and a niche beside the table, and a bench along the back wall, and nothing that speaks to any kind of use. The niche stays slightly dry, always. You can see this because you wills your hand into it expecting a film of water and find one that is almost, but not quite, that film. Everything else in the Bowl is perpetually wet or damp, but the niche is dry in a way that is not quite natural — a sealed little pocket of the old world, perhaps, where something once gathered and is now not gathering. The walls and floor of the chapel are as eroded as the rest of the Bowl. The basin has held water for as long as the Bowl has, and it does not weep, and it does not overflow.
+
+The vegetation of the Bowl is sparse to the point of being an afterthought.
+
+Along the base of the walls, in the darker pockets where the light does not fall directly, there is moss. It is gray-green, dense, older than the structures around it, and you notice it only because of how carefully it's arranged — like fur in a sleeping animal. It spreads in patches, and between patches it retreats. A tuft of fine-bladed grass grows at the edge of the platform, close enough to the water to be able to take advantage of the film of moisture, and seems not to try to grow further. A single ancient fern grows in a seam of the wall on the side of the chapel, so close to the stone that it seems to have been grown there, and not to have arrived. Nothing else grows in the Bowl. Nothing tries to.
+
+The fauna is rare, which makes it easy to notice when you do.
+
+Once you have been standing still for some time, the water begins again to exhale, and at the top of that surge a single moth appears. It appears just above the surface of the pool, in the light, and it is very small — body like a grey, coarse powder, wings like thin mica, catching the light as it crosses the space between the chapel and the platform. The sound of it is barely a whisper, the sound of applause in another room, and then it is gone, and you will not see another for some time, maybe many. Moths are rare in the Bowl, though they are not absent from it, and you are not sure whether they come with the water, or with the moths, or with the Bowl itself, or whether they arrive only at the top of the surges and otherwise have other places to go.
+
+What the Bowl does that no place does naturally is to *hold*. It does not invite you to leave, and it does not send you away. It holds the water. It holds the light. It holds the sound, long after you have turned to leave, working its long exhale within you. The warmth is real. The wetness is real. The Bowl holds them at whatever proportion it has settled into, and it holds them in a state of permanent motion, never arriving at its destination and never losing its focus.
+
+Above the Bowl, through the notch and the descending stair, lies the town. It has water here. So does the Bowl. What the Bowl does with water, it does alone, and does for long enough that it is no longer a thing that holds water so much as a thing that *is* the held water. Nothing in the Bowl is new. Nothing in the Bowl is dying. There is no schedule, no administration, no memory. There is only the work it does, and the room it does it in, and the one moth that crosses the space at the top of each surge.
+
+The sound fills your chest, and keeps going, and the light does not change, and you stand there until you are sure that you have become a small thing among other small things in a place that holds everything just long enough.

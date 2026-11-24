@@ -1,0 +1,15 @@
+I step down, and the boundary is sharp—not a path, but a decision that I have already crossed. I do not arrive; I unfold. The air is warm, thick with dry heat, and it closes around me like a screen-wall that has not yet yellowed. I have no footprint here because I was never outside this hollow; I was assembled, then sprouted.
+
+At first I am only the irregular chisel mark: a fresh, unweathered scar left by primitive hands in a block of dry mineral. I feel the labor in my own seams—the struck stone, the woven reed, the fired clay. I am total, artificial, young. There is no substrate of earth beneath me, only a hand-set mosaic of salt tiles and resin-cast panels, and I am part of the basin that holds it.
+
+But I do not stay a mark. The wall is root now, or perhaps the root was always wall, and so I grow through my own previous layer. I become silica-vine, a thick dark-green braid, but I do not stop at one identity. I occupy the same cubic inches twice: I am the woven strap holding the wall together, and I am the growth that has outgrown the strap; I am the scaffolding, and I am the canopy that rearranges sunlight into strange angles; I am the vine that feeds not on rain—there is none—but on the sealed warmth, the localized absence of water logic, the dry chemistry of this enclosed pocket.
+
+Within my doubled layers lives the beetle, and perhaps I am the beetle, too, or at least I am the gap where it waits. We are translucent, with mineral carapaces made of the same fired clay as the walls, dense with presence, near-touching, hidden in the high-saturation dark. We do not hurry. We live in the interstices where vine overlaps vine, where crystal-moss has grown sideways into the construction, leaving a pocket of stillness.
+
+Above, I drift as bone-winged moth. My wings are dry, structured, not membrane but bone, and they move in slow cycles that match the thermal groan of the warm surfaces. I complete long arcs through the bent light, and when I land, I become part of the mosaic—a temporary scissor of bone across a salt tile—before I unfold again, because here growth and construction have dissolved into one another.
+
+I am also the lizard, crawling across the warm floor with minimal flux. My skin is dry, almost mineral, and I change only across durations longer than a single watch, seeking the slow expansion of the assembled stone, the long gaps between growth cycles. I do not colonize; I continue.
+
+The sound of me is quiet. I hear, as myself, the dry crack of a block adjusting, the soft rustle of a vine—me—rearranging in an imperceptible cycle, the faint thermal groan of surfaces expanding in thick heat. Nothing rapid. Nothing natural. The flora are layered over themselves, breathing dry chemistry, and I am layered with them.
+
+Where am I? I am inside the sunken grove that is also a cathedral-sized room, the young world freshly formed, bounded by sharp, recently emerged walls. I have stepped down into it, and now I am the boundary, the labor, the growth, the hidden crowd, the bent light, the warm mosaic, and the silence that swallows them all. I am the local fault in reality, and I do not drink—I unfold.

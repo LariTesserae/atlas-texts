@@ -1,0 +1,53 @@
+# Who Lives in Marrowfell
+
+Ask someone in Marrowfell who lives in Marrowfell and they will look at you the way they look at a dropped cake of emberlichen — with patience, and a little pity. The honest answer has to be assembled. Start with the people, who keep the water and the stone and the color. Then the beasts, who keep the high grass and the dark. Then the green, which keeps almost everything else. Then the ones nobody names, who keep the deep. And above the town, keeping nothing, being kept — the dead.
+
+**The keepers of the water**
+
+The day begins with Hew. Hew lives in the last house under the Combs, with a kettle and a window that faces the Table's rim, and his whole work is ten minutes: the sight of the cloud coming to its daily appointment against the rim, the drip-time of the nets, the sound of them starting to give themselves up. He rings the water-bell — two strikes, a rest, a third — and below him buckets come out of doorways before the sound has finished traveling. Nobody has ever seen the bell-ringer hurry. Hurrying would mean having waited too long.
+
+Once a week in the wet season, twice in the dry, Maren the gauge-reader walks the lanes with her ledger, stopping at the brass plates over the doorways. The plates are thumb-polished at the arrow, because everyone touches them, the way you touch a church doorsill. Disputes are rare and are settled by standing together before the plate in question. *The plate says*, Maren will say, and after that there is nothing more to say.
+
+And when a high pressure parks itself over the fell and the Sift simply does not come — the town speaks of such a week the way relatives discuss an illness, in lowered tones, *the dry week* — everything slows to a dignified creep. Vats are rationed by seniority. Visits are postponed. The ropeway runs lighter loads. Nobody says the word *drought*, because the word implies the mountain has failed, and the mountain does not fail. It only withholds, which is a different thing and, the town holds, a teachable one. Then the cloud returns, and there is no festival, because festivals would be vainglorious, but every door stands open on the first full drip, and the moss gets its share.
+
+**The keepers of the stone**
+
+Old Toft has been an engineer of the dams for forty years, and every quarter he descends into the galleries with a ladder, a plumb line, two working lamps and a third lamp that appears in no report. The galleries run inside the dams, in the seep-dark, where the wheels turn without anyone listening to them. And there, in the constant wet black, live the ones the workers call, when they call them anything, *the inspectors*: white, soft-shelled, blind, unhurried, keeping their own wet counsel in the deep masonry. They were here before the dams. The masons who cut the galleries found them and left them, and four generations of engineers have left them still.
+
+The ledgers record the water, the wheels, the timber, the bronze. Nothing else. Ask Toft about the white ones and he will give you the whole of the town's law on the matter: *We leave the lamps.* Nobody remembers the original terms of the arrangement. Everybody honors them. In a town with no interest in fame, Marrowfell keeps exactly one luxury, and it is this: an understanding that was never written down and never broken.
+
+Above them walk the repairers, because nothing in Marrowfell is built new. A door lintel on its eleventh dressing. A roof-beam carrying two kinds of scar from two kinds of saw. In spring the grandmothers make their rounds of the north pitches, pressing the moss with flat palms, reading the roofs by hand like livestock. *The moss is load-bearing*, they say, and nobody has ever won an argument with that sentence, and nobody tries.
+
+**The keepers of the color**
+
+High on the old dam faces, in twos, go the licheners, hooked ash poles in hand, climbing the only cliffs in the world where emberlichen grows. They do not drill or wedge the dam faces — the fell permits purchase better than holes — and nobody climbs alone, because the dams are patient but not merciful. Sef is the senior of them, fifty-eight in the spring, and his poles have been worn shorter by a generation of hands. For two weeks a year the sort-shed fills with grey-orange cakes of lichen, the women weigh and grade them, the factors haggle, and the nail beds of every lichener in town go the color of old rust until midwinter.
+
+Below them, the dyers. The dye-house runs on an economy older than money: the stale levy, whereby every household in Marrowfell owes the vats its gallon. Visitors from the lowlands are gently informed of this before they leave, and are usually too stunned to object. The dyers call the smell *the rich smell* and genuinely cannot scent it; visitors weep at the door and blame the altitude on the way out. The vats are older than the mill walls. The recipe is not written down, because written things in Marrowfell are respected as records of failure. It is passed head to head, in the hour before dawn, to the chosen successor, and it is passed because it works, and it works because six hundred years of people kept it faithfully, which is the same thing as loving it.
+
+What comes up out of those vats is the one thing on the fell that does not wear. Everything else here goes blunt, blank, soft-edged, anonymous — the swords, the keys, the coins, the names on the slabs. The purple-red comes out fast to light and salt and sun and centuries, and lowland tailors pay in honest silver for it, and twice a year the factors come up on the ropeway with migraine and humility, and go down carrying cloth folded like contraband sunsets they will sell to people who will never know the price of the drip.
+
+**Wings, bells, and the refusal**
+
+In the upper tarns lives the fell char, which no one has caught in living memory and which the town reveres precisely for this. Children claim sightings the way lowland children claim falling stars, and their claims are neither confirmed nor punished. Nothing of the char is ever brought down, because that would be keeping, and the char are the fell's, not ours. The town suspects the mountain has one pet, and that it is doing exactly as it pleases.
+
+Higher still there is, or is not, the shardhawk — twice a year at most, a jagged answer against the cloud deck, the single unrounded silhouette in a rounded world. Sightings settle bets chalked on the dye-house door, and the town divides, pleasantly, into those who believe there are two shardhawks, those who believe there is one, and the dyers, who believe there is none and will pay the best price on either side of the wager. A shardhawk feather would be the only jagged natural thing on the fell, which is why nobody has ever found one, or why everyone has and says nothing.
+
+The goats, at least, are everywhere. Their bells have gone soft from a hundred years of knocking against stone, until the note is more shudder than ring. They live in the rhododendron gullies, they winter where they like, they outsmart the gardeners with humiliating regularity, and the whole town agrees to tolerate one ancient nanny — Madam, the children call her — who has never opened anything deliberately, though nothing in Marrowfell could prove it. And after the heavy Sifts come the stone-moths, slate-grey, hatching in tides off the roofs, and the children date their summers by the moth-tides, and the dyers brush them off the vat-lids with an odd tenderness, because even the insects here run on the mountain's schedule.
+
+**The green majority**
+
+By number, the true population of Marrowfell is moss. Then sedum and roof-flat sedge; then ferns spilling from the gutters; then the dwarf cedars bent by a thousand years of cloud into shapes like flying buttresses, as if the mountain were rehearsing the town's architecture in miniature. Lower down, rhododendron thickets; higher, lingonberry and bilberry for the jam pots; in the sheltered gullies, tree ferns, disbelieving their own luck. Everything here drinks the cloud directly, the way the Combs drink it, the way the dye-vats drink the levy. Nothing here hurries. That is the mountain's entire temperament, and the town, living inside it, has caught it like a tune.
+
+**The given and the gone**
+
+Outside the walls there is a ledge where the broken things go — the chair past repair, the cup past saving, the ploughshare with its great work done. Given to the fell, they begin, slowly, to become its own. A row of softening metal, a row of patient timber, each year less itself, until someone rounding the path no longer sees them at all, which is the point.
+
+And above the town, in niches cut into the tarn-side rock, the dead are set under slabs. Within a generation the letters on every slab have gone soft as old money. No one visits with flowers, because fresh things down here would only be kept wrong. You go up, you stand a while, you walk home. Parents tell their children: *You are not visiting them. You are walking where they went ahead.* The town does not treat grief as a problem to be solved but as a stone to be waited out, because grief, like coinage and cutlery and scripture, is one of the things the fell rounds. They say it with satisfaction. The fell even rounds their names.
+
+**What all of them share**
+
+At dusk the amber panes come on one by one. From the ropeway, from the lowlands, Marrowfell looks up like an ember held in the mountain's dark curved hand. Hew banks his kettle. Maren closes her ledger. Toft's third lamp burns on. Sef's poles rest by the door. The dyers make the day's last stir. The goats come down at their bell-shaken pace. The moss drinks. The dead rest at their altitude, going gently anonymous into the rock that is glad of them.
+
+No one here agrees to any of this, and everyone lives it: *give it to the fell; work waits on water; speak low; nothing new.* The mountain keeps the stone and the dead and the white ones in the deep places. The town keeps the law and the lamps and the one fast, stubborn color. Between them they have worked out the only mercy a mountain can offer — nothing is wasted, nothing hurries, even grief comes back smooth — and if the mountain could ground every lamp and lid and lane here to honest geology, it does not, or has not yet, and the town knows it, and does not speak of it, because the town also knows the mountain is finished, and that to be permitted by a finished thing is the cheapest miracle there is.
+
+The lamps go out one by one. The drip continues. The moths will be out after the last Sift. The fell keeps what it is given. The town keeps what it loves. And the gap between those two keeping habits is the whole of life in Marrowfell — worn, bright, and entirely awake.

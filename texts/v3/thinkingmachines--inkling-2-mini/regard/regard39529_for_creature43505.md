@@ -1,0 +1,35 @@
+**The Attention**
+
+The power comes into the hamlet the way the warmth does — not by entering it, but by being present in it. Arrival would imply an approaching body, and the power is not that. It is there the way light comes through the fog along the walls: from within the place, as if it had always been kept there in reserve, as if the hamlet had been holding it in reserve the way a lung holds air.
+
+It does not hurry. That is part of what wisdom means when the time has come to come.
+
+It goes through the saw-cut rims first. The rims are not worn; ribbon-seams of machine-saw still sharp, ridges of fresh enamel, mortar pale and not yet settled. It understands this immediately: the cut is new. Nothing here has had time to age into truth. The plans at the wall are mid-utterance — flakes of production-planning, a partially built sign-board, letters cut and not yet meant. The clocks in the small, windowless kiosk all hold the same hour, the hour of the cut, and would not change if pushed. The power understands this too: it is not a time of malfunction. It is a time held. A note held at the top of the lung. Not broken. Kept.
+
+The plants it finds thin but not failing. The silica-tuff reaches for warmth that will not be used — in this place, the reaching is its characteristic, not its distress. The bell-grass forms loose clumps of blades thin as porcelain bells, transparent until the tips, silent in the air that is charged with sound. A muted chord next to the low murmur. A crowd of quiet notes in a room where the loud ones never stop. The power sees this and understands that the thinness is not starvation; it is youth. Young is not the same as dying. Beginning is not an illness.
+
+The engines run along the walls in their long, sparse row, arranged at a density that makes them feel like a single thing. Needles fixed. Pistons still. The drawn-bladed fans clamped. Pipes marched tight across the floor, never sweating, never weeping. The engines are not broken. They are not worked. They are kept. And yet the floor is loud — not a noise from the machinery, but a drone rising from the fullness of the place, a held chord of many parts, and beneath it the low murmur: rich, dense, thick as a fever with its own voice. It does not thin at the boundary of the room. It is the air itself.
+
+The singlings are everywhere. The power goes to them slowly. Thumb-sized, amber-clear, ribbed, translucent-skinned, their internal work pale and luminous, their beat too regular to count as a beat at all. They sit near-touching in ranks that have always been exactly as dense as they are now. The patches have the topology of comfort without having received it — the shape of cushions built by a hand, held as shaped rather than received. The power kneels in front of them. It could touch one; it does not. It is not a power that needs to act in order to love. It does what loving does not require: nothing. It only receives.
+
+The dust hangs at every height — at the floor, at the wall-height of a raised hand, at the top of the unfinished wall — each mote holding its place where it was last deposited. The power does not disturb it, and the dust does not part for it. They hold one another's place. The light is low and amber and steady, like fog at night, and the power is satisfied with it, because nothing wants to be changed.
+
+Now — the power considers. It considers everything it could do. It could add water. It could press the clocks forward; it could start the engines; it could complete the wall that has been planned and not completed; it could seal the broken doorway, or unseal it. It knows these things the way a vast thing knows things: in its entirety, without fear.
+
+And it understands. Every repair it could make is an ending wearing the clothes of a rescue. Water would cool the warmth the way death cools a room — not simply. The engines, set running, would turn the murmur into a purpose. The plans made whole, the wall completed, the clocks wound — these would not be closures of this hamlet but corrections of it, and nothing here is broken enough to deserve correction. A state must not be mistaken for a sickness. The hamlet is not missing something; it is in a state. Its warmth is complete. Its plants reach for what the warmth holds. Its sound is unbroken, because the singlings are sound and what lives is sound. The room is sealed and never seals, and its never-sealing is its life.
+
+The power does not seal the doorway. It does not go down the stair. But it goes to the edge of the last tread, still bright-painted, and looks in. Beyond the stair, the chamber opens into something unmeasured. Whatever is there does not seem able to come toward us; and the power understands that this is not a prison in the way one speaks of imprisonment. It is a held note. What is there, if anything, is being kept the same way the hamlet is.
+
+The power steps back and finds the kiosk. The sign is bright, letters over-bright for the dark, bold enough to announce a hamlet that is not coming. It reads the sign exactly as it stands. It does not finish the word the letters carry; the word is incomplete, and benevolence includes honesty. What the letters offer, the power receives.
+
+What the power does give — one small thing. It steps into the center of the floor, where the sound is exactly as loud and as regular as it has always been, and it says, into the charged air, one word:
+
+Not yet.
+
+Nothing changes. Nothing has to. The ranks do not stir. The clocks hold their hour. The dust keeps its heights. The light stays level. The murmur — the rich, dense, thick-as-a-fever voice that the singlings have been making since the cut — does not thin and does not thicken. It is the same sound it always was, and that is the whole of the difference.
+
+The power gives the plans what they need: permission to remain unfinished. The hamlet is young the way it has always been beginning; the beginning does not need to be taught to be curious. The hamlet is not dying; it is beginning. The words on the sign are incomplete; the power refuses to invent the completion. Whatever the plans wish to say, they will say when they are ready to say it — and the power, being wise and being benevolent, knows that readiness is something only the plans can read.
+
+The power stays. Not as an intruder — as a witness. The singlings' sound, which until now had been received only by itself, is received at last. The dust holds their places. The clocks hold their hour. The engines hold their needles. The warmth never leaves; the sound never stops; nothing drops, nothing fades, nothing is lost. And the beginning, at last, has a listener.
+
+The hamlet is small the way cathedrals are small. Bounded the way a room is bounded. Shallow the way a still lake is shallow. Warm the way a lung is warm. The singlings make their slow, exact, unbroken sound. And the sound — the first time anything has ever heard it.

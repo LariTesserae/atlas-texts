@@ -1,0 +1,53 @@
+**Dawn Water**
+
+The night before dawn, the cold does its own arithmetic. Foundations let go of the ice that worked its way into them. Timber edges lose a final small groan as they release the last notch. In the dark of the flat roofs, the whole city ticks and answers — tiny sounds, tiny contractions, small sounds produced by a thing that is contracting into itself. The wind is up but it is not busy yet. It walks the plateau in a low, constant note, and down the terraces of Sevren the sound reaches me thin and patient before I have opened my eyes.
+
+I wake the way everything wakes here, by weight rather than by light. Wool over the shoulders, wool at the neck, the collar that costs a body its own stamina to carry up the bank. A cloth tied over the chest. Something held across the back against the lip of the night. When I stand, the timber underfoot pops, and the roof answers with a small creak, and the whole terrace joins the sound, the way the herds join the shape of the hollows without being asked.
+
+I am one of the young ones, and I am old enough to be on the crew today. Not for the keeping of the counts, not yet. For the water.
+
+The city wakes below me before the sun does. The smoke of the kitchens rises at first — brief, gray, then allowed to do its own thing — and does not hang long. The lanes wake behind it. The lower markets rattle and answer. Somewhere in the lower city the sounds of wool and armor come together at the forges, the hammer's quick word and the cloth-edge's dull answer. Above the warmth of the smoke, above the load of bodies moving toward every cluster, the roofs stack themselves against the sky the way they have been stacking for as long as anyone here has anything to remember, flat-roofed to keep the snow from the tiles, shared-wall, single-body lanes, everything leaning on the thing beside it, nothing wasted.
+
+I am allowed to be light and slow today. That is the allowance: the children keep the way they know is right for the season before the calendar does. It is the first thing. Before the smoke clears, before the sledges start down the lanes, before the first keeper of the counts wakes to add the day to the stored years, I know what I am carrying.
+
+Down through the cluster. Along the terrace wall. Through the single lane where everyone moves at the same slow pace, shoulders not quite aimed at one another but always at the same destination, and then to the head of the path. My class of body is short and square, hands already roughened. I am not built to run or to lift. I am built to carry and to hold. Today I will feel the difference.
+
+The path rises northward, away from Sevren, and the plateau opens out in front of me like a held breath.
+
+Beyond the last terrace the country steepens into clean sheets, cliffs cut without softening, edges standing the way freshly torn grass stands. Nothing rounded. The land is still being made. The sky is ordinary and white and brief, the light not hot and not cool, mostly plain. Far below the city, the white of the clouds is thick over the windward rim, and that band does not fade. It moves the way an old house moves in the dark. It is still being thickened, still changing by slow degrees.
+
+The morning moves me. The young ones stand in the doorway smelling the kitchen, and then they step out into the path, and the path is mine before I know it, and the plateau begins to make itself known.
+
+This is the part I have come to learn.
+
+The crew has already formed. The path is small. The ledge-path is set to move bodies lightly, and the ones who walk it the way the children learn it, go slowly and deliberately, and watch the path be chosen by the season, by the soil, by the weight of the morning. I am the youngest. The ones ahead of me are thick in the arms and legs and no more hurry than the herds in the hollows at the bottom of the cliff. Somebody — the older one, who will not need to say his role — is already at the head of the formed line with his cloth-cord and his measure. I notice that his neck carries the weight of his collar the way it always does. That is what a neck is for.
+
+The band is where the lowland gives out.
+
+It sits on the windward rim the way a pressed edge holds water — a long white layer, heavy with the drizzle it is making, still and moving at the same time. It changes its length by season. By slow degrees it thickens and thins. The watchers do not need to be told the change. They look at the band the way an old house looks in the dark, and they keep the counts accordingly. I look at it, and the white thing does not answer me. It does not need to.
+
+The crew goes up the ledge-path with the frames. The frames are wooden, strung with cloth across them, sagging just enough to gather what is weeping from the band. Each one is the same size, roughly, around the shape of a body, and the frames are mine to handle. The walk is shorter than the climb and longer than the walk, depending. The cliff stands on the right, clean-cut and still. Far down, in the hollow, the herds are moving in the low dark shapes along the seep margins — slow-moving sheep and heavy-legged forms, timed to the meadows and ledges, not hurried, not afraid. The band covers the lowland side. The birds are thick in it, circling at the rim, geese as if they have always been there. A falcon-like bird sits the edge itself, silent, patient, wings spread, as if difficult to flapping heavily into wind.
+
+I set the first frame against the path. The cloth is already slightly damp, having begun to learn its weave. It sits against the body the way a weight should sit before a burden arrives — or before anything at all is asked to carry.
+
+And the band is as it was this morning and also a little different. I notice because I am young and I am being given this at the exact moment when the count is being made. The edge is thickening. By slow degrees. The watchers are the ones who see it; I am the one who helps the crew set the frames before they have finished the difference. Maybe the band is ahead of the calendar. Maybe it is simply what it always does. The important thing is that the difference is already a fact. The season has been counted before the year has arrived.
+
+The older one ties the day's first knot in the cord. The cord is cloth, knotted and counted, the small arithmetic of the cluster, the number of days in the year, the tally of wool, the tally of seed, the tally of years. He does not say the number out loud. He doesn't have to. The counts live in cloth-and-knot, in memory, in the body, and the body's memory is slower but deeper than any word could be. I watch him do it. I am not allowed to do the count yet. But the day will remember this.
+
+The crew sets the frames along the crest — the wind is here and heavy, so the frames have to be set into the crest, dug in, leaning slightly into the load. I handle the cloth, and I see the weave begin to collect. The drizzle is visible as it comes off the band's own surface — white on white — and is caught in the weave like a thing that is not yet water. The older one lifts the cloth out of the frame, holds it over the sledge's notch, and the weight of the cloth does its deceptive work. The water runs down the cloth and pools. I wring it. The motion is not clever; it is the natural consequence of a cloth holding something. The cloth is the thing that takes the water. The cloth is the instrument that makes the morning work.
+
+The sledge is loaded. The sledge's runners are heavy on the track and do not hurry, and the young ones work the load together and keep the path from being broken by speed. The youngest of the crew walks at the front, in front of the sledge, checking that the path is right for the season. That is my station, today. The path is right because I have put my body into it and have not broken.
+
+At the top of the path, the band is weeping.
+
+I feel it the way the watchers feel it, the way the band's drizzle touches the edge of a frame, the way the weight of the water in a sledge notch moves across a body. The young one is small. The young one is not allowed to think of himself as separate from the work. He is allowed to feel the work as a body can feel it, when the work is allowed to his own weight.
+
+The walk back is the slow walk. The city comes back into view, terraced, stacked, dense, the load carried in its own slow way. I look at the lowland, and the high light, and the distant rim, and I feel the way the plateau lives, not as a place but as a body. The band weeps. The tarns hold clear. The herds go where they always go. The band changes its edge by slow thickening and thinning, and the old ones watch it the way an old house looks in the dark.
+
+I return to the cluster. The kitchen smoke has already reached its limit by the time the crews come down. The city wakes behind the smoke's fading, the morning shift starting, the markets beginning their sound. I go to the kitchen where the women are weaving at the late afternoon frames, the cloth passing and the wool unwinding, the noise faint but persistent, like a heart that is not tired. I am not yet part of the wool. I am allowed to be still in the kitchen.
+
+I look at the cord the older one has given me. The day's first knot is in it. The young one is being given a part in the count. That is the first thing. The children know which path is right for a season before the calendar does. The young ones go up the way the food goes down. The day is going to be the same as the day before. The day is going to be the same as the day after. But the path I walked today and the water I carried and the first knot in the cord are not the same as the day before or the day after. They are their own days. The count lives in the small thing. The body carries the count. The count carries the body. And the band holds the edge, slowly, and the weight of the water comes back to the city, and the city goes on.
+
+The plateau is a slow place. It is not slow in the sense of being empty or unoccupied. It is slow in the sense of being counted, kept, repeated, formed. The people live inside the slowness, the way the band lives along the rim, changing imperceptibly, but never finished.
+
+And the cold is the whole context. The daylight is ordinary and white and brief. The rim falls away. The herds go where they always go. The band weeps. The city keeps its watch. The people are small. The plateau is huge. And in the middle, there is me.

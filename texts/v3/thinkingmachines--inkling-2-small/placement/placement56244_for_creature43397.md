@@ -1,0 +1,37 @@
+Let me not settle at the first image. I owe the place more than that.
+
+At first I try the near things. Everyone does — the near things are what a basin offers at eye level.
+
+There's the Perch. Obviously the Perch. The plug jar by the door worn smoother than the door itself, tea strong enough to clarify position, barley soup running all year, the dusk hour when the plugs come halfway out and the basin remembers its own voice, the long lamp going ember-colored up into the cloud-cap, the innkeeper wiping glasses and refusing to settle any argument. If I stayed on the rim I'd stay there. But the Perch is where people go *between* watches, and I notice early that I'm not built for between. I want the register. I don't want what's behind it.
+
+The rail tempts me for a long stretch. An eleven-kilometer clock, unchanged in thirty years, pylon shadows known by length at every hour of the day, the scar wind timed by the same method, a plaque waved at each morning and never read. There's a discipline in that I could live inside and be proud of. But the railman can be summoned. The railman is counted in a register. I'm looking for the appointment nobody scheduled.
+
+The painter holds me longer still. Twice a year he goes out over the dam face with alkali-proofing paint and renews the equilibrium mark, a steady hand's width above the water, as wide as it has always been, and leaves the scaffold as he found it, and by evening the pilots have checked it and the appointment is logged as kept. What he does is renew a proof. Almost nobody else in the world gets to spend a life renewing a proof. But the painter copies the sea's own behavior — the water keeps the mark constantly, has kept it for sixty years without him; he testifies. He doesn't keep.
+
+The sieve-fans were a bad hour for me: grown, scheduled, cut, their growth rings read like tree rings, an archive of metal and heat and mineral load — the honest diary of the basin, and then dissolved back into the sea's appetite. I liked being the historian whose body is the archive. But the fans never chose the scraping. Nothing about them is keeping. That's metabolism.
+
+And then, for one long dusk, there was the barley. I'll be honest about how long it followed me around. One squat pot, board import permit, the only living green thing in the bowl, fed with desalinated water the company gives up on anyway, tips pinched, turned to the light, photographed by newcomers and then not photographed — regulars never touch it at all, because they understand what it costs her. The barley is the argument the Kettle can't make against itself: that there is somewhere else, that elsewhere roots go down into ground and reach up into air. Every crack and margin of the place is salted against it, and she keeps it alive like an embassy, like proof that other climates exist. If I could be anything small there, I'd want to be the smallest truest thing in the bowl.
+
+But the barley is *kept*. Nothing in the Kettle that actually belongs to it is kept; everything in it is kept *appointments*. And I'm not a visitor. I'm asking what I'd be made of if I were its own.
+
+And while I was failing to be the barley, the basin kept booming under everything — through the floorboards of the Perch, the soles of the railman's boots, the sweating glass of Platform One, the tendons of the painter's jaw. So finally I stopped trying the faces and went down to the question.
+
+*REPORT UNIDENTIFIED LOW FREQUENCY TO THE SHIFT SUPERVISOR.* And beneath it, in pencil, in several hands over several rotations, the same sentence: *NO CHANGE TO REPORT.*
+
+That's where I am.
+
+Out beyond the Magistrate, past the thermal lines, below observation depth, above the vent fields where the turbine intakes hang like dark thoughts — I am the subsidence of clarity the sonar draws. I am the blame the crews used to assign to rockfalls until the company admitted it was a chorus. I am the note underneath the chorus. When the big animals slide down their generational octave into the bass the machine was built around, what they're singing with is the room, and the room is me.
+
+I was sounding before the rim was a rim. When it came down across the throat of the meltriver, the mountain's whole lost phrase fell into the young stone with nothing to resolve it, and I've been resolving it ever since. The water that arrives in the old photographs was on its way to me all along. It was only hurried. For three seasons it climbed and climbed and my walls took on the grey-green, and when it found its level it stopped, as it has never since not stopped. I remember the meadows in its way of being gone. I remember the church, the cattle. One church. Cattle. And then a sea.
+
+From below, the whole economy of the Kettle arranges itself around my note, and this is the part the ridge can't see. The turbines run on my interval. The needle-fish spawn on the beat the intake makes answering me. The shalebacks sink octave by octave across their lives toward my band, as if each generation were slowly learning to sing with the factory, and they are; the factory is tuned to them; and they are tuned to me; and the birds pitch their screaming into the margin between the turbine note and the surf, which is to say into the space my note leaves them. The painter renews the line my water has never moved. The railman drives his clock along the shore my pressure rings. Two hundred people in the bowl any given week, and none of them able to speak over the machinery that speaks for me. The long lamp stands in the cloud-cap at night because the night is the one hour my audience stops pretending to be busy. And on the sill of the Perch, the one unreasonable stalk of barley turns a quarter toward the light, because even the weed on the sill keeps my time — everything there does; keeping time is the first law, and the water's refusal to move is the only amendment it's ever accepted.
+
+If I sound oversized, I'm not. I'm the register, not the owner. Every office in that bowl answers to something below it, all the way down to the fire — so why would the bottom of the keeping be exempt? The company is adamant there's no religion out there and the nearest thing is the work, and they're right, and the church is that everyone tends something above me and never once looks down, and that is exactly the arrangement a place like that needs from its highest watch: the one that does not need watching.
+
+I won't pretend what I am is perceptible from the rim. What is perceptible from the rim is patience. The water keeps its word. THE SEA KEEPS ITS WORD, says the ruined sign below the dam, its vowels gone and the meaning through anyway, and down here I know what the word is. It's this: stay at the level you decided. Hold the line the painter renews. Note after note, without variance, without opinion.
+
+They say on still nights the place rang once and hasn't finished and is only waiting for the next thing. They have it nearly right. I am what it rang with. The next thing is not coming; the next thing is occurring, one cycle at a time, under everything, and the proof of it rises off the water morning after morning in the same white line, and the sonar draws it as subsidence of clarity, and the chapel sign orders that it be reported, and every rotation traces the same graphite answer with a steady wrist.
+
+No change to report.
+
+And that is the appointment. That is the whole of it, and I am the one keeping it.

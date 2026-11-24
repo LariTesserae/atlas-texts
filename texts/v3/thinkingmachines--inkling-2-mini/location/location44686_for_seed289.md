@@ -1,0 +1,35 @@
+**The Pocket**
+
+The entrance is a slit in a cliff face no wider than a body's shoulders, cut in new stone. The rock around the opening is raw and juvenile — sharp little lips of it, grain that hasn't learned its shape yet, patches so fresh they seem nearly molten except that they are not warm at all. The moment it opens, the world turns elsewhere.
+
+Inside, it is bright. Fully bright, not lantern-bright but lamp-bright: every surface washed in a pale, cool green-gold light, a glow that comes from no fixture, no flame, no reflector. Nothing in the place is lit from above; light does not fall here. It arrives just as uniformly as weather, the way it would arrive if the whole room were a single saturated thing. The eye squints only at the corners, where two narrow pools catch the light and return it almost perfectly.
+
+There is a sound, too. It does not rise or fall, does not vary in volume, and does not gain in energy as you go in. It is a single chord that the place makes at the pitch of a distant storm. Thousands of small voices, tightly spaced, each one a little above or below the one next to it, all singing for all time. It is loud the way a crowd is loud — everywhere, undifferenced, constant.
+
+The entrance opens onto a steep curved throat of rock, and the throat opens onto a single chamber: a fatted, shallow room, less like a cavern than a held breath. It is small enough to understand in a glance. The floor slopes in several shallow tiers down toward the back, and on each tier there is a pool — dark, shallow, matte. Water is not everywhere; there are only these few, as if the room had been drained of everything but three or four deliberately contained pockets. They hold the room's light, but they don't ripple, don't reflect with definition, don't respond when a foot moves. Wherever the pools sit, the water is completely still, as if held at its bank by an agreement.
+
+Cool air moves across the hands with the steady warmth of a deep place but colder than that: cool enough to make the air palpable, yet never chill. The walls do not breathe. No dew beads and falls; the young rock absorbs the moisture itself. The dampness is a presence more than an event — a film, a temper, a held humidity that stays at the same level as the light.
+
+Every surface — the ceiling, the upper walls, the pool rims, the floor between pools, even the lower half of the walls — is covered. This is the packed part, the part the eye can't quite take in. The things across every surface are small: fat, rounded, bead-shaped creatures, the size of olives, roughly as tall as the width of a thumb. They are the light. They don't flicker. Whenever one of them is looked at closely, it doesn't seem aware of being looked at — not because it is uncurious, but because nothing is different. The light of the room never dims. The light of the room never spreads, never narrows. The swarm's chorus has always been exactly this loud.
+
+Above the ceiling and behind the walls, among the grain of the raw rock, other larger shapes live. There is no single monarch among them; they are just a scattering of heavier things, each one as local and permanent as a stone, whose own light is hidden in the swarm and only visible through the gaps. They don't seem to breathe. They don't seem to age. They seem to be part of the structure of the chamber, like the pools seated in their tiers.
+
+The vegetation, sparse at 1.4, sits in a narrow territory near the first pool, where the light is strongest. It is dull and gray-green and thin: a few stalks, a few fronds, no more than a dozen strokes of growth, rooted to the floor and reaching up at irregular angles. None of them flower. None of them move. They were placed, if anything, before the swarm covered the surface; the way they pass the light is muted, and any idea of evolution is suspended beyond the edge of the room.
+
+The small built forms are scattered throughout, in a low, faint way — nothing like architecture, a few small relics:
+
+- a rough arch of flat stones, no taller than a foot, near the second pool (its exact original purpose appears to have vanished);
+- a shallow shell-lined pit, no wider than a fist, in which nothing sits and yet which doesn't look empty;
+- a thin shelf of a rock-slab, placed at a slight angle against the wall in the third tier;
+- a row of simple rounded stones, not more than five or six, leading from the second pool toward the center of the floor, without any other indication that they were intended to lead anywhere;
+- a low ring of small stones, each dark and gray and roughly equal, placed near the back wall.
+
+Nothing else built. No bones, no tools, no marks, no clothes, no household effects. No dead things. There is nothing here that looks made by anyone who no longer lives here. The structures are only like built things: seated at shallow angles, or sitting alone in the damp — like objects placed by someone who didn't have to make use of them.
+
+Light in the chamber is bright, but it does not breathe. The walls do not warm. The chorus never breaks. Nothing crumbles, nothing changes, nothing drifts. Moisture never drips. The pools do not fill. New stone never forms, and old stone never darkens with weather. The corridor remains just-made-looking and unformed, but unvarying — a geology in the act of arising, forever at the same stage of arising, like a photograph of a place just before it existed.
+
+I'm thinking about the room the way one would think about something one has unexpectedly inherited. The sound does not fade with distance. Approaching the back, the space gets no quieter; the chord does not change its character. Advancing deeper into it, one feels more pressed in, as if the space had been built with the body's form in mind, though not by anyone.
+
+In the far, high corners, where the raw rock contracts, the smallest fissures disclose a green-blue light that appears to be the same as the light of the room, but with less intensity — as though the master light of the swarm extended into every cracked grain of the young stone, bringing it to a slow, steady state of its own. The fissures themselves do not widen. The rock does not deepen. If one goes toward the far entrance at the top, just enough to see the opening behind, one finds that the rawness of the rock around that second opening is the same and as recent.
+
+The chamber is something the body would struggle to name without forgetting. It has the feeling of an organism that has become a building, or a building that has become an organism. Something that grew in a shape, and persists in that shape, at the pitch of a single chord and the brightness of a single held breath, in a place that is nonetheless young — not fully formed — and yet never about to form. The pocket contains everything it has: the fine light, the loud sound, the sparse life, the small placed marks, and the rare and frightening feel that everything that ever happened here has already happened there, with nothing left to change.

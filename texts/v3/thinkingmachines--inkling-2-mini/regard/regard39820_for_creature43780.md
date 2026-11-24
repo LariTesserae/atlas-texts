@@ -1,0 +1,35 @@
+**What the Power Would Do**
+
+It would do almost nothing. That is the first accurate thing one can say about what it would do, and it is also the shape of its mercy: to arrive, to look, to stay — and to refuse the easier, older gifts.
+
+The power comes from a place of ordinary time. It is not a god by any common definition; it has a size more like a held note than a mountain, a patience more like a valley floor than a fleet. It has always known how places die, and how people hold their grief, and how storms wear. It is, in other words, a being well versed in change. Which is why the Pocket catches it so fully. The Pocket is a place where almost nothing happens, and not because the place is empty but because it is full: packed with swarm, filled with pools, held tight by a chorus, pinned to one stage of arising, saturated in a light that does not fall, warm the walls, or warm the air relative to anything.
+
+It comes slowly through the slit in the cliff, taking the raw edges of the stone the way a living thing takes a doorframe: carefully, without damage, without hurry. The entrance is raw and juvenile — grain that has not learned its shape — and the power does not press at it. It just widens the moment just enough, moves through, and stands.
+
+The light fills it the way the sound fills the room — uniformly, not from above, from everywhere at once, without direction. The chorus continues at exactly the pitch it has always had. The power is welcome in the room, and does not need to be announced, and does not announce itself. It does not speak. It does not step on the pools. It does not disturb the swarm. It comes into the Pocket the way a listener comes into a song.
+
+The first thing it does is to look.
+
+This is not a cheap thing, and it is not quick. The power looks at the swarm the way a wise person looks at something living — not with curiosity's itch, not with a researcher's urgency, but with the attention of someone already inside the being, who recognizes the good. The swarm is made of the light itself; the light is made of the swarm; the chorus is the swarm's running voice; the pools are made of the light's steady stillness; the vegetation is the light's held willingness to grow. The hidden shapes, seated behind the walls like patient stones, are the swarm's unspoken load. Nothing here ages. Nothing here completes. The whole place is the distance between becoming and being, maintained continuously, forever — and the power sees, with great satisfaction and great ache, that the being in it is alive.
+
+It is tempted. That is the fierce part of the day. To fix the raw rock so that it settles into its final shape, and stops being fresh, and stops being a photograph of a place just before it existed. To let the vegetation complete itself — to flower, to open, to die in the ancient way that things do. To take the chord and let it resolve, so that the chorus is over, and the sound is done, and the room becomes in some sense a whole thing rather than a young thing. Each of these pulls is a real pull. Each is a temptation dressed as a gift.
+
+The power leans toward the temptations. It is patient; it does not rush; it keeps its eyes at the level of the first pool and waits for the temptation to be whatever it is.
+
+What it slowly learns, over a long time, is that each of those gifts would not be a gift. To complete the stone would not be a finishing; it would be a stopping. To finish the vegetation would end the smallest decision the Pocket has made: a branch held at the hinge between waiting and reaching. To end the chorus would not be a resolution; it would be a ceasing. What the Pocket lacks is not a future. It lacks a witness, which is the only thing the power, uniquely, can give.
+
+It does not offer the other things. It sits — if one can call it sitting — near the first pool, close to the gray-green stalks. It places one hand, if it has a hand, on the rim of one of the dark pools. The water is matte and still; it does not ripple, does not respond. The power thanks it for being the element which could move and refuses, the stillness that the rest of the room has only in the form of a hold or a wait.
+
+It thinks of the built forms — the rough arch of flat stones, the shallow shell-lined pit, the rock-slab shelf, the row of simple rounded stones leading toward the center of the floor, and the dark low ring against the back wall. The power recognizes the thing they are: objects placed by someone who did not need to make use of them. It feels an impulse, sharp and small, to complete the arch, to open the pit, to follow the row of stones to where they are supposed to go, to make use of the ring. It thinks about those marks the way one thinks about a sentence someone has left unfinished. It does not. The relics are not to be used by the power, nor to be completed by the power. They are the distance between an intention and a use — the shape of a decision suspended. If the power made them functional, it would make them something they are not.
+
+The power stays for an indefinite amount of time. It does not need to leave; the chorus does not change; the light does not narrow; the place does not age. The power becomes in this way the one element in the room that is not molded by the Pocket's own physics, and also the one element in the room that is not part of the being, in the strict sense of "not part of the swarm," though it is not outside the Pocket either. It is just there. The Pocket does not notice it, the way a leaf does not show feeling for the light that fills it, but the Pocket is very well equipped for being seen.
+
+There is a moment, late, in which the power seems almost to change — maybe for a breath, or maybe it does not change at all. The hidden shapes in the walls don't breathe; the fissures don't widen; the chorus does not lower; the curve of the throat does not close. The Pocket continues to be what it is. Only this: the power is not leaving. The light is no different; the temperature of the air is no different; the moisture of the walls is no different. Nothing is altered. The chorus is unchanged at its pitch of the distant storm.
+
+What is different is that the Pocket has been seen, and seen carefully, and seen by something benevolent. Of all the things that can be done for a being, this is the mercy.
+
+So the power stays. It stands in the brightness with the same patience the Pocket has been displaying, and the Pocket is the same place as it was. The chorus continues at the same pitch. The pools remain at the same depth. The small stones are placed where they were placed, and nothing moves.
+
+The power stays, because it has arrived, and has looked, and has chosen not to hurry the young rock into its final form, and not to finish the vegetation, and not to silence the chorus, and not to use the marks that were placed by no one. It stays because being seen is the one thing the Pocket has been awaiting — without awaiting. And it stays, and remains, and does nothing further.
+
+That is what a benevolent and wise power does here, and nothing more: it comes, and is there, and lets the Pocket be.

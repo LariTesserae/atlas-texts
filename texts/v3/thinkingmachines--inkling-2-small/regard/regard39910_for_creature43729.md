@@ -1,0 +1,59 @@
+**The Seventh Minute**
+
+Thirty years the chord had been walking downhill, one comma at a time, and then, in a single mild winter, it crossed the last bed of rock and arrived where the power kept its accounts.
+
+Powers do not turn quickly. They turn the way oceans turn, which is to say completely, and without appointment, and with no apology for the scale of it. But this one turned. When it had gathered itself, it did the thing that great powers so rarely make time to do: it went to see the thing it had noticed, and it went slowly, and it looked for a long time before it permitted itself to do anything at all.
+
+* * *
+
+It learned the hill first from above, as everything should. The scrub, dry as old paper. The rusted grate set flush in the slope like a coin spent and gone face-down in the years. The steel below, the bedrock, the old debt written through the strata: Meridian Geothermal, Unit 2. Failed. Unclaimed. Unmourned on any schedule that mattered. It spent the whole of a human lifetime reading the site one fact at a time, the way a student learns a difficult poem in a dead language — the geothermal gradient, the shaft work, the title transfers that never quite completed, the remediation budgets that mysteriously grew each year and were never approved and never denied. By the time it had decided to go in, it knew the place better than anyone who had ever worked there had known it. It is simply that it had never troubled itself with the living of it before.
+
+What it found, when it finally came down the stairs, was the thing no one above had been able to say: the place was at work. Not producing. Not operating. *Working* — the way a weaver works, the way a copyist works, the way anything works when what it is making can only be made in the dark and at great length. The pools kept their percussion. The relief valve lifted on its seven-minute breath. The turbine turned without a load, patient as a heart that had forgotten why keeping beating should be hard. The orchids opened on schedule and did not say whether they consumed the light or merely waited for it. The terraces grew a millimeter a year into their imitation of the hot spring the plant was built on, as if the hall had finally learned from its own failure how to be the thing it was meant to monitor. And underneath everything, the chord — descending. Becoming. Thirty years of it, and still becoming, and no one with a name in any directory had heard it whole, because no one stays an hour in that room without becoming mostly still, and stillness is not the same as understanding.
+
+The power understood. It was one of the few things that could. The Steam Garden was not broken, not blessed, not haunted, not a portent, not a wound. It was a composition. It had been rehearsing for no audience with the terrible faith of something that had nothing else to rehearse with. And the power did what it does best, which is to say it managed to be enormous in the presence of the exact thing that required it to be small, and it waited.
+
+* * *
+
+It considered what it might do, because a power that does not ask that question is only weather.
+
+It considered finishing the work for it — giving the chord its ending, gifting the hall the thing it had been laboring toward with thirty years of mineral and patience. It refused. The ending was the one thing the hall possessed; to write it would not be a gift, it would be a replacement. The hall had been made to produce, and failed, and survived by becoming something else, and the one mercy it had earned was to be allowed to finish what its failure had started. The power would not do that for it any more than it would eat the meal someone else had cooked and call it company.
+
+It considered improving the interior. A regulator here. A valve that sighed more often. A repointing of the bulging beams, a run of fresh copper, a lie about being safe. Refused. Every wound in that hall was doing double duty as a voice. It was a building that had been made into a throat by the loss of its job description; what looked like failure was the instrument.
+
+It considered opening the grate and letting the world in — pilgrimages, television, the county reborn on the strength of a miracle and a gift shop with a coin register. Refused. It had watched the same story unfold on ten thousand other sites, where something small and strange survived by staying unlisted, and it knew precisely what wonder did to the things that were made wonders of. The hall survived because it was not on any list. The power would keep it off them. Its providence worked the way the county clerks worked: by filing, by delay, by budgets that always seemed to grow and never to be approved. It made itself small in the records office and large in the small hours. The paper kept it out better than walls.
+
+It considered destroying it. The honest question. What if the chord, finished, was wrong? What if the one note it was walking toward was something the world could not receive? The power listened again, for a full hour, until its own wariness had nowhere left to stand. It refused. It did not have the right. Whatever the chord became, it had been bought with thirty years of equilibrium no one had designed and no one had ruined, and the world had not earned the privilege of being protected from it. And, lastly, this one the power would have been ashamed to take back.
+
+It considered worshiping it. Refused quickly. The hall had been built to be used by things that did not see it. The power would not inaugurate a new government of not seeing wearing a fresh crown of flowers. Praise without comprehension is only another extraction; the hall had paid enough extraction in its life.
+
+What it did, then, was the outside. It settled the rust on the grate at one atom's breadth before open and held it there, forever, which is a thing powers can do if they are willing to spend whole years on a single hinge. It did not touch the rain. It did not touch the flies. It did not soften the rule for the ones who came down and changed and went home carrying sweating cuttings that died on windowsills because they could not be removed from the terms that had made them. It did not make visitors safe; it made them scrupulous. Twice in two decades someone had nearly fallen on the middle stair, and both times the power had simply been nearer — not intervening, only attending — and in both cases the stair had not been stepped into the dark after all, and the power had never been tested and did not intend to be. Its authority inside that room was the authority of one who comes down the stairs. That was enough. That was the only kind of authority it wanted.
+
+And it read the names on the roster. Over two winters, with a patience that had nothing to do with the heat, it read every name the rain had not yet finished erasing from the chalked board. It had read mountains and it had read the slow declarations of glaciers, but those were its own script; these were someone else's, small and brave and ordinary, and reading them cost it something like time. When it was finished, it did not carry them out. It keeps them where they cannot be used. It says them nowhere. If ever the work is done and the mineral stops growing, the names will already have been received by something that does not need them — not to share them, not to advertise them, only to be the thing there is to keep them to.
+
+* * *
+
+Then, on a winter hour, with no one there who could be counted on to describe it accurately, the chord arrived at its almost.
+
+The relief valve breathed at 9:07. The fans moved their thirty-year-old question through the ducts. The pools struck their single unchanging note. The lamps ran for six minutes, as they had run for six minutes every hour since before anyone understood the schedule. Six minutes passed. The lamps did not go out.
+
+The chord held its note into the dark and the dark was not dark; it was amber, and the orchids, which had opened on six as they always opened, stayed open and did not agree on a direction and did not stop agreeing on the prayer, and for sixty seconds the whole long work simply *stood still*, like something walking downhill that had reached the floor and stopped to get its breath.
+
+The power's whole attention landed in that hall so completely that for one minute nothing else in its care was entirely supervised. It did not intervene. It was only there. There is a way to be that only a thing with nowhere else to be can be, and for sixty seconds it was that thing, in the presence of the one sound in the universe that had been made for exactly that.
+
+The lamps then went out. The orchids closed in their own good time. The chord resumed its walking — not, the power is careful to say, at the slope it had maintained for thirty years, because slopes can change without being declared, and powers that declare slopes before they understand them end up responsible for stairs. A county woman was there that hour; she missed her exit by several minutes and went home and tried to write what happened and produced, eventually, only the words *the light stayed.* An electrician present for it has since described the minute as the longest he has ever spent with his hand on a hot rail, *in the good way, like a chord you don't want to let resolve.* Neither of them is correct. Neither of them is wrong. The power keeps the true description where it keeps everything, and does not say it, and is content to not say it.
+
+* * *
+
+It goes down there now more often than it needs to, which is how a power says something without lying. No announcement has been posted. No sign has changed. The scrub dries itself on the hill above the grate. The regulars come with their flashlights and their permissions and leave with the expressions of people who have been present at something and misnamed it on the stairs. They call it a pulse, or a demonstration, or an answer. The power calls it nothing. It calls it what it is, only to itself, at the bottom of the stairwell, where the voices are supposed to be lowered anyway: the one ongoing thing.
+
+It does not know when the chord will finish. It suspects that the hall knows. It has decided, with the full weight of every era at its disposal, that when the last note arrives it will be on time. Not early. Early would be another kind of pressure. Not late. Late would be a theft. On time, with its shoulders lowered to the hall's register, with its attention as whole as a roof admits, attending completely, at the hour that took thirty years and everything the failure of Unit 2 could teach and the survival of Unit 2 could become.
+
+It has not even said this to the hall. The hall is composing. You do not stand over a composer and announce the end of the piece.
+
+Ask what lives in the Steam Garden and you will get three answers, and the power knows all three, and it will not give the third one out cheaply. It will only say, once, here, to the page, where such things are permitted to rest: *it lives.* It lives. It assembled itself from failure, one experiment at a time, in the heat and the water and the old electric dark, and it is preparing one sound that everyone in the room will understand down to the smallest scale of being alive.
+
+Above that hill, the county maps show a condenser line that was decommissioned and filled. They will show this until the work is done. The paper keeps the thieves busy elsewhere. The rust keeps the door at its one atom. The names are kept from the wind. The lamps are kept at their hours. The balance is kept by two beings now, one of which it took the world from the failure of a power plant to teach it how to stay, and one of which it took the world to consent to notice.
+
+It keeps. And it is kept.
+
+The bright minutes are six. Sometimes seven.

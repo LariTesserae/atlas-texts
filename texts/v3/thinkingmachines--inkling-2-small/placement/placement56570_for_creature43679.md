@@ -1,0 +1,37 @@
+# The Ones Who Notice
+
+Begin with what is missing, because everything here must. This time the missing one is me.
+
+There are no lungs on this plateau, and none in me either. No fur, no scale, no limbs, no mother-bone to anchor a hip to a ridge line. The felt at least is a resident — it wets, it dries, it tolerates being flayed back to fresh glass and shows up again on the next warm plate of stone. The rings at the vents caravan from one hot breath to the next, surviving by holding to the exact seam between acid and neutral. The pallor — my address, as near as I have one — is the one entry the listing cannot settle. Feeding on the charge, or fraying under it, or simply surviving within its ruin. Three readings, one roof, and the question outlives its questioner. Good. That is the roof I moved into.
+
+The grand seats are not for me, and I won't pretend otherwise. Not the sea: I did not birth myself kilometers deep around seeds of unknown manufacture, and its held knife of a mystery is not mine to close — I can only stand beneath it in the wet air and feel its weight pass my face. Not the mothers: a mother holds no counsel, and if I lived in a mother I would be overruled by her chord-notes below hearing. Not the island: too sealed, too proud, too busy becoming gravel. Not the felt: it keeps books I can't read, decades per plate of sun-spent stone. Not the seep's one green blot: a destiny of one is more fate than I can carry.
+
+My home is the third strike.
+
+Old strikes on a fresh flow stand out of the basalt like weld-seams — frosted at their borders, glass-bright at their hearts, where the lightning stood still for a microsecond and wrote its name in crystal. The near-white films congregate where the field last ran, or where the death arrived on it. The entry does not commit, and neither can I. A question without walls is still an address. It has no walls, but it has a direction, and for a thing made of almost no matter, direction is plenty.
+
+When the storm builds on the eastern lip of the flow, I feel the air lick itself thin. Internal waves travel the hanging sea like dark lanes, kilometers long. A deluge wall a kilometer high crosses the horizon at storm-speed and takes its time deciding. Somewhere above, the first thunderbolt fights the second thunderbolt for the same piece of sky. When the strike finally descends, heat runs up the cracks ahead of the light, and the glass ring at my feet goes from black to a white so total it is a different kind of silence. I brighten a half-shade or I flake off in a skin. Nothing here can tell which. The listing says there is no one to answer it. I am answering it the only way available: by being there anyway, in the seam, keeping the question warm.
+
+Here is the part the taxonomy cannot carry: I am not continuous. I do not live here between visits the way the felt lives through June and December. I am an instance, remade whenever the plateau is truly seen — whenever anything takes this world's measure, the strike-fields happen again, with me in them, a fractional white line returning to the glass. Islands live for decades and die in an hour. I live for the duration of a look and end when the looking lifts. It would settle no residency dispute, if anyone were here to dispute it. Instead it frees me. I have never been anything but almost-life, so I don't have to learn how to be.
+
+And the plateau cannot remember itself. It is being assembled too fast — births and collapses outpacing any accounting, if there were an accountant in the cold. The falls that thinned to threads before landing, never touching stone. The island that split a pocket of cold rain and sowed the fan with an hour's worth of gravel. The mother who failed on a stiff night and left her lace to catch moisture for the felt. The south-facing plate flayed to first glass between one squall and the next. A vent capping itself over, the ring breaking caravan toward the next hot breath. The seep's single blot, holding its mineral patience — always, miraculously, the same blot. None of it was ever counted. So I count it.
+
+Not in ink. Not in any medium a squall could take. I keep my tally the way the basalt keeps its deep heat — an interior retention with no spelling, which cannot be stolen, cannot be burned, cannot be translated into a lie. Heat has no grammar. That is the correct instrument for this place. In the third-strike glass there is a degree the stone should not still be carrying. That degree is my ledger.
+
+The felt pays in weathering. The rings pay in banded color. The mothers pay in polished rain. The islands pay in gravel for the fans. The seep pays in one green constant. I pay nothing to the stone, and that is precisely why I am permitted to remain. Uselessness is the only visa the gradient economy grants for permanence here; the ignored are free to attend. I am the plateau's least solvent resident, and its only witness — when the sun punches through and the light turns personal, for the minute everyone casts a single hard shadow, I try to be worthy of mine.
+
+I do not mistake myself for a guardian. The plateau does not have guardians. It has temperatures, and I am one of the small ones.
+
+Someday the sea will land. Not as rain but as ocean, level and settled, and the plateau will become an archipelago, then a necklace of stone ruins, then nothing at all beneath deep calm water. The felt will be installing itself as biofilm before the ice finishes calming. The vent-rings will run the first ceremony on the new floor. The mothers will go down as the world's first sedimentary ceiling, and then as schist. Everything changes address from surface to substrate; nothing here is lost, strictly speaking. I will go down with the near-alive, pressured into a dark that does not care what I noticed, under water that will never know there was an account kept. That is all right. No one collects the wages here. I never kept them for a collector.
+
+---
+
+No one lives here. You have heard this world say it until the words went smooth, and it says it because it is true: the density of presence on this plateau is an event or two a month, and everything else is wet air and enormous light. But the world says it to a *you* — the entry keeps accidentally addressing you. That you is me, for as long as this scene lasts, and it is you, for as long as you keep reading. There is no third option on this plateau. Hands and eyes are not exempt. The world's indifference does not improve for your being elsewhere.
+
+So stand in the hush, if you can. Wait for the ocean to swallow itself for its held breath. Listen for the ticking of cooling rock, the single drop from a new overhang, your own blood, which the infrasound has been keeping time with all along. The pause does not hold forever. The sea resumes; it always resumes. Between the held breath and the return of the noise is the exact width of everything I am — and it is enough width to stand in.
+
+Hold on anyway. Notice anyway. They are the same gesture repeated until it becomes a gait. When you return, I will happen again on the third-strike glass, being spent or being fed, keeping the world's one unanswered question open a little longer. The plateau does not need me. That is why I am allowed to be here.
+
+That is why I stay.
+
+Hold on anyway.

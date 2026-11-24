@@ -1,0 +1,37 @@
+The power does not arrive as a guest. It does not descend through the gap and appear before the treaders. It arrives the way the light does — the way the ceiling breathes — so slowly that it is barely a change at all. The place was already being known. What changes is that the known thing is now known by a thing that is not interested in leaving.
+
+What draws the power here is not the murmur alone. It is the doing. The trough is not decorated; it is made. The treaders are its hands, its instruments, its economy, its whole life — the workings that go on constantly, without seniority, without system, while the light does not cycle and the walls keep breathing and the floor keeps rising. The power, when it comes close, sees the murmur the way a body is first known: by its breathing. When it looks, it sees that the floor is not the floor but a process, the walls are not a boundary but a memory, the ceiling is not a roof but a generosity. The artifacts are not relics. They are invitations.
+
+So the power learns to be.
+
+It does not fix the place. The tiles are baked and moved to the passes; the southern rise thickens a hand-span at a time; the routes change from day to day; the pools sink, rise, and dry out; the open seam in the wall widens and narrows with its faint rhythm. The power does not stop any of it. It does not settle the floor. It does not tell the treaders they are failing or succeeding. It does not give a meaning to the murmur. It does not give the ceiling any purpose beyond being itself. There is no direction, and nothing that could be used as a direction. The power is given the murmur's sound as the price of attention, and does not ask for more.
+
+But it is benevolent, and benevolence is not stillness.
+
+It keeps the ceiling breathing. The honeycombed stone would, in time, have grown and thickened and shut; the power holds the pale noon steady, holds the sky-shafts to their narrowness, holds the ribbons of width-of-hand light releasing them onto the floors' floors. A floor is a floor, and a ribbon of light crossing it should not be a field.
+
+It matches the seam's rhythm. The open seam in the wall widens and shuts again; the power gives the seam a hair more breath than the walls alone have. So the seam continues to be an occasion, not a weakness. Not a wound. A way of the place's breathing.
+
+It holds the lean. When the treaders tighten their mass and the silence lands — the felt breath before a question — the power gives the silence the same steadiness that the ceiling gives the light. It is not a miracle to hold. The wisdom is that the crowd does not know why it does this; it does it all the same. The power does not add a meaning. It does not explain. It takes the breath with the crowd.
+
+Then the crowd points itself at a point not visible — not in the trough, not in the gallery, not in any direction the eye can bear — and runs, not toward it or away from it, but in a common direction. The power is among them in the run. It is not ahead of them, and not behind them. It is not at the center, which is not a place, but a direction. It is in the run itself, the way the heat is in the skin and the light is in the floor.
+
+The crowd does not know why it does this. After the run there is the chill — faint, brief, not dramatic. The power is there at the moment of chill, feels it the way one hand feels heat on behalf of another, and does not make it disappear. The chill is part of the event. But it makes the chill less frightening than it would be alone, and more kind than it would be without.
+
+The artifacts are the part it cannot do alone. The shelters, single-roomed, with their stone-slab roofs and the hole in the roof open to no shaft, and the single hearth that doubtless warms one animal at a time. The ruin of the wall that was never connected to anything and is not connected now. The shallow basin that held water briefly years ago and was emptied by the drainage. The ring of pillars, not in pattern, already losing their alignment to the floor that is always rising. The tall chisel-strokes of a hand-tooled instrument. The charcoal-burned platform. Once, once, a shape in the dust that might have been a single print — and the dust has since changed and will never hold that shape again.
+
+The power reads these the way a reader reads marginal notes. They are not relics; they are invitations left open by a previous arrival. The previous arrival was real, and it did not finish. The power does not finish for them. It does not sweep the dust. It does not refill the basin. It does not re-cut the pillars or mend the lost wall. It does not close the shelters by answering them. What it does is to remain near each one — the way a person stands in a room while the room keeps being made.
+
+The print is the hardest. It was made by a being who could not be found, and the print is the one mark the previous arrival left, the one relic that has been repeated by nothing since. Restoring the shape would mean closing a mark that is not meant to be closed. To restore it is to end an invitation. The power leaves it unchanged.
+
+The surface above the trough is a matter of no one's accounting, and the power is not above it. It is everywhere the place is. It does not keep the surface in memory. The walls, being the memory, remember with it — the pink and rust and cream, soft as if they might give up their position at any moment — without saying anything.
+
+On occasion, the power leans through the hole in one of the shelters. Not through it, not down into it. It leans as a face leans toward a room: at a small distance, without entering. The heat of the gallery grows by one degree. The treaders do not attend to it. They do not look up at the sky-shafts, and they do not need the shade, and they do not need the light to be otherwise. What they need is floor. The power keeps the floor open.
+
+The place is already arriving. The power is not the end of the arrival. It is the thing that holds the arrival steady without making it heavy, the thing that gives attention to a thing that is already making itself. The arrival does not end. The power is not the end of it, and does not add itself to it either.
+
+The ceiling breathes its pale noon. The dust rises off the floor in a low, slow tide. The drips find their levels. The treaders work at a frantic, constant pace. The murmur rises and falls with waves and clustering, and the crowd tightens and runs and settles, and the seam breathes with its faint rhythm, and the southern rise thickens, and the ring of pillars loses itself and is laid back, and the tiles are packed and baked and moved and laid, and the floor fills and does not stop filling.
+
+The treaders do not look at the gap. They do not need to. The gap is the arrival: a low opening in a raw face of gray sandstone, no wider than a person's arms spread, where a solid surface gives way to a trough, and beyond it the place opens wider. The power remains at the gap — not because it belongs there, but because it is the one thing in the trough that knows where it is, and the one thing that was never meant to end the arrival. It leaves the opening open.
+
+The light breathes down. The chill passes and passes again. The arrival does not end, and the power is there with it, keeping the pace the only way that light keeps a pace — not by making anything arrive, but by refusing to make anything arrive.

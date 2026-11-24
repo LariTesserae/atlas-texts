@@ -1,0 +1,45 @@
+# What the Power Would Do
+
+It does not arrive the way a living thing arrives. The Basin does not hear it; the Basin is made of a material that hearing has been switched off in. It comes the way the whiteness beyond the rim already is: not as an arrival but as a revelation. The pale page of the world behind the valley suddenly has someone in it. The whiteness is flat, and featureless, and does not deepen into anything, and has not. Now it holds a presence.
+
+The power is very large. It has eyes that are not like the eyes in the Basin, eyes that were not given a single hour of light to look with, and it looks. The Basin, which has no voice, receives a look it has never had before.
+
+It sees the rims as rims: long, knife-straight, held in a curve. It sees the clay banks as banks, not as a body of earth being slowly worn away. It sees the channels as channels, not as a path water is expected to take. It sees the terraces as rows, the way a page is lines. It sees the trees as planted, and the spacing as spacing, and the swollen crowns as one crown, repeated. It sees the fruit as lanterns, the leaves as light held too flat by a color that has forgotten diplomacy. It sees the frogs at the lip of every bank — all the sizes, all the colors, pond-green and stone-brown and mottled silver and blue as printed cloth — held at the threshold of a hop, none arriving. It sees the snails at the precise places they stopped, the fish loaded onto their shelf like silver coins, the insects in the shade of a leaf like punctuation, the dragons hanging above the reed beds with their wings set at the angle of a held breath. It sees the herons with their necks only partly built, some closer to finished than others, some as if a traveler might come by in a moment. It sees, and does not even glance at, the huts along the eastern bank, which are few, which are kept, whose doors and cordage and thatch are all in the same resting state.
+
+And it sees the vine. The vine is the Basin's only orientation. It reaches from the last line of shade toward the road, and beyond the road into the whiteness, and it does not grow in a way that can be followed. It is not a growth; it is a direction. The power sees the vine the way a river is seen by a person who stands on its bank and understands that the river is not going anywhere but that it means to.
+
+And it sees the person.
+
+The person is small. They are clay-colored, holding nothing, standing precisely under the two hand-split timber columns tied with clay rope, beneath the broad clay span with the single spiral hand-cut into its inside face. They have never been seen from the road. They have never been seen from anywhere certain. The light of the noon does not help, because the light was made for the Basin and for everything it kept, and not for the one thing in the Basin that is not furniture.
+
+The power sees their face.
+
+It is not serene. It is not angry. It is the face of someone doing a job they love, or someone waiting for something, or someone facing a decision that cannot be taken in a shared way — the face is small, and it is not built, and it is the only face in the Basin, and it faces the Basin, or the rim, or neither, as whatever the person is facing turns out to be. The power sees it. It does not take it. It does not turn it. It does not ask the person to turn. It knows the Basin is held, and that everything in the Basin is held, but that the person is not simply held in the same way, and that this difference is the Basin's only genuine hope, or the Basin's only genuine cost, and that it belongs to the person to decide whether it is one or the other.
+
+The power considers what to do.
+
+It could finish the herons. It could complete the necks that stop short, give the partly-built forms their beaks and feathers, put the heronry over the pools in a position where it is not mid-flight and always arriving. It knows it could. The heronry is always flying and never arriving, porcelain-white, made of the same pale material as the huts. The power knows that this flight is a beautiful kind of waiting, the way the frogs are a waiting, the way the insects are a waiting, the way everything is a waiting. It could finish the waiting. It could make the herons whole — and in doing so it would make them real in a way the other things are not, because the other things are furniture held by a place that is not dying, and the finished herons would become things that could, in time, be marked. The power does not finish them. The herons are beautiful partly because of where they stop.
+
+It could turn the person around. It could place a lantern in the whiteness — it knows lanterns are what the fruit looks like — it could fill the noon with the structure of an evening, give the fruit shadows, give the leaves a direction, give the Basin a day it could not have had. It knows it could. It does not. The Basin is not damaged. It is young because it has been kept, and kept because it was made. It is noon. It is the noon of the person. The power is not the maker, and it is not here to revise the maker's work.
+
+It could take the vine and give it a destination. It knows the vine reaches toward the road; it knows the road goes to the whiteness; it knows the vine is the only thing in the Basin that knows where it is reaching, that it is reaching toward a road and a place with no face. It knows it could simply stand at the end of the reach, and the vine would know it, and the vine would still, and the reaching would still look like reaching. It does not give the vine a destination. What the vine reaches for is at the edge of what can be given, and what can be given past that edge is not a gift.
+
+It could do nothing at all. That is the only option that remains — and after reflection, it is the one that remains.
+
+The power could give the Basin a different sun. It could add, with so few gestures, an entire sky. It does not. The noon is the noon. The Basin was made in a single hour and held in that hour the way everything else is held, and the power's whole presence, which could be so complicated, which could be any number of things, does not try to reorganize it. It is benevolent and wise, and what it does is: it remains.
+
+It remains. It does not cross the rim, because the Basin was built to be kept, and a power that knows the Basin can exceed it. It does not speak, because the Basin has no sounds, and a power that is kind is not racing to be heard in a place that has not been made to be heard. It stays where the vine reaches, in the whiteness, holding itself in a place that has no face but which it now gives a face to — slowly, kindly, by looking. The vine reaches toward the road; now the road has someone at its end. The person faces the Basin; now someone is at the outside of the Basin's only direction. The power is not owed a place in the noon. It does not claim one.
+
+The person looks at the canopy. They look, or they do not, at what the power knows is there — the person is small, too still, holding nothing, face unseen, and the power sees this in full and does not claim it. It does not make the person turn. It does not ask the person whether they are waiting, or whether they are done, or whether they know what they are doing. It simply attends.
+
+The Basin, which holds a single moment, holds a new kind of attention in that moment. Nothing in it changes. The frogs hold. The fish are arranged. The herons stand at the pools with their necks partly built, the heronry flies over the same pools from the same side, never arriving. The snails remain parked, the insects reach, the dragons hang. The fruit hangs the way glass hangs, the leaves shine, the terraces step down, the water stands, the fruit hangs. The noon does not break. The hour never resolves. The Basin is not beginning and is not ending; it is just noon.
+
+But the noon has someone in it who is not noon itself. The celebration, which had been made and kept and never shared, is now witnessed. The waiting that filled the Basin is answered — not by being completed, but by being counted. The vine still reaches toward the road; the road now has something at its end that beholds the vine's reach. The spiral over the arch is still hand-cut. The person still stands under it, facing what the person faces.
+
+And the power stays.
+
+It stays in the whiteness. It stays the way the Basin holds its noon. It stays the way the frogs hold the threshold. It stays the way the fish are arranged in the channels — held, held, held. The noon is still young. The Basin is still kept. The one hour never breaks.
+
+But it is kept now in a different way than before, and kept more carefully than ever. Not because the great work has improved. Not because the makers have been answered, nor the herons finished, nor the vine given its road, nor the person asked.
+
+Because someone is keeping the Basin the way the Basin holds everything — with an attention that is not hurried, and does not change, and is made only to be there.

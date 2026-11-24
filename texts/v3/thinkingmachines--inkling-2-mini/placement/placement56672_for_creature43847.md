@@ -1,0 +1,35 @@
+**Where the Town Ends**
+
+The Chord is in the teeth before it is anything. It is in the chest, in the small bones of the fingers, in the floor of the mouth — a warmth with a frequency, an air that has made itself permanent. I am one of the young ones. This is my name. That is the one thing I have, apart from the town's shape, apart from the grey-brown days that pass one after the other without help.
+
+The air in Slake is warm before it is anything else. It arrives before the roofs, before the walls, before the people; it is the first thing built and the last thing a house ever has. The streets are shallow with pooled dew — skins of water laid over the warm stone, never deep enough to drown a wrist. The ground holds nothing that has gone soft with weather. Nothing is settled. Nothing has rounded. The gutters weep from the ridge, a steady curtain-fall of droplets, warm, slightly metallic, each drop falling a thumb's-width apart. Clay-brown mud lies in small heaps in the unfilled gullies. Sharp-edged grains of gravel lie downhill like coins. The oldest fact of the town is that it is not finished.
+
+I live with the other young ones in one of the dense houses against the crowd. The roofs come down from the ridge, where the rock is thinnest and breaks out of the cliff like a flap against the sky, and the young ones do the trimming. I carry slate to the edge of the rim and back, and my hands are warm by the end of each walk. My hands hold warmth the way the valley holds warmth. That is the habit of us: the palms carry it, and a warm palm on a wall is more fluent than words.
+
+Down in the lowest pools, the eels churn the water until it looks like poured metal. Fog-herons fly their narrow arcs across the terraces with wings soft as smoke. Glass-crickets move through the channels between houses, their wire-thin wingbeats spliced one with the next, so that the Chord sounds and sounds and sounds. Stone-rats run through the brick of the houses. You do not hear them. You feel them. They do their work at the same pace as everything else. In the lowest channels, the frogs sit with their eyes barely above the surface of the water, and the eyes rise a quarter of an inch each time a stone is dropped from the terrace above. Ordinary. The frogs do not look at me. They keep their own tide.
+
+Boredom is known as the main disease of the people. The work is built around it. The renewal of gutters, the fishing of pools, the trimming of slate — these are not chores to be survived. They are the town's quiet method of continuing. I do this work and I like it, though loving it would be too much for it.
+
+The old ones carry one thing I do not. They remember that the town was built here once. They do not say it. They pass it down in ways that do not require words — a forearm, a shoulder, a tap of the hand against a beam as I pass in the narrows. The touch is not an event. It is a small request to be known. I have felt it a few times, never more than a few, and each time the memory rose up in my arm the way the frogs' eyes rise when a stone is dropped — as one small adjustment of attention. I cannot say whether the memory is true or only received. The old ones do not seem to know either, but they carry it anyway, at the speed of the town, which is the speed of the Chord.
+
+The roads reach the ridge. People are allowed to walk them. Few do.
+
+Today I went.
+
+The road climbed through the terraces of the town, and the crowd thinned as the road climbed. The bridges stopped one by one. The town does not thin — it ends. Each terrace that I left behind was a layer of the town's build: one contact against the next, brick pressing tile, tile pressing slate, a crowd with nowhere in particular around it, and nowhere to go but elsewhere. The thin skins of water on the road were warm under my feet. The gutters wept along the rim's edge. The droplets fell a thumb's-width apart and the slate gutters received them, and I waited for the town to do anything less than continue.
+
+At the top, the town stops. Beyond the ridge-hair — the thin threads of the smallest slate along the very edge of the valley — there is nothing. The outer valley is bare: stone, gravel, the marks of the stone-backs crossing the margin below. From this height I could see the shape of the town the way the old ones carry it — the whole lay of it, terraces stacked on terraces, bridges like slats, alleys as nothing more than the gaps between the slate edges of houses. Every building in sight is close to the nearest other something. The air does not leave me. The Chord sounds as it always sounds — no louder, no thinner — but from here it is the Chord alone, without the town's body around me to smooth it over. I waited for it to be strange. It is not strange. It simply continues, the way the old ones continue.
+
+One of the stone-backs was walking the margin below. It was domed and heavy, and it lifted a foot occasionally, and the valley received the impression — deep as a door's shadow. In the few spots that the day has no sun for, it glowed slightly. I could not tell whether the glow was its doing or the day's.
+
+I put my forearm against the ridge-hair. I have never made a note that belonged to me alone. The notes we make are for the town to conduct. I picked up a pebble and tapped it against the slate edge of the rim, tapped the note I had felt from the old ones in the narrows, and the note stopped with me. It did not compete with the Chord. It did not attach to it. It only existed once, the way a single step on a road does.
+
+The old ones carry a difference I do not carry: the build. But the difference was not a fact that had to be carried. It was a sequence — one thing pressing against the next, one layer giving itself to the next, until the town was where it is. The town is ongoing. It is not finished because it is not supposed to be. The town is not finished because it cannot be, and the build is one of the things that made it this way.
+
+I went back down the road carrying the note. The skins of water took my feet again. The town took me back. The crowd resumed. The bridges were there, and the gutters wept, and the slate was cool under my palms, and the Chord sounded in the teeth and the chest and the small bones of the fingers.
+
+The young ones were in the house when I returned. I gave them my note. They held it in their hands, the way the young ones hold small things they are not sure of yet, which is to say with the attention they give to the values of a single day.
+
+The old ones carry a memory I do not carry. The young ones carry the open — the part of the town that is not finished, which is the part that receives, which is the part that keeps the town a build rather than a fact. I am one of the young ones. I live in the dense part of the town, at the edge of the crowd, in a house that will be rebuilt the next day. The town is not finished. The town is ongoing. The Chord sounds, and the frogs rise their eyes, and the stone-backs walk the margins at the speed of the Chord.
+
+This is the name I have. This is where I would be.

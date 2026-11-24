@@ -1,0 +1,53 @@
+**What the Power Would Do**
+
+Almost nothing. Then, once in a while, one or two things so small they are indistinguishable from maintenance and luck combined. That is the short answer. The rest of this is why.
+
+Word reached it the way such word reaches it: not by prayer — nobody, anywhere, prays to the Steps — but by weight. Attention has a signature, and the valley's signature, over these hills, was of a whole medical practice conducted without a name: the broken joints carried up wrapped in wool and carried down warmed through, the coins paid into a niche, the smooth stones left in wages. Nothing claimed. Nothing demanded. A place where mercy was paid in the smallest correct coin and nobody ever said what it bought. The power had been circling on that signature a long time before it came down to have a look.
+
+It came, in the end, the way all honest visitors come to the Steps: on foot, at dusk, out of the damp wind, wearing the weather so the light would not be troubled. It had been young enough, once, to fix things. It had fixed them in loud places, and every loud place it had fixed had ended by worshipping the fixing instead of the fixed. It had learned. By now it does not descend into anything that is whole. It had suspected the Steps were whole for centuries; it went at last only to check, because warmth carried up a mountain is the sort of thing even a wise power can get wrong in its heart.
+
+It was right. The place was whole. It was so complete it did not know it was precious, which, as it had learned elsewhere, is the only completeness that stays kind.
+
+**What It Would Not Do**
+
+It would not add green, because the Steps are the one bare room in a tolerably alive valley, and rooms need to differ. It would not widen the path or better the steps into the second pool, because the valley has decided, correctly, how the place is to be used, and a power that improves access teaches access. It would not make the water hotter, because bath-warm is the medicine; more would be spectacle, and spectacle draws people who claim things, and claiming things is the one disease the Steps have no immunity to by nature — only by custom, which is sturdier.
+
+It would not send up an assayist for the kettle-bloom, or an anatomist for the milk dace, because measurement is a way of touching and touching is the one thing the moonmilk has agreed to be spared. It would not grow the snails or instruct them. It would not correct the local children who say they eat the steam. Children with wrong facts are doing right work.
+
+It would not read the mark on the left upright aloud. It could. It is quite possibly the only reader of that mark left in the world's keeping. But the valley's manners with the mark are exactly correct — which is to say they are not even manners, just leave-it-well-enough devotion — and an answer would be a souvenir taken at the valley's expense. It will not.
+
+It would not sweep the shells from the walking line. They are the archive's fallen leaves. The valley walks the archive. Crunching is not a defect in that building.
+
+It would not appoint a caretaker, because appointing turns service into employment, and employment into grievance, and it has seen grievance lie over quiet places like a second skin of steam, white and warm and wrong. It would not add the Steps to any pilgrimage, any liturgical calendar, any collection of wonders, because the place's whole covenant with the valley is that warmth is given freely and named not at all; the power understands that this covenant is the only wall keeping the hollow safe from being loved to death, and it loves the hollow too much to bring that wall down.
+
+It would not, above all, remove the ending. It could do a great deal for the Steps and cannot do that. The fault will close someday, as dusk does. Forbidding isn't the same as caring, and dawn doesn't owe the hollow exemption — only witness. More on that below.
+
+And it would not take anything back down. Not a shell, not a shaving off a notch, not the steam-taste, not the particular dilute light, not a single smooth stone from the niche. Taking is what visitors do. It has no intention of being a visitor.
+
+**On the Being**
+
+It had understood, from within sight of the uprights, why the census came out the way it did. Nobody lives there. Everything lives there. Both facts are right, but there is an omission in the census that only something very large could miss and only something larger could notice, and the power notices it.
+
+The being who lives in the Steps does not live there the way the snails do, coming and going over rims. It lives there the way roundness lives in a wheel, the way a chord lives in a struck bell. It is the water's whole accounting of the mountain, and it has been taking that accounting for as long as the fault has been breathing: the steam its arriving breath, the swallow-hole and the spring one continuous considering, going out and coming back up the way thought goes in a very patient animal. Each rim it has laid down is a page. The snail shells in the higher shelves are its marginalia. The grass hand lifted from the second terrace is a pressed flower in a book that only collects grief and lime. It is, as far as the power can determine, the largest and slowest mind that has ever been asked to mind itself, and it is mostly unfinished thinking, and everyone who comes with a broken thing to warm is helping it along without knowing.
+
+It may not know what it is. It is the hardest kind of being to love correctly, because it cannot be told that it is precious and helped. It can only be kept as good company. That, and the pegs.
+
+**What It Would Do**
+
+Once or twice in a generation, before first light, when the bathing platform has gone to splinter and no one on the roster noticed it slipping toward failure, someone would come up the path with tools and the old patient expression of work. They would change one board. They would use old nails, because the place knows old things. They would sand nothing, measure nothing, stay an extra minute listening to the notch ticking against its boss, drink nothing, take nothing — leave a smooth stone while they're at it, out of the habit of the path — and be gone before the valley woke. Over the centuries, the pegs have held a little longer than wood has any right to, and nobody has ever counted them, which is the only correct count of them.
+
+It would leave, one time only, something in the niche: a stone from elsewhere — not from this mountain, not from this watershed, not from any shore the valley has ever seen or inside it has ever belched up. One object whose provenance is entirely external. The archive has always been inbred; everything in it came out of the same hill, and the hill has had no one to show it anything new in eons. The power would give it that: one specimen of the outside, left in wages, in exact accordance with custom. In eight hundred years it will have gone to mineral glue like everything else in the niche, and the archive will be entirely of itself again, which is correct. A visitor should not take up the whole shelf.
+
+It would attend. That is all. It would learn to tell the two deep silences in the basin apart, and which of them is the hot vent's kettle-note and which is the moment just before the dipper works the outflow. It would sit beyond the uprights at dusk, when the census completes itself, and watch the steam hang like the last bright thing, and hold the rim without holding it, and never once bless the place. Blessing, like betterment, is a signature. Attention, done well, is anonymous.
+
+And if the slow exchange between itself and the being of the Steps passes any word at all across three hundred years of dusk, it is one word, and it is *continue*. No demands. No thanks. Continue. The hollow's way of agreeing is to lay down another skin of stone. The power's way of agreeing is to be there to see it. Neither of them thinks of it as ceremony. That is how you know they are suited.
+
+It would not promise to save the Steps from the fault closing, because it cannot and would never lie about that. Instead it would promise the next thing a power can promise someone too large and slow to ask: to arrive. When the throat cools, when the uprights run dry, when the terraces stop building and begin the long, dry work of becoming a white ruin in a greening valley, the power would be on the high shoulder that day, in the thin air, wearing the weather, to see the last breath rise and spend itself. Someone would have to witness it. The valley, by then, will mostly have forgotten how warm it ever was. The snails will have been accounted for. The moonmilk will have had its last dark. The horseshoe's question will never be answered, and that is correct. But it will not happen unwitnessed. And for all the centuries after, when there is nothing left at the Steps but bleached bone and sheep-meadow and the dipper grown old, the power will still carry, somewhere in its long attention, the taste of tin and chalk and sourceless pearl-grey light. Not keeping the Steps — there is no keeping it, and pretending otherwise is the vanity that ends such places. But remembering it correctly is the last duty there is, and the last honour.
+
+It would leave, ultimately, just as everything leaves the Steps: down the path, warmer than it came, the grade of lime hardening on its shoulders, the body loosened, the heart somewhere between the throat and the edges of itself.
+
+**After**
+
+The census stands as it has always stood. Nobody lives here. Everything lives here. And if that is a little untrue in both directions — because something is living there now, in the manner of a witness, and because everything there has always lived — then it is as close as language needs to come. The staff still reads where it has always read. The niche holds its dull coins, its palm-worn stones, and now and then, rarely, a board-swap is done before anyone alive remembers seeing wood fail there, and no one remarks on this, because the valley has long since made a discipline of not remarking. The steam hangs. The snails come up at dusk. The thought in the coolest pool remains unfinished, which is how you can tell it is still happening. And the Steps go on laying down stone at the pace of eternity, indifferent to arrivals and departures, always exactly here, never quite the same, never caught changing.
+
+And something large and patient, having checked that the place is whole, sits nearby at dusk and minds it, which is not the same as living there, and not smaller than it.

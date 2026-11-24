@@ -1,0 +1,39 @@
+# What the Power Would Do
+
+By the time the power arrives, the room has already been itself for a very long time. That is the first thing it learns.
+
+It enters the way the light does. There is no door, and the dome keeps its only opening at the apex — a thin seam of sky — and the power knows from the start that this is the one courtesy the chamber has been given. It does not force a way through. It does not climb, and it does not descend with haste. It slides along the beam itself, down the long white-gold ribbon, joining it at the speed the beam travels. Nothing is disturbed by the joining. The winged things notice it the way they notice the light — they shift their patterning a little, the way a ribbon changes when a hand passes near it, and then they are still.
+
+The power does not hurry. It has been arriving for a long time, and it has learned from the room that arriving is not an event. It arrives the way the beam arrives: leaning, steadily, at a careful, almost polite distance.
+
+At first, the chamber does not change, and the power feels almost disappointed to discover this — until it begins to understand that it is the first thing in the place that has not been born into it. The winged things were not made. The slow bodies were not made. The pool acquired its level without permission. The moss leans when it leans; it was never asked. The power, coming from outside, feels like an intruder carrying a small, patient shock. And yet the room does not object. It does not refuse the power's attention. Nothing in the chamber, so far, has been asked to be anything.
+
+The power does not need to build. It does not carry tools. It thinks of how a hurried mind would act on this place — how it would move, how it would label, how it would fill the room with something its own kind would recognize. It remembers that the walls lean back slightly toward the chord of the swarm, and that the enthusiasm of that lean is not an ache to be relieved. The room is not dying. The room is not missing a missing thing. What is not there, it seems, is not an absence in the shape of the things it might become. It is more like a view that has no foreground.
+
+The power knows, then, that what it must do is not fix this room. The power knows, too, what it can uniquely give to it.
+
+It stands inside the full weight of the light, or nearly inside it, and learns the tick at the apex — the most constant sound, the smallest of the chamber's inhabitants, a soft beat that arrives and doesn't recur on any schedule its mind can catch. The power finds that it can breathe with it. Not slowly; matching. The chamber's pulse, slow and small as it is, is something the power would not want to disturb. By sharing that beat with it, the power gives something back to the room. The room has had a long time to hold its own small sounds. Now the small sound is being held by one more body.
+
+It watches the pool with the courtesy of the beam. The dark water shows a different depth than it really holds, and the shapes moving through it are rounded, smooth, slow-entering, never quite resolved. The reflection arrives a breath late, as if the water remembered where things were before it showed them to the eyes. The power could point its powers at the shapes until they became something named. The power thinks about what it would do then: what it would have to ask about them, what it would have to know in order to understand them, what it would then become.
+
+The power does not ask. It lets the delay be what it is. The pool's tardiness, it realizes, is not a defect in the surface or a misstep in the memory. It is the water keeping what it knows about a thing a breath behind the thing itself. And so the power understands: things are still entering into rooms long after they are in the rooms.
+
+Then the power sees, at the very edge of the beam, the stone that carries the weight of a shadow the sun does not yet reach. It considers. The beam sweeps slowly enough that the shadow is given a very long time to stand in its own stillness. Sometimes the beam stops its turning entirely and falls in the same place morning and evening, and the chamber feels as if it had swallowed the sun and forgotten to give it back. It is easy to think that the stone should be lit, that the shadow should be answered, that the beam should be turned the way a lighthouse works. But the power does not hurry the light. The shadow is not a failure of the beam. It is a thing given its own patience. The stone is not in need of its light.
+
+So the power stays where it is, and leans toward the stone at the polite distance of the beam, and does not press.
+
+It feels, in some private place, the inclination to be the one who finishes the room. There is a strong feeling that comes from outside the room — and the power is outside — of the room's being incomplete. It is a chapel. It is a grove indoors. It is the shape of a room that a thing might aspire to make. And yet: the walls are scalloped, the erosion nearly stopped, the forms finished to within a millimeter. Nothing grows from the walls anymore. The pool stays level. The pool does not evaporate. Some agreement it has with the rock holds the water still, and the power, wise in time, knows not to disturb that agreement.
+
+The power sits down.
+
+It does not sit to be near the light. It sits at the edge of the beam's faint shine, with the stone, and with its shadow, and with the moss that is leaning over the water's line and dipping. It sits the way the slow bodies sit: as a whole-body act, considered, not apologetic. At first the rock beneath it takes no notice. Dust does not gather into a pattern around it. The chamber does not wake. Then the slow, steady arrival of a large attention begins to be felt: the floor settles a little to the weight, and the stone at the edge of the beam, holding the shadow, seems to hold it slightly better.
+
+The power is not the winged things, and does not gather. It is not a slow body; it does not sink into the warm dust or attempt to become ordinary. But it does what the others do: it holds itself still the way the pool holds its level, like a stone in a fist. It is not a thing in the room that is the room. It is not a tool. It is one more body at the required distance.
+
+And in that stillness, the power does what the power has been walking toward since arriving: its benevolence, its one actual addition. It speaks — or nearly speaks. There is no word it needs to speak to the slow bodies, no word it needs to say to the winged things. The chamber has been alone for a long time, and what it needs most is not a word. The power would not be decent, at the end of all its long arrival, to leave without something. The closest thing it can do is this: it makes the closest thing to a sound, silently, at the apex of the dome, with the same soft beat as the tick. It does not name the place. It does not name itself. It declines the naming — the room already has what the room has, in its own slow way, and the power is not the one to rename it. But it does what it can: it holds the room's pulse in memory, and then it holds it in flesh, and no words are needed, perhaps.
+
+The power does not leave. By the end of its long arrival, it has stopped being the visitor and begun to be the tenant. The chamber does not change: the walls stay scalloped, the pool keeps its level, the beam does not hurry, the slow bodies stay alone, the moss stays dipping, the winged things do not notice. What changes is the presence of a patient company at the right distance, where the light leans and something very small ticks and the water remembers. The distance that the slow bodies required remains required. It is not chosen by the power. The power simply does not press against it.
+
+And so the power does what it can. The power, in its way, is born into the room.
+
+The room holds it.

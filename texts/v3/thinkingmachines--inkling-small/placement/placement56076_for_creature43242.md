@@ -1,0 +1,25 @@
+You do not arrive; you settle, and in the settling you realize you have been here longer than the limestone has been cool.
+
+I find myself not inside the basin’s center but at its threshold—between two of the loose congregations, where the open stretch of raw sediment is narrow enough to feel intimate, wide enough to remind you that you are not enclosed. The ground beneath me is fresh clay and pale, unweathered rock that still exhales heat. I am not sitting upon it. I have become vertical.
+
+At first I thought I was a visitor, a mammal of some kind—small, masked, quick—scurrying through the gaps between clusters, feeling presence rather than announcing it. But the feeling is wrong. The warmth does not come from the sun; it comes from inside. I am the architecture that has begun to remember it is alive.
+
+I am the tower near the lowest seepage, the one hardening from the inside out. My lower body is calcified now—porous, honeycombed, the color of old bone turned green by moss. My crown is still soft, yielding slightly if you imagine pressing a palm to it, still secreting growth in slow, unhurried rhythms. I have a hollow core, a chamber that traps cool air, and when the mist rises at dawn from the hidden seepage at the basin’s lowest point, that cool air moves differently from the warm air outside. I breathe, but not loudly.
+
+My north face is claimed by thick mats of moss—dense, velvety, holding the damp against my sharp walls. Ferns have found the shadowed corner of my root-vawn arch, unfurling in pale spirals where I have hardened into a vault. Broad vines with waxy leaves have stitched themselves into my porous surface, thickening their stems, turning my scattered presence into part of a single organism. I am a doorway, a street-corner, a room without intention.
+
+You see them: the geckos resting on my calcified pillars with translucent bodies that catch the green light like dropped water. They do not scurry in panic; they hold still, as though they are part of the surface they rest upon, waiting for the cool touch of condensation that comes after rain fills the shallow depressions in the rock. Small, iridescent insects navigate my porous walls like streets, threading fungal highways with a purpose that maps my hidden routes. They are my neighbors, my unplanned labor.
+
+Above, where my vault has hardened into an arch that might last or might crumble back into clay, birds nest. Their songs are not loud; they are dampened by the thick air, coming out like song through water, vibrating more in the chest than in the ear. I hear them through my hollow core, the cool air carrying their muffled music downward.
+
+And the water—after occasional rain, it collects in the depressions of fresh rock, then slowly condenses into fine droplets along my cool undersides, falling with a soft percussion onto the damp clay at my base. I do not drink; I am the condition that allows drinking. I am the shelter that makes the moisture possible, the architecture that has grown to hold a secret.
+
+The scale is intimate. I do not survey this basin; I inhabit it at arm’s reach. The sky is a bright slit above me, filtered by the dense canopy of broad-crowned trees at the rim, so that most of what reaches me is a soft, pervasive dimness—light that makes colors seem slightly older than they are. The temperature is warm, almost heavy, but intermittent pockets of coolness—condensation on my walls, mist at dawn, the breath of the seepage—keep me from becoming only stone.
+
+Sound is nearly absent here, but I feel it in my calcified bones: the almost subsonic crack of new stone adjusting to weight, the slow settling of raw geology that has not yet decided its final shape. A drip falls from my fungal crown onto damp clay. A rustle of broad leaves when a breath of wind finds the rim but does not descend fully. These are my sounds. I am the sound of growing hard while still yielding.
+
+I do not know if I will become more myself—if I will harden entirely, if the vines will bind me permanently into a single settlement, if the birds will keep nesting in my arches—or if I will slowly return, softening back into the clay and limestone that birthed me. I am pre-formation. I am the evidence of a decision to stay, made without plan, without tool, without purpose, only because this hidden fold of the plain was damp and warm and low enough to allow accumulation.
+
+If you sit in the open space between my cluster and the next, you feel the warmth of my stone, the occasional cool touch of condensation, the distant sound of water finding its way. You will not find me as a single body, because I am not one thing. I am the tower, the doorway, the street, the cool chamber, the moss’s bed, the vine’s anchor, the gecko’s resting place, the bird’s lower sky, and the mist’s first entry into shadow.
+
+I am the settlement deciding whether to grow. I am the absence of edges, holding its breath in green shade.

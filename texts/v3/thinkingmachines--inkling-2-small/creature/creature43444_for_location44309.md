@@ -1,0 +1,65 @@
+# What Lives in the Kettle
+
+Ask who lives in the Kettle and you will be answered in installments, the way the sound itself reaches you — first as pressure, then as chord. The honest census begins with a contradiction: officially, nothing lives in that bowl. There is no soil, no tree, no blade above a finger's height beyond the wettest fans. The basin floor stands empty like a cathedral on a weekday. And yet the walls are full, the spray-line is crowded, the ledges scream at dawn and dusk, and something lives there that is older than every wing and shell in it. It simply does not appear on any list. It is the chord itself.
+
+Everything that lives in the Kettle lives *inside* it, the way everything at the bottom of the sea lives inside the pressure. The ice in its alcove is the Kettle's dam and its throat. The falls are its tenant with the longest lease, or its lungs, or its heartbeat — the valley cannot decide which, and so the valley does not try. The wind does not live there; the wind is only chewed there and sent on. The sun crosses but does not stay. The seeds from the pastures below arrive and die at the rim. Only what cannot leave, or will not, is a resident.
+
+* * *
+
+Begin with the smallest.
+
+The snails are the Kettle's truest citizens. Their country is two wings of spray-wet stone below the moss line, at the very edge of the falls' breath — two arches of damp shelves with dry porcelain between them and dry porcelain all around. They are born there, they feed there on the coppery green film, they mate there, and they die there, and neither colony has ever met the other. They are paper-thin and glass-white, built for one narrow address and nowhere else. If the falls ever failed, both countries would be gone within a season, and nothing on earth could replace them, because they exist nowhere else.
+
+They cannot hear the chord the way you or I do. They feel it through the stone as a slow, grinding patience that runs up through their shells and into everything they are. It is simply the texture of the world. In the rare weeks when the seeps thin, they draw themselves in and seal up and wait, motionless, while the falls keep falling above them. The snails are the only inhabitants whose whole relationship to the Kettle is touch. They are its fingertips.
+
+Around them, in the melt cracks above, live the moss squatters — springtails and mites so small and so pale they are almost ideas of animals. They work the damp between the leaves, feeding on what the moss does not hold onto, and they are fed upon by small jumping spiders that hang along the outer edge of the spray like tollkeepers at a border. In the sheltered cells and overhangs, among the moss and the map-lichen, the largest lichen patches may be older than everything with eyes in the bowl. Lichen does not hurry. Some of the yellow fans on the warm stone may have been doing their slow, complete work since before the valley below had a name. They are the walls' way of remembering that they were once under ice.
+
+In spring, when the melt cracks run, the stoneflies hatch. They come up from the cracks in a single week, almost in a single hour on the best days, and the wet rock is covered in shed skins like discarded paper letters. Everything with a beak attends. The bell-birds come down lower for the feast. The ravens work the edges. The nymphs spent years down in the dark of the cracks to buy a fortnight of wings, and they spend it frantically, in cloud after cloud rising off the apron. The Kettle sets only one table, and it is set all at once.
+
+At midday in summer, the pond's margin boils with black hopper-flies, and this is the Kettle's only agriculture. The cushion flowers along the seep lines cannot open toward any other messenger; they wait for the flies to climb them one by one, spreading their pollen from star to star in a circuit the flies do not know they are flying. Without the flies, the cushions set no seed; without the seed, the Kettle grows sparser by a generation each year. The flies themselves are food for everything else, and the green film they crawl along is food for the snails, and the snails are food for no one, and this is how the whole small economy of the spray-line closes. Nothing in it is rich. Nothing in it is waste.
+
+* * *
+
+Then there are the ones with wings, who are the Kettle's voice made multiple.
+
+The whistlers are the heavy, stone-colored ground-birds of the scree cones, low-built and thick-legged, with striped breasts that match the stones at the exact angle a cone wants to sit at. They run better than they fly. Their alarm calls — long, carrying whistles through the midday air — are always swallowed by the falls before they travel any distance, and the whistlers do not seem to mind or even notice. Their survival was never going to depend on their voices. It depends on being the precise color of the very stones that will someday bury them. They nest under the slabs, they eat what blows in and what walks, and they whistle anyway, into the roar, because whistling is what they are.
+
+The crag-goats are the Kettle's only herd. They ride the corners of the walls as though the stone were inclined to receive them, their hooves clicking on the honey-colored rock like slow applause, their horns catching the morning sun on the high corners. They descend at first light to drink at the outlet thread, where the gravel shines bright with water that has done nothing but cool and clear itself on the way down. Kids are born on ledges no goat could flee from and no predator can easily reach, and they learn the route the way children learn a staircase in the dark — by the walls, not by looking. In spring they shed their winter coats and leave gray tufts caught on the lichen the way the walls leave lichen on the rock. No goat alive has ever been herded. The valley's flocks pass above the sound's threshold, but the Kettle's own goats have never been asked to move.
+
+The bell-birds are the colony. They are the reason the ledges look like salt rime that has decided to scream. Their nests are glued into the tafoni cells with saliva and stone dust, generation upon generation returning to the same holes, shoulder-wing to shoulder-wing, in numbers no one has ever counted and no one ever will. At first light they rise in sorties and cross the rim in columns like rolling smoke. At last light they return, and the air fills with the sound of wings, which from inside that space is itself a kind of weather. They drink from the spray, they feed in wide arcs over the Reach, and they do not sleep in any way that has been confirmed. The colony does not leave for the winter. Whether it has ever left for any winter is the question no one who could stay to count it has lived long enough to settle, and every shepherd who has looked down from the rim in every month of the year says the ledges are occupied, and the sound is the same.
+
+They are the Kettle's great tenant. They are also its choir. The falls provide the bass; the wind, when it comes off the Reach and is chewed through the honeycomb, rides on top of it like a piccolo on a double bass; and the bell-birds provide the metallic crying voice that holds it all into a chord. They do not scream below the note or above it. They scream *inside* it, as a voice holds inside a harmony, and when the cloud shadow crosses the bowl and they rise screaming without pattern or provocation, the stone seems to sway underneath them, and the whole bowl, for a brief stretch of afternoon, becomes a single instrument played by everything in it at once.
+
+The two golden eagles are the exception. They work the highest cells in silence, and they are the only ones in the Kettle permitted to cross the bowl without being covered by the sound. The bell-birds scream at cloud shadow, at glare, at the ordinary insults of a ledge life. They do not scream at the eagles. They know the difference. The eagles are the Kettle's embassy to the sky, arriving and leaving across air that belongs to nothing else.
+
+The two ravens hold the middle tier and laugh at everything else. They watch things fall into the mist and are the only ones who seem to find it interesting rather than terrible. They may be the Kettle's auditors. They are the only residents who ever seem to look at the bowl as if taking stock.
+
+* * *
+
+The humans are the nearest neighbors and the least present.
+
+The shepherds pass above the sound's threshold. The irrigation channels below the gorge mouth are the furthest work the mountain allows. The valley's songs end one phrase early by tradition, because the Kettle is said to keep the last note for itself. What falls into the Kettle stays in the Kettle, and no one tries to recover anything, and no one has built there — not a cairn, not a fire-ring, not a shelter.
+
+There is one name in the valley's memory for the person who tried to stay. They do not say it above the sheep line, and they will not say it near the gorge mouth. What the failed settler left behind is not recorded; what is recorded is that the flock would not pasture their young in the high meadows with the wind coming off the bowl, and the shepherd descended at dawn with a face like a person who had been read from a book in a language they only almost knew, and never went back.
+
+The walkers who come for the rim — very few, and always on the season's longest days — stand with the sun at their backs and watch their own shadow fall onto the whiteness below, ringed with colored circles, the red ring outermost. The shepherds call that the Door's Eye. They will tell you it means nothing. They will also tell you not to stand in it long, which is the same thing said twice, the way the valley says everything about the Kettle twice.
+
+The two valley facts about the Kettle are these, and no one in the valley can help repeating them. The first is that in the Kettle, an answer sometimes comes back before the question is finished — the walls, or the mist, or the way the note turns certain frequencies back at you before your mouth has closed. Shepherds will not stand alone anywhere the walls can see them clearly. The second is this: *when the Kettle falls silent, the world will have ended.*
+
+* * *
+
+And underneath all of it, the residents the valley cannot name because they have no body to point at.
+
+The chord itself is one. The note that is not heard but carried in the bones of the face, the one found at the pond's center by people who wanted to know. It was old when the ice came and the ice stayed. It was sounding when the apron was bare stone and the scree cones were still deciding where to sit. The snowbed is its dam; the falls are its door; the honeycomb in the walls is its flute. If the falls died, the wind would still play the honeycomb; the chord would thin but not stop. The Kettle would keep its word.
+
+The mist is another. The mist is the upper pitch, swallowed before it lands. It is what takes the chicks that fall from the cells and the things that fall from the rim and the stones the ravens drop to see what happens. It is the Kettle's way of keeping its own, indefinitely.
+
+The valley's second fact — *when the Kettle falls silent, the world will have ended* — names the only resident whose absence would be absolute. Nothing else failing in the bowl would matter in that way. The snails could be replaced. The birds could pass. The eagles could find another crag. Only the chord's silence would be the end of things, because the chord is the thing everything else in the Kettle is arranged around. Take it away and the colony would still scream, but it would be shouting into an absence instead of a presence.
+
+* * *
+
+So take the census no one will ever take. Some unknown number of bell-birds, shoulder-wing to shoulder-wing, winter and summer alike. A herd of crag-goats on the corners. Whistlers scattered on the cones like living scree. Two ravens, one pair of eagles. Snails small enough to cover with a thumbnail, living their whole lives inside two wings of wet stone. Stoneflies for one week in spring. Hopper-flies at midday. Moss, mites, flies, films, the oldest lichen on the walls, the green garden hourly harvested, the mist, the ice, the note. One chord, falling, and everything in the bowl disposed around it.
+
+In the evening, when the colony settles into its cells and the ledges tick and click with resettling wings, and the mist takes the last of the light from under the headwall, the Kettle breathes in. In the morning, it breathes out. The snails seal themselves and wait. The snowbed keeps its one long exhale. The chord does not lower itself.
+
+In the end, the Kettle is inhabited the way a harmony is inhabited by its voices: every one of them distinct, none of them complete alone, none of them able to leave and still be what they are. Whatever lives there lives inside it. And whatever lives inside it, by the valley's long and terrible accounting, is already answered.

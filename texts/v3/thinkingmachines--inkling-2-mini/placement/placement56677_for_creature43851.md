@@ -1,0 +1,45 @@
+I would be the condensate itself — one drop in the town's line, moving from the cliff seam to the notch. That answer decides where I live in the basin.
+
+---
+
+**The Drop**
+
+I gather before anyone is awake to see me.
+
+The upper cliffs are cut and layered, and along the clean mine-like seams the rock pushes water out of its grain. No violence. No splash. A thread, slow and bright, on a schedule the mountain keeps on its own account. The light does not fall so much as lean — white and near-flawless, moving so slowly across the whole basin that morning lasts from sunrise to mid-afternoon. The heat arrives early and stays. It is mid-sweat the whole day through, a damp that is less a humidifier than a fleece the air is wearing. I am the one thing the town manufactures, and my work begins before anyone wakes.
+
+My work is to fall. Nothing else. I lengthen slowly at the lip of the drip-line, round and bright and heavy for my small size, with the schedule of the seam holding me up and the schedule of the town below waiting for me. The basin spreads out under me like an accounting ledger: galleries above, sheds, a short line of functioning structures, the rail yard at the east end, and then the notch in the eastern rim, where the fog is always pushed out against the lower world. From this height the whole town reads as a tax collector's studio — a single function, with the houses and the graves and the services squeezed around it.
+
+Below, the terrace. The sheds are broad and smooth, their faces dealt with machine attention to glaze — mineral paper, tarnished bronze, orchard-glass — buildings built to hold the product rather than to live in. I pass from custody of the cliff into custody of the terrace, and the drop is the only thing that does this without a ceremony. I do not own anything. I am owned.
+
+The Measure is kept before the day opens. I wait at the top of the line for the window. Someone — a person, unnamed, dressed in coarse fabric with a glass visor — stands at the shed's edge and looks at the drip. The law is specific and the Charter is patient: a drop that is free to fall may not be captured; a drop that breaks in front of a person, or is claimed before the appointed window, is as serious as the Charter permits. The window opens. The drop is released. Waiting is the whole of my morning, and waiting is the whole of the day for everyone here, except in the reverse: they wait, and then they work at walking pace, and the work is slow because there is nothing to be fast about.
+
+Around me, the basin arrives.
+
+The ash-wings come first in numbers. They are transparent moths with hand-sized wings of wind-lashed lace, mottled almost equal blackness and clarity, moving without loud flutter — so that a vast drift of them reads like a school of shadows, so that there are so many that the town's population cannot be counted against them. They arrive as the Measure opens at dawn, and they rise from the air by noon. They are the species the town can least count. They do not acknowledge the town. The wings and the window both happen in the same quiet moment, and the wings are clearly the more interested party — not in the town, but in the air.
+
+The crawlers arc across the dish-like surfaces, a few grains per degree of the pool, black bead-shaped insects moving as if the basin were lit by a measurement. They do not keep a schedule. They are, however, effectively invisible from the houses and the terraces, and yet they are the closest thing the town has to an audience. I register them the way I register everything: as a temperature change, as a weight, as a tick in the pattern of the seam.
+
+The walker does not move at all in the sense of going. It crosses the terrace the way it crosses the basin, in heavy shell-lifts and shell-lowerments across the slopes, vast and slow, the size of a three-stride adult, the size of a thing that has never once altered its loop since before the wage-per-drop era. Along its shell, tiny seams weep, just like the rock. A breath from the cliff, then a breath from the animal. The walker knows the pools, the driplines, the wet; the town has organized itself around this, and the town honors it by leaving the walker's path open. Nobody builds where it passes. I cross its width and feel its seams weep in parallel with the cliff seams above me. It is the only living thing in the basin larger than the town, and the town accommodates it anyway, the way a ledger accommodates its own keeper.
+
+The town itself is not loud. The engines are buried in warm narrow rooms, and their vibrations are damped away by the floors. The pumping halls, the distilling halls, the still pockets — here the water is tested, marked, packaged, and paid for — the machines are built to be serious and not to make noise. People come to work quietly and move at walking pace, not because they are tired but because nothing within them is provoked into urgency. The pace is the norm; the setting is the same everywhere; nobody outside can see any reason for a changed stride. The houses, few in number and at wide intervals, are built thick into the terraces, built high for cooling and for warmth, built thick against the altitude and the damp rather than toward any child or house-plan home. The offices' windows are all closed to the specific warmth, and the inside of any building feels like a chamber packed for preserving things rather than for living in.
+
+By the houses, where the town gives up being an industry and becomes a town, are the shell-shaped towers. The dead are dressed in the material's own style. The graves are drip-lines — the same material, held to the same standard, given the same measured patience. The town keeps this practice the way it keeps the Measure: as an audit, a discipline, a way of being sure of what it is. I fall past the tower of a house whose set of drip-lines I will also, in time, be associated with — and I am not told who the dead person was, because I am not asked. I am not counted as anything but a unit. A person here is assessed against drops. I am assessed against nothing. I am the measure.
+
+At the bottom of the terrace is the line itself: pumping halls, tank farms, warehouses, and rails at the east end, by the notch. The tanks are to the south of the firebox stations, where no drops run directly. Everything is arranged in that single line of function, and each shed keeps machine attention to glaze, and the gallery terraces read like pages. The notch is the east end, the place where the fog is pushed out against the lower world. The wings, which arrived at dawn, leave by noon. So do I.
+
+The push-out at the notch is the most significant movement in the basin, and it is not loud. The wet air funnels out, and the town's soundlessness goes with it, and nothing is announced, and nothing is celebrated. The lower world buys the water at whatever price it can pay. The empires who buy it have never seen Veram, never seen the rims, never seen the cliffs, never understood what the basin is. From their side, the funnel is just a place where the fog goes. From our side, it is the only exit.
+
+I go out with it. I am pushed out against the lower world. The basin behind me is doing what it does during the push-out — the cliffs weeping on schedule, the Measure kept at tomorrow's dawn, the walker on its loop, the crawlers arcing, the town not announcing itself. I do not have a face, and I do not have a name, and I do not remember anything from before. I am the thing the line holds.
+
+It is not an ugly life, being the condensate. It is a narrow one.
+
+It is also, in the end, the whole of the town's purpose — the product that is made, measured, paid for, and pushed out the notch, and the only thing in the basin that moves without a body. Everything else in Veram is arranged around me or towards me: the shells and the wings and the crawlers and the people, all keeping the schedule. The water does not arrive violently. The water does not need to. It is the town's product; it is the Charter's ledger; it is the Measure's subject; it is the notch's pressure. It is, in the end, what the whole enterprise is for.
+
+I do not choose this. The town does not choose it. The seams choose it, and the Charter regulates it, and the people keep its angle of light. But it is not without meaning, falling. By the time I reach the notch I have known the sheds, the halls, the pools, the towers, the terraces, the walkers, the wings. The dawn Measure at the top. The walkers below. The push-out at the east. The town is, in many ways, this line.
+
+The basin is hot. It is damp. It is empty of everything that looks like any land use. Nothing grows. Nothing blossoms. The marsh is black and mineral, wet to the ankle and to the knee, reflecting nothing except the weeping cliffs. The cliffs keep their schedule. The wings leave. The walkers keep their loops. The Measure is kept at dawn.
+
+And the town pushes the fog out against the lower world, carrying its soundlessness with it, until the lower world can never see what the basin is.
+
+I am the only thing that makes it all possible.

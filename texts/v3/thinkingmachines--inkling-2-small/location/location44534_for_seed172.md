@@ -1,0 +1,45 @@
+# The Chord (Auxiliary Installation 4)
+
+You find it only from one direction, and only by knowing to look. From the col, the mountain shoulder hides it: a low shoulder of young rock, sharp-fringed, the color of a struck match tip. You hear the place before you see it — not a sound, exactly, but a pressure, a long horizontal weight laid against the eardrums, which at this altitude ring easily anyway. The thin cold air takes the note and carries it strangely. Pilots are said to steer off it by instruments. Surveyors mark the col with a cairn and no sign.
+
+The plateau below the summit is young country. The ridge has not yet settled into itself. Its arêtes break like poorly cooled glass; its scree is all fresh faces, and nothing wears desert varnish, which is how the geologists know they are walking over something recently risen. There is no soil profile — a skim of wind-blown fines over fractured bedrock, black and grainy, sharp enough to split a boot sole. No water has ever stood here. Not in the rock, not in the air — instruments reading humidity peg their needles at their lowest mark and hold them there. The valley floor far below is a white pan of salt that was once a lake and is now a proof of what the world does when the water runs out. Up here there is no lake, no ice, no tarn, no frost, though the cold is absolute enough to make ordinary metal feel hungry.
+
+The installation sits half-sunk in the shoulder like a coin pressed into a cheek. It is not large — perhaps sixty meters by thirty — and it is entirely, defiantly made. Every surface that greets you is welded, poured, bolted, painted, or laid. There is no natural substrate anywhere on the pads; even the gravel has been replaced by engineered scoria, black and dustless. Chain-link fence, cold to the touch. A gate that no crew alive has found reason to open. Two vent louvers like cowls. A slender relief stack that, by every account, has never once relieved. Warning plates in a company long since struck from registers — RHODES & HALE COLD PROCESS, one reads; another, simpler and stencilled direct onto plate: PERMANENT. Someone, later, crossed out one thing on the hazard board with a firm hand: a droplet, in a red circle, with a bar through it.
+
+Nothing lives on the apron. Nothing has ever nested on any beam of it. No insect, no bird, no rodent, no spore has been logged in any inspection since records began — and records, in fact, barely exist. The company is gone. The permits exist in part. The ledgers name the installation "Auxiliary," then in the same exhausted hand, "Permanent."
+
+The plants are the exception that proves the rule, and they are few. At the lip of the warm exhaust, in the one radius where the station breathes heated air, there is a scattered colony of cushion plants — low, tight discs of grey-green, no taller than a hand, with leaves waxed against the drying wind — and a few rosettes of a felted white-leafed thing the surveyors never named. Wire-grass grows in the fence shadow, stiff as horsehair. All of them live at the exact radius of the warm breath, and none further out; seeds that land beyond the halo do not germinate, and the colony has neither spread nor thinned since its first recording. It is a population pinned at equilibrium like a needle on a gauge.
+
+## Approach and entry
+
+The rules of entry are posted inside the hatch in a faded safety script, and anyone who comes here reads them as scripture. Exposure time limits. Double hearing protection. Never alone. Do not open the inner door at pressure changes. Do not lean on anything. And below the compliance boilerplate, in handwriting rather than type, a warning about what the crews call the Hired Silence: the euphoria that comes of standing too long inside the chord, the sudden serene certainty that the machine *needs* nothing, wants nothing, is complete. Surveyors are instructed to report the feeling. None ever do.
+
+From the fence line inward, the sound builds without changing. It is a chord — the engineers would call it a chord, three or four partials stacked on a sub-audible fundamental — and it does not swell, resolve, or falter. From the col it is a pressure. From the apron it is a body-filling ring. At the hatch it is a wall; your ears pop twice before the dogs even turn. The deafening quality never abates. Inside, speech is erased at arm's length. Work appears to be done by chalkboard, by hand signal, by the terrible patience of written notes.
+
+The hatch dog-wheel takes both hands; the door gives against a resistance that never varies, and the noise comes through the gap like a living thing unstopped.
+
+## The chamber
+
+The interior is perhaps thirty meters long and forbiddingly upright, a chapel laid out for something that was never given a name. A steel checker-plate floor, epoxy-sealed, with drains built to some wet-site standard that no liquid here has ever justified. Columns sheathed in plate. Pipe runs overhead in flights, descending and vanishing into poured concrete so massive it cannot resonate. Cable trays tagged with coded labels — FEED, HE-2, DRY RETURN, a third fragmentary, worn to a single letter. The pipes do not sweat. They cannot. The air admits no water to the process, and the metal knows it.
+
+Along the walls, banks of compressors stand in ranks, cylinders and flywheels and valve chests, all wired to nothing. Three conduits disappear into the hill itself; two surveys have followed them as far as portable borescopes allow, and both report the runs continuing without branching, past the depth where any reasonable authority has thought it wise to spend money. The sound of the machines does not come only from their moving parts. It also comes from the slope, which has been humming back against the pads at a frequency too low to point the finger at.
+
+Every gauge on the wall reads the same thing. Not similar readings — the same point: the same point *between* the gradations, always. No needle has been photographed anywhere else. The lamps are the old kind and they burn constant, throwing their overlapping pools of light with machine-cut precision. The loosest items migrate: a crescent wrench on the tool shelf, if left loose, is found each visit in the same downhill corner of the bay. On the drumheads of two horizontal vessels, mineral dust has assembled itself into standing-wave figures, perfect concentric mandalas that re-form the same way each time the hatch is opened.
+
+In Bay 2, on the floor, there is a painted X, freshened now and again by visiting crews. It is the one spot in the room where the note's pressure is marginally less — the survivable position. Above it, on a plywood board, the chalkboard used for work orders. Current message, written years ago and never erased:
+
+ALL NOMINAL.
+
+## Rules and records
+
+What the installation does is not recoverable. The records that survive begin *after* commissioning, which is usual for such sites, and end with their author's transfer, which is not. No repair has been logged. No part has been worn and replaced on paper. Two clocks once hung on the wall — hung, and were removed at some unknown date; time, at Installation 4, is kept by the chord. The fire extinguishers carry tags whose date fields read with zeros, and their charges remain live by an agent no present safety officer has been able to identify. The bearing in the third cylinder sings a fine high filament above the chord, the same thin wire of sound, always, since the month the building was sealed.
+
+The geologists have filed the anomaly and it sits in none of their abstracts. The ridge surrounding the pads shows fracture faces, again, abraded by no known process — the ridge appears, by every young-surface indicator available to them, to be younger than the installation squatting on it. Younger than the retaining walls. Curled gently up, in one report's phrase, around the foundation keys, as though the rock were growing over the works, or waking up around them.
+
+No animal has ever been recorded inside the fence. Nothing has ever cached, gnawed, roosted, or bled here. The dust on the floor is sterile in the literal sense. The plants at the vent lip continue in their eleven stations, equidistant and unchanging; the wind passes over the apron and the ridge goes about its silent young fracturing; the sun crosses the pads at its ordinary rate and throws its ordinary shadows; and the chord does not vary by the fraction of a hertz that would tell you anything.
+
+If you were to come here in the first hour of the year and the last, and photograph anything you like, your pictures would match.
+
+At dusk, the col holds the light longest. The vent breathes its warm, dry breath across the cushion plants; they silver in the last sun like something waiting. The chord goes on under the sounds of the evening wind and the small tick of cooling... no. Nothing here ticks. Nothing here cools. The cold of the plateau takes the station the way a held breath takes a singer — from the outside, uselessly.
+
+The structure does not wait for anything. It has never needed to begin.

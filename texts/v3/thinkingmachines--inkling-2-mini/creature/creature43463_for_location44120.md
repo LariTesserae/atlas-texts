@@ -1,0 +1,69 @@
+The walkers are the largest things that move through the Level, and the slowest.
+
+They are low-bodied, dark-backed, with a rough shell over a shape that seems to hinge rather than to walk. The legs don't stride so much as carry; the body sits slightly forward and the gait holds a single low rhythm that comes through the soles of the feet before any sound of it is heard. The vibration arrives first, a thin, steady trembling pressed against the velvet, and by the time the walker is in sight the whole length of the field around it has begun to resonate at the same pitch the bones of it use. This is the closest the Level comes to a percussion.
+
+They travel in pairs or singles, and they do not keep to the open flats. They go along the channels as if they had already mapped them, stepping the narrow seams between the mats, and they are entirely unconcerned with the narrowness. The velvet does not yield to them; it simply closes over their passage. The plants above a walker's path take up its weight and its heat, and by the time the walker has passed the ground is flat again, only briefly darker where the syrup moved into the footfalls. There is no track. The track is eaten. That is the phrase for it that fits: the plants consume the passage.
+
+They are not numerous in any one place. They are never a procession. A walker may pass through a stretch of velvet and the velvet will be empty afterward except for a slight darkening that the frost takes out of itself before dawn. They are, however, nearly sure to be heard eventually. The rhythm is the same wherever it comes from — a single, low, forward-leaning beat — and it seems to carry without attenuation across the Level the way the storm-sounds carry, arriving ahead of any visible cause.
+
+The singers are smaller and everywhere.
+
+They occupy the deep channels and the slow pools, and in those they are dense and loud. They are amphibians of an indeterminate kind, rough-skinned, occasionally larger than a knee, and their chorus is laid over itself in layers: a dense, rapid dissonance of pulses in the upper register and a low, sustained chord in the register below it. The pulses are almost a stutter; the chord underneath is what keeps the stutter from being noise. The song has been going since longer than the ridge, and it does not appear to be aware of the human need for it to end.
+
+The song is the one thing in the Level that is almost soothing, though it is not soothing in any way that should be recognizable. It is more like a machine running well. The dissonance and the sustained chord together create a feeling of something being well-made. The chorus sounds like the opposite of an alarm. It sounds like a rhythm of production that has settled into itself.
+
+As the seasons — which are not seasons, though they are seasonal in feel — drift along the shallows of the cold, the chorus narrows and then widens. In the deepest cold it concentrates in the low register; the pulses become less frequent and more careful. In the thaw the pulses hurry and the chorus fills out, and the pools ring like the inside of a bell no one has ever rung.
+
+The thrummers are the loudest because of the number of them.
+
+They are tiny and dark, and they are dense at the mouths of the towers where the steam vents, at the edge of the channels where the syrup drips, at the skin of the Drain where the warmth pokes through the winter crust. They mass in swarms that cover a stretch of channel like moving smoke, and in the swarm itself is a hum that sits at the very bottom of the air and seems to come from the velvet and the water and the plants all at once.
+
+They are not loud in the sense of being sharp-toned. Their loudness is a property of their density. A swarm of thrummers that looks like weather is a single fact: the towers vent, the syrup drips, the Drain breathes, and thrummers come to where the warmth is, because warmth is the only cue in the Level that means anything.
+
+Their geometry is unpredictable, though near-geometric. The swarm bunches, holds a shape for a moment — a long, narrow seam, a loose half-square, a ring around the lip of a vent — and then the shape breaks and re-braids. On wind-days the thrummers migrate as a single swarm, bunching into a low, shifting corridor and traveling with the wind. In stillness they split into small constellations that hover over individual drip-points and over the surface skin of the Drain, where they gather most carefully of all.
+
+To the eye they are not quite a sight; they are a texture. They are the one part of the Level that seems to be doing something on purpose, though even that is a surface account of it. What is underneath the swarm is a vibration that comes through the soles of the feet before the hum does, which is also the only vibration in the Level that belongs to a thing that is visibly too small to produce it.
+
+The fourth presence is not seen.
+
+It moves under the velvet. It is not a species; it is a pressure with a trajectory. The velvet rises with it — a single, controlled undulation that travels across the ground and then stops and then travels again. It does not hunt. Nothing in the Level is scheduled, but this is not scheduled either, which does not make it less real. It is not seen, and it does not appear in the reflections. What it does is make the velvet feel aware of being attended.
+
+The velvet does not tremble beneath it; it moves with it. This is a detail that should not be available to a person standing on a place that has no cause for it, but it is: the whole body of the mat rises a half-inch and settles back, in a straight line, and then the line stops and the ground goes flat again, and nothing in the Level comments on it except the Drain. Slightly, the water over the Drain tightens in a ring when this happens. The frost-patterns that form over the velvet afterward are smoother and more deliberate than any other frost, as if the cold has decided to forget that this happened.
+
+The water shows a version of it that has not happened yet — but only the frost, not the light. The Drain is the only place where the hunter is visible at all, and what the Drain shows is not the hunter but where it will go.
+
+The velvet itself is a body.
+
+It is never where it was; it is always somewhere else. Low moss-type mats take up the wide stretches, undulating just enough to be read as a surface and not as a field, and they froth and weep at their centers. Their surfaces brighten and dim in pulses that have no clock, and their bronze undersides flash when the light slants. Some sections are mid-height, rising like soft granite where the plant structures are tall enough to hold their shape against wind. Along the channels and at the basin's edge the plants grow into low-domed towers, hollow and dark and breathing, venting damp in slow, low whistles, and dripping.
+
+Their slow growth can be watched in the early hours. A plant that was compact at midday is open and extended by night. The body of the mat is not a field of things; it is a single organ performing its trade. At midday, the frost-feathers burn through the surface the moment the thaw reaches them; at night the mat closes in on itself and the syrup is thickened. The syrup is the output of the Level, and the syrup is a substance that does not fully know what it is. It is yellow and thick and faintly luminous, and it runs downhill as a liquid that is not quite fluid in the sense of water.
+
+The syrup flows thicker in cold. It flows thicker than the water around it, and it does not freeze; it becomes something thicker, more viscous, more slow — a process suspended but not stopped. This is the Level performing the cold it sits in, and the cold performing the Level.
+
+The water is frequent and absolute. It is rain, yes, but mostly it is groundwater and meltwater that the cold keeps trying to freeze and the marsh keeps refusing. The plain is nearly level, so the water cannot run. It spreads instead, breathes, seeps through the velvet in long, wandering channels that braid themselves and unbraid themselves over hours. Channels that froze at dawn are gone by midday. Channels that opened at midday will not exist by dusk. The drainage is a structure of repeated decisions. The water is the one part of the Level that has a memory, and its memory is wrong: reflections show a version of the Level that has not happened yet, the plants already further grown, the banks slightly ahead of their current shape.
+
+The frost is an instrument. Frost-patterns that form on the surface at dawn show, in a strange and partial way, where the channels will move by evening. The frost is not a record of the cold; it is a chart drawn in advance by a surveyor who is nowhere in the Level. When the frost melts, it comes off the surface as steam that hangs for a second or two above the banks before it disappears into the gauze. The frost is a thing that knows things.
+
+The light is dim. It comes down through a gauze ceiling that does not move and does not open, and it is the color of canal-water held up to the dark: color-less, almost, carrying a faint amber undertow that the wet ground keeps reflecting. On rare occasions — minutes, never more than minutes — the gauze tears and a single fierce lance of sunlight goes through and leaves the frost-feathers in the channels smoking and the plants standing up straight a little. Then the gauze closes again. The light is not an inhabitant, exactly, but it is not a detail either. It is a condition. The Level does not have weather; it has a light that applies weather.
+
+The wind is thin, constant, and carries the whole atmosphere forward. It does not respect the ridge. It does not respect the channels, or the towers, or the Drain. It passes over all of it with the same casualness, and it carries the cold the way the cold carries itself, in long grey waves that pass over the ground like solid things. The cold does not move at the speed of anything in the Level. The cold moves at the speed of a shift in attention.
+
+The storms arrive as sound before they arrive as events. A thick, throbbing thunder rolls outward across the plain with no weather attached to it, and then the storm arrives minutes later. Storms pass through every few hours, sometimes gently, sometimes as long, dense thunder that leaves the velvet rattling and the Drain boiling a little in its own depth. The storms are in the Level, but they are not scheduled to the ground that receives them. They are, at most, instructions the Level receives and does not fully understand.
+
+The Drain is the last stage of the Level, and the only thing in it that has ever had a purpose.
+
+Everything runs into it. The syrup drips from the towers and the velvet and gathers; the channels converge; the plants at the basin's edge are the most lush of the Level, their velvet dark as oil and their towers tall and breathless, like a throat about to produce one last syrup. The Drain is the basin the Level was built to feed. It is warm. It is vast. It is the one still thing in the Level, and it is still in a different way than the rest: not by having stopped moving but by having found a place to receive everything and keep nothing.
+
+The reflections in the Drain are wrong in the way that reflections are always wrong in strange ways — slightly earlier in their growth, slightly more developed, always. The water shows a version of the Level that has not happened yet. The frost at the basin's edge shows channels that will open by evening; the thrummers gather at the skin of the basin where the warmth pokes through the winter crust; the chorus rises from the pools closest to the Drain with a density that the deep channels do not approach.
+
+The Drain is a target. It is the only thing in the Level that appears to have been aimed at. The hunter moves under the velvet; the walkers travel the channels; the singers fill the pools; the thrummers vent at the towers. Everything in the Level is in motion toward it. The Drain is not a body but a place of purpose — the one feature that has a center, the one feature that reorients the time of the Level when the basin is warm and the momentary, stretching.
+
+Time does not quite stay put in the Level. Some stretches of minutes last longer than they should. Moments near the Drain stretch when the basin is warm and momentary. Nothing is lost; nothing is added; the levels simply repeat or lengthen or compress, and the changes arrive in places where nothing has changed yet. The horizon does not hold. The fossil ridge at the plateau's northern edge is sometimes at the edge, sometimes four miles away, once very close. Things far away move. The Level is both near and distant in the same way that plains and swamps are both near and far; it is a place where the sense of scale keeps lying to you.
+
+The Level is very large and the hunter is in it. It is not seen. It is not scheduled. It is felt.
+
+Nothing was built here. No one was ever built here. No one was ever there. That will change nothing.
+
+Everything that lives in the Level lives in the work: the plants weeping the syrup, the channels braiding and unbraiding, the thrummers massing and traveling, the chorus filling the pools, the water showing things that haven't happened yet, the frost drawing channels that haven't opened, the Drain receiving and keeping nothing. The cold passes over it all. The wind takes the atmosphere forward. The light does not open. The storms arrive before they come. The whole Level performs its process, and the process is not scheduled and is not finished, and the Drain is the only thing that has ever known what it is for.
+
+It is a place that is lived in by everything, and by nothing that knows.

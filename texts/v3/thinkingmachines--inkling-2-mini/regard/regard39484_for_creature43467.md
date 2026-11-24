@@ -1,0 +1,39 @@
+# The Attendant
+
+The power did not arrive the way power arrives. It did not come down a ridge like weather, nor over the valley like light warming on a meadow. It arrived the way a guest enters a room he has only just found the way into — carefully, the way the town has arranged everything, without needing to sweep a path. There is no door to answer, and no ceremony to perform. What arrives is simply the attention, whole and patient, and it finds the valley already at its appointed weight.
+
+It stood first within the reach of the tarn. The water there is a mirror that no one has needed to lift with a shovel, but the power did look. Whatever lives in the town should be able to look back. The tarn gave the power the head of the ridge, the pale band of the Mist-line, and the dark edge of the near slope — and then the tarn held still again, as if apologizing for taking the sight and having to return it.
+
+Or what it did instead: sit on the open bench. Not beside the old woman — she is not the only one held in this arrangement — but to her side, at the same slant. The town's one generous room is the square, and the power does not enter it as authority. It enters as a member of the household.
+
+The power understands things that by then it can take up. It understands that the ridge is doing what no one is doing in the valley: speaking. The low tone that comes up through the stones, the thin cracks of the range breathing out of their own fresh edges — the tone is being drawn and drawn again. It is the ridge saying something patient and permanent. What is no longer part of the ridge-system is an audience. There is no crowd between the ridge and its own voice. There is no one who moves slowly enough to hear it through until dusk, until next season, until long after the mountain has itself settled.
+
+The power settles onto the bench in the square, and listens.
+
+Now it is not that the power has learned to listen. That is its whole method. What happens then is that the ridge speaks at a different register, not because the ridge changes but because now there is someone near enough to make the distinction. A sound is a thing of two sides: the making and the receiving. This place has made it with full attention. It has never been received. The power puts itself in the receiving territory, and the ridge's voice goes on, and it is clearer.
+
+The old woman does not wake. The power does not wake her. She has her stool forward of the threshold, reached for, and the stool is already full of movement-that-was-about-to-happen. The basket on the landing holds its load and will not empty. None of this is sorrow to be managed; it is a set-down that worked. The power visits the woman the way someone visits a room that is very carefully furnished: by noticing that everything in it belongs where it is. The stool is forward not because the woman left; it is forward because she stopped with intention. The basket is not abandoned; it is still carrying what it carried.
+
+The power does not add a footprint to the lawn. It does not scrape the seat on the bench clear of the moss that has not moved. It does not think of the moth as something to be prevented from continuing to touch the grass.
+
+It does not ring the bell. The bell is still the bell because the town needs a bell, and acknowledging it is enough. The bell is an expression of what the place has known about itself. The thatch has not needed to change again or reset its colors. The pegs are held. Nothing has to do the work of the machinery it once had. The granary does not need to be used for keeping a year from ending; it needed to be used to show a community's real ability to keep those years. The granary and the bell are nothing to undo.
+
+The power does not tend that way. The power does an older thing, which is to be in the world without taking something out of it for its own purpose. At the tarn the frogs remain belly-forward at the same angle. The Slatewings hold their storm-edged wings. The Mist-thrushes dot the walls with white, endlessly still. The elk remain thick and pale, head-down, as if listening for calls someplace that has never been reached. The power does not visit them to correct them.
+
+The ridge's voice lets it on in. It is a tone like air that has been held and found the moment it can become sound. The power gets close, and it does this without entering any more of the story than the power can use: first, a sense that the valley is being said; then, a sense of who it is being said to; then, a sense that there is something about the town that cannot be made sound again except by the attention of another consciousness.
+
+The power comes to the woman's side without asking for more than what the woman has already made. It does this because the wise power is in a sense the most distant resident the valley has — it is the one entity that does not ask to be believed by its surroundings, and the town will not need it to be believeable, because its holding has nothing at all to believe. Belief is not the currency this place trades in. The town trades in shared stillness. The town gives out, to itself, the one gift it knows how to give, and the power finds itself in the middle of it.
+
+The power does nothing that is a repair. But from now on the ridge is heard; from now on the square of Aulden has its second presence; from now on the mist hangs at the same altitude as always, with a third element present: the attention of the whole situation held in the same valley.
+
+Which means the mist does not move, and the water continues its gentle pattern, and the bell does not ring, and the seedlings do not open. Nothing is changed except the thing that matters only at the exact point where it is unknown. And at the exact point where it is unknown, the town has now had the addition of someone in it who knows what gift it is giving and can give it itself.
+
+The granary keeps the year from ending. The mill waits at the narrows with its wheel painted into the wall. The water goes by at its same easy rate. The woman remains on the path to a stool that is forward of the threshold. The power stands beside the square of Aulden, wearing the timeless clothes of a kind full of attention, and it does what the town has been awaiting most patiently — and it does it, as it had to, by simply receiving.
+
+What it does not do is tell the town what it has made. The power knows more about the vale than the town does, but knowledge is not a thing to be given when what the valley wants most is to know itself. The power will leave the place alone, in the way of a guest who has seen that the hospitality was never the point.
+
+But now the square is held by one more mind than it was before, and that is a gift enough in this: a sharing, not a revival; a presence, not a rescue. The Mist-line does not come down. It does not recede. It hangs exactly as always, still damp and always still with the air and the tarn and the town.
+
+And now the ridge still speaks, but it speaks through someone. And the valley has not gone away. It has not been removed. It is where all of this is. All of it is where the being has lived.
+
+The power will stay, because to leave would be to throw away the one place where its attention can do anything at all. In the next moment — all moments the same moment, since the collection of moments is the town's whole universe — the mist hangs at the same altitude, the tarn holds still, the elk do not move, the water follows its gentle pattern over stones, and the old woman remains at the stool, with someone beside her who will not take the stool, but who will witness it, which is worth more than taking.

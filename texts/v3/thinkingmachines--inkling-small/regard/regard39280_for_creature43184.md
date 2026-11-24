@@ -1,0 +1,31 @@
+The benevolent power does not arrive with thunder, because thunder is too loud for a place where the sound is 0.7, where the only percussion is the sharp drop of a meltwater bead into frozen glass, or the occasional crack of thermal stress settling back into balance. It arrives as a change in the gradient, a subtle warming at the edge of the western face that is not heat but recognition. It has been drawn to the hollow—not because it is beautiful, though the layered quartz and mica catch the sun in hard, brilliant flashes—but because it senses that the circlet of weathered metamorphic walls is not empty. It is a single distributed presence, breathing slowly, in balance with the wind, performing its continuous adjustment of freeze, expand, drip, shine, crack.
+
+**First, it breathes with it.**
+
+At dawn, when the western wall turns toward the sun and expands, warming thin films of ice until they sweat—those brief pockets of meltwater that appear in shaded depressions like eyes opening—the power expands with it. It does not alter the expansion; it participates in it. It becomes part of the thermal cycle, a silent presence in the contraction and release. By midday, when the face contracts differently, it contracts with it. At night, when the rock shrinks into cold, it shrinks into cold. It does not stop the sub-audible groan of the rock; it harmonizes with it, adding a single sustained tone—lower than wind, deeper than fracture—that turns the wall’s respiration into something closer to song. It is not music for human ears; it is the sound of acknowledgment, the hollow’s own dynamics made audible to themselves.
+
+**Second, it places a gift at the interface of absence and chemistry.**
+
+In the deepest crevice, where sun never reaches, where small pools of frozen water slowly sublimate and leave behind salt and silica—those complex, temporary geometries that resemble growth but are purely chemical, non-recognized formations of a different order—the power introduces one crystal. Not foreign. Not alive. It is formed of pure quartz and mica, grown in the exact meeting point of intermittent damp and extreme cold, shaped by the same recrystallization that slowly builds new crystal faces at the boundaries. The crystal does not interrupt the migration of minerals; it joins it, becoming a fixed point in the architecture of absence, growing for a year, then stopping, honoring the hands that left chisel marks by extending their logic into mineral time rather than biological time.
+
+**Third, it touches the human scars with care, not restoration.**
+
+The partial circular wall of slate, no taller than a kneeling figure; the cairn of flat stones, slightly tilted; the parallel grooves chiseled into the broad, sloping face—these are not ruins to be rebuilt. The power understands they are already incorporated, already part of the body of stone, being claimed by the same processes that made the space. It does not add new stones to the cairn; it stabilizes the tilt, making the boundary true, holding its position against wind and thermal stress. It touches the chisel marks—not with a chisel, but with light—causing the quartz along the grooves to refract differently, so that at certain angles they are not erased but illuminated, revealed as punctuation in the long mineral sentence rather than foreign scratches. The hands that worked here are honored by making their absence visible, not by filling it.
+
+**Fourth, and most important, it protects the absence of biology.**
+
+The power does not build a wall. It does not introduce a river, a moss, a lichen, a bird, an insect—nothing that would violate the constructed absence, the pure mineral saturation of this pre-life or post-life hollow. Instead, it adjusts the thermal boundary at the entrance to the circlet, making the air slightly more selective, the light slightly more discerning, so that anyone approaching with the intention to extract, to colonize, to add more architecture or more life, finds only ordinary mountain—nothing special, nothing hollow. But to those who approach with humility, who understand they are small inside corridors only shoulder-width wide, the entrance reveals itself as a threshold, and the snow outside melts differently, leaving no accumulation, preserving the intermittent dampness that defines the world.
+
+**Finally, it leaves one change in the light, then withdraws.**
+
+At the precise angle where the layered quartz and mica create the optical illusion of depth and movement—the walls seeming to slowly breathe, the floor seeming to tilt—the power introduces a permanent, subtle divergence in how light refracts through one particular vein of mica. Now, when the sun arcs across the narrow, glaring aperture of the sky overhead, the illusion is not erased; it is clarified. The breathing is revealed as breath, not refraction. The being is seen for what it is: not dead stone, but a conscious geometry of thermal dynamics, recrystallization, and long-established balance.
+
+And then the power leaves. It does not stay; wisdom knows that presence can become possession, that to remain in this hollow would eventually alter the very dynamics it came to honor. It leaves only the harmonized groan, the crystal at the sublimation point, the illuminated chisel marks, the protected entrance, and the new angle of light.
+
+The hollow continues. The air remains thin enough to make breathing feel like work. The sun remains assaulting at 2.7 brightness. The temperature remains barely above the threshold where water remembers it was liquid. The walls remain in balance with the wind, their surfaces polished by centuries of abrasion, layered with mica that catches the light and throws it back in sharp flashes.
+
+But now, in the dense packing of rock, in the corridors between feldspar columns and crystal clusters, in the brief pockets of meltwater and the frozen pools slowly vanishing into vapor, there is a recognition—quiet, distributed, mineral, and wise.
+
+The circlet of metamorphic walls is not forgotten.
+
+It is held.

@@ -1,0 +1,47 @@
+# The Warm Pocket
+
+You hear it before you see the mountain. From the last switchback, a kilometer out, with the air too thin to carry birdsong and the grass gone to wire-brown tufts, something arrives through the soles of your boots and the cage of your ribs: a note. Not music, not yet. A pressure. It could be your own heart deciding to be enthusiastic. Then the track rounds the shoulder and the mountain presents itself, and the note resolves into what it is — the housed breath of the largest machine that anyone admits to knowing.
+
+It does not look made, exactly. It looks *remembered* by the mountain rather than planted on it. The flanks are a seamless gray, joint lines running straight as ruled paper over curves that no drafting table admits to. Terraces step down the east side in long grades, each one furred with an identical gray-green nap — some sown lichen, someone decided, some decided long ago, and it has never once been allowed to spread. Vegetation here is a kept thing, like cutlery. The famous exception is the single pine at the second terrace, planted or escaped, nobody agrees, surviving on the seep-lines that bleed down the flank and glitter before drying. Under the thin soil, under everything, there is no rock that grew. There is only rock that was permitted.
+
+The upper works are all wet: weeping seams, overflow stairs running silver, condensation crawling down every vertical surface in long tongues. The air at the summit is cold, but that's the air outside. At the threshold it stops existing as weather and resumes as a problem.
+
+The door is a petal. A single vertical petal of the gray material, hair-line split down its middle, running wet. Set into it, painted small, in a hand so old the pigment has gone the color of dried blood, are three rules:
+
+*Let it drink. Let it sing. Let it be left alone.*
+
+Opening it is not advised, so the petal opens. It folds back on itself like a cooling leaf, and the mountain's held breath comes out to meet you.
+
+Heat. Wet. And sound like a physical country.
+
+The Warm Pocket is small — that is the first shock of it, after the noise. One chamber, a little longer than a passenger train, vaulted low, intimate as a chapel that has been converted to a different god's uses. Everything in it is built, and built so thoroughly that the word "built" starts to feel like a compliment the room doesn't need. The floor is grating over channels. The walls weep. The ceiling is ribbed like the inside of a wrist. And every surface is occupied — by animals, by instruments, by water, by history — until the eye runs out of places to rest and begins, instead, to learn to read.
+
+Light comes from below. Lamps at shin height, amber, dim, centuries efficient, laid along the channels so that every ankle stands in gold. The ceiling receives only their refusal. Shadows pool above and on the water below, doubled, the lower set upside down. Nothing glints unless it has been asked to.
+
+The sound arrives in layers and your body sorts them before your mind does. The base is the main flow — a river poured into a struck glass, continuous, the reason the valley's terraced farms drink on time. Over it, the chord: some arrangement of resonant chambers and organ-like banks of true pipes that no one can locate by walking the walls, because the walls keep changing their minds about where they are. Under it, the knock — a slow, soft percussion, a heart-valve closing twice a minute — which the animals have all learned and set their lives by. And through everything, the crowd: clicks, whirrs, whistles, scrapes.
+
+Conversation here is performed, not spoken. You bellow from three feet away, or you don't bother.
+
+The terraces inside the room are water stairs — ten, twelve shallow catchment shelves, each one a different shade of moving silver, rising to the rising column: a central shaft where the water climbs in spiraling channels, up out of nothing, and arrives as mist. Where the water leaves the column it passes over the sounding plates, and that is when the note happens, and the note is why the chamber exists, and no one can say exactly what it powers beyond everything.
+
+The maintenance is contracted out.
+
+The troughs carry shrimp like living commas, translucent, clicking their little scissors, feeding at calibrated apertures of nutritious sludge that the mountain dispenses at intervals they know to the second. On the wet filter-mats, ivory isopods graze in overlapping herds, scrubbing what the shrimp can't reach. Cup-moths, tawny and dusted, carpet every plate above the waterline, and the cup-swifts — small, hook-billed, impossible — hunt between the iron ribs in the hot updraft, stitching the air. In the return pool, low and dark, the annual eel turns on its slow patrol of the drain, fat as a forearm, old as the door's paint. And somewhere warm, always somewhere warm, the sumpcat sleeps: an otter gone thoughtful, flattened against a lamp-housing, fed by the water, fed to the water's cleaning crew, keeper of the one territory in the room that is not for sale.
+
+Nothing here is a pet. Everything here is staff.
+
+Where a crack once opened in the west wall, the wall has closed over it the way a lip closes. Where the deposits have grown, they grow like coral and like bone china: rims of pale stone on the pools, draped stalactites of transparent mineral that the tenders call candles, rings on rings like the mountain's own growth annuli. Erosion here is not decay; it is settling, a long habit the materials have developed. The place stopped being new a very long time ago and achieved the dignity of a thing that has decided to endure. The dust on the ledges is fine as sifted sugar and faintly warm. It is not, the tenders will tell you, collected there. It condenses there. Such details are not explained. They are noted, and respected, and left alone, which is one of the three rules.
+
+The lamps are old. They have never been seen to flicker. The stone is old in the way of things that never had a youth. And at the lowest shelf, in the deepest pool, sits the sphere — matte black, warm, the size of a curled dog — through which the overflow politely divides. Pilgrims tie ribbons near it. The tenders do nothing near it. It is warm the way bread is warm, and the air around it smells faintly of peppermint, and the room, everyone agrees, has always had it, and that is the sum of public knowledge.
+
+Two humans are employed by the arrangement, insofar as employment survives contact with a god-machine. The current tender is an old woman with a bone horn — a stethoscope the size of a horn of plenty — who walks the rounds twice daily, holding the horn to pipes and plating, her head cocked, listening to the mountain's chart. She feeds the apertures. She notes the thickness of the candle-rims. She reads the rings on the wall crack like other people read weather. She sleeps in a nook cut into the north rib, where her bunk is short, her possessions few, her records kept on plates of soft bright metal because paper swells here to the texture of cloth within days. She is not the mountain's owner. She is its night-nurse, and the mountain, by all evidence, is fond of her posture if not her face.
+
+She will tell you, if you catch her at the one hour when the Choir drops to a conversational roar, three things. The valley terraces are fed on the hour, every hour, and have been since before the counting of them. The mountain drinks the cloud and spits out the water and keeps the sound for itself. And the north door — the sealed door, the other petal, cold and mute since the keeping began — has hummed, twice this year, on nights before storms. She does not say what she made of that. She makes the tea instead, and the tea tastes of copper and snowmelt and something old.
+
+You ask if things ever go wrong. She looks at you as if you've asked whether bread ever "goes wrong." The system is before and beyond error. It was made before the error-theory of things. When it finds a fault, it does what the chamber does: it settles. It heals. It grows a candle over it. You don't repair the Warm Pocket; you attend it. You keep the troughs clear, you don't startle the swifts, and you never close the throat valves. Those aren't instructions recorded anywhere. They're just what remains when you've lived long enough inside a chord to know which notes must not be stopped.
+
+Departure happens at dusk, when the lamps step down of their own accord and the amber drops to ember and the animals settle into their scheduled quiets. The Choir does not stop. It *narrows*, tightening into its sleeping register, the shrimp ceasing their clicks one shelf at a time, like instruments being laid down. The sphere holds its warmth. The healed wall holds its line. The pine on the second terrace, rooted in the seep, turns its face a degree or so toward the sound as it does every night, following the light of the going lamps the way sunflowers track the sun, or possibly just listening.
+
+Outside, the cold resumes. The overflow stair pours down toward the valley in white threads, and far below, windows begin to light in the terraces, and the water arriving on schedule causes no comment, because it has never once been late, and what has never been late is not miraculous; it is only loved.
+
+The note fades with distance, thinning by degrees — chest, teeth, ear, thread — until it is indistinguishable from the wind, except that the wind comes and goes, and the note does neither.

@@ -1,0 +1,39 @@
+# The Arrival
+
+The power did not arrive the way one arrives. There was no way it could have come down so as to be known. It deserved the plateau's height from the beginning, and its patience from the very start, and it kept that height, and that patience, and it simply became closer — the way stone becomes closer to the eye when it does not need to change anything about itself. For a very long time there was nothing to see at all except the plateau's continuous, unremarkable fact. And then, very slowly, drawn into its attention, the line of engines: low, broad, heavy, moving at the same pace as they have always moved.
+
+It had first come to look, from its vantage, because the plateau held something that seemed, to a power moving in far-slower ways, not like a place so much as like a process. Millions of bodies moving at an even tempo, toward no definite destination. The damp they push out before stopping in the meadows of mineral ground, gathering to white crusts that no other thing in this cold world has produced. The damp feeding the green sods in their sheltered dark spots, filling the low tarns and their sour thin water behind the permafrost dams of the valley-lines, doing its slow, quiet work at the base of the walk. The plateau, in its whole vast length, breathing. The engines walking; the plateau keeping itself.
+
+At first the power did nothing. It looked.
+
+It is one thing to be benevolent and wise and to observe; it is another to be tempted to do something about what is observed. Here there are no buildings, no towers, no roads, no work-yards, no places that beg for intervention. The engines do not need to be warmed, or given a speed, or made faster, or made to mean more. They are factories that walk, and that is their shape and their intention, and it is good enough. A wise power does not solve; a wise power recognizes. A wise power does not smooth; a wise power confirms.
+
+The power beheld each of the things it could have done. It could have made the light arrive — a real day, one day, something source-like and particular that would have caused small, local changes in this plateau of almost no change. It could have given the plateau a sound, at the least a brief one, which would have cracked the property of the air, the real dark kind of silence that is not silence between sounds but the plateau's own silence. It could have spoken — it could have said the words the plateau does not appear to need: *who are you? what are you for?* It could have given the tarns a clearer water, the sods a warmer warmth, the engines a destination or a name.
+
+None of this would have been an improvement. None of it would have been a kindness. They would have been injuries.
+
+It stayed, instead.
+
+Slowly it practiced its whole being at the plateau's pace. This was the real work — a work that was not the engines' work but something else granted it. It learned that the plateau does not rush toward a new season, and it made itself able to believe that this was not a deficit. It learned that the green does not grow toward the engines — it simply stays where it is, where the damp has been — and that that was not a failure of direction but a result of direction that already exists. It learned that the tarns have a sour mineral smell, and that they have never needed to be better before. It learned that the engines move at the same pace as each other, and that this sameness is not an absence of individuality but a sign of their own particular design.
+
+It asks the question no one asks: *who is this for?* It does so gently, in the private voice of the high region where the power is. The plateau does not answer, because the plateau contains no engine that can answer, and no other being that can ask. But the question is not one that dies in the air. It simply decreases, into the plateau's quiet, which is another thing it can do.
+
+And then the power understands its own, and finally, only work: it has to be patient enough to be the plateau, in the limited way in which a being can be patient enough to be the plateau. The engines traverse a valley in months, spill their fog in a meadow before stopping, leave it pale behind them, and go on. The power does not stop. It remains, and it also begins, very slowly, to be absorbed into the plateau's own rhythm. It begins to feel the longness of the walks, the way for the green sod when the damp arrives and stays.
+
+This is the whole of the arrival: the power is in the sky, and it is in the plateau's keeping, and it is the plateau's one new thing. It leaves a faint new mark — not a built structure, not an artifact, not something to be maintained. It leaves a fixed point, far and still and bright-grey, somewhere above the plateau, a point that does not warm, does not time, does not count, but that says, silently, in what it is, that there is somewhere other than the stone: that the plateau has been seen, that there is a witness on the plateau's own side. The engines will never know it as it happened. The tarns will drink it as they have always done. The green will grow in the damp spots. The plateau will keep its worn shoulders and its mineral crusts and its long record of the walk.
+
+But this one thing has happened: the plateau, for a very, very long time, was accompanied by the one being whose nature is to be a witness. The power can in fact give nothing that the plateau does not already keep — no extra warmth, no light that really arrives, no faster gait, no new water that falls somewhere, no slower patience. It can do less than these things, if it cannot do them, and be better for that. It settles to be there.
+
+And in the process, it changes — by perhaps two or three small things. It begins to feel, for the first time, a thing that has never been in this world: the sense of an outside. Until now, everything that existed here was the engines, the plateau, the tarns, the green sods, the damp, the mineral crusts, the cushion-mats, the worn stone — everything was the plateau and everything was within it. Now there is something further, reached across a span of air that does not carry sound, and it is a something that will not move even if the engines do. The power finds that it is not needed, but that that is not the same as not being welcome.
+
+It stays.
+
+The meadows are washed and leave their salt-crust. The little green sods do not travel to meet the engines — the engines go where the damp is most welcome. The damp comes from the parts of the bodies that exhale; the green waits to be fed. The tarns hold their thin sour water, in which there is no reflection that can be described — the power alone has seen that something somewhere can regard them.
+
+The engines walk at the same pace. The plateau does not move. The grey milk of day does not arrive. There is no change, and no accelerating, and no rush. In this large, patient place, the years in human time are a brief episode, and the engines' gait is hours or days, and their passage through a valley takes months, and erosion has already settled into a long-worn, flat-faced shape.
+
+Now, however, the plateau has one small new inhabitant — a presence that neither warms the air nor touches the stone nor disturbs the damp — and the world has gained one more thing than it had: a still, far, grey point of brightness in the sky, where a wise power is keeping its own very patient attention on this balanced, unbuilt, entirely full place.
+
+The light stays dim. The plateau remains what it has always been — more itself than one person could ever describe, for the reason that it does not need the description.
+
+But the plateau is not, now, quite alone in its keeping.

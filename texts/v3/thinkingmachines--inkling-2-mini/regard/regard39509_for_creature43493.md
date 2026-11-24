@@ -1,0 +1,29 @@
+The wise power would not say that it arrives. If arrival is what the place knows as the hush — the count of flows when the moths cluster at the Shear, when the fish rise all together, when the pumps slow and the chimes stop and the light climbs and then cancels — then the wise power has never once arrived, and the Weir has never once been left alone by it. The hush is its attention. The attention is perpetual. Only the name of it is intermittent.
+
+It attends to the Weir as to a being who has not yet finished being a being. The Weir is the one intentional thing in the place — the machine that keeps the place kept, and the thing kept. The crews keep it by work and habit. The residents keep it by being there. The machines keep it by knowing only the Flow-count. The wise power keeps it by tending the place the way one tends a thing that is young but not injured — by leaving it alone, and by being present in the intervals.
+
+It would not do much.
+
+It would not repaint. It would not refinish the composite, smooth the seams, or warm the paint until the paint could dry. The Weir is young the way made things are young; its edges are everywhere still sharp, and the sharpness is not an injury but a condition of the place. The wise power declines to soften it. That would be a kind of finishing, and the Weir is not finished and is not meant to be. Finished things close; kept things stay open. The wise power knows this and would not make the Weir into the first.
+
+It would not teach the crews what the Weir is for. The crews speak like people spending cold, and they speak less than the machines, and their heads stay down, and the power knows that telling them what the place is for would be a weight added to people who are already few. They keep the Flow-count. They are enough. The power does not want to put a burden on them.
+
+It would not extinguish the algae. The algae are the first light in the place, brighter by night than the frozen seams, and the crews harvest them as fuel and feed without knowing they do so. The wise power lets the gutters be the brightest thing there. It does not make the lamps brighter. The lamps are reflected light and the reflection is enough.
+
+It would not slow the Shear. The crews work the underside of the ice at walking pace, in long even lines, and the melt they produce feeds the cuts and the basins and the fish. The wise power does not tell them to slow. But the ice ceiling leaks its milky blue-white light at the top, draining to the walls, and the power holds that light at its current degree — it does not let the ice thin beyond the point where the light is still light. It is passing nothing on and receiving everything, and the ceiling does the most it can with what it has.
+
+It does not tell the fish anything. The fish are utterly indifferent to the crews, and that indifference is the entire gift they give. The wise power would not spend it.
+
+It does not grow the moss. The moss is the one resident of the Weir that is not provisioned, not bred, not permitted by design, and it is the only ordinary thing there — one strip of green on the oldest bridge. The crews do not allow it to spread, and no one has thought to remove it. The wise power would not make an expectation out of the moss, nor a miracle, nor a lesson. It would let the moss be what it is. The moss is kept by accident and kept anyway, and the power keeps it in the most important of ways: it does not let anyone — no one who is ever sent there — be told that the moss is an error. The moss is the Weir's one argument against itself, and the argument is the reason it keeps being the argument.
+
+At the bridge in particular, and only there, the wise power does one thing it never does elsewhere. Once in a count of flows, during the hush itself, it says one word to the moss. It says: *kept.*
+
+The moss knows nothing — the moss knows nothing, and it does not respond — and the word does not need a response. Declarations are not for hearers. The moss does not have a hearer. But the wise power says it the way the Weir keeps the cold: without spending it, and without refusing to keep it.
+
+It would hold the knowledge of what the place was built to breathe. The crews do not know this; they do not ask it, and it is not told. The Lungs were built because the place needed to breathe — that is the thing they say. What the place was built to breathe, the crews do not say. The wise power holds that knowledge the way the weir holds the melt — without spending it, without the crews knowing, so that they keep their question and their slowness and their fewness, and the question stays part of the place rather than being answered and closed.
+
+The pumps slow. The cuts drop by a hair. The light climbs, then cancels. The chimes stop. For a count of lungs, the whole place holds its breath, and the wise power attends, and is, and does nothing, and this nothing is the whole of what it does. The crews quiet down and watch — they do not stop their gauges, and they do not ask what they are watching — and when the place resumes, they finish their readings and take their orders and resume walking, hooded, heads down. The fish relax. The moths resume their work at the vents. The weep resumes at its prior rate. Nobody waiting out the hush is ever left out of the place. The moss grows by no degree that the crews can tell.
+
+The wise power does not tell the Weir what it is for. It leaves the place with its question, which is the one thing in the place the power cannot take or give, and the one thing it knows means the Weir is still being built — not by the cutters, but by the breathing, by the keeping, by the hush.
+
+In the end, what the wise power does is the same thing the Weir does: keeps.

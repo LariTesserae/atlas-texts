@@ -1,0 +1,53 @@
+# The Assay
+
+High above the salt pans, where the air runs dry and thin and the heat arrives like a decision the world has made and has no plans to reconsider, there is a range of new mountains — too young to have surrendered their edges. The rock there is fresh volcanic and glassy, black where it has cooled fast, grey where it has thought better of it. Nothing has weathered curves into the ridgelines. The cliffs are all first draft. From the pans the range ticks and clicks at night as its great bulk adjusts itself, cooling by a degree or two, unwilling to commit. No rivers cross it, because there is no water to betray it. Clouds assemble over the crests some afternoons and part again without delivering anything. Even the rain, here, is all talk.
+
+Hidden in the western face of the tallest of these young towers is a crack the width of a door, tall enough to duck into, low enough that the wise come on all fours and the proud come with lowered eyes. From across the pans it is a notch of darkness in a glittering wall. People who have not found it are not looking. Nothing marks it. Nothing was ever built here, and the place does not reward the instinct to build. Even a path would be corrected by morning — not by hands, but by the dust, which drifts with opinions of its own.
+
+Step through. Dismount your certainty at the threshold; it will not fit.
+
+∙
+
+Inside, the pocket — and it is a pocket, no larger than a generous room, embedded in all that immense young rock the way a flaw is embedded in a gem — is hotter than outside, and stiller. The brow of the cliff leans over it and holds back the sky, and the heat comes from below and behind: from three slots in the back wall, mouths of a vent system that inhales and exhales on a clock no one has read. They exhale a fine hot dust. It is tin and iron and manganese and traces of things whose names would take a laboratory to pronounce and a furnace to mourn. The dust falls the way flour falls in a kitchen, slowly, in descending veils, and everything the pocket contains is brushed with it.
+
+The floor is gravel and salt-crusted scree, except at the back, where the beds have begun to laminate: thin strata of compressed, mineral-laden plant fall, already courting the condition of ore. The walls are streaked ochre and cobalt and a green that is not the green of any leaf. There is a smell — not of sulfur, which is the smell people expect, but of a struck match held a long way off, of coins warmed in a palm, of stone that has just remembered something metallic. The taste arrives on the tongue after a few minutes. The tongue never entirely adjusts.
+
+Not even dew forms here. That should be said plainly. The pocket is drier than the desert that conceals it; the desert at least sends its sparse ghosts of moisture vapor across its face. Here, nothing condenses. The light comes in at a slant andpools on the floor instead of striking it, glows where it gathers, and leaves the corners in a bronze half-dusk even at the height of the day. It is honest light, mostly, which is what makes its occasional small failures so noticeable.
+
+What failure? Attend: the entrance, seen from inside, is wider than the entrance seen from outside. This is not disputed by anyone who has checked. And shadows, sometimes, fall toward the plants that cast them. And anyone who has counted the vent-mouths aloud has received, on at least one occasion, a number they did not say.
+
+∙
+
+The vegetation is the astonishment, and it does not know it is one.
+
+The mirrorleaf grows in waist-high clusters near the cooler gravel margins — broad, waxy, near-circular leaves of a deep green shot through with bronze, each leaf holding a smear of metal dust on its surface like a visiting host. The mirrorleaf turns, with a patience geologists can admire, toward the warm mouths rather than toward the light. The slag-rose grows where the dust falls heaviest, in low rosettes the size of dinner plates, their petals thick and resinous and hot to the touch, clattering faintly against one another in still air, because they expand in heat and the expansion has edges. At the back wall, where the vents breathe most strongly, the cinder-fern makes a dense bright tangle, green-silver-green, and beneath it the gravel disappears entirely under centuries-thin layers of glittering fall.
+
+These plants do not drink. There is nothing to drink. They conduct: light, heat, mineral flux, whatever hot metallic weather the mountain chooses to exhale. Photosynthesis, if it happens here, is an apprentice to a larger process. The true metabolism of the pocket is the slow distillation of dust into ore, and the flora is the refinery, and the refinery is lush, and the lushness is industrial, and none of these words fit it, which is the condition of everything honest in the world.
+
+There are wide gaps, gravel plains one could pace off in a few steps, before the next stand of green begins. Presences here are scattered like notes on a very long staff. Nothing climbs in and fills the spare measures. Outside, the pans hold their own thin life — thorn scrub, salt-tolerant mats, small white flowers once a decade after extraordinary heat-storms — but within the pocket, nothing comes near enough to count as an ecosystem. This is not an ecosystem. It is a production chain. The vent feeds the leaf; the leaf feeds the laminated beds; the beds, in a hundred thousand years, will be a seam of metal that no one mined, of the purest high-grade ever laid down anywhere, compliments of a factory that was never staffed.
+
+Nothing here is eaten. Nothing here has ever been eaten, or ever will be. There are no birds at the mouth, no insects in the leaves, no beetles in the scree, not even the patient metal-winged grubs of lesser dry countries. The green grows and accumulates and falls and becomes strata and becomes, eventually, treasure for a future that has given no sign it intends to arrive. The pocket runs its shift without hunger, without commerce, without witness, on energy withheld from every other address in the world.
+
+∙
+
+The back wall contains the fossils, and this is where first-time visitors go quiet and stay that way.
+
+Pressed into the newest laminated layer, in perfect index-quality detail, are leaf-prints of plants that do not exist. Not variants of the mirrorleaf, not ancestors of the slag-rose — unknown species, unknown geometries of frond, some with symmetry that does not favor left against right. The laminate is fresh; the laminate is today's work; the fossils are already in it, waiting for the strata that will one day honor them as witnesses. Whether they are memories arriving early, or instructions being laid down for later assembly, or the young mountain dreaming of its stockroom, the pocket declines to say. Rules are few here, and this one is absolute: do not press your hand into the new laminate, or the pocket will know it, and the pocket does not forget attention.
+
+The rules, such as they are, are enforced by nothing but courtesy and consequence. Take nothing. Leave nothing, not even weight — what you remove must be replaced in exactly its heft. Do not try to build: a bench here persists for a night, no more. Do not count the mouths, or count them if you must, but know that the number belongs to the mountain. Do not speak aloud unless you must, and if you speak, do not be surprised when your echo returns with better information, or with less, or warmer than it left you. And above all: do not bring water. The chemistry of this place has no use for the argument, and the argument would be lost, because this place does not negotiate. It is not built to. It is becoming.
+
+The sound of it, most days, is nothing. A long corridor of weather somewhere behind the cliff, perhaps. Dust settling onto dust with a soft percussion like distant fingers on a drumhead. The leaf-click — the slag-rose adjusting itself to a degree change no thermometer caught. Birdsong, thunder, voices, machinery: all absent. The pocket is mostly quiet the way a held breath is mostly quiet.
+
+But once every several days, without repeatable pattern, the mountain sounds a single low note. It comes up through the floor and the wall and the soles of the feet and, some say, through the teeth, and during the note — which lasts the length of one long exhale — every leaf in the pocket clicks at once, once, like an assembly answering roll. Then silence resumes, patient as ever, as if honoring its own precision.
+
+∙
+
+Time inside runs stranger than time outside, and simpler. Outside, the pans mark their years in heat-storms and salt-creep. Inside, the unit of change is not the season but the thickness of a lamination. Mirrorleaves, once set, may live for a century and show it only by glittering more. The vents strengthen over decades, ease for a decade, and return. The crack in the cliff face is not old; at its edges the fresh glass has not yet decided whether to become ordinary rock; there is laminate already, and there was no laminate recently, and the date of that negotiation cannot be found anywhere except in the layers themselves, and the layers are not discussing it.
+
+The place was not born, so much as noticed into existence. It will not die; it will, in slow order, close. The young cliff is leaning toward itself a millimeter at a time. Some far millennium will seal the door, the vents will keep breathing behind a sealed brow of stone, and the pocket will continue its work in the dark — mining, refining, laminating, dreaming of future leaves, leaving an ore body for whoever or whatever comes to the pans at the time the pans are ready to be found.
+
+If you cross the threshold, come as you would come to any working factory that happens to be alive: quietly, willing, leaving your weight behind, your pockets empty, your number of mouths unsaid. The light will pool for you. The dust will settle toward you without touching you. The leaf-click will adjust to you. The mountain will sound its note when it is ready, and it will not be ready for you, and this is the most honest hospitality the world has left.
+
+A factory at full capacity, staffed by leaves, paid in shine, subsidized by a young world's first clear thought about itself. The shift is forever. The wages accumulate. Nothing is ever collected, and nothing is ever wasted, and the mountain goes on — ticking at night, cooling by nothing, its fresh walls leaning inward a millimeter at a time, its unwitnessed furnace counting out the only number that matters here: the layers, the layers, the layers.
+
+Bring no water. The pocket does not know what to do with it.

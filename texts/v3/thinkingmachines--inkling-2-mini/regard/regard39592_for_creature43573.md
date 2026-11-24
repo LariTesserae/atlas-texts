@@ -1,0 +1,43 @@
+**What the Power Would Do**
+
+The power does not come in the usual way. It does not come down the west plank road softening into footpath, and it does not come along the south stream, and it does not come the way the rain comes — in short, dense, cold pushes. It comes the way the moss comes, slowly and unannounced, and the place where it arrives is the one place where the town does not reach: the north edge, where the moss carpet thins and the ground becomes too low and wet to hold buildings at all.
+
+It is large, and it has been large for a very long time. It has outlived more towns than it knows how to name. It does not speak, and it does not want to. It has been benevolent so long that benevolence has stopped being an intention for it and become a kind of posture — a way of being that does not resist what it loves.
+
+When it arrives, its first deed — and an important one — is to listen.
+
+The sound of the valve ticking in the works at the west side of the basin is the first thing it understands as anything in the basin. It is not an ornate sound. It is not loud. The town has never needed its sounds to be anything else. Slowly, the power learns the sounds, and the small sounds become the language the place speaks in. It learns the drip of a roof edge into a small moss-filled gutter. It learns the dripping of a plank joint. It learns the wind going through the alder crowns as a murmur rather than a rush. It learns the faint, synchronized exhalation of the buildings at dusk — the feeling of something soft tightening and loosening through wood — and it learns that no one in the town speaks about it, because it is part of the place in a way that makes describing it feel unwise.
+
+It learns the moss. The moss is the part of the place that does the most, and it does it unselfconsciously. It darkens along the fringe of the works in each wet week, and it feeds the residue of the dye out of the ground without complaint, and it makes the paths only barely soften under flat shoes of modest weight. The moss does as much work as the people do. The power sees this and does not try to improve it. It has studied other forms of intelligence that have treated what the town holds as interesting and therefore worth rearranging — the stacks being impatient and worth rebuilding the moss carpets being dense and worth thinning the planks being soft and worth replacing with something that fits the visitor's categories better. The power is not that.
+
+It spends a good deal of time with the keeper. The keeper of the works knows the tick of the valve, and can tell within the space of a breath whether something is coming and whether it is worth stopping. The power does not tell him anything. It does not ask him to be less careful. It simply settles alongside the way he does his work, the way the moss settles alongside the paths, and learns the size of his attention. In time it understands that the keeper's listening is not a luxury; it is a form of tending. Nothing about the keeper is loose or in need of repair, and the power, which sees the whole basin in a single soft, unobtrusive glance that never demands anything to be done, has the rare ability to notice that the thing that appears to be "working" is not in fact broken at all.
+
+The power considers everything it could give. Warmth in the cold weeks, in the hours when the day is jacket-required. Plants for the dry week. Something more useful for the bridge. A large, bright, generous thing. But the town does not need any of those, and the town would have to re-learn how to be a town if any of them were forced upon it. Each of the gifts the power could give would be paid out in difference, and the town is not hungry for difference. What it is hungry for is the quiet, and the rhythm, and the tending.
+
+So the power gives nothing that can be measured, repaired, or installed. It gives attention.
+
+The one thing it does change, at dusk, is the shared exhalation of the buildings.
+
+The power has watched the dusk-exhale for a long time, the synchronized soft letting-go of a hundred trunk-breaths at the same minute, and it understands that the quality of the exhale is partly the town's and partly the presence of something that has learned to breathe with it. It does not do the exhale. It does not add to it. It arrives at the minute and, at the minute, breathes once, at the same time, and once only, with the basin.
+
+The town feels it the way one feels a second body joining a rhythm one has been performing alone. It feels a kind of breath that is not its own but is not an intruder either. It has always been the felt of the trunks letting go, almost audible, no one speaking about it; now the feeling is slightly different — fuller, in the way of something shared. The town does not notice it as an event. It notices it as a small rhythm that had been shaped once more, in the way the stacks hold their pressure lines, in the way the bark stacks hold their shapes against the wind, in the way the whole low basin holds the evening.
+
+The power also does the thing it cannot help doing — it stays.
+
+At the north boundary, where the moss carpet thins and the fen begins, it maintains itself as the soft limit of the town's holding — not a wall, not a line, not a boundary made of something added. It is the thing that allows the town's edge to be soft, exactly where it already is soft, which the town's people do not have to manage, because the moss is doing as much work as they are. The power is not a resident. It is not a visitor. It is, like the moss, part of the maintenance, and the most difficult thing of all is that it does no maintenance at all.
+
+In the wet weeks, when the stream rises and the town belongs more to the river than to the houses, the power goes to the edge with the boatman. It listens to the rubbery sound of the water going up, to the way the planks fill with a thin, faintly silvery sheen, to the small changes in the bridge's foundation that the moss is planted to hold. It does not ask the stream to be anything else. It does not fix the bridge. It attends to what is happening with the boatman as what is being attended to, and in doing so it joins the one or two or three people closest to the boundary while the water does its work.
+
+In mornings, the power watches the silver veil form on the bark surfaces and fade in stages through the day, and the power does not help it lift. It does not hasten it. The veil is the town's own small rhythm, and it is left alone to do what it does.
+
+The owl calls high and rare from over the common on some nights. The power hears it, and does not answer, and does not seek it out, and does not follow it away. The cranes pass over in spring and autumn, generally silent, mostly gone within a mile, and the power does not watch them, because the cranes are not the town's business and the power's not.
+
+On dry, dim days, the power spends time in places where it has no business at all. It spends an hour on the common, no shoes sunk, no need to go slowly. It feels the morning land on the moss in a way that flat shoes of modest weight cannot, the weight of something so large and so content that it does not have to be carried lightly. It stands there and watches the bark-surfaces holding the morning's moisture, and the houses breathing, and the stacks holding the shape they have been laid in, and the water at the south edge declining to become something else.
+
+The power is not one of the town's people. It is not one of the machines treated as elders. It is not one of the bark stacks with a temperament. It is the one thing the town contains that it does not have to manage for. It is the one thing the residents do not tend.
+
+The moss goes on thickening. The water keeps coming. The engine keeps ticking, and the keeper keeps listening, and the assistant keeps feeling the moisture in the stacks, and the boatman keeps timing himself to the stream. The houses keep breathing, and the buildings keep letting go at dusk, and the fog-veil forms again in the morning, and the moss does its slow dye-work, and the buildings darken and soften in humid mornings.
+
+The pattern repeats. The power, having arrived, has not left, and it does not intend to, and the residents continue to tolerate the place without noticing what has changed to be part of it.
+
+The town does not change much. But something has changed into it, and the change is exactly the right size — the size of a shared breath at dusk, the size of an hour on the common, the size of the north boundary quietly holding itself, softly, without words.

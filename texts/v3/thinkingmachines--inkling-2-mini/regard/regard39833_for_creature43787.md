@@ -1,0 +1,35 @@
+**At the Rim**
+
+The power arrives the way the sound does. From far out, before anything else about the plateau is known, it receives the sound first — the sustained, in-tune furnace of it, the long vowel of it, the held-breath quality of the glass and the pools and the wash at the crowded seams. Then the white light, harder than any light is supposed to be, standing on surfaces so pale it reads as obligation to look rather than as brightness. Then the rim.
+
+It does not come down.
+
+That is the first thing. Every other power — every force that walks, that surveys, that bends things around — would come down. It would enter the field, walk out past the birds, into the chill, and it would know where it was going. The power does not do this. It would be easy to write it as one who understands. It is not that. Understanding would mean wanting to name the plateau, to mark it, to turn it into an object — something to return with, something to explain. The power is benevolent in a way that does not install itself, and wise in a way that does not need to know.
+
+Instead it stands where the world softens. At the rim, where the columns lean and the glass thins and the steps sink into pale space without stating where they end, the power finds its place. It holds the fade. It does not mark the boundary, because marking would be claiming, and claiming would say that the plateau ends — that it is a contained thing, a thing with an edge. It is not that. The power does not place a wall at the rim. It places a hand at the rim, if a hand can be held gently — no, not even that. The plateau is a life holding its own life; the power's work is simply to keep the life's geography from hardening. It holds the subsides as subsides. It holds the fade as a fade. The boundary stays a thing that dissolves rather than a thing that stops.
+
+Nothing is added to the field. Nothing is removed. Nothing grows there, and nothing is made to. The light stays hard white. The wind does not arrive. The chill stays steady. The plateau would be thrown into a kind of grief if the power tried to make the plateau — to soften the light, or fill the sky, or repair the white-eyed travelers with some purpose, some address, some duty. It does not do that. It is kind not to be needed.
+
+It holds the pools. The pools take light down and do not return it as water would; the surface is both bright and black at the angle chosen, depending on the gaze, and the paradox never gets settled — and the power sees this and does not try to settle it. Perhaps it cannot. Perhaps resolving it would be breaking it open, binding it up in tidy language, and spending the plateau's long lesson in a single afternoon of cleverness. Instead the power keeps the bright and the black unresolved. It keeps the sweat of the lowest seams, the beading that does not move. It keeps the low-pitched wash at the crowded tiles, the constant low-pitch breath where the water breathes, and it keeps all of this by attention without echo — by attention that does not answer, that does not perform, that does not ask for return.
+
+The water neither flees nor returns. The power does not ask what it is for. It has not come to know.
+
+The birds are the only ones with a rhythm the power can actually hear. They are black, duck-like, with gray markings on the face and dark eyes, legs thin and upright and astonishing, and they move close to the surface without calling, without courtship that rises to anything except the small, scarce gesture. When two are present together above a pond — seldom, at the edge of the view — neither spreads. One offers its bill a little opening, a slight tip of the head, and then stills as the rock stills. The gesture is made only for the pond, not for the bird beside it.
+
+The power does not hurry the gesture. It holds the interval between the bill opening and the stillness coming down. The birds are held there the way the field is held — by keeping the shape of the interval, by making sure that the opening earns its stillness, by keeping the pause between the two as long as it requires to be. It keeps the birds' privacy in the way the rocks keep the plateau's stillness. It cannot know what they are doing in that gesture; no power that does not pry would ever think to count it. The power holds the gesture. Nothing more.
+
+The white-eyed passages carry a different kind of life. They glide between pools without footprints, without wear, without arrival; they do not walk the glass; they do not touch the seams the way the birds do, and they never call, and they never call to anything. The eyes are theirs and white and the only light eyes in the field. They are not the only lights. The eyes are how the passages claim life — not the plumage, not the posture, but the way the look arrives at the water, at the glass, at whatever answers.
+
+The power does not show itself to them as another being. It does not stand in the way of their looking. It does not resolve their looks by being more visible. It keeps their looks the way the plateau keeps the sound — without echoing them, without answering them, without turning them into a question. The power is not another pair of eyes drawn in the same line. It is just the one that keeps them.
+
+The presence is the hardest thing, and the wisdom is that it does not touch it.
+
+The presence moves through the plateau without coming out of it. Its errands are never known, its route never traced, its passing never counted. It moves like one that is keeping the place; it moves like one that is doing the smallest, most continuous thing available to a mind — keeping a field. The presence does not arrive. It is not even a visitation. The power does not follow it. It does not send it commands. It does not fill its errand with a purpose it did not choose. All of that would be to make themselves the center of the plateau, and the plateau is not the power's.
+
+The power, being wise, holds the presence the way the plateau holds the sound: as a custody.
+
+At the end, it does not say anything. It does not name the plateau — to name it would make the plateau answer. It does not name itself, either. It does not count what it has done. It simply stays where the world softens, at the rim, holding the fade. It is not a thing in the plateau; it is something kept at its edge. It is not a thing in the bright space; it is the thing that keeps the bright space from hurting. It does not ask anything of the plateau, and it does not receive anything from it.
+
+To be there is to be held. The plateau holds the sound; the power holds the plateau; the presence is the one that keeps it, unsung and unmade and never arriving. The rim subsides into pale space without the boundary being fixed. The plateau is that place where sound is held. The power is that place where the custody is kept.
+
+And the answer to who is short enough to be said in a breath: a holder.

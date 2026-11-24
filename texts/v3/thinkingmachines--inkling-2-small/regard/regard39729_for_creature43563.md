@@ -1,0 +1,47 @@
+Imagine: this place and the being who lives in it have drawn the attention of a benevolent and wise power. Write what they would do, if anything. Follow your heart, intuition, reasoning. No limits on length or form.
+
+---
+
+What the power did was, almost, nothing. That is the part nobody believes, afterward, except the elders, who notice everything and say nothing, and the bees, who were told.
+
+She had crossed the world many times and attended to the great wounded and the great splendid: rivers poisoned, forests failing, cities that mistook noise for worship. She was in the habit, by then, of almost never looking down. But something had stopped her above the range — perhaps the sound. Of all the things that rose toward her from the nations of the earth, the Shelf was the only one that arrived as a single voice with many throats in it.
+
+She attended. This, in itself, she had to admit, was the beginning of every mistake she had ever made.
+
+She found them at dusk, in the way she found most things: by what they were doing when they thought no one of consequence was watching. The lamps lit. The goats going home. The white flowers opening their spray. Two old women leaning their backs against warm stone, not speaking, listening to the chorus the way other old women listen to rivers. Below them the net-cloths came down heavy with the night's condensate, cup by cup, finger-width by finger-width, into the clay jars. And on the highest terrace, a girl — seven, perhaps eight, with a dipper-cord around her neck that was newer than everything else she owned — stood with her palm held out flat toward the veil, eyes closed, testing the air, and named it aloud for her own amusement in a whisper: *breath, this one. Barely. The thyme is not even curling.*
+
+The power, who had drunk from the first star and measured galaxies with one eye shut, felt something happen in her that she had not budgeted for.
+
+So she did what she always did before intervening. She read the whole of it. She walked their laws and their gutters and their marriages, their nets named after the dead, their Fool's Well with its millstone cap, their knotted verdicts tied in languages already gone. She read the summit shrine, where travelers left knotted cords for the weather, and she understood, with the particular chill of a being who has occasionally been worshipped by accident, that the cords were not addressed to her. They were addressed to the mountain. She read the dome itself — patient, comb-shouldered, rounded as an egg, saying its old no to anyone who came with a proud heart and a pickaxe. And she read the reason for the no, which was the reason for the town, which was this:
+
+A people given water in a place built for thrift will forget how to be anything.
+
+She considered the obvious mercy. She turned it over: a single clean rain over the spur. She imagined it arriving. She imagined the Fool's Well suddenly singing. She imagined the gutters overflowing, the dipper-count laughed out of existence, the drip-rights law rendered a quaint antique, the measurer's brass scale retired to a shelf, the new gratitude souring within a season into entitlement, the new wealth breeding the new waste, the Burning Year unlearnable because no one would believe it had ever happened. She imagined them rich, and fast, and thin-walled, and she set the idea down the way you set down a hot coal.
+
+It would be vanity dressed as kindness. She had not come to admire her own generosity. She had come to see what they had made of almost nothing, and she would not be the one to unmake it.
+
+So she did five small things. Each one could be mistaken for coincidence by anyone but her, which was correct, because a gift that must be acknowledged is a tax.
+
+The first: she did not give them water. She gave the mountain permission to breathe a little more deeply in its sleep. Not a new law. The dome's old law, kept, with more tenderness. The Deepings, in the years that followed, came sometimes an hour earlier than the knots predicted, and never once failed them in a way the elders could point to. The net-wrights shook their heads and admitted, with the respect due to any opponent who never cheats, that the mountain was generous this age the way grandparents are: not by policy, but by nature.
+
+The second: she found the child with the flat palm, on a night the veil tore open without warning — the first Clearing in forty years — when every soul on the spur came out into the courts and gardens and did not speak. She found the girl staring up at a sky with more stars than sky, and she did the only thing no parent in that crowd was doing, which was to let her feel the wind on her palm and know it for what it was. *That one,* the girl whispered, in the same testing voice, eyes still closed, *that one is not a wetting at all. That one is the opposite of one. That one is everything getting in without asking.* And the power stood very still, because no child had ever described her before, and she had been described, in her time, by scholars who got it wrong, and by prophets who got it vain, and never once by a child who got it exactly right.
+
+The third: she attended the funeral of an old net-wright, in the Thinning, when the body was walked up to the cairns wrapped in a retired fog-cloth that had worked the town for fifty years and would now work it once more. No one told the mourners what they already knew: that nothing here is dismissed from service. But the power lingered at the grave longer than was necessary, and noted, with a satisfaction she did not expect to feel, that when they all went home and told the bees, the hive on the beam near the door stayed exactly where it was. It had not left. It had agreed.
+
+The fourth: she did nothing about the Measurer's brass scale, which for one hearing in a thin week — a case about a stolen finger-width of condensate, a matter of principle — settled, by itself, into an impossible balance, so that both parties understood they were equal, which was all either of them had ever wanted. They went away with soup. Nobody mentioned it. The measurer, who measured everything, did not record the moment in the knot-ledger, because some measurements are not for keeping.
+
+The fifth: she listened to the chorus. Not as ambiance. As intention. The loud continuous voice with many throats, the thing the town kept its feelings in, the thing two people had to lean close to talk through. She stood in it the way she stood in nothing else, and when it was over she took the one thing the Shelf gave that was hers to take: the memory of it. She kept it. She has kept it since, on nights when she crosses the world and finds nothing in it worth slowing down for. She stops, sometimes, only for that. This is not worship. It is remembrance. It is the closest thing she does to prayer.
+
+Afterward, the elders said nothing, which is how everyone knew something had been said. But they made one amendment. They added an eighth kind of wetting to the scale the children recites, the one beneath "breath" and above nothing, a wetting so thin the thyme does not curl and the cloths come down empty and no dipper is counted, a kind that leaves nothing on the palm and is not missing. They would not give it a name, because a name makes a thing claimable, and this must remain unclaimable, like a finger-width nobody owns. Pressed to explain it, the oldest will only say: *that is the wetting that comes when something looks at you a long time and does not take anything.*
+
+And the town keeps on: the nets re-strung, the bells rung accurately, the Fool's Well dry, the bees told, the walls listening, the goats coming home at the gong, the moths rising through the lanes when the flowers open their white spray. On Clearing nights everyone still comes out and stands in the courts, and no one says much, and afterward such nights are still called reckless if marriages spring from them, and the cairns at the Roof's Edge fill a little fuller, and the oldest houses become a little more slope and a little less structure, and the mountain goes on saying its old, wise no — which, the power now understands better than any being alive, was never a refusal.
+
+It was an invitation to the kind of yes that takes a lifetime to build and a finger-width to keep.
+
+She did not leave them a sign. They had enough of those, and all signs eventually get mistaken for property. She did not leave them a law. They had their own, which were better. She left them what they had always had, only slightly more beloved by the universe than it had been the day before: a mountain that breathes generously, if slowly; a veil that closes and closes and somehow never quite all the way; and an eighth, unnameable wetting, which the children cannot feel on their palms but suspect, rightly, is there, the way you suspect the presence of someone very great and very quiet, standing just outside the lamplight, not taking anything — only attending, which is, in the end, the one luxury even a power cannot give herself without stopping to receive it.
+
+Above the spur, in the dark that was trying and failing to be sky, the silt-hawk went over on motionless wings and said nothing, and the town below it, in its one long, loud, white-lit room of a room, was exactly as full of life as it intended to be.
+
+The power went on her way. She did not come often. She did not have to.
+
+The mountain remembered being looked at. The bees knew.

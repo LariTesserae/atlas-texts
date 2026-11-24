@@ -1,0 +1,47 @@
+# The Inhabitants of Thrum Gill
+
+No one lives in Thrum Gill, and it is worth saying so at the outset, because a census taken here has to begin with that fact. The place is uninhabited in the ordinary sense — no smoke, no bed, no garden, no one who knows which ledge the kettle sits on. And yet it is not empty. Life here sorts itself into categories dictated by the water and the noise: the rooted, the resident, the seasonal, the passing-through, and the very old dead. The total population is countable. The counting has simply never been done, because the room is too loud for forms.
+
+* * *
+
+The true resident, the one for whom the Gill is home in the deepest available sense, is the dipper.
+
+He is a bird the color of peat with a bib of white at the throat, and he does not perch so much as stand at work. He walks into running water the way other birds walk into grass, as if the surface were only a temporary disagreement between himself and gravity. He lets the current take him and holds on to the submerged stones, and he comes up from time to time with something wriggling in his beak: caddisfly larvae in their portable cases of sand and tiny stones, each case a miniature of the Gill itself; mayfly nymphs pressed flat in the funnel of the current; stonefly nymphs, creatures that cannot survive in still water and would die of leisure in any lake alive. There are net-spinning caddis larvae in the pool too, filtering the flow through silk and taking their own share invisibly, before any bird ever arrives, and the dipper takes a harvest of those as well. Nothing in this place escapes him except the unlucky.
+
+He has built, somewhere in the wet dark near the falls, a nest of moss with a doorway — the one house in Thrum Gill whose door is knocked on at all hours by water. He bobs, constantly, an up-and-down up-and-down, as if the floor of him were on a spring that touches everything but never rests. And he sings over the roar, which no bird should attempt, and what he sings is not an imitation of the water and not an apology for it. He fits a small, scratchy, cheerful melody inside the key the falls have set, and holds his ground by it. His tenure is measured in seasons. Generations of dippers have worked this pool. The present one regards the depth charges of the cataract the way a smith regards his forge: as environment, not threat.
+
+The grey wagtail is the second regular, though on looser terms. Yellow rump, long tail, always in motion — he works the weeping threads of the seep lines, taking the midges and other too-small-to-notice things that the spray's permanent shade breeds in abundance, darting, landing, darting. He is mostly a summer presence, or a mild-winter one; when the gill gets serious about winter he is elsewhere, or scarce enough to suggest elsewhere.
+
+* * *
+
+Below the level of the visible population lives the actual population, and it is enormous.
+
+The bed of the pool is sewn with larvae tolerating temperatures that would defeat most insects. Chironomid midges work the sediment; their red larvae are buried everywhere in the fine gravel at the edges, and at dusk in summer the adults rise in brief clouds over the water, and on such evenings, very occasionally, daubenton's bats thread the pool's surface for them, stitching low across the dark with their mouths open. Springsnails no bigger than grains of rice graze the algal film on the underwater stone. Stonefly young cling in the fastest water, betraying the gill's cold pedigree — water this cold and this fast is their only country. Mayfly adults fly in summer, briefly complicit with the air. And every submerged rock wears a brown biofilm of diatoms manufacturing the first sugars of the place, so that the whole pool floor is, in effect, one acre of farming no eye ever surveys.
+
+The frogs are seasonal tenants. In summer the potholes bored into the ledges hold their tadpoles, which hang in the standing rainwater like commas considering a sentence, and later let themselves be noticed as small green residents sitting at the margins of things. They are gone, or invisible, by winter. They use the gill the way the wool trade used it once: hard, briefly, and then in the past.
+
+Moths rest in the hart's-tongues by day — small, russet and grey, folded into the fronds where the spray can reach and nothing will trouble them. They are why visitors learn to tread carefully among the ferns. In the evening the gill releases them one or two at a time, and if you are lucky there is a burnet or two against the bright grey of the lip on the way in, red dots on black, carried up from the moor, seeing off the day.
+
+* * *
+
+The rooted residents are the oldest tenants after the stone itself. The hart's-tongue ferns stand each in its own dark umbrella, prospering in the spray's radius where nothing else will, their fronds glazed and dripping; each clump is a small life insurance policy taken out against the siege of the water. The maidenhair spleenwort pins itself into the solution-flutes of the walls, leaflet by leaflet, precisely where the rock dissolves. Golden saxifrage spreads its round leaves in the wettest shade and dots them with minute starry stars of yellow. Herb Robert leans out of the darker cracks on red stems, smelling of something no one describes kindly. The liverwort laces the seep lines with the brightest green in the gill, quick to flush after any drought and quicker to fade after none at all. The mosses accrue at a millimetre a year, which makes them the slowest clerks in the parish. And above them all, at the lip, the rowans lean out like spectators who have paid for the better view, while the grey lichen maps the dry upper stone in colors nobody ordered. At the gill's head, above the falls, the bare shelf holds to its vow of nothing at all, and the falls' voice drops back to a hiss and lets it keep it.
+
+The whole population of the place is organized around the one blade of sun that comes down the cleft in high summer and touches the pool for perhaps an hour. On that hour even the dipper seems, briefly, to pause, which he never does at any other hour of the year.
+
+* * *
+
+The oldest residents are not alive. The limestone walls are printed through with crinoid stems and brachiopod shells, the entire cleft cut through a sea that was tropical when this rock was water, and the falls are simply that sea, finally, arriving at its appointment. Those creatures are gone beyond all measure of gone; their tenancy ended before the moor had a name. They are the reason the walls hold their shape. They will outlast the falls' long argument by orders of magnitude, and they do not complain about the rent.
+
+* * *
+
+And then there are the humans, who are not inhabitants but a population of crossings.
+
+The wool-beaters came down once with fleece on the cart and orders at the mill, and worked the wheel until the trade went elsewhere, and left the roof to fall in by slow degrees because nobody works against that kind of slowness on purpose. Shepherds pass along the lip without descending; the path down is for the interested. Somebody, some generation ago, cut the steps at the lip and then, apparently, lost interest in their own staircase; nobody maintains them and nobody lets them go entirely. Somebody carrying up dry slate robbed from the ruined mill re-roofs the lean-to against the north wall from time to time, and signs nothing. And in the niche set into the mill wall, the coins accumulate — decades of them, from no known ceremony, owed to no god, asking for nothing. Whoever leaves them does not expect an outcome. They pass through a place that was working hard at being itself before they arrived and will be after they leave, and they put down a small piece of acknowledgment, and climb back up into their own ears.
+
+No one has ever lived in Thrum Gill. That is the finding of every census. The closest thing to a permanent human resident would be whoever carried up the last slate to the lean-to, and even that person did not stay the night.
+
+* * *
+
+And then there is the falls themselves. To call the roar a resident is not quite accurate, because residents come and go, and the roar has never once been off. If anything holds the whole tenancy of the cleft, it is the voice from the hood of stone: rain in it or drought out, wind behind it or stillness before it, louder in spring when the moor gives up its meltwater, softer in the long holding of late summer when the falls come apart into strands and the dark mouth shows behind them. It is not a ghost, because nothing here violates ordinary law. Water finds its old way down; stone yields grain by grain; sound fills a room before anything else can live in it. But if you asked the moor who lives in the Gill, it would answer with the noise, and it would not be wrong to accept that answer.
+
+On most visits, you will see no one. You will see stone and water and the green concentrated at the bottom of the well of the place, and perhaps a white comma disappearing up-current, and prints of foxes already softening in the mud at the pool's margin. That is not emptiness. It is the place operating at its proper density: fossil, wall, water, root, feather, fox, coin, and your own small hearing, returned to you at the lip, one mile too light to account for the weight of the thing below it.

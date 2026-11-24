@@ -1,0 +1,17 @@
+At extreme altitude—where the air should be thin and the cold absolute—there is a single bounded feature no larger than a hamlet, no wider than a cathedral nave. It sits entirely made. There is no natural substrate here; the ground is slag-concrete worn smooth by long use, pierced with drainage channels that carry the damp. The walls are riveted steel, ceramic tile, and poured metal, all weathered into a state of settled patience. Rust is not decay but texture; the structure has been in its own form so long that erosion has become balance, the edges rounded, the machinery softened by accumulation.
+
+The footprint is small, but the verticality is extreme. The enclosure rises like a hollow shaft or a cathedral turned inside-out, its walls extending upward into thin air, creating a single enclosed area with hard boundaries. Inside, density is nearly void—vast empty space between any presence. It is a hollow world, mostly air.
+
+Yet that air is warm, maintained by engines that have never stopped. The temperature is tropical inside this high-altitude shell, and the water is intermittent: condensation forms where warm interior air meets the exterior chill, collecting in pockets of mist, dripping from overhead conduits like distant rain, pooling in hidden reservoirs within the concrete channels of the floor. The environment is riverine in its own way—water does not flow in streams but moves through vapor and drip, finding temporary homes in the machinery.
+
+The vegetation is lush, 2.5 of lushness, despite everything being constructed. Thick vines of engineered or long-adapted flora grow along structural beams; moss carpets rusted flanges; creepers hang from the ceiling, their leaves thick with moisture. It is a constructed jungle, a dense green skin applied to the industrial skeleton.
+
+The sound is deafening—constant, overwhelming, a baseline roar from turbines, ventilation systems, and resonant machinery embedded in the walls. Because change is slow, the sound does not fluctuate; it is a steady, minimal-flux drone that has become the weather of the place. Visitors, if they existed, would feel it in their ribs rather than hear it, a vibration that replaces the natural silence of altitude.
+
+The light is normal—diffused, gray-green, filtering through industrial glass or openings in the roof, neither bright sun nor darkness. It illuminates the rust and the green growth evenly, giving the space a perpetual, muted midday.
+
+The fauna is abundant and strange. Dark, iridescent birds nest in the machinery; small mammals move through the vast empty air; insects swarm near the condensation pools. They are numerous, yet spread through the hollow volume, making the space feel both crowded and empty.
+
+Everything is industrial—engines, factories, mechanized production, electrified systems—scaled to this single bounded area. The machinery seems to serve no visible purpose now, running continuously for centuries, maintaining an ecosystem that has outlived its original function.
+
+The weirdness lies in the contradiction: this warm, damp, lush, deafening hollow exists at impossible elevation, its interior larger in feeling than its exterior permits, its walls curving in subtle wrongness. Time here moves gradually; the cycles are long, the processes patient. It is a place of established erosion, a made-world in perfect balance with itself—an industrial cathedral of sound and growth, suspended at extreme height, empty yet teeming, built entirely of weathered human making.

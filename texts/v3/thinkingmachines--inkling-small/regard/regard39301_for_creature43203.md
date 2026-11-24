@@ -1,0 +1,37 @@
+The Benevolent Power does not arrive as a visitor. It arrives as a recognition.
+
+It sees the plateau from a distance that is not distance, because the scale here has already begun to fail in its favor: the flatness is continental, the erosion is primordial, the ground is finished. It does not see a ruined mountain range, a place that has lost its way. It sees a completed thought. The mountains did not merely erode; they finished themselves. The world did not tire of rising by accident; it chose to spread out and remain. The power understands that this is not a landscape in need of salvation. It is a landscape that has achieved a kind of final maturity, and any attempt to “improve” it—any introduction of progress, of vertical ambition, of rapid change—would be not kindness, but a kind of vandalism against a finished form.
+
+So it looks closely at the beings.
+
+They are lean, long in the limbs like the inverted ridges of fossilized ash. Their skin is copper-weathered, their eyes do not adjust to darkness because darkness is not the problem; they see by the shifting refraction of the crystalline fungal caps, by the geometry of light on glass. They have no voices that carry, because they have never needed to dominate distance. They communicate by arrangement: the spacing of dry-stacked terraces, the weave of reed platforms, the thin copper markers that redirect sunlight into the fungal stalks to feed them. They do not farm, because the lushness is self-directed—moss-tides, horizontal saturation, spore-clouds that drift like gray mist, silent and unhurried. They do not gather in crowds; they converge only in the stone circles, at those moments when the localized rain arrives from an unexpected angle, and they stand or kneel in silence, letting the water absorb into their clothing, because water is not a resource to be stored here. It is a temporary event to be witnessed.
+
+The power sees that they have no animals because they have no need for animals. They have no insects because the cold and the silence have made them unnecessary. They are the only mobile life that is neither fungal nor moss, and they move with the same unhurried urgency: expanding and contracting with moisture cycles, settling into the slow migration of growth across the basins. They accumulate rather than replace; older generations become part of the buried foundations, while newer ones appear sparse, deliberate, archaeological in their own right. Their shelter platforms are not defenses against the cold but acknowledgments of it—raised structures that allow them to rest at the height of the plateau’s breathing.
+
+The power considers: Should it give them fire? No. Fire implies transformation, cooking, metallurgy, the linear arrow of advancement. Should it give them language? No. Their language is already complete—spatial, architectural, meteorological. Should it give them medicine? They have no disease that requires outside cure; they have adapted to the absolute cold, to the breath held in still air, to the frost that heaves too slowly to crack.
+
+The only appropriate gift is to protect what they are, and to amplify what they already do.
+
+So it does not touch the ground. The ground is finished; to touch it is to claim ownership over a completed form.
+
+Instead, it touches the air.
+
+The high, thin atmosphere—already so still that breath hangs in faint mist—is made slightly more tender. Just enough. Not to warm it, not to disrupt the cold, but to allow the beings’ exhalations to linger. When they speak with their bodies—when they arrange themselves in the stone circles, when they move between the fungal clusters—their breath no longer vanishes immediately, ashamed of its visibility. It hangs, a soft gray geometry of presence, drifting slowly across the flatness like the spore-clouds themselves. The beings, who have always navigated by fixed angles and spatial memory, now have a new medium: the visible record of where they have been. They can read the air as they read the terrain. The silence is not broken. It is made slightly more legible.
+
+Then, the boundary.
+
+The power weaves a gentle, permeable membrane—not a wall, not a cage, but a softening—around the plateau’s own physics. It is invisible, but it holds. It ensures that the localized weather cells, those strange self-contained patterns of cold and intermittent rain, are protected from the ordinary atmospheric pressure of the outside world. The rain that falls sideways, that gathers in pockets, that rises upward from unexpected angles—this is preserved. The horizon that folds, the distance that does not retreat, the scale that fails gently: these are not corrected. They are defended. The plateau becomes slightly more enclosed in its own difference, more resistant to the external universe that would call its physics broken, more finished in its refusal to behave.
+
+Finally, a single gift of orientation.
+
+Above the largest communal stone circle—where they gather when the impossible rain arrives—the power creates a fixed point of light. Not a sun. Not a star. A slow, warm, copper glow that holds its angle regardless of the viewer’s movement. It does not illuminate; illumination is not needed here, where the light is already ordinary and sharp. It is a coordinate. A reference. It respects their way of navigating by fixed angles that do not shift. The beings do not need to speak of it. They do not worship it. Over generations, they learn that when they arrange themselves beneath it, the upward-rising rain is slightly more likely to come—not as reward, not as command, but as alignment, as if the land itself recognizes the geometry of their gathering. The light does not dominate; it confirms.
+
+Then the power withdraws.
+
+Not because it is finished, but because presence must not become dependency. The beings do not need a guardian; they need a boundary that holds, and a breath that remembers. The power leaves the plateau enclosed in its gentle, respected isolation. The frost heaves in the same subsonic rhythms. The fungal stalks grow taller, catching light and turning it into faint prisms. The moss rolls in silent tides. The settlement remains sparse, layered, archaeological—continuously manual, continuously present, never dense, always organized.
+
+And now, when the beings exhale in the stone circles, the mist lingers long enough for them to see one another’s presence in the air. When the rain comes from the wrong direction, the air above the plateau is slightly more willing to hold it, as if the weather itself has been taught to attend. When they navigate the flatness that seems both infinite and enclosed, they have one more fixed point in the sky, one more silent coordinate, one more proof that they are not alone in the finished world.
+
+The power does not change them. It does not make them faster, taller, louder, or more complex. It simply defends the completion of their home, and makes the silence slightly more visible—so that the continuity of their hands, the accumulation of their stone, the slow migration of their growth across the ancient basins, might be read not only by the ground, but by the breath, by the rain, by the light that holds its angle in the sky above them.
+
+The plateau remains. The beings remain. The horizon folds, gently, as if holding hands with itself. And between the impossible rains, in the quiet that is too deep for sound, the presence of what has been seen—without being changed—continues, silent, persistent, and complete.

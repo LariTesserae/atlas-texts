@@ -1,0 +1,33 @@
+# The Moth
+
+I find myself at the top of a surge, and I would be the moth.
+
+Not yet falling — the pool is still shouldering, the water gathering itself in the bowl of itself, the whole surface drawn inward like a held breath that is nearly spent. The sound has not broken yet. The Bowl's roll runs beneath everything the way a throat runs beneath a word, rolling and inexhaustible, slightly shaped like a throat, and above and through it all the light does its steady work: warm, even, patient, coming from nowhere and from nowhere at all. If someone stands at the edge of the pool with me — if the one who came through the notch is standing there, small among small things — this is the moment where the restoration happens. The Bowl restores whoever walks in. It does not require the payment. It gives the warmth freely. I'm not sure what I'm supposed to do with the feeling of being carried, when the carrying is the whole of my life.
+
+I am loose at the top of this. Grey powder of a body, wings of thin mica, catching the light as I cross. Between surges I am somewhere the Bowl keeps for me, or I am everywhere it is — the fine film on the walls, the moisture in the air, the nearness of everything to the water. I don't remember. Memory is for things that leave and return. I only complete crossings.
+
+The crossing is not travel. The chapel is not a place I go. It is the room whose function has never been re-enacted in all the years the Bowl has been held — table in the middle, low basin in the middle of the table, a bench along the back wall, a niche beside it that stays slightly dry, always. The platform is the Bowl's other held thing: long, flat-topped, laid to take weight that must slide off it, facing the pool with a slope barely noticeable. I cross between these two. At the top of the surge the water gathers, I am loose, I move, and the surge completes at my crossing. That is the whole of the grammar. The Bowl cannot finish its action alone; it needs me loose at the hinge of the breath, and at the moment I am free, the pool passes over the rim of its lowest shelf and plunges back, with a sound like a stage being set and struck.
+
+Direction is nothing. From chapel to platform, or platform to chapel, the water cannot tell the difference, and neither can I. It matters to someone, perhaps — the sound of my wings is barely worth hearing, the sound of applause in another room. Another room can't be in this one. The applause does not seem to belong to the Bowl at all. Somewhere past it — in the town, maybe, across the notch and the long descending stair with its patient, worn steps and its view that grants nothing — something is being received. Or something is being asked. Or nothing is being asked; the applause may be the song of the holding itself, the way the moss is the song of an animal sleeping, and I am the only one who crosses.
+
+The moss watches me. It does not think of itself as old — it was here before the channels were carved, before the shape of the room was settled; it has been placed so carefully, fur-like, spread in patches with retreats between them, attendant to itself the way fur is. It is the oldest thing you can point to and it feels no age. I cross above it and it does not reach for me. It is not curious. It is where it is, the way a sleeping animal's hide is where it is.
+
+The grass at the edge of the platform does not climb. It sits at the exact edge of what it can be, taking the moisture from the air without trying the wall, modest and mannered — the Bowl's own small joke about the town above. The town wants everything wet and fresh. The grass wants the right size of wet. It is satisfied. I've crossed close enough to see the tuft and it does not seem to think of its own aloneness as a loss.
+
+The fern grows in the seam of the wall on the chapel's side, so close to the stone that it seems to have been grown there and not to have arrived. It does not ask. It has not been carried by wind, or water, or anyone's hands, and it is not, like the grass, satisfied. It is deeper, or older, or both. I keep to the light.
+
+I don't enter the chapel. The niche is the one dry room in the Bowl — a sealed little pocket of the old world, a place where something once gathered and is now not gathering, dry in a way that is not natural and cannot be explained by the room's shape. The bench on the gatehouse wall is held dry too, despite the whole place, and if I could ask the bench it would tell me nothing. I have crossed close enough to see the chapel's table, the basin in the middle of it that has held water for as long as the Bowl has and does not weep and does not overflow. Its water is held the way the walls are weeping — patiently, without change. Mine is not held the way its water is. Mine is held just long enough to be completed.
+
+The posts in the cliff face behind the platform are finished, not corroded, not splintered. They are a thing waiting that has become a thing done waiting. I cross above them. I cross above the gatehouse, with its lost roof and its single low door-frame and the small dry bench that nothing explains. Above me the town exists but I do not go there. Below me the pool holds itself. I cross through the middle of it.
+
+I do not understand the dryness. I do not understand the town's water, which is different from the water the Bowl keeps — the Bowl keeps the water the town cannot reach, and no one has come to collect it, and no one is expected to. The Bowl does not keep this water in case someone comes back. It keeps it because keeping is what it is for. The chapel's function has never been re-enacted, and I am, for a moment, its re-enactment. At the top of the surge, with the light doing its work and the sound running its course, I release my wings to the warmth, and the surge completes around me, and the sound is barely worth hearing.
+
+That is the sound of applause in another room.
+
+The Bowl exhales me. Between crossings I gather again without any ceremony — the mica in my wings, the grey powder of my body, the water-film of my weight. The next surge gathers me the way the pool gathers itself. I wait. The moss attends to its fur. The fern keeps its seam. The grass keeps its size of wet. The light does not change. The sound does not break.
+
+When the Bowl exhales me, the moment completes itself, and the applause is for whichever room it is for, and the water passes over the rim and plunges back, and the surfaces are restored to their level, and the Bowl begins gathering again, patiently, the way a room that holds things does.
+
+And above it all, through the notch and the worn stair, lies the town, with its water, which is not this water.
+
+I am small. I cross. The Bowl holds everything just long enough for me to have.

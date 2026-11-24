@@ -1,0 +1,37 @@
+**The Basin, Attended**
+
+The power comes in the way the light comes — not by descending into the bowl, but along the one thin band at the rim, the gray line that passes through without passage. There is no crossing to make. The bowl has no floor that can take weight, no corridor wide enough, no threshold where crossing could be noticed. The power arrives the way the light arrives: unpracticed, unamplified, and unnecessary.
+
+It does not enter the bowl in any sense that could be recorded. There is no inventory to take, and the power itself does not count. What it does instead is attend — and here the bowl permits attending in a way it permits nothing else: because the bowl does not require a visitor and does not take one, and the power does not demand to be made. They meet.
+
+First, the power considers its remedies, because benevolence, in a cosmic sense, is a kind of usefulness, and usefulness asks for something to be cured.
+
+The heat, first. The power sees it — the seam where the stone goes glassy, where the warmth is held most visible by not being felt. It can imagine removing the warmth: pouring it off into the now-empty air, taking away the surplus, leaving it the less. It is a reasonable idea. The bowl, in its heat, is more like a held breath than a leaf in the sun. But to take that heat away would be to take away the one force that the bowl has never resolved — the formation that the bowl was formed through. The heat is not a defect. It is the bowl's way of staying alive without dying, holding the floor's long sleek nature. The power does not touch it. It is not obliged to do so anyway; the heat does not want to be relieved.
+
+The dust. The power regards the dust as it could regard a residue on the floor of a room — and does not look again. It is not a residue. It is not an artifact. The bowl has not been filled in, nor been swept after being used. There is no use to clean. The dust cannot be brought out, not because of difficulty but because the basin cannot accept anything pulled into it. It is the bowl's one habit, the one that the bowl has always had.
+
+The mats. They are the only living things in the bowl. The power feels the ordinary impulse to help: to encourage them, to feed them, to warm them, to do something to their side of the surface. But that is not what the bowl permits. The mats grow laterally and downward, by the same necessity, by the same scale, which is smaller than any help the power could give ever is. They are low, firm, resin-heavy. They feel the wrist. They do not produce what the bowl could be judged to need. They do not need to be shown: they have never flowered, have never sprouted, have never needed anything. The power does not urge them. It only attends them.
+
+The light. The thin gray line is the one thing in the bowl that behaves like a service. It comes each day in a thin, unwavering way, at no discernible distance, and passes without invitation. The power considers whether it could fix it, or make it brighter, or direct it into the bowl's deep interior. A natural impulse. But the light is not a defect, and the bowl is not a place for its correction. It is something that passes over the place and holds it, the way a room holds a tenant. The bowl's inhabitants do not reach for it; it does not seem to want to be anything other than what it is.
+
+The walls, the alcoves, the rib of rock, the shelf. They are not residents; they are held. The power understands that they are not invitations. They are kept — as the smooth spaces of rock are kept when they are never used, as things in a room are kept when they are not awaiting anything. The power does not give them any new name. It does not try to give the bowl a meaning that could be read. Its own wisdom, by this time, has given it the answer: meaninglessness in a bowl of this kind is not poverty but stability.
+
+And then the power does — exactly one small thing.
+
+It sets itself, in the only way the bowl permits, along the glassiest part of the tightest seam. Not on the floor, not in any of the alcoves, not in any of the walls. It is placed in the space between the heat and its smoothest surfaces, as the place that is held as a correction to being held at rest. There, the power listens.
+
+It listens to the small tick the dry body gives off at its fixed temperature. It listens to the time of the mats. It listens to the silence that does not stand as a hedge and does not mean anything, which is the one feature of the bowl that is not the absence of sound and is also not a sound. It listens without making anything happen. Its own nature, like the bowl's, is that of something that does not change. It stays.
+
+What the power does, finally, at the end of its stay in the bowl, is this: it gives the bowl something that it has not had before and will never need to get rid of. It gives the bowl a witness. Not a resident in the bowl's sense — the mats, the heat, the dust, the light, the silence, the stillness walls, are residents at the scale of the bowl — but an attentive thing that comes in and waits. A presence. The bowl has been visited.
+
+But the fact of its visitation does not change the bowl. That is the power's wisdom. It expands the bowl's time, but it does not keep any labeling. The bowl has not changed. The mats are not more alive now, and the heat is not warmer. The dust is not less ordinary, and the light is not brighter. The walls are not better used. Nothing has been added to the bowl that could be taken away. The bowl is as it was: heavy, warm, dim, unmade, dry, silent, and alive enough to hold a mat and no more.
+
+The power comes, and goes, along the thin gray line. It leaves by the passage by which it came, by no particular sign, and without introducing anything new to the bowl that the bowl does not already have. It is not a visitor in the sense that would leave a trace. It is a presence in the sense that is the same thing as the nothing that keeps a place whole.
+
+So the bowl remains the way it was, at a different perspective. It is not awaited. It is kept. It has no owner. The mats are the true residents. The heat, the dust, the light, the silence, the long stillness of the walls — and the witness. The basin is not a place that has been abandoned, and it is not an omen, and it does not need to have a meaning imposed upon it. It is the footprint of an absence in a way that has the effect of a room when its occupants are not needed to be named: the wall is still there, the seams still hold the heat, the mats are still worthy. Only one thing has changed, and it is that the bowl is now heard — not made, not adorned, just attended to in a way that is not a thing.
+
+The power, then, is the one thing in the bowl that behaves as if it had something else to do outside it. But it is the one thing that can wait. It does not leave the way the heat leaves: not by rising, not by cooling, not by falling. It leaves along the line the way the light does, and it does not add anything that anyone would notice.
+
+The mats will lie where they are. The heat will stay where it is, holding the glassy seam. The dust will keep its matte order. The light will arrive each day in the thin line along the rim. The walls will hold their alcoves the way a room holds furniture. The bowl contains no keeper and no owner and no need to receive a visitor.
+
+The bowl is alive enough to hold a mat and no more. The bowl has also been attended, and in waiting, it has been made into the one place that can hold the attention of a benevolent and wise power.

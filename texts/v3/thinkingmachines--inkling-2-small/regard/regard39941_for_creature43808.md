@@ -1,0 +1,43 @@
+# What the High Mallow Received
+
+The power had done good works elsewhere. It had lowered angry seas and taught two river deltas to hold their banks. It had looked after a forest one notch below the tree line for four hundred years, and it considered itself — the way the truly powerful consider themselves only in private — competent. So when it turned its attention to the High Mallow, it arrived the way it always arrived: with a plan.
+
+It came in on the Pour, because that is how everything on the Mallow comes in, and for the first dawn it simply lay over the peneplain and watched. It watched the wiretails come out one by one onto the warm rocks, each copper-and-black spark fixing its black eyes on nothing. It watched the varo graze in slow lines around their birth-cushions. It watched a summerer lay a child in a poolside shrine and announce her name to the water. It heard the choir, which it had been warned about. It felt the stone's held heat under its skin, and understood that the mountain was not keeping its sun under its skin. The stone was keeping the sun the way the Old Men kept their leaves — deliberately, gratefully, without any intention of giving it back on request.
+
+By the third day it had finished drafting a program of works, and it stood inside the Drop at midday, in that one minute when the whole vibration of the world folds down to a held breath, and it read its own list in the silence, and it burned the list.
+
+Not all of it instantly. It circled each item first, the way a careful surgeon circles the wound.
+
+It could give them more water. No. A pool on the Mallow is not scenery; it is a law, and a law diluted is worse than a drought, because a drought makes the summerers practice their patience and a softened law would make them stop. Moister mornings would thin the Pour into mere weather. The lashtails would have more days and fewer reasons to matter. More water would not make the place richer; it would make it cheaper.
+
+It could quicken the cushions. No. The cushions grow at the pace of a fingernail and have done so for a thousand years, and the caminante learns the plateau at that tempo or not at all. Faster cushions would produce faster hikers, and faster hikers on the Mallow are the ones who step off the paths.
+
+It could gather the Even. This was its hardest circle. It had found them at the fallen waystation, ringing the bell at dusk with their ruined, delighted calm, rooms making them whole that no one else is permitted to enter. It had a portfolio, somewhere, for souls stuck in rooms too big. It could have lifted them out. It understood — it took it a full day sitting in the gravel — that the Even were not stuck. They were installed.
+
+It could send someone to explain the Old Surveyors' lines. It considered this longer than it cares to admit. The answer was the same scarcity the place ran on: not-knowing was the summerers' civic virtue, and to solve it for them would not be rescue. It would be theft, performed on people who had spent generations learning how to carry the unsolved thing gracefully.
+
+It could correct the one thing the summerers most visibly get wrong, the seats left empty at the pools at dusk — no. The seats were never empty. Someone had always been sitting there. The power had simply not, until that third day, understood who it had been.
+
+The strictly wise thing, it decided, was to leave entirely. That was the temptation it rejected last, and it rejected it because leaving is its own vanity: the assumption that your presence there mattered enough for your absence to be a gift. Any competent power can be good at a thing that needs doing. It had come, at long last, to a place that needed nothing — and it wanted to learn what that required.
+
+So it stayed, and it did almost nothing, which is harder and took longer than everything it had ever done.
+
+It took the dusk shift at the pools. It had always been the one sitting there; now it sat there on purpose. It does not add a single cup to the stingy god's stores — it has no such authority, and would not use it if it did — but it makes sure the evening seat is never unkept. When a summerer comes at dusk to speak a name and a business before drinking, the water has heard it, as the water always does. But now the dusk has heard it too, which is new, and which the summerers feel without naming, and they drink with a fraction more steadiness than they did before. The power does not answer. Names spoken at the pools are not petitions; they are check-ins. It receives them the way the carpet receives a dropped hat: slowly, permanently, without comment.
+
+It drinks the waystation basin dry, once a year, in winter, after the last summerer has gone down and before the spring storms. The basin is filled with clean water at the end of every season, an offering to someone no one can name, and it has never once been found full when the summerers return. The summerers call this evaporation. The power lets them. An offering that reaches no one is not devotion; it is a chore with incense. It dries its hands on the cold air and goes back uphill.
+
+At the midday Drop it does not stop. The wiretails stop. The herds stop. The summerers halt mid-step without knowing why. The sunhawks, alone of the choir's audience, seem permitted to keep a voice, or keep one anyway. The power stands wholly awake inside the held breath and listens to the low gathering hum fold down toward something less than sound — and that is the entirety of its temple service, and the Mallow, which does not particularly need any of them to continue, finds that it is not displeased by the one who attends.
+
+Once a season, in winter, in the deep cold, it walks the Old Surveyors' lines. It rights one knocked pebble. It does not do two. The lines' purpose has worn to nothing, but their patience has not, and it judges that technique worth keeping aligned. The summerers who find their seasonal straightening already done attribute it to wind. The wind, on the Mallow, does not argue.
+
+It has rules for itself, drawn up on the third day and never revised. It will take no name. It will keep no shrine. It will leave nothing behind it that can be found on purpose — no sign, no coin, no corrected scripture, no warmth where warmth did not earn. It will not extend a Rose Day by an hour, cool the stone by a degree, or teach the cushions to hurry. It will not be worshiped, and it will not permit itself the luxury of despair at the ones who cannot help wanting to.
+
+For the ones the pools take words from — those who go in quieter, missing a word from the retelling of their day — it does something small. It sits with them. When a word goes missing, the community brings light work and strong tea and waits; most words come home within a season. Some do not, and the keeper of that silence has, for all of living memory, been a stranger's patience. The power is that patience made more reliable. It keeps the person company while the word is out. If the word does not come back, it carries it away, because it does not think the word is lost so much as it thinks the word has been taken into keeping — by the same arrangement that the copper cup from ninety years ago is somewhere in the shoulder of the Roof, holding soil.
+
+It does not consider itself good at this. It considers itself practicing.
+
+And it notices, season by season, the thing that made it stay: that benevolence on the Mallow has to be learned from the ground up, because there is no emergency to practice on, no catastrophe to be heroic in, no ending to rush toward. There is only a place that happened so long ago and is happening so completely now that it has no use for a rescuer, and infinite use — the power is now certain of this, with the certainty of someone who has read a place the way it once read a sea — for a witness who refuses to close the account.
+
+So it is there. It comes in on the Pour and goes out with the season and comes back with the next. It sits at dusk. It drinks the basin dry. It stands awake inside the Drop while everything else pauses. It rights one stone. It keeps the missing words until they are claimed or it is not.
+
+And on the mornings the choir folds down to a low gathering hum and the wiretails fix their eyes on nothing and the whole plateau takes its one held breath, the Mallow does what it has always done: it gathers itself, and it waits, and — for reasons no one up there would put into words — it is not alone in the waiting.

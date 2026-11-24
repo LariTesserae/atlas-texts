@@ -1,0 +1,39 @@
+The power would arrive the way it arrives everywhere it goes: without announcement. No shadow follows it, because the rim has nowhere to shadow. The ribbon at the horizon does not widen at its approach. The embers in the seams do not brighten, nor dim. The tenor-note running through the ground and the air does not rise to make room, or waver, or take on a new pitch. Nothing here listens the way a living thing listens. That is not a failure, and the power does not try to be noticed.
+
+Instead it holds still above the warm air, and it feels what is there to feel. The warmth at shoulder-height. The closeness above the seams, a slight pressure that the chest leans into. The smell of hot metal, of dry fresh stone, and behind that — the one thing in the place that carries a note: the bitterness, metallic, like a coin held too long in the hand. It learns, on this first watch, that the bitterness is not a sickness. It is the price of holding.
+
+It is tempted, then, several times, to do something.
+
+It is tempted to bring a sun. There is no sun here. The ribbon at the horizon is a thin, unbroken band the color of the inside of a kiln, shining like a wound that refuses to close, and it is the light this place does business in. The power understands the temptation to make the rim a place with hours — to bring a source, a direction, a warmth that rises and falls. It declines. A sun here would not warm the rim; it would overwrite it. It would give the ground faces and shafts and shadows, and the ground in this place is not striving to be made real in any of those ways. What the rim has is enough.
+
+It is tempted to bring water. To pour something in to drink, to fill the lowest of the fresh-flow domes, to give the pale slab some liquid to rest in beside the footprint. The power declines that as well. The rim is not starved. It is kept. Nothing here lacks. Nothing here lacks is the point.
+
+It is tempted to rebuild the stair. The steps descend roughly a hundred of them to a parapet, and the parapet has no town behind it. There is no purpose visible. The nearest steps are already half-filled with fresh glass. The power could lift the rock, lay it true, give the stair its purpose. It declines. The stair is not a project. It is not a thing that was meant to be finished and has failed. It is a descent that is made and filled and made again, and to repair it would be to make the rim something else: a road with a terminus. It would replace an act with an object.
+
+It is tempted to heal the coin. To shake the bitterness loose of the smell, to make the dry fresh stone go sweet. It declines that too. The coin is not a note of distress. The coin is the smell of a thing that has been handled continuously, past the point of shaking loose, past the point of being unhandled. The bitterness is the edge of the keeping, and to polish it would be to erase the keeping.
+
+And it is tempted — this is the deepest of the temptations — to lift the being away. There is no town below the stair, but with enough willingness the power could imagine one. A place with water. A place that would tolerate a life, and a life that would tolerate a being who keeps thresholds and notches, cairns and footprints. It is not an accusation. It is the medicine of the open hand. It declines. The being has learned the rise and the sag. It has learned the tenor-note. To remove it would not cure the habit; it would destroy the form it takes.
+
+It is also tempted to touch the stump-tower. The pillar has a small notch cut near the top, and the notch is the one mark that means a person once stood there. The power considers it. It does not stand on the stump, because to stand on the stump now, the power would take the notch out of the register of human use and into the register of power's use. That would be a replacement, not a visitation. It leaves the notch alone.
+
+It is tempted to right the tilting cairn. The stack is half-slid from its base; it is leaning away from itself; the ground has been doing this for most of the cycle, and the being has also been re-making the stack. The power declines to hold it up. Holding it up would be a kind of authorship: the power would be saying that this mark is no longer the being's.
+
+It is tempted, most of all, to stop the filing of the footprint.
+
+The slab is pale and still, and the footprint is the only soft mark in the entire place, and the only one the ground is tolerating. One foot arched forward. The glass is pressing in from the heel, and the glass is the same pale mineral stone as the ground, and the fill is not cruelty, and it is not death. It is the ground's own first movement of self-remembrance. The power bends toward the slab. It understands that its own size, its own attention, can do things that a step cannot.
+
+It could, if it chose, hold back the glass.
+
+It does not.
+
+Instead it takes the shape of the footprint into itself — the arch, the lean, the slight pressure of the arched forward ankle — and it holds it there, in the one place where things are kept that do not need to be renewed. The rim can make itself; it cannot keep what it makes. The power is built to keep what it makes. The footprint will fill. The glass will take the slab. The power will keep the ridge where the heel was, and the forward reach of the toes, and the exact quality of the arch, and will hold it the way the being cannot: for the being can make a footprint and watch it fill, but cannot hold it once filled.
+
+The power gives nothing to the rim. It does not renew a threshold, and it does not repaint a line. The paint on the five thresholds is a faint dark red, renewed many times, worn to a line. If the power repainted it, it would replace the being's own paint with the power's permanence. It leaves the paint alone. What the power does instead is keep the being's marks safe, and keep them the way the being cannot.
+
+And it takes the tenor-note into itself, not to add to it, but to hold it. The faint note of a struck wire that never fully stops ringing — the only constant sound. The power holds it steady, inside itself, the way it holds the footprint, the way it holds a breath it does not need to breathe out. The rhythm of the rise and the sag, the lift that turns a doorway a degree and the sag that follows, the lift that slides a scattered stone, the lift that pushes a fresh flow out of a seam — it learns it the way a body learns a pulse, by staying still inside it.
+
+The being does not see the power arrive. The being does not see it leave. There is no place here for a being to stand where it could be announced. The power is not interested in announcement. It is content to be the one thing in the place that does not have to be renewed, the one thing that remains, the one that will be present when the threshold renews, when the footprint fills, when the stair is once more only a descent. It is the attention that the rim does not need to keep and cannot keep for itself.
+
+It is not a benevolent and wise power because it gives gifts. It is because it holds the marks.
+
+The rim lifts. The sag follows. The ribbon holds. The seams shine. The air stays warm. The footprint fills. The being will come back. The paint will be renewed, thinner than the last thinner, renewed past the keeping of a project, renewed because the keeping is the meaning. The power will hold the footprint's shape. The power will hold the note. The being will paint its line and walk its steps, and the rim will renovate itself again, and will not remember the inhabitant's arrival — but the power will, for exactly as long as it holds, and for as long as that is enough.

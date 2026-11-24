@@ -1,0 +1,49 @@
+# The Visit
+
+Ask what the Above did about the Kettle and the honest answer takes a while, because the honest answer begins with a list of everything it did not do. It did not hurry the tarn. It did not cool the falls. It did not soften the knife-edged fans, or level the scree, or lift so much as one midge out of the bronze smoke above the water. It did not forbid the net to be carried up the Stair, and it did not punish the one who might carry it. It did not sand down the youth of the place, or turn the sharp walls kind, or decide the valley would be a better thing with more grass and fewer edges. Wisdom, at that height, is mostly the refusal to improve a whole thing that is already growing.
+
+But it did come, once, in the full week of the year, and it came up the Stair in the last of the light the way a shadow climbs a wall, and some of what it did on that evening cannot be got by asking around the village, because nobody saw. The two families had come down the mountain at dusk as always. The dogs slept nose to falls. Only the oldest herder, in the bothy above the Hut, lay with his eyes shut and felt a level horizon held gently against the lids, and woke before morning sure that no rain was coming, had not come, and rose with a calm he would spend the rest of his life failing to explain.
+
+It had been here before. That is the first thing to understand about its attention. It had been here when the ice was relieved of its tenancy, which is not the same as the ice being destroyed; it had watched the ice pass toward the high range still containing everything an age had taught it, and it had permitted the relief because the appointment in this bowl of rock had shifted, and it does not keep a guest past the hour of a shifted appointment. Everything that happened afterward, all the green laced down the seep lines, all the trout nobody stocked, all the notched stick above the meadow, had been the operation of what remains when a great making is allowed to finish on its own schedule. The Above had set two things in the valley before any of that could begin: the spring that has not frozen in living memory, and the old stone above the water with its meltwater cups, and between them, held over from the appointment before the current appointment, the Elder.
+
+It came, and it looked. That is what it is for, mostly, at this scale: not to act, but to take attendance.
+
+It stood at the lip with the falls falling through its attention and did not touch them. Falls running free by noon and stopped by midnight, a tide that never missed and never stayed, were the valley's own pulse, and the Above has no interest in making pulses regular. It went down the Stair by the long shelf where the cairns turn, and it noted that every traveler had added and none had taken, which is the correct arithmetic for such places and is kept almost nowhere else so faithfully. It looked at the iceleaf coming tall in the cool morning cuts of the year and left it at that. It passed the Hut and read the tally-stick without touching it: a notch for every year since the ice left, kept by whichever person in the village had lived longest and remembered most, an accurate wooden arithmetic of one valley's existence. It allowed itself approval, which at that height is a complete emotion and needs no witness.
+
+It stayed longest at the fallen stone. The cups there held their meltwater, and had been holding it since before the ice could lift, and the two appointments met at that stone the way a low door meets its frame. It set itself, in the way it has, into one of the cups, and found it full, and always full, and that was all the conversation either of them needed.
+
+At the warm spring it noted the green two-metres ring holding its impossible color against the freeze, and the moss that the botanists had spent a century disputing, and it let the dispute run, because the moss had never been made to settle an argument; it had been made to be the argument, which was a better use of moss and kept several men happily educated their whole lives.
+
+At the tarn it did not disturb the flour. The milk-jade was not an impurity in the water; it was the valley's slow workmanship, nature's own tally of everything the headwall had fed the ice, and the clearing was an appointment, not a cleanup. It could have hurried it. Hurrying it would have been the precise definition of breaking the thing it had come to honor.
+
+At the Elder it did the one thing that could properly be called tenderness. It laid its attention along the trunk and felt what the valley felt, that the pine had been old before there was anywhere for it to be old in, and it marked, as it already knew, that this decade the greatest of the Elder's limbs leaned a fraction further over the water. No one else in the valley had noticed, or admitted to noticing. The Above and the keeper both had, and neither of them mistook it for a problem. They were both already keeping the date it pointed toward.
+
+The golden eagle watched it cross the shoulder and did not cry the warning, and could not say afterward why it had made room, though room it had made. The choughs did not drop stones. The dog slept on, which was true to its training and perhaps the deepest courtesy offered it by anything large enough to notice otherwise.
+
+Of the trout it said nothing and did nothing, then or ever. Some appointments are not improved by being announced. The valley keeps that census; the Above declined to audit, because there is a difference between watching over a thing and wanting to know its numbers, and it has been watching over this one since before there was water in it to watch over, and it had long ago retired from the business of wanting to know.
+
+The fox crossed under the headwall on some errand older than the exposure of the valley to the sun, and it let the errand be what it was. Some journeys pass through places and neither end belongs to the tenant, and interrupting them is how a watcher becomes an interference.
+
+Then it turned, at the last of the light, toward the keeper.
+
+The keeper did not use words. It had never needed any; it kept this valley with the same attention the Above kept it, each at its scale, the lower one patient and particular, the higher one patient and complete. But it knew the Above was there, and it did the thing it does which is closest to speech: it turned the Above's attention to the cup-stone at the tarn's edge, where the bundles lay stacked in their faithful ratio, the tithe the herders had been leaving since before anyone counted. The unspoken thing at the bottom of that gesture was a question about ownership. Who takes what is laid. Under whose claim the wine and the herbs and the cut stalks went. What belongs where.
+
+The Above considered it. Then it answered, in the register that carries no thunder, only certainty.
+
+"The wind that comes off the range on the tenth of the thing and carries the bundles," it said, or the keeper received it as such, "is Mine, and has been since before you were charged. Every storm that crossed the lip and took the tithe and did not fill a receipt, was Mine, taking Mine, and the herders' record of its promptness is the oldest accurate record of My habits anywhere in the world. Leave them with the credit. They were never yours to gather."
+
+And then, because it could, it gave the valley more than it asked.
+
+"Until the water runs clear for a full turning of the year, you have it. After the water runs clear, whatever comes, I will come with it, or before it. You will know the hour. You will not need to wake anyone. You and I have both read the season already from the same stone."
+
+The keeper acknowledged it in its way, which is to hold still the way the mountain holds; and neither of them was hurried, because they were not finishing an appointment, only renewing it.
+
+When the last light came off the lip of the falls it did not descend in any way anyone below would notice. The melt ran free by noon and stopped at midnight as always. The ptarmigan took their frost to the fans. The eagle went back to her square of headwall. In the bothy above, the oldest herder woke with the horizon still soft behind his eyes and did not add anything to the tally-stick to mark the night, because some things are counted by other than notches and only the oldest of the people alive come near enough to feel the arithmetic being done.
+
+But it did do one small thing. At the turning of the Stair where the cairns stand, every traveler adds one stone and takes none, and it added one: white, ordinary, lying between a thousand others exactly like it. The herders noticed all that season that the cairns stood a fraction taller than before, and they did not look for which was the added one, because asking would have been the wrong posture in front of the right gift. It was not exempt. It made the rules for such places to be kept by those who make them, and it intended, as it had always intended, to keep the best of them.
+
+It changed nothing. It approved. It confirmed the tenancy until the water ran clear. It marked the date in a calendar kept in one place only, and the tarn, which had been clearing all along, was the only clock the valley needed, and it was keeping perfect time.
+
+And somewhere, eventually, on the day the Elder finally fell and the valley turned with it, someone was going to be there to know the hour of it, and it was going to be the oldest one in the village being woken in the night by a silence with authority in it, and the keeper turning toward the water with the whole weight of an ending in its hand, and the water clear for a full year, and a tenth being carried, and a stone being left, and everything that had ever been held in this hanging bowl of a place beginning, at its own pace, to be let go into whatever came next.
+
+It would be there. It had written it down.

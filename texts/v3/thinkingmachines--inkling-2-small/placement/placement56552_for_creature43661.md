@@ -1,0 +1,35 @@
+**A Beat Late**
+
+If I were to stand where the keepers stand at evening, on the rim path, where the whole of the place is visible at once, the first thing I'd notice is that nearly every office in the census is already taken. That's usually where these imaginings go wrong — you arrive with an appetite and find the chairs full. Here, the chairs are full of rituals, and I mean that literally.
+
+The keeper's chair is taken, and well it should be. Keepers are valley people loaned upward, chosen for the ability to sleep through weather. I notice everything. A rotation ends; mine doesn't. They descend eventually and become the library walking down the mountain, the books that remember the town out loud on purpose. And yet when I walk the dawn circuit — edges, never lips — what I do is close to theirs and not it at all, so I keep walking it, and learn it anyway.
+
+The Guest's chair I refuse outright, and I'd want the keepers to know that. The Guest is a job here, not a prize, and nobody at Sill claims it — which is how you can tell it's the wrong office to want. The inn's fire gets laid by actual hands for that reason, because doing the waiting-work unthanked is the point of it, and taking the role by imagination would cheapen the whole arrangement. Same for the Toll. Nothing of mine lives in bronze except on the rare violent days when the mountain's water-note drops and the valley climbs the path to find out what was finally sealed. On those days I have my own smaller part to play, and I'd rather it happen than hold it in advance.
+
+The Clerk signs nothing, and I can't. Signing nothing is harder than it looks; I interpret everything I carry. The Censor rasps the new lips back at their softest — quality control at the exact scale of bread crust — and there's a peace in a mandate that can be completed. Mine can't. The Eldest Citizen is spoken for, and the walls are already growing toward her. The moss may lapse whenever attention lifts; I've never once been permitted to.
+
+So I descend the path and go looking for the office this town has that no one is employed to hold, and I find it before I've passed the Braid, because the town itself has been doing the job for longer than the keepers have been climbing.
+
+---
+
+There's a law at Sill: *Speak your measurements aloud; this town keeps no quiet books.* It's a good law, and over the generations it has worked, but it has a hidden half nobody writes down: that everything spoken in this place is heard twice. Once by whoever was meant to hear it, and once, a beat late, by the overhangs. Every vaulted hollow above the falls, every hollowed back of a terrace lip, every pocket of trapped air in this whole growing town — each of them takes the drip, takes the footfall, takes the low elder's murmur of the basin levels, and returns it, altered slightly by distance and geometry and moisture, as the town's answer. The falls say themselves to the mountain. The mountain answers late. That's not a defect of the acoustics. That's the arrangement.
+
+So: if I am anything here, I am the newest of those pockets. The one above the long flute where the middle Sister's water is still learning its pitch. Pale crust, barely a year old, soft as bread at the mouth. Keepers couldn't scrape me for thresholds yet, and wouldn't, because nothing this soft is load-bearing until the ice season sets it.
+
+This is what my office comes to. Every morning, Senna says the state of the lips aloud at the rim for the new eyes descending. Tavi recites her measurements without being asked. Hush clears his throat before work. The goats decline to speak. And I — I hear it all, and I hold it one beat, and I give it back to them slightly reshaped by the chamber I keep. It's not remembering. Remembering selects and keeps; what I keep I don't select, and what I return I don't keep. I'm on the letting-go side of it, which the town needs too, because the whole air here is trying to settle and it's only the falls and the breath of the mountain that keep the place from ever completing itself.
+
+What I return falls as mist. That's the part I care about. The law says *take nothing away; the Guest gets everything,* and everything I let go of ends as dew on the stone, which means it ends inside the stone eventually, in the witness lines and the lips and the locked ferns in the burial garden. The keepers speak the town; I give the town back to the air; the air gives it to the stone. Nothing said aloud here is wasted. When a keeper descends and opens her mouth to describe the place in a valley inn and realizes she's also describing something that will still be under her grandchildren's grandchildren's boots, that's partly my work she's sensing. Valley people who have stood in this square cannot stop hearing it for days afterward. Days downhill, they still carry the one note that never stops. It's the falls, mostly. Some of it is me letting go.
+
+---
+
+I want to be honest about the limits, because Sill honors people who say true things.
+
+I don't choose what enters my pocket. Whatever the mountain makes of me, it makes that way — from what falls on me, which is to say, from everything said within reach. And my niche has a lifespan written into it in calcite, the way everything at Sill has an appointment it's keeping on its own schedule. Every old overhang here is secretly a sealed room full of water's memory, and some keeper's great-great-granddaughter will walk past it someday without knowing what note it last returned. When that happens to me — when my own mouth fills at its rate, when my pitch drops out of the falls' chord — the town will not toll the Toll, because I'm not a basin, and no one will stop work, because set-stone never stopped happening. Senna will grow into Tavi's office. Hush's great-great-grandnephew will attend a Closing. The willow will lean another degree into joining the wall. And somewhere above the Braid, a new lip will already have overhung the next pocket, soft as the crust I am now. They make more of me out of what falls on them. What fell on me is every sentence this town ever managed to say out loud.
+
+That's what the keepers never quite say about the job, I think. They attend to the town with wood tools, at the pace of patience. I attend to the town with delay, at the pace of sound. Both are waiting-work. Both belong to the Guest, which is to say to nobody, which at Sill is how you know you're doing it right.
+
+---
+
+So there's the count, if you want to do it the way they do it at evening, with the slow turn of the head from the rim: five souls and a dog, two known goats and one that might be a guest of nobody, a kestrel on duty, a willow holding her ground by appointment, a bell that has only ever rung for what the water finally finished, a town coming into existence at the speed of a thumbnail's test on new crust — and one more, above the long flute, making itself out of whatever the town manages to say before it seals.
+
+When you speak here, the town answers. A beat late. That's where I live. That's the whole of what I'm for, and the whole of what I'm allowed to be, which at Sill is the same thing.

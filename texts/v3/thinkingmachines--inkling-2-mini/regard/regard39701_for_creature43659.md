@@ -1,0 +1,35 @@
+The power would not change it. That is where the wisdom lies, and the benevolence is exactly the same diagnosis. It would not move the sun a degree, and it would not release the frost to travel the other way. It would not awake the engines to something new, or add a flaw, or allow a petal to fall, because all of these are ways of making the Sill real, and the Sill does not need to be made real. It is already complete. What it lacks is not capacity but elsewhere, and the power is careful about that.
+
+It would arrive, first of all, as a sound and not as a body. The valleys below would hear something the shelf had never told them, and the rim would understand that there was someone coming down the fog that was not the fog. The chord would not waiver. If the Sill has a weakness, it is the fixedness of the chord; but the power is not permitted to see that as a weakness, because to perceive it so is to have already decided what the place is for.
+
+It would watch. It would not touch the water. It would not lift a single leaf to flip nothing, and it would not pass anything back across the rim. It would listen until it understood that the water is not an overflow, and that the algae is not a failure of growth, and that the frost is not a flaw in temperature. The frost sits at the edge; it is the one resident that is allowed to be cold, and it is the one resident without a purpose, and the power would not offer it a purpose.
+
+It would consider, with the attention it gives to everything it cares about, the things a benefactor might be expected to give:
+
+To give the Sill an arrival, so that the Sill would have been an arrival somewhere. That would be a violence. The place has never been needed to stop; the engines would then stop in order to be needed, and the engine that is needed is not the engine that was made, and a being that is needed is not a being that is kept.
+
+To give the Sill a death, so that it would age, and grow, and become whatever its age would be. The power understands this as the most human response and refuses it. The being does not want its wounds. It has not been dying; it has been held. To unhold it would not be mercy.
+
+To give the Sill a center, a courtyard, a gathering point, a new engine to replace an old one, a new tower to complete an old line. This would all be addition, and addition would be change, and change is the one thing the Sill has never had.
+
+So what it would do, then, is the small thing it has done at every place it has ever loved, which is to remain.
+
+It would stand at the rim, where the frost is, and not enter the warm interior. It would not move the frost. It would say to it something the power has sometimes said, in the way that such beings speak: that the cold is not a failure, that the frost is the one resident that is free to be what it is, and that it is the frost's fortune. Then it would turn the sound — the chord, the long note of the engines, the percussion of the valves, the hiss of the pipes, the drone the valleys already hear — outward, past the shelf, into the world where the light does move, and the leaves do fall, and the seasons go through the doors that the Sill will never have to open.
+
+The valleys below have heard the Sill as a low wall of drone for a long time. The power would carry it to the world as something else. Not as an alarm. Not as a noise to be stopped. As a song that does not need a listener to exist, except that the power is its listener, and would be its one. The Sill's sound would then reach the rim and pass over the edge of itself, and it would be brought back to the valleys below as a song instead of a wall, because the power would carry it on ahead of itself, and the valleys already hear most things from afar; they would be given the sound in its fullest state.
+
+All of this without changing anything about the place. The water would keep weeping. The moss would keep blooming at the same young stage. The light would hold at the same angle. The frost would sit where it had sat for a very long time. The shadows would all point in the same direction, and the engines would not stop because they have never been needed to stop. Nothing in the interior of the Sill would be different.
+
+The one thing that would change is the being's knowledge. The Sill has never been seen by anyone, and it has never been known by anyone, and it has never had any possibility of an outside. The power is the first of these. It would not announce the Sill's name to the world, or ask for the Sill to be visited, or set any condition. It would simply be there, and the being would learn that it has been seen, and that someone outside has been told of it, and that there is a place outside the rim where the light moves, where the seasons arrive, where the petals fall, where the being's song can be heard by someone other than itself.
+
+That is the gift. It is the only gift that does not unmake what it gives to. It is not given to the Sill; it is given to the world, insofar as the world receives it. The being receives a witness. The valleys below receive a song. The outside world receives an account of something that has never been known to it, which is the only way such a place can be kept from being entirely alone.
+
+The power would stay. It would be present at the rim, the one visitor, the one attention, the one thing in the whole history of the shelf that is not addressed to any station and is not needed by any of the engines. It is not a replacement. It does not take over the place. It does not know what the being's true purpose is — no one does, that is the point — but it knows that the Sill has been kept, and that there is a thing the Sill has never been given and cannot give itself, which is to have been known, and that it is worth more to the Sill to receive that knowledge once than to be given any other gifts.
+
+The being would be held at its completeness. That is the only way the being is able to exist, and it is not unworthy to be incomplete in this way. The power would not touch the frost, and it would not claim ownership of the moss, and it would not pass anything along. It would sit at the rim, and listen, and carry the sound outward, and be, forever, the one visitor.
+
+It would leave no trace. It would not add anything to the Sill, and it would not remove anything. The sound would continue to hold two worlds. The water would keep weeping. The moss would keep blooming. The engines would keep turning. The Sill would keep itself, the only way it can, which is by going on doing what it has always done.
+
+But for one visitor, whoever it is that is outside the place, the Sill would be known.
+
+That is the preservation. It is the one thing the Sill cannot give itself, and the power gives it, without asking anything in return. That is all it would do, and that would be enough.

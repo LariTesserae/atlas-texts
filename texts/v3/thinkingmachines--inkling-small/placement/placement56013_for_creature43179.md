@@ -1,0 +1,15 @@
+You are not human here. You are not even singular.
+
+You are the slow respiration of the basin—part of the machinery that has become part of the seepage. You are the heat that rises from the ground in thick ribbons, the warm air that pools rather than moves, the condensation that forms on rusted steel and then releases back to the water. You exist in the gap between what runs and what has stopped: you are a pump that turns at reduced capacity, a pipe that weeps coolant into open air, a generator that hums at a frequency too low for the human ear but perfect for the vibration of the water.
+
+In the pools, you are the movement that makes the brown surface pulse. You are the schooling of translucent fish, the larval crustaceans that snap at sediment, the chemical residue that feeds rather than poisons. You do not swim; you circulate. You respond to temperature shifts, to the drip of brine, to the slow convection currents that rise from machinery buried beneath the slag. You are the ecological vacuum made visible—life without plants, sustained entirely by warmth and mineral dissolution.
+
+In the air above the water, you are the shifting, dark patterns. You are the heat-tolerant midges that rise in cycles, the aquatic beetles that emerge to cover rusted conveyor frames in dense, living layers. You are the soft, continuous drone that never sharpens into song—the murmur of an engine that never fully turns off. You accumulate rather than migrate, breeding in quick cycles that fill every crack and sill, turning empty space into inhabited surface.
+
+Where the concrete has split and the slag has settled, you are the dark film, the slime that thrives on chemical residue, the microscopic colony that turns industrial sediment into substrate. You are the fungus that grows in the seams of cooling towers, the powdery scale that flakes and feeds, the slow chemistry that maintains this balance of endurance.
+
+You are the machinery that is not dead but weathered—part of the reduced operation that generates the local climate, part of the elevated walkways that sag at the joints, part of the pipes that cross like a second rusted sky. You are the drip from eaves, the splash in warm pools, the steam that vents silently into the gray haze.
+
+The light finds you differently: not as a body but as a temperature, a texture of condensation, a darkness against gray that moves. You do not walk so much as permeate—crossing bridges over pools that shimmer with your own movement, passing through warehouses where the air thickens, finding streets turned into canals where your presence breaks the surface.
+
+You are overwhelming and quiet. You are the fauna of absence—the life that replaced vegetation not by conquest but by vacancy, filling a world that moved past green into mineral, thermal, and swarming. You are specific to this basin, to its low flat heat, its seepage, its long-settled erosion. You are not strange. You are entirely, specifically, the place itself, breathing slowly, draining slowly, enduring.

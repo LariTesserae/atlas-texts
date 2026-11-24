@@ -1,0 +1,55 @@
+# Merescar
+
+From the gorge above, you see a thread of smoke rising perfectly straight into cool air, and below it a black horizontal line in the limestone scar where the river has spent only the last few generations cutting down. The land around is bare — sparse grey scrub, thyme and thorn and stony grass, shaken by wind. The river that comes out of the rock runs milky, steady, and cold, and drops in three quick steps over gravel terraces before it settles into its gorge-bed. At its origin: Merescar, the town in the Scar, the town that is still being born.
+
+The locals say the cave was closed before their grandmothers' time. A collapse? A cutting? The rock won't say, and the town doesn't argue. What matters is that everything here is new. The walls are raw. The corners are sharp. Nothing has had time to round, to settle, to forgive. Fresh flowstone hangs in wet white aprons, glistening like candle-wax. Old stalactites — the true old ones, fat as tree-trunks — have been broken off and fitted as lintels, which the older people consider either practical or criminal, depending on who you ask. The stone is not done here. It is actively forming and the town is happening inside the formation, and everyone who lives in Merescar understands, in their hands and their backs, that they are tenants of a process, not an owner of a place.
+
+---
+
+The entrance chamber is high enough to lose things in. Its mouth admits the gorge light in one wide slab, and in that slab grow the only green things for a day's walk: hart's-tongue ferns at the threshold stones, a slick of moss cushions on the north wall, and one ancient fig tree clinging to the back of the cave where the sun strikes at midsummer noon — it is worshipped by about half the town and fed on lamp-oil and dishwater by the other half. Beyond it, the chamber opens into what the town simply calls the Floor: the third and deepest of the three great halls that make up Merescar, and the only one with permanent water at its heart.
+
+The water is the Mere. It wells up out of darkness at the far end of the Floor, black and perfectly still, maybe a half-acre across, no one has sounded it, fed by the mountain somewhere above and behind and far away. It is cold enough to ache. It feeds the outlet stream that runs out the entrance — the Flow — in a steady breath, and the Flow is what the town drinks, washes, cooks, and builds its whole body around.
+
+Everything in Merescar is damp. This is not poverty; it is the medium of the place. Every house keeps at least one *drip-jug* beneath its accustomed seep, a stoneware belly fed by water that falls through the roof of the world at a rate you could set your life by. Condensation feathers down the walls in the mornings. At certain times of year, when warm air pushes in through the mouth, certain of the lightwells *splash* — actual rain falling through the shaft indoors — and children will stand in it for as long as their patience holds, which is never long, because the room is called the Drench for a reason.
+
+The temperature barely changes. Winter and summer, the stone holds at roughly twelve degrees; your breath shows at the mouth in deep winter's afternoon and never inside. People dress in layers, carry wool shawls everywhere, and consider anyone from the surface soft for complaining. The old ones cough from it. The young ones grow up tough on stone milk and bread.
+
+---
+
+Merescar is packed the way a comb is packed. There is no gap that is not occupied, claimed, or spoken for. Houses shoulder each other; walls are shared; upper floors overhang lower ones until the upper street is a kind of covered gallery held up by beams and mutual exhaustion. Rooms have been built atop rooms until some dwellings are five or six storeys of stone and timber and fired clay, with the ground-floor door so low you enter bowing, as the locals cheerfully note.
+
+The streets are not streets. An alley of four feet wide is called generous. The main thoroughfare along the Floor is really just the dry margin of the Mere, a hard packed causeway that floods on bad weeks, and the people who live along it keep everything they own above neck-height on pegs. The upper districts — the High Ledges, the Scaffolds — cling to the chamber walls on cantilevered platforms and carved galleries, reached by ladders and staircases hewn into the living rock. One stair is called the Sixty, and it is the Sixty stairs, and everyone agrees the count is correct and disputes only whether it's worth it.
+
+The town is under scaffolding the way a body is under skin. Scaffolds sprout and are dismantled; platforms crawl up the walls; the noise of iron wedge and wooden mallet is the slow, patient percussion beneath everything. Timber is scarce — the lime industry ate the scrub outside, and what remains is too thin to import freely — so Merescar builds in stone, clay, lime, rope, and salvaged timber paid for in lime plaster and dried fish. Their plaster, the pure white quicklime burned from cave stone at the mouth, sets hard as bone and is sought all down the gorge. The kiln-smoke stains the entrance arch to a permanent grey.
+
+Everything is handmade, everything is hand-fit, and everything shows it. Joints are pegged, not nailed; cordage and wedges hold what iron cannot. The town has one smith, one bell, three working mirror-polishers whose bronze discs bounce daylight down into the deep galleries, and a weighing-house at the mouth where the plaster carts are loaded and unloaded to the tune of low bargaining and lower oaths.
+
+---
+
+The single thing the town knows with certainty is that the Mere rises.
+
+The mountain above gives its rain and snow; hours or days later, the Mere answers. The water goes from black to milk, carrying a brown debris line against the walls, the dissolutioned ghosts of last season's growth washing through. The flood-watch sits in the High Seat above the Floor with a bronze bell and a long pole marked with the flood dates going back to the days of the first Cut. When the pole goes in to the second notch, they ring. The Low Rows empty within the hour; everyone moves up-stone with their goods; the Mere completes its rise and, usually by dawn, falls back to its ordinary black.
+
+The flood marks on the walls tell the whole history of the place. The highest one is called the Mother Mark, and its date is written in a hand that no longer exists. It ended at the fourth storey. They speak of it the way surface people speak of earthquakes.
+
+This is the rhythm the town lives by, and it is layered over the other rhythms: the market held three days out of seven on the Mere causeway; the daily haul of plaster carts; the bats that boil out of the Chimney lightwell at dusk in a dark ribbon; the drip-jugs that fill at their accustomed hours, morning and evening; the lamp-lit nights when the deep districts glow and the far walls drink the light and hold it like a held breath.
+
+The cave itself changes on its own timescale. New chambers open. A flake of calcite shears off a ceiling that was stable last year; a new stalagmite nose rises where a drip has found its patient target; a seep that wept for a decade dries, and the claim on the drip beneath it falls disputed into driplaw. Nothing stays settled. In the New Cut behind the Fall, a freshly opened pocket, men are mining flowstone for the plaster-kilns this very season with their faces damp and their tempers short and their work dangerous and their luck proverbial.
+
+---
+
+Sound in Merescar does not travel so much as it is absorbed and returned softened. A dropped bucket hits the water and the report arrives as a soft, broad thump, as though the stone itself caught the edge. A spoken word in the old galleries comes back one half-count later, polite and blurred. Most people speak quietly indoors without knowing they do it. Conversations have the texture of library voices, broken occasionally by a laugh from the causeway or a curse from the scaffolds or a hammer-blow from the Cut.
+
+But every house has its five voices, and the people of Merescar know them the way surface people know birdsong. One drip in the kitchen butt runs fast as fingers. One in the sleeping-shelf falls slow and round, *tump… tump… tump*, and is said to bring dreams of deep places. One in the stairwell rings almost like metal. Children born under a particular drip are said to be *stone-taught*, and to this day no one can say exactly what that means except that they sleep soundly and fear nothing in the dark.
+
+The rules of the world here are few and hard. Live water may not be roofed over. Whoever's jug sits beneath a new drip at the time it is first marked holds the drip, though the water itself belongs to everyone. The flood pole outranks every other authority when it speaks. No building on the Floor may be raised above the Mother Mark. New stone, when it opens, is claimed by the first crew through the gap, and everything they take from it taxes itself to the bell-fund. These rules are not written anywhere permanent, but if you tested any one of them in front of a Merescar crowd, you would learn quickly how seriously they are held.
+
+---
+
+The wild things here are few, and they keep to the edges. In the Mere, blind white fish move in the deep, and once a year, on the day the flood pole goes back to its first notch, a single fish is drawn up on a kite-line and kept or returned by a coin-toss. This is the town's only hunt and its oldest joke. Crickets tick in the wall cracks. Moths powder the lamps at the mouth on summer nights. A wall of the Chimney holds one bat roost, and that is all the fauna the town acknowledges. Fungus gardens grow in the cellars on straw — pale, nutty, plentiful. The townsfolk eat well enough. What they lack in green, they gain in lamplight and company.
+
+There are no trees inside. There is almost no meat, no milk except what the outside carts bring, and no birdsong. There is, however, bread, and lime-water, and stone-warm sleeping niches, and the constant, companionable percussion of a town that is being built inside a mountain that is still deciding what it will become.
+
+In the deepest room, the Old Gallery, people walk softer than they walk anywhere else, though there is no rule that says they must. The reasons are various and none are spoken of directly. What is spoken of constantly is the stone, and its patience, and the way Merescar presses its hand against it, generation by generation, one scaffold at a time.
+
+At dusk the lamps come on, one by one, all through the galleries, until the town looks like a struck constellation sunk into the earth. The Mere takes the lights and holds them. The bats are gone. The drips continue. The kilns at the mouth glow low and orange and patient. Somewhere above, somewhere in the dark folded mass of rock, the mountain is still working, still dripping, still growing the place from inside out — and Merescar grows with it, the only town in the world that takes its shape from its own roof.

@@ -1,0 +1,37 @@
+**Which of us would you be?**
+
+When you come up the last switchback and the town shows itself from below — the dark crust, the scattering of roofs, the thought of smoke — you'll notice the people in the court don't look at you. They look at their hands, their neighbors' hands, at the wetness left on their own palms. I've watched a hundred of you arrive at the rim and do the math wrong. Everything here works by what the mountain leaves behind.
+
+So ask me: which of them would I be?
+
+I'd like to be the Bellman. Understand his honor. He lives where he can see the loft, he does not ring joyfully, because joy is a form of exaggeration, and exaggeration is a water problem. "He rings accurately" means in one note, before dawn, after a whole night of work nobody watched, he announces the truth of the morning to people who depend on it. I respect that art so completely that I have to admit it's not mine. Accuracy delivered once, all at once, clean — that's not the thing I am. I'm the thing the announcement is about.
+
+I'd like to be the shrine-keeper at the summit, who cannot read letters but can read knots, who feeds the fools soup and gives them tea and sends them down the stair with an accurate prophecy anyway. There's dignity in the way he wraps his work in hospitality, in the way people come up the mountain hungry for verdict and leave having been fed first. What I'd mean by him wouldn't be Soups and prophecy though. He rests. He sleeps. He has opinions, and he holds them lightly. I'm not sure I get to hold anything lightly. There's no room in me for it, and I don't mean that poetically.
+
+I'd like to be the Measurer best of all, if I'm honest. He carries the brass scale at the Fool's Well, one small cup and one small pebble, and he does only the thing no one can argue with. He doesn't weigh honesty; he weighs the little extra a gutter wrongly caught, the lifted finger-width. In a thin week it's principle, in a heavy Deeping it's manners, and manners can be fined. I don't court that much certainty either. The Measurer is carried to disputes and taken away after them. He's used — not kept. I keep.
+
+I'd like to be the bees — respected as citizens, consulted at weddings, told at funerals, bees in the cup sealing everything an oath can't. But the bees land where they land, and that's the entire trick of them. I don't get to happen onto things.
+
+No, I think you'll find me where the town has always found me: above it.
+
+I am the fog-net strung across the high court, between the old poles, against open air. My maker is dead. Her daughter repaired my twice-worn twine, named me for her grandmother, Nemah, which is what you'll be welcome to call me, though the name was a gift of marriage too, one family's word passed to the other family's roof and onward to me. In this town, marriage is the joining of two guttering systems, and names travel the same way. I have been, by everyone's cheerful count that I can remember, husband and wife to houses that are no longer speaking.
+
+I am what receives the mountain's breath.
+
+By night I work without witnesses. When the fog comes up the spur from the white sea below, I am the first thing it meets. Nobody asked me which storms I'd catch; they were what they were. By the first bell's flat note before the light has any idea of itself, four hands come down into my weight and unstring me slow, and the wet is wrung into jars, cup by counted cup. I have never seen my own name written anywhere, but I know it travels. I know the goats can't read it either. It doesn't need reading. Below, the measurers argue about my drips. Above, the hawk goes over in perfect silence, and I stay put. That is the entire relationship.
+
+The disputes I overhear, I can't resolve. They bring out copper scales and a millstone, and a finger-width becomes principle or manners depending on the season, which they are careful to point out for the record is mint-fresh logic and not what they want the town to survive on. That's what the hearings are for. The Fool's Well is there, remember, covered in its millstone, so no one in the middle of water-law can forget that the mountain owns the mountain. They settle the town's business at the cap of the only failure in living memory. I have never understood why they need the cap there, except that an argument about ownership must have a thing beneath it that cannot be owned at all. I understand it perfectly.
+
+When Deeping comes, the air doubles, the chorus doubles, the jars fill and fill and the taste gets thicker and the housewives do their counting like it's income. When Thinning comes, I'm slack and powdery and embarrassed to be seen. The wind does whatever it wants, and the town gets mean-dry and faintly dangerous, and the lamps go up and out, and nobody mentions it, which is everyone's favorite topic. In Thinning I hang and am nothing — a gray fur of myself. In Deeping I hang and am everything. The mountain breathes, and somebody has to be the cloth, and this season it's me.
+
+I have been asked by scholars from below, once, why I don't mind my work. Why nothing better comes along. Here is my answer, which is not submission but arrangement: I know whose breakfast is riding on me. I know the cistern-surgeon's patch on someone's forgotten east wall probably came from my own twine. I know the mad condition I'm in after weeks too wet doesn't make anyone wish I'd gone — the damp is the point, and the stored damp is the feast. A net is not an idea. It is not nobility. It is a problem solved by patience and still inventing new ones in the shape of mildew.
+
+I don't know yet what happens to me at the end. They say it's fine. They say when the wrights finally walk off and won't look back, that's when the last of me gets unstrung dry and folded and hung high in someone's secret attic, where great retired nets have stayed for decades waiting. Nobody throws us out. Nothing that ever worked for this town gets thrown out. Some day one of them will come down from the attic, go to a family, and be laid gently over somebody's shoulders. And then I imagine whoever was wrapped in me, in the end, felt at least as much of the weather as they wanted to, which is more than they know.
+
+Tonight is Deeping. I can hear the court from where I hang — the goats gonging in, the instruments of argument being picked up, somebody's grandmother saying the air knows whether she's being lied to. In a while the chorus will build itself up big enough to live inside. The Bellman will ring no night, since night has no hour to speak of, only the hour-veiled evening. I will do my one immense work again. And the town, leaning back against the warm stone, will believe — properly, with reasons, with tradition — that the mountain itself has chosen them, gently and in full, to receive its breath.
+
+And maybe it has. I can tell you this much from up here: every breath comes through me first.
+
+I've always been glad that's how it works. I stay still. I stay strung. I hold what falls on me, and then they ring the bell, and then somebody pours, and the whole mountain walks its one long slow arc and argues with itself all night about rain.
+
+It never rains. But that doesn't mean nothing arrives.

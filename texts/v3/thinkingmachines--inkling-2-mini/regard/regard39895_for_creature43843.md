@@ -1,0 +1,61 @@
+# What a Wise Power Would Do at the Dome
+
+The power did not arrive the way people arrive. It did not vault the rim of the crest. It did not send word ahead of itself. It came the way the haze comes to the midday air — without announcement, without any shout, as if the Dome had always been expecting it and only now allowed itself to be surprised.
+
+It has not hurried. Wise powers never do. The Dome has all the time it needs, and the power comes into the same kind of time and finds it in the same way: as something the town welcomes without ever asking for it.
+
+It comes at first light, when the breeze from the east is still a thin cold thread sliding along the rim. The breeze finds the notch in the crest, the way a throat takes breath. The notch holds it for a bare moment, and gives it back as a long, rising note. The power stays close enough to hear. It settles for a moment inside the note, and feels the note's own shape as a thing patient and deliberate. The note keeps the town's time. The power listens to it the way a town keeps its own memory: constantly, without urgency.
+
+The town wakes before the light does. In every bench of the city, the sound finds its way down — through the slits of the windows, into the rooms where people are just lifting their heads, into the shade of the roofs where the lizards have already posted themselves. The town does not welcome the power but does not refuse it either. The lizards still run the foundation line at the ankles of everyone coming down into the lanes, tiny and quiet, citizens too small to carry a message. The ants move in slow columns along the stones, bringing in bits of thread, beads, bone, nails — tiny objects that have survived years of small-constructed neglect, an old custom the town tolerates. The bees move through the narrow gaps between the stone blocks, layered against the insect-roar of the thickets, which is, on most days, the loudest voice of the Dome.
+
+The power watches this with an attention that does not need to be earned.
+
+Then it begins to notice what the town carries that it has never needed to notice.
+
+First, the well.
+
+The old center-well sits at the heart of everything. It is a dry stone ring full of salt-crystal and cracking dust — the one great carved bowl. The oldest and most quiet monument. The town looks at it the way a person looks at the place where something was lost: not anxiously, but constantly. The power comes close and feels a kind of humility — not the humility of a lowland visitor, not shame, but the calm of a being that understands another being's loss without trying to fix it.
+
+It wonders, briefly, what the town would do with water. Then it stops. The well does not need water. The town has adapted to the emptiness the way the Dome has adapted to its own shape — which is the deep thing about this place. The well's dryness is not a story of loss. It is a story of an old kind of wisdom. The power looks out over the benches: the rows of stone-slab roofs, the high narrow windows, the lanes cut into the rock in steps, every shelf occupied, every crest and crevice holding its colony. Every shelf dressed with life. Every stone crevice full. Every eaves and shelter running with small animal life. Thorn-bushes crowd in scalloped cushions along the cliff faces. Cushion-thickets crowd the benches — near-emerald at the base, gray where they hold their drought. The sensation of the place, the force that pushes into the body at every step, is that of growth: every branch, every root-stalk, every small leaf coming at you.
+
+All of this is crowded, all of this is slow, all of this is old, and all of this is alive. The power understands that the Dome is not an obstacle to the life that lives in it. The container is alive with the carrying.
+
+And between the place and the being who lives in it, the power finds two different kinds of things that could be changed. The Dome itself has been settled for a long time: the old cliffs have relaxed into broad benches and soft scalloped shelves, the top has flattened into a wide, slightly uneven bowl, the bedrock beneath it has done all the work it is ever going to do. The town in it, however, is continually being built and rebuilt in the smallest possible unit — one mason's angle, one slab laid by eye, one habit at a time. Every new wall is a reproduction of the old wall it stands beside. The city is not growing, but it is not static either.
+
+The power begins to consider what to do.
+
+Here is the moment at which the whole story of a benevolent power lives or dies. It carries a small set of offers. It considers filling the well — no, the town needs no water, the water would change the place, the new water would not be naturally slow. It considers growing something new — no, the town is built inside the growth of what it already has, and a new face would be a new edge, and no fresh face has appeared in a long while. It considers speaking to the town — perhaps sending the town's name across the plain, perhaps announcing its existence to the lowland towns. But the town does not need to be known. The lowland towns are not serious to the town. The town sends honey, fiber and worked stone and receives bronze, glass and small precision tools in return; the town's real world is this Dome and the creatures inside it.
+
+It considers giving the masons a new pattern, a new tool, a crane, a vault. But the masons lay stone by eye-to-eye judgment — by angle, by weight, by feel — and there is no crane here, no vault, no new load. The bronze is small and perfect. The bronze makers have perfected their skill over several generations. The town is built the way the Dome is built: settled into its final form. Its genius is economy, repetition, habit. Any outside addition would either be received as wrong or received as nothing.
+
+So the power sets each of the offers down, one by one, with great attention.
+
+And then it finds one thing it can do that the Dome needs enough to receive without changing.
+
+It might fill the well. It might send the name across the plain. It might give the town something new. It might give it anything it could think of. But the Dome has nothing that it lacks, and the being who lives in it has nothing that it lacks, and the wise power — the wise, benevolent power — finds that what the Dome has is not anything quantitative. The Dome has time, and the time is spent in the habit of building and the habit of growing and the habit of being entirely itself, and that is what the power can give.
+
+That is presence.
+
+The power does not announce itself. It does not change the town's mood, its proportions, its language, its sound. It does not expand the town. It does not create a new path, a new ridge, a new angle. It stays. It stays with the masons at first light, and with the honey-gatherers in the morning and at the edge of dusk, and with the timber-pruners, rope-makers and fiber-drawers at midday, and with the lizards and the bees and the ants and the birds and the hawks that drop into the city at noon. It stays at the dry well, and at the haze, and at the notch. It stays the way the haze stays — as a presence that is not a thing.
+
+At midday the haze lies at full strength. The note extends and softens. The amber blades leak down through the canopy and the comb-like slits of the buildings. The wandering hawks drop into the streets, and the streets seem to think, briefly, at a distance, that they have been caught. The power does not wait the way the town waits — it is not something that wants to be waited for, does not want to be gone, does not want to be seen. It watches the haze. It holds the way the haze holds the light: not as a barrier, not as an obstacle, but as a warmth that lets the sun reach the streets and the roofs without making them bright. The town is in it, and that is its condition, and there is no emergency in the condition.
+
+The power then begins to understand that it is holding something the town cannot hold for itself. Perhaps the town's patience is a display; the power's time is the real thing. The town's time is spent in its work — in the angle of the mason's eye, in the slow columns of the ants, in the bees moving through the narrow gaps, in the hawks dropping past the roofs. The power's time is spent in its witnessing. The ants carry threads and beads and nails; the power carries the fact that they are being carried. The lizards post themselves along the foundation line; the power posts itself in the haze. The birds pack the upper roofs; the power packs itself into the notch, and lets the note rise.
+
+At evening the gust comes abruptly. A small chill lifts the bats off their roosts. The leaves tremble. The birds settle toward the roofs. The hawks drop past the roofs and away. The bats ride the rising air toward the edge. The notch gives its note, and fades or does not, depending on the wind. The town settles into its night. The power settles with it.
+
+And after a long time, the power realizes that it is not a visitor anymore.
+
+It has not been built into the Dome, and it has not been added to it, and it has not changed anything about it. But it is part of the Dome now in the only way the being who lives in it accepts new things: by being slow, persistent, and unnoticed. The lizards run the foundation line; the power runs no foundation line. The ants carry threads and beads and nails; the power carries nothing but the fact that they are carrying things. The bees move through the narrow gaps; the power moves through the space between the town's work and the town's waiting. The black-crested perches sit in still configurations on the slab-tops; the power sits in the still air of the crest.
+
+The bats lift at dusk; the power lifts the same way, not by moving upward but by being the thing in the air that the evening belongs to.
+
+The well stays dry. The haze stays at its strength. The notch keeps the town's time. The lizards run the foundation line; the ants carry their small loads; the bees move through the gaps; the birds pack the upper roofs; the hawks drop at midday and leave at dusk; the jackals and raptors wait at the town's edge; the thorn-bushes crowd the cliff faces in scalloped cushions; the cushion-thickets crowd the benches; the burrowing animals live behind the cliff faces; the insect-roar fills the streets and blocks. Every one of these things goes on the way it always has. The wise power does everything the Dome does, in its own way, without shouting or claiming: it holds its time, and it holds the town, and it is the one thing in the place that is not carried, built, or moved, and that is the whole of the gift.
+
+The town does not know the power is there. The lizards do not know. The bees do not know. The birds do not know. The ants carry on. The well stays dry, and the town looks at it the way a person looks at the place where something was lost — not anxiously, but constantly. The power learns the looking. It stays in the place the well makes — the quiet heart of the town's memory — and it looks the same way.
+
+The plain holds itself around the Dome. The haze lies across the middle of the Dome at midday. The light leaks through the canopy and the comb-like slits in amber blades. The note rises from the notch hour by hour, never sharp, and the town waits. The power waits too, the same way, the same time, the same place. The town does not need to be rescued, beautified, or changed. It has all the time it needs. The wise power stays.
+
+The creatures nest and nest. The lizards come at the ankles. The hawks drop past the roofs and away. The bats lift at the gust. The ants move slowly. The bronze tools pass from hand to hand. The honey-gatherers pass the notch. The masons come back out at dusk. The town reads as a small swollen green mound with a city suspended in it when the light lies over the whole thing — and that is enough. The power keeps the town in time, holds its shape, and stays as old as the oldest thing: as the rock is old, as the note is old, as the dry well is old.
+
+It goes out of the day the way the Dome goes out of the light: not by change, but by continuation. The town is not altered by it. The power is not remembered by it. The town has all the time it needs, and the power learns that too.

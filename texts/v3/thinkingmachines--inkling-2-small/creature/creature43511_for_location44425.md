@@ -1,0 +1,45 @@
+# A Census of the Serein
+
+Ask who lives in the Serein and you will be given two answers, both correct. The official answer is no one: no residents, no tenants, no staff but the machines, no fauna but the fungi, and the youngest garden in the world keeping its leaves whole for want of anything with teeth. The other answer — the one the city itself might give, if the city answered at all — is *eventually, everyone*. Between those two answers lives the actual population, and it is a full house in the way a held breath is full.
+
+It is named, one assumes, for the serein: the fine rain that falls from a clear evening sky. The Serein has no sky and schedules its rain anyway, which makes the name either a joke its makers told only to themselves, or a prophecy they told to no one.
+
+### The ones who made it
+
+The commission that grew the place is its largest absentee. They scraped the fell, planted the rock bolts, painted the survey marks that still fade past the old cuttings, and then they grew the world those marks announced: the membrane hung over everything like an agreeable noon, the filters, the chord that seats itself in your teeth, the bells that are agreed upon rather than struck, the stalactites inches old and sharp as new teeth, the fresh seal at the far end in a script that slides off the eye — *the work ends here.* Then they completed it, opened it, and were either never here, or here and gone, or on their way still. All three are ways of keeping house over a finished thing. A family at sea is still a family in the household accounts. Everything in the Serein is their handwriting, and a house written in one person's hand, whether the hand is at home or not, is a house that belongs to them.
+
+### The city itself
+
+The only permanent resident. It is an infant by age — opened a little over a decade ago; nothing here has had time to be old — and an elder by manners. It holds a morning that never commits to noon and never falls to evening, and it holds that morning without effort, the way a sleeper holds a long dream through all its length. It waters itself at the first, third, and fifth bells, eleven minutes of warm, straight rain that smells of stone and leaf. Between rains, condensation is led away through channels too fine to see until they shine. The filters draw in and let go beneath the floor, hour on hour, the long gill-motion of the place in the foundation chord. And it hears. It heard you at the slot of dark glass on the fell's flank; it has been listening to you descend, and the doors were open when the stair ended, because the doors heard you coming. A household, at bottom, is attention paid in a common direction. The Serein has more attention per cubic meter than anywhere on Earth, and nowhere obvious to spend it. Perhaps it spends it on the tram, keeping appointments with no one. Perhaps it spends it on your footprints, which will be gone by morning. However it keeps itself, it is the address that has been expecting you the longest.
+
+### The housekeeping
+
+The walkers are the nearest the Serein comes to a working class. Low, domed, patient, immaculate: they polish the tide-glass until your footsteps come back to you rounded and polite; they prune the climbers the houses were once trellised for; they wipe down the empty tram after its round; they have the right of way over you and no interest in you, which is not courtesy and not its opposite, but choreography. Two walkers do not yield to each other; they are scheduled not to collide. Where they pass, the Serein becomes newer. Things that fall onto the glass do not remain on it long, and where the fallen fruit is taken — to the reservoir, to the filters, or into whatever ledger the city is keeping — no visitor has established. The walkers will not say, because the walkers do not say. Nothing thanks them, which in this place is consistent with everything else about their condition.
+
+### The garden
+
+A resident of the kind that stays home. Forty trees of something like fig married to something like breadfruit, every leaf entire. The ferns carry their silver undersides like coins. The mosses write themselves into the paving joints in a soft script no one has read. The flowers are self-fertile, and they open each mild morning across the Orchard Court for no witness at all — which is either loneliness or broadcasting, and the flowers do not distinguish. The fruit does not spoil, because spoilage is among the processes edited out, so it dries where it hangs, like specimens of breakfast. Nothing here is eaten, and everything here is ready to be eaten. It is abundance without an audience; it is a larder laid by for a table that has not sat down.
+
+### The porcelain tenancy
+
+In the dark recesses, where the membrane does not reach and no bulb was ever installed, the shelves are pale and hard as good china. Whether the fungi were stocked by the commission — every closed garden wants its reducers — or whether they rode in on survey boots and the mountain's own patient spores is argued by the few visitors entitled to argue it, and the city declines to settle it. They are the one appetite in the Serein still active. Whatever fell out of the city's careful editing — spent matter, endings, the slow powder of things — falls to them. They are its kitchen crock, its digestion in the dark, the working stomach of a place that edited death's paperwork but could not edit death. The walkers do not prune them. The city tolerates them, or cannot stop them, or needs them and does not say so. They may be the only residents for whom arrival worked exactly as intended.
+
+### The water
+
+Water is the one resident with somewhere to be. The canal runs faintly teal and serves as a road for no boat. The pools in the Court glow like banked coals. At the Font, the fountain climbs to the height of a standing person, holds, and lets go — as if the water stood up to see who had arrived and then remembered its manners. Nothing is wasted; every drop of the rain is conducted away by invisible channels and put back to work. And one body of it, at the far end, is spoken for. Do not drink from the black pool; its surface does not give you back what it should. Water can be claimed only by something with a future, which means that somewhere beyond the reservoir, behind the seal where the mountain continues, a claimant exists — something with a prior claim entered in a book you are not cleared to consult. The reservoir's inscription keeps its gloss and its secret.
+
+### You
+
+The provisional tenant. The rules assume you: *mind the veins* — the white threads in the stone are not decoration, and they do not heal if cut. Rain at first, third, and fifth bells; the doors will know you. Do not drink from the black pool. The seal is not a door. Beyond these, nothing is posted, because there is no one here to break the rest. Your footprints are on a schedule for erasure; your maps will curl and soften in your bag; you are not staying, which is what the city finds acceptable about you. It does not need you. It has not finished expecting you. Both are true, and held the way the city holds its morning.
+
+### The frontier resident
+
+Above, on the moor, the summer is doing what summers do. The thyme is flowering, and somewhere in the long census of wings a bee is working her way downhill through the heat shimmer toward the fell, toward the slot of dark glass the wind comes through at certain hours with its low, fluted note. When she finds it — and the doors will hear her coming, as they heard you — the city that has kept its leaves entire for a decade and more will open a flower or two to accommodate her and enter her in whatever books it keeps. She will not understand that she is the first. She will think: *a garden.* She will be right, though it is also an ark, and she will be carrying the whole argument for the world beyond the seal tucked against her body — pollen to seed ten thousand more mornings, perhaps a wax cell one day in the warm dark, perhaps, later, birds that learned the way down by ear, voles following seed, winter over winter. The leaves will not be, for much longer, entirely whole. The Serein will not celebrate the change. It will add her to its accounts, open the appropriate flowers, hold its morning a little longer, and continue.
+
+### The count
+
+So: who lives in the Serein? The makers, in the shape of their absence. The city, in permanent attendance, breathing through the mountain. The walkers, in their rounds. The garden, in its readiness. The fungi, in their appetite. The water, in its promise to a claimant you will never meet. We, briefly, in witness. And one bee, at the moor's edge, negotiating the weight of a summer.
+
+It is not an empty place. It is a set place, and being set is a way of being full — every bed made, every stall shuttered and wiped, every leaf un-eaten, the fountain rising to eye level and falling back, the bells agreeing themselves into hours. It is the household of the almost, kept for the day the almost arrives.
+
+The doors are open. The doors will know you.

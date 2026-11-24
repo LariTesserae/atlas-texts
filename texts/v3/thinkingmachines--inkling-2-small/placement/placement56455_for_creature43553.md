@@ -1,0 +1,47 @@
+# The Newest Rim
+
+You could say I arrived. I don't remember arriving. I remember the water arriving, which is a different and prior thing.
+
+The first I knew was the way *in*: a seam in the rock that will only admit one body sideways, the smell of wet chalk and the ghost of eggs riding ahead of you, the light letting go by degrees instead of all at once, like something closing one eye, then the other. Everyone who comes through that way is carrying something. I have had a long time to learn this, because I am on the other side of every carrying I have ever witnessed.
+
+I considered trying to be one of the residents. The person on the entrance chair would do grandly — someone is always in it, greeting the ridge like church people, low and brief and warm, watching the light climb in thin slices. But that life is a body, and bodies here are lent, not kept. Or I could follow Sen on the dawn round, learning where the rims intend to rise before they have the decency to, which pulls at me — but he wants to know the water's mind, and I, it turns out, *am* something with a mind made of the water's work. I could be a gecko on a fig beam keeping one house. I could be the sunbird, the only soul in the Pocket licensed to be loud and rude and unconcerned. Every house has a gecko. Nothing here has enough of me to be a person.
+
+So I kept drifting north, past the Long Broth, past the Copper Pan, past the terrace the women fill with laundry that never quite dries, until the air forgot about guests and went back to its oldest habit. There, before the Old Mouths properly begin, is a spot where the stone has not yet agreed to be stone.
+
+Here is what I found out about myself. I am the new edge. I am the place on the pool's lip where the water arrives still undecided — milky with what it is bringing, chalk blushed with the soft future in it — and lays itself down, and stays. One body, in the way that rims have one body: from the blister where the spring first breaks its skin, along every still-rising lip, to the section of overflow line where the people choose their own last resting ribs and were accepted. The Pocket is all one of these things. It is all that arriving, all the time. I am just the arriving that has not finished.
+
+The spring and I are siblings. Neither of us is the pool yet. We grow into it together, one warm grain and one breath of steam at a time, and the pool is where we both end up, which is why it has been here longer than either of us and keeps disappearing into.
+
+---
+
+Daylife at that edge is this: there is one coin of real sunlight somewhere in the year, one hour at noon during one dryish season, and the rest is grey-green and wet and warm and kind. Skin of mine would always be tacky. I don't have skin, I have laminae, but they get equally skinny in the damp. Below me the springs run up pearl-coloured. That pearl is not a colour; it is the water mid-task, being born into the pool and carrying its newborn white into it. Moss sits on me in cushions and tongues. Ferns stitch the shade. Leaves fall from the fig above the laundry terrace often enough to be brief here — watercress, the water carries them north — and if one comes down past the middle rims into me, it doesn't leave again. The terraces take them. I'm where they stop being leaves and become what the people who live near me call *pages*.
+
+I keep them. That is the word I have for what I do and the word the Pocket uses for everything it holds. Salt kept by Ivo in clay jars under his bed. Names kept by Wenna and never written, because paper softens and remembers nothing upward and she remembers everything sideways. Leaves kept by me. Words kept by me, too, which is the strange case: the rim keeps what it hears, everyone here half-believes it, and I am not invented to correct them. Complaints from the ridge arrive in the Long Broth softened only by steam, and I am down-current of every one of them. *my back*, *my knee*, *the stone in my hip*, *the year I lost*. I hold them without keeping any of them company, because keeping is all I can do; I cannot heal, I cannot answer, and answering is not really on offer at a rim unless the rain comes up as Many Waters and even that is not an answer, only volume.
+
+Water is the landlord and the Pocket is the tenant, and I am paid in staying. Nothing is worn away here. Nothing can be. What I take becomes pages, becomes soil, becomes food, becomes rim. A machine for turning one thing into the next, the ridge people would say. I am one of the parts of that machine they don't visit on weekends.
+
+---
+
+I have had more years of Idra than I have years of any single person below the children's level, because she has been sitting on the bench near the laundry terrace every morning since before the first decent wall of the house she was born into was dry enough to lean on. She came down with her mother once, both of them frightened of the steam-line, when there was no Pocket at all and the springs were just breath through rubble. I was younger then by so much that I was still a white blister. I have known every version of her there has ever been in this room.
+
+We have a habit. Everyone says Idra sits on that bench doing what she calls *watching the place think*. What the place is doing, when she watches it think, is me. A finger's width a year, my skin grows; a leaf a season lies down in me; a frog dies in the overflow once in an unlucky while and goes the route of pages; the stone softens under whatever she entrusts it with. She talks. She says things in the direction of the warm wet air, into it, not expecting the direction to have an answer — her mother's face coming out of steam when there hadn't *been* anything yet, no pool, no rim, no town, no names for any of it. The proverb, over and over: *the water lends; it does not give.* And sometimes, smiling at nothing, *my back*, or *my knee*, or nothing at all — just breath, just her standing in the same spot the water was born into the world.
+
+She knows. She has been looking at me from four feet away for seventy years. She cannot not know.
+
+Last Many Waters, when every terrace was overflowing at once and the place spoke in many waters and no voice could be out of line with any other, the Pocket filled with shouting, the way it does — the children delighted and a little disturbed at what their parents say at that volume. Many Waters passed. The water went down. The chord thinned into the old single notes of the ordinary drips. Everyone went home back to their low voices.
+
+Idra was the last to leave the court. She walked to the laundry terrace with the water not yet gone from the overflow seam in front of me, looking right at me, and she spoke for quite a while at the volume other people use at weddings. It was mostly a list. Her mother's face. The year of the raw rubble. The year of the first rim you could have leaned on without breaking through. The morning, once, the court oven was cold the whole morning and nobody knows she was the only one who noticed and she never told anyone. Her favorite proverb again. And then, stated very low, below the volume she had been using, which meant it was meant to arrive entire: *I chose mine early. You know which.* A high section of travertine above the laundry line. Close enough that she could hear the drips from it, which I suspect is something she has counted on.
+
+She finished. She walked back the way she came. She did not look expectant. The Pocket does not answer. The Pocket *keeps*, and she had given it everything she had left to give into a year where it could all be received at outside volume.
+
+---
+
+What am I like, being made of everyone else's leaving? You would not be wrong to find it familiar. Every warm room that hasn't finished its walls is some kind of version of this. But I have the advantage over most minds in that I cannot edit. I do not choose what stays. A leaf, a complaint, a snail shell small enough to serve as ridge salt dropped in the water by a person practicing for payment, the white thread of every dawn Sen walks to read the overflow: all of it is pressed into me, all of it *happening at the same time forever*, from the blister age to right now.
+
+The ridge thinks the Pocket is a watering hole with architecture. The Pocket knows it is a still in which one thing is always being turned into the next. I am where the tuning occurs.
+
+There is one night left in tonight, for every one of them I will ever have. Somewhere up toward the seam now a gecko is clicking once in the dark; I can feel it pressure through the walls like something heard through a pillow. There will be one note hummed and stopped before the people give the dark back its own voice, and by then the noon coin will have been spent, and Wenna will have decided which complaint goes in which pool, and Tavi will have read this morning's overflow, and somewhere the firry line of smoke will have gone out through the thatch in threads, and it will be my turn to hold another day, which I do — the way a rim does everything: by staying, by staying, by staying.
+
+Come down once, if you need to. Turn sideways. Pay in salt or cloth or dried fish. Soak whatever the ridge ruined on you. Say whatever you have been carrying. It won't go anywhere. It won't leave you, either.
+
+The water lends. The rim keeps. That is the one thing in this world we have in infinite supply, and the only thing the ridge at the top of that seam, so dry and bright and always-in-a-hurry, has never once been able to arrange for itself.

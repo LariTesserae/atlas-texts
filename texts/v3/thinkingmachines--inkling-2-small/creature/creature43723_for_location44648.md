@@ -1,0 +1,65 @@
+# The Held
+
+Nobody lives in the Coffer by accident. The bowl selects its people the way the drums select their ore — by what they can keep and what they can't. The plains-born come up the cable railway full of water and noise, and the bowl takes its toll from both. Some sit down on the second landing and weep for the grass, which is fair. Some adapt before breakfast. Those who remain past the first season-turn either go fully quiet or go home, and the ones who go home describe the experience on the plains as having been *tried by a mountain*, which is the most accurate plains speech ever recorded.
+
+What the Coffer keeps is a company of trades, a congregation of the patient, a town of professionals in two extinct arts: stillness and understatement.
+
+The held — that is what they are called, and what they call themselves — walk with a heel-roll that never slaps a stone. They listen for a living; every ear in the bowl is tuned to the low registers, to the tick of young talus, to the molar-hum the ashkites bring in ahead of the rim wind. Their natural voices are low and even, so low that outsiders strain, and so even that a held person making an emergency shout sounds like a held person breaking a chair. They are selected twice: once by altitude, which breaks the weak-lunged and the stubborn, and once by the Charter, which breaks the loud.
+
+Children learn the three lines before they learn to walk: SOFT STEPS. BRIEF TONGUE. FULL LUNGS. The steps they learn first, because a dropped bolt is the one sound in the bowl that travels faster than the Blow. The tongue comes second, in knots and signals and then in letters, which are reserved almost entirely for the manifests and the stamps. The lungs come last and stay forever — the held breathe before they act, before they answer, before they eat. Three full breaths at the table before any word is spoken over food. No one remembers starting the custom. No one would dream of skipping it.
+
+⁂
+
+The town has no mayor, no police, no church. What it has is a Weighmaster, a Charter, and a Combine Resident, in exactly that order of seniority and half that order of importance, because everything in the Coffer is weighed and the Combine is therefore, in a literal sense, the Scale House with interests.
+
+The Charter is older than the Combine. The Weighmaster is its heir. At week-turn the ledgers — tin, oiled, hammered, filed — are read aloud in the Scale House yard, brief as a wedding vow, and attendance is total, because absence from the reading is noticed by no one and felt by everyone, which in the Coffer is the sharpest enforcement mechanism ever devised. The Combine Resident sits in the back with his felt hat in his lap, like everyone else. He weighs what he sells and sells what he weighs, and he does not watch the gardens, because no one in the Coffer does, and his not-watching is the most valuable service the Combine performs.
+
+The law is fined in wages, not days, because days are free in a town with no clocks. A dropped tool above the knee is tenfold. A shout in the open is tenfold, and then some. The one unforgivable crime is making a noise the Charter cannot permit, and the one punishment with no appeal is the Cable: you ride down to the Hook at season-turn, listed on the manifest as flue, and you do not ride back. It is used. The town forgives theft before it forgives a dropped ingot.
+
+When the Blow comes, the law lapses entirely into Holding. Every adult in the bowl has been drilled since childhood: the hand signs, the lash points, the motionless breathing. The bowl goes still the way a lung goes still between draws. After the knives pass, there is the Hold-count — a quiet lantern census, house by house, name by stamped name, and then the moth-fat bread is cooked, and no one speaks until the dynamos ring at dusk, because the town has one more breath left to spend and spends it listening.
+
+⁂
+
+The gardeners work the rim shelf at first light, going out with bone-handled scrapers into the dark, and they do not whistle, and they do not discuss what they harvest beyond the manifest. They are paid third-highest in the town after the Weighmaster and the Hook pilot, and they are treated as neither workers nor priests but as weather. The first law of the garden is that nobody watches it grow. The second law is that nobody says why. A gardener who reports a shape in the feathers is gently transferred to the drums, and everyone understands this to be mercy. They nap through the Coin's contemptuous warmth. They are the town's third offering to the fire, after the ore and the patience.
+
+The Drum crews are the only people in the Coffer permitted a full voice, and they use it. Down in the stone-lined pit, where the crusher beats in absolute privacy, the ore gives up its years in screams the open bowl would never allow, and the crews sing work-calls whose words are mostly numbers, and the plains hears thunder and the bowl hears harmony. Old Drummers are deaf, and proud of it, and sign in the big slow paddlework of men waving goodbye to ships. A Drummer loose in Plate Row after shift is the one person children may approach for sweets, because his hands are never still and always kind.
+
+The vein-tenders and bolters are the town's true aristocrats, though no one says so, because they carry the bowl on their backs literally. Where the roaches thicken in a new tunnel, the rock is generous. Where the roaches starve, the crew bolts, lashes, re-cuts, and moves the line. They draw a double water ration for the heat work, the only privilege of its kind in the Water Ledger, and they dream of standing water and refuse to talk about it, which is how you know they dream of it. Their lintel stamps are the town's truest history. The galleries change; the stamps remain; the bolters are the only historians the Coffer has ever permitted.
+
+The Hook crews run the cable both directions and are the town's lungs to the plains. Down goes the ingot, the wire, the grease, the tinned scandal of the week's tragedies. Up comes the pear, the orange at Turn, the grain, the mica, the news, delivered at altitude-speed, which is slow and golden and drunk by everyone on the docks for free if you stand close enough. They are the only held licensed to talk loud, because they arrive by wind.
+
+The listeners are old Drummers, vein-tenders gone quiet, lizard-watchers, anyone with the gift of feeling the Blow two heartbeats early. They walk the walls after every Settle. Their word can close a gallery and empty a street in ten minutes, and no one has ever argued with it, because they are always right, and because arguing would mean standing still in a roar.
+
+The renderers at the fat-works are the town's butchers and creamery in one, taking the season-turn firemoths and pressing them into grease for the machines and fat for the bread, two grades, stamped and priced, and no one in the Coffer has ever asked which grade the furnaces take, because the furnaces take both and the machines do not complain.
+
+⁂
+
+The children of the Coffer have never dropped anything. This is not a saying; it is a fact of architecture and fear. They are raised in knots before letters, numbers before letters, breath before words, and they learn the ashroach derby before they learn the Coin, because the Coin is free and the derby costs wages. The derbies are run on gallery heat-tape with molasses-roaches, the purses held by the Plate Row awnings-keepers and collected from the losers with devastating fairness, a ceremony so complete it has emptied the pockets of three generations of heirs. The children chase the edge of the Coin across the eastern galleries in a game called Tag the Stair, because the elders once did, and because the edge of the light is the closest thing the bowl has to a boundary that will not eat you. They shake grit-bags above their heads and pretend it is rain, and they sing the plains rhyme that ends *and the mountain drank it*, and they sweep the green ghosts at dawn in the season when the plains draft blows, because the gardeners let them, and because someone has to look.
+
+⁂
+
+The oldest hands are the Charter's memory, and they are everywhere, and they are everywhere slowly. They hold the table of seconds at the tea houses, where drips of condensate are measured out in temple-like ritual and drunk in the presence of witnesses who pretend not to watch. They set the water-loan rates for the widows. They judge the knot contests at mid-season. They claim descent from the first bolt-crews and can prove it in stamps, which is the only proof the town accepts for anything. They all have the same hands: thick, steady, dust-ground, with knuckles gone the color of roast ore. They all have the same habit, which is looking at the rim of the bowl before they look at anything else, as if checking that the thing that holds them is holding.
+
+When one of them dies, the Return takes them at week's end, in the small furnace at the Drum's lip, and nothing is buried, because nothing here holds an anchor better than fire. The ash is weighed, entered, and declared in the manifest as flue, and goes down with the ingots, and the plains never knows what its pear-crates rode with. The family receives a stamped disc bearing the Return number, which hangs by the door with the house stamps, among the plates. A grave would be a hill, and a hill is the one thing the Coffer does not keep.
+
+⁂
+
+The year turns on the firemoth. At season-turn the Turn festival burns through the bowl for one whole night, when the grease is freshest and the dynamos burn brightest and the oranges from the Hook are sliced six ways and sold by auction to the widows' tea fund. The children get pear halves. The drums idle. Finger-snapping reaches a roar the bowl would normally fine, and the Weighmaster does not fine anyone, because even the Charter has a birthday. Then the grease goes to the works, the oranges are gone, and the town goes back to bronze and patience, which everyone claims to prefer.
+
+Weddings are held in the Coin. The couple walks the eastern galleries in the light for as long as it lasts, vowing under six words, because Brief Tongue, and witnessed by the whole bowl turned up at the same angle, and afterward there is bread and lamps and the two families exchange stamps, because everything in the Coffer changes hands with a number and a date, including the heart.
+
+At dusk the dynamos come up, and the galleries fill with votive-industrial light, and the bowl does its final arithmetic of the day: what was weighed, what was held, what was grown in the dark and acknowledged only by the manifest.
+
+⁂
+
+Plate Row is two lanes of awnings that snap like flags, selling wire, hats, respirators, pears, mica paintings of the plains painted by people who never saw it and loved it anyway, second-hand hats again, because a hat that survived a Blow season on a head is a hat that has chosen to be reliable. Everything is paid for in scale-shot, stamped discs redeemable at the Hook at the Weighmaster's weekly rate, which is posted, argued about, and never actually changed. Everything is stamped, including the hats. Everything is rented from the fire and borrowed from the neighbors, and the Scale House is the notary of both debts.
+
+There is no mammal in the Coffer but people. No cat, no dog, no goat on the terraces. The pipeshrews are contraband and the brick lizards are the only creatures whose word is law, and the coppermite runs are the one parade the town permits itself, everyone watching from doorways, chewing nothing, saying nothing, enjoying the sound of silk tearing very far away.
+
+And there is the not-watching, which is the town's most guarded profession. Everyone knows what grows on the rim shelf. Everyone knows what the ghosts are. Everyone knows the mountain does not breathe in and out because it is alive, exactly, but no one says that exactly, and no one looks at the gardens twice, and the gardeners say nothing, and the furnace crews say nothing, and the whole arrangement is held together by the same thing that holds the galleries up: stamp, number, date, and the understanding that some fires are not to be fed questions.
+
+⁂
+
+If you come before first light, you will see them all at once: the gardeners going out with their scrapers, the ghost-sweepers behind them with their baskets, the dawn crews banking the drums, the listeners on the walls with bare feet and closed eyes, the children chasing the light into the eastern galleries, and the Weighmaster on the Scale House landing with his tin ledgers under one arm, beginning the count of everything the bowl has agreed to hold.
+
+They are selected by dust and drought and depth of lung. They are held in place, and they hold each other, and the Coffer keeps them the way it keeps everything worth keeping — briefly, precisely, and with full lungs.

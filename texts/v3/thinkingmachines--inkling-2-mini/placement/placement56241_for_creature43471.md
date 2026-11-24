@@ -1,0 +1,45 @@
+**The Mat**
+
+The fog is already on the water before I wake. It never arrives and never leaves; it thins and thickens by amounts no one records. By morning it has thinned to the width of a person — enough to be fog, enough to be invisible. The light never gets high. It arrives late and declines late, always the same gray-gold, refusing to clear the horizon, and the colors stay darkened in it: the greens press toward black, the blues lean on green. The two fogs — the light fog and the water fog — hold the world at a distance no one has ever proved.
+
+I live at the seam of the Steps.
+
+The town rises above me in terraces, like a stack of leaves. The lower terraces are going down — allowed to sink year by year, until they are just mounds and spines of stone beneath the green. The middle terraces are dense and full, mudbrick and timber and reed, their roofs stacked so closely that from a distance the town looks like a single swelling mass, a shell, a sponge. The upper terraces are new: raw gravel, plank floors, un-roofed, built year after year onto the crown as the rock rises. The seam of the town is where the town ends and the basin begins — an arm's length of water between the last terrace edge and the first stone of the world beyond.
+
+The mat rides there.
+
+The mat is old. The stones that hold it are older than the mat. The mat is older than the people who tend it. My grandmother kept this mat, or one very like it — no mat in this basin has ever been seen to leave the seam and come back with a name — and her hands were rougher than mine, and her thumbprint in the clay of her stone was more open. I inherited the feel of her hands more than her memories.
+
+The morning comes the way it always comes: warm. Not hot — just warm, the warmth that sits in the chest like a second breath. I carry my weight into each step, and the fog takes the sound I make. The Rise shows itself in the mist as a shape — black basalt, still wet, not much eroded, still carrying the shape of whatever it is becoming. It is not a mountain the way the old rim is a mountain. It is more patient than a mountain should be. Turf does not grow on it; the turf starts near the tip and thickens with each terrace down, getting lusher as the slope descends, where the warmth of the rock and the minerals in the water do their slow work.
+
+The Rise is breathing. I do not time it. Nobody times it. The steam rises and falls with soft, slow breaths; the cone hums at a pitch too low to call a sound; the water barely touches the foundations. The Rise keeps its shape, and keeps it higher than it was a year ago. Too slowly to measure. Like a body rising out of sleep, and no one noticing.
+
+I walk to the mat. One foot on the block, one foot on the mat, and the mat rocks gently against the stone, and I adjust my weight. The warmth comes up through my legs. Anchored algae, small rare lily-plants, the pale-green growths with their orange flowers — the mat rides an arm's length from shore, held down by stones that do not move while everything else does.
+
+I don't know what the arrangement is. It is not taught, not written, not understood. The gardeners keep the anchors true. They keep the plants upright. The plants keep themselves. That is the whole manual. If I am asked what the mat is for, I say it keeps the plants upright. If I am asked why the plants must be kept upright, I say because the plants keep themselves, which is not an answer.
+
+The citizens of the Steps know the world they live in. They do not know what it is becoming. They know that it will be something else, and they live the same way every day — the same warm breath, the same low gold, the lush green pressed tight around the stone, the fog leaning against the fog. The rim of the drowned country is high — maybe two hundred feet above the surface — but it is never seen. The light never rises high enough to reach it. The fog lies down on the water.
+
+The wheels lift grain from a stone-backed well along the canal and carry it to the top-elevated channel. The treadwheels are muffled by their wood; you feel them in the timber as a low, household pulse rather than hear them. I hear the wheel-creaks from the mat, across the water, and they come up through the stones into my knees, the way a pulse comes up through another person's wrist. The wheels are the heartbeat of the lower town. The town keeps its time by the wheels. I keep mine by the mat.
+
+In the middle terraces the people know each other by their rhythms — by the regular timing of the wheel-teams, by the way the umbrella-ferns press their dark ranks over the terrace edges, by the smell of the vine-fruit drifting up from the upper terraces, the drip of it, the narrow dark sweetness. Vines run from porch to porch. At the crown, no roofs. At the crown, the people are not settled. They do not know how much of the Rise will be left in their lifetime, and they do not know how much of the water there will be. They build without cover, because the roof is a promise that cannot be kept before it is made.
+
+At dusk, a measured, slow bell marks the highest terrace. No one receives the sound. The crown has no roofs, so the bell does not touch anyone; it marks the terrace by itself, the way the fog marks the shore. I hear it, or I don't. The light declines late. The bell is slow. They are about the same length.
+
+My grandmother came from the low terraces, which were then nearly fully drowned. Her family's house is somewhere down there, under the green. I have never touched it. I have never seen the drowned tiers even from a distance; they are roofs and porches and lintels just beneath the surface, and the green closes over them like a hand closing. With each year, the lowest terrace is allowed to sink further into the basin until it is just a mound and a spine of stone. With each generation, a new terrace is built at the crown, and a few families come up from the drowned tiers to the crown, and a few families go down. The mechanics of this are not written. They are not discussed. They are inherited.
+
+Once in my generation, the Mother passed.
+
+She is not a person. She is a shape — long, low-backed, dark, with a slow, pale underside — and no one has seen her clearly. No one has seen her clearly since the beginnings of the town. The few times she has been seen, she has passed like a slow, weightless tide, without splash, without surface, without sound, far beyond the causeways, in the deep water. The residents call her the Mother, not because she is kind, but because no one else is believed to be in charge of what happens to the drowned fields.
+
+When she passed, the bells sounded. The Water-Bells — a handful of bells that hang drowned at the bottom of the basin, which no living resident has heard, but which once each generation, when the Mother is heard passing, ring without visible cause. No one knows what the bells are for. The bells sit below the level of the deepest water. I don't know what the bells are. I don't know what the Mother is. I know the story only by hearing it from my grandmother, and my grandmother only by hearing it from hers.
+
+The kite crosses above the Rise at indefinite intervals. It is never seen to settle. It is the town's one guest from the sky, and its status is the town's status exactly: expected, unhelpful, and unremarkable. The camps at the causeways' ends are wattle, and their boats push through the fog without much sound, and the camps wait on the water for pale shapes that are never common. The fish are mostly pale and shy, not to be found in any volume that could be named. None of this is my job. My job is the mat.
+
+The floating gardens hold no common fish. The gardeners stand on stepping blocks in the basin with one foot anchoring the mat and the other adjusting to the slow swell of the surface, and they feel the fog lean against the light and slide. They are the least sure of where they are, and they are probably more careful of it, because their work is balanced on the water.
+
+People ask what I do. I keep the mat anchored. I keep the plants upright. The plants keep themselves. That is the whole manual, and it is not written, and the people who come after me will keep it the same way, in the same hands. Nobody in the town watches the mats. Nobody needs to. The town exists for the terraces and the wheels and the vine-fruit; the mats are what the town would break without, and no one notices.
+
+The Rise is rising. The town is rising with it. The mat rides, or I ride, or the water rises past me — I don't know which, and the answer doesn't matter to the work. My grandmother is somewhere below the green. My stones are set and waiting. The gap between the mat and shore changes by amounts no one measures, and I have inherited the feel of the stones more than the certainty of their place.
+
+At dusk the light declines late. The bell rings and no one receives it. The fog lies down on the water. The Rise rises, and the mat rocks against its stones, and I learn to stand.

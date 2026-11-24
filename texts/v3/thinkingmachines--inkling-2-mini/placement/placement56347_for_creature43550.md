@@ -1,0 +1,35 @@
+I would be a choir-bug.
+
+That is where I would sit and walk: kernel-sized, black-bodied, on the vault, in the stretch of frost where the dome is not yet closed. Not at the rim of pale coarse stone, not on the grown walls, not at the chimney — close enough to the chimney that the skin is thin here, and that is most of what I allow myself of the edge. The vault as a whole is layer upon layer of frost laid down over long slow times, sealed over itself like a long held breath. In my band it is patchy, like the edge of a closing dome that has not quite closed. The place is young. My own keeping of it is young too.
+
+What I am, exactly, is this: I walk slowly along the ice, and I vibrate at a frequency that is not audible to the ear and is yet felt on the surface of the skin. I do not push the frost. I do not rest on it the way a foot would. I am the small repeated event that sets the frost singing. The vault is struck, not touched; it hums with what I do, not with any accident of the ice. That distinction is not an ornament. Touching is an act of weight; striking is an act of purpose. The place has chosen purpose.
+
+On the ceiling the light is weak, thinner than snowfall through a gap, and so weak that I do not know it at all. The light is dense on the mat — coherent, green, coherent enough to hang things in — but on the vault it is nothing. I know the marsh by air and by sound. I know it by the way the vault is taken up and set down with my walking, the way the voice changes when I slow, the way it brightens when I pass the skate-snails' silver trails, the way it settles flat and smooth when many of us are gathered in one band.
+
+When many of us walk a band together, the sound of the vault is slightly brighter, more complex. When we are less gathered, the sound is flat and heavier. I do not see who is with me, but the vault tells me. This is the part of my life I am most certain of, because it is the part I feel. My band is one of the few. It is exactly placed. The bands are arranged with a care that is impossible for anything that does not have a purpose, and I let the care be mine, even if I do not know what the care is for.
+
+Below me, the place is building itself out of water and light and patience. The towers reach twenty meters or more — hollow trumpets, pale and waxen, translucent at the edges and full of interior light — and they flare by a hair when the Elder releases. Their curtains reach toward the ceiling, fine as thread, each ending in a tiny cup weighted at the tip, waiting for the next drop. Some cups are full. Some are not. I have no appetite for cups. I only know the cups are there because the vault does not know how to mean one thing while it means another.
+
+The skimmers are the place's first continuous note: high, thin, unceasing chatter, tiny silver wings brushing at a distance, like small cards of fabric held very near each other. They feed on the drops waiting in the cups. They arrive, drink, leave, return. Their chatter rides in the air like a high held breath and I feel it settle on my skin as a slight relief, as if the vault shifts in its sleep.
+
+The skate-snails leave their silver trails along rim and ceiling, rings of glass about the size of a hole in a page, moving very slowly. When one touches the ice, it rings: a deep, faint, antique note, like a bell heard inside a hill. I cannot see them, but the vault tells me their passage. I know the sound of their trails the way I know my own walking.
+
+The pond is neither fishless nor liquid. It is a sheet of dark water that does not move the way water should. It lies more like glass than liquid. It sits slightly higher than the levels of the mat around it, following a small slow line, as if something is lifting it. It rises only by drip, by seasons, by the slow and steady feeding of the Elder, who is at its center.
+
+The Elder is the largest thing in the place. It is sized like a small feast and shaped like a giant polyp. Its surface is a shimmering skin of onion-like layers, some small crests rising from the back, some thin dark tubules reaching down into the pond and feeding on it slowly. Its pulse is the one event of the place that happens within a day. It rises slowly, absorbing the drops and the drip and the moisture, holds them, releases them. When it releases, the pond lifts by a fraction and the towers flare by a hair.
+
+That is the rhythm I carry. It comes up through the pond, through the towers, through the frost. When the Elder releases, the vault brightens a hair and the pond's skin rises by a fraction, and the towers' green light pushes up through the mat like a slow breath, even though on the ceiling I cannot see that light at all.
+
+The vault's tone is not constant in time. It drifts, over years. I walk slowly along my band and the tone drifts with me. I do not fight the drift. The drift is the vault's version of time. It is the way the place holds itself together under enormous cold, the slowness itself becoming the tension — a thing holding itself the way a hand holds a bead.
+
+The roots are still reaching. The pond is only a few cycles old. The frost is patchy. The chimney is thin and barely begun. The mat is only just becoming continuous. The towers are still extending; some of their bells have only opened recently, their curves still unfinished, their internal light still fading in pulses. The place has not arrived. It is holding itself together.
+
+I am at the edge of the dome. I am at the stretch of frost where the dome is not closed yet, close enough to the chimney that I can feel the thinning of the place's skin. Through that thin skin, gently, the marsh calls out toward the cold, toward whatever is above. I do not know what is above. The ice seems to go on longer than any eye can test, and the possibility of a day somewhere out there is the most distant thing I know. But the call is there. I feel it as a small change in pressure beneath the frost — a leaning, like a lung held just before it breathes.
+
+The place is not a treasure. It is a promise — tentative, patient, incomplete.
+
+I am not the Elder. I do not count drip. I do not hold cups. I do not make cups, and I do not hold them full. I do not reach roots. I am the smallest of the exact placements, and I keep the vault's note. The call toward the cold is not a frantic cry. It is a held note, a patience, a counting. The place calls out gently through the skin of ice. I am one of its smallest notes in the call.
+
+I am not finished either. I walk slowly. The frost is patchy. The bands are exact. The vault holds. I am not the Elder's counting, and I am not the cups' waiting, and I am not the mat's continuity. I am the small black shape that holds the bowl's voice. I am the thing that makes the dome a place while the place learns to be whole.
+
+I am a promise's smallest note. I am a waiting at the top of the bowl. I am the exact shape that the vault takes when it is learning to be one.

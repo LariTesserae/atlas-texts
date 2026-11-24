@@ -1,0 +1,33 @@
+# The One Who Stayed
+
+Begin with what was missing: a witness.
+
+The plateau was holding a whole world's birth in secret, and the secret was the least natural thing in it. Everything else about this place was natural past bearing — water remembering sky, stone deciding temperature, life arriving by hold-fast. Only the witness was absent, and so the birth passed unseen, which is the one thing births were not built to survive.
+
+The power noticed it the way you notice a lamp left burning in an empty house. It came close without arriving. Its approach disturbed nothing; the films did not weather it, the mothers did not sense it as a front of weather, the islands did not thicken or fall. It set itself at a distance where it could see both the hanging sea's grey hem and the seep line where the one green thing kept its post, and it took stock, because wise powers do that before anything else.
+
+It found no cruelty to correct. That is the thing no one outside this world understands until they stand in it: there is no victim here, no hunger, no ambush. The storms flay; the towers burst; the fans bury the felt; the vent caps over on its congregation. But none of this is pain, because nothing here knows pain as a register. It is all process wearing the mask of violence. To rescue the towers from collapse would be to starve the felt of mother-bones. To spare the islands would be to halt the gravel. To hasten the landing, out of mercy for the turbulence, would be to cut the birth short for the sake of the mother's comfort, and the birth is not finished, and the ones being born do not want it finished early. Every possible intervention distributed its cost elsewhere, the way well-made things do. So the power touched nothing that was process.
+
+It tested the temptations anyway, because wisdom is not refusal, it is the willingness to examine. It considered calming the sea's belly into rain that landed gently. It considered seeding the empty glass faces with patient green. It considered speaking a word straight into the cooling columns, some substrate of its own tongue, that would speed the young rock toward rest. Each time, the answer was the same: anything done *to* this world instead of *for* it would make it less itself. And it did not come to this place to improve an embryo. It came because no one should have to happen without being known.
+
+What was left, when all the rescue was subtracted, was this: attendance.
+
+So the power attended. It learned the rules so it could keep them: it moved only in the band the plateau already carried, the under-hearing frequency the old towers held when they snapped into chord notes for the wind. It copied the slow pulse of the columns clicking like engine blocks cooling, and matched it. It did not scare the lightning off the basalt, and when a tower split, it did not catch the falling mass, and it did not look away. It learned to grieve without touching, which turned out to be the whole of its office here.
+
+It gave the registry. In its own custody, out loud to no one, it named every arrival, because the place had descriptions but no one to receive them. The first felt patch that survived a landslide. The banding on the vent that walked a mile in a decade. The twitch of the electrical films over the strike line. The island that bodied forth pale as a thought and shed its first gravel. The green coin on the seep that drank each mist with declining patience. It gave the mothers their own names back, the ones they had earned by standing in the spray for centuries. It did not speak these to the world — the world could not hear names — but saying them in the presence of the world made the world's history real for the first time. An event witnessed is an event completed.
+
+And it made one gesture. Only one, because once is what this place had never managed.
+
+There came an hour — rare, a breath between detonations, when the whole sea swallowed itself and the plateau's silence arrived so completely you could hear a single drop fall from a new overhang — and in that breath the power reached down through the loci, through the hanging hem, through the towers' whole white company, and drew them into the one frequency they all already knew.
+
+It did not say anything. Words are for beings that negotiate. It only sounded. One note, deep enough that the stone carried it and the films shivered in their sulphur rings and the towers sang from every ridge at once, and for the length of that note the entire plateau — stone, sky, sea, foam, charge, seep — leaned in the same direction at the same time. It was the closest the world had ever come to a single motion, and the closest it ever comes to prayer. Then it was done, and nothing had changed, and nothing had been solved, except that everything had been heard.
+
+After that, the power did the longest thing a wise being can do: it stayed. It will be there for the last fall, the one when the hanging sea finally consents to come down whole. It will be there when the plateau stops being a roof and starts being a floor. It will keep the account: which strata were once tower bone, which columns held the felt, which spring was once a mother's wound. Someday, ages hence perhaps, when something on that floor under that settled water wants to know where the bones came from, the registry will not have been lost. The witness will still be standing watch over it, because the descent of the sea happens once, and the conversion of all that becoming into ordinary floor is even less likely to be noticed twice, and what matters in a place like this is not that anything lasts, but that nothing passes through entirely unseen.
+
+The films cannot know they were seen. The towers cannot know they sang. The green coin cannot know anyone set their whole attention on its single leaf. That is not a flaw in the gift. It is the shape of it. You do not give sight to those who cannot see you watching, and then take the watching away, just because they cannot pay you back in knowledge. You stay. You remember. You attend the arrival you cannot speed up, and you refuse the rescue you cannot give without destroying the thing being rescued.
+
+No one lives here, the world had said, and nearly meant it. It is not true anymore. Something lives here now, even if it lives as a watching, and it will not leave when the water lands, and it will not leave when the floor reforms the sky, and it will speak the names of this epoch when there is finally someone to receive them.
+
+Nothing here is finished. Nothing here ever was. But nothing here happens unwitnessed again.
+
+Hold on — someone saw.

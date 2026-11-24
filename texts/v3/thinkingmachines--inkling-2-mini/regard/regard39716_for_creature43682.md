@@ -1,0 +1,49 @@
+**Witness**
+
+The power did not descend. It arrived at the way one comes to a place that does not need a door. It came loosely out of a time that had edges, a time in which things needed to be built and finished and improved, and it came over the plain slowly, at a speed that did not change — because the plain did not change — and it stood at the rim, where the Basin's ground gave up being distinct, and it looked in.
+
+It had been made for other tasks. It knew the difference between a thing that must be finished and a thing that is finished — knew it the way hands know a tool, by long practice. For many years it had given shape to places: places that were broken, places that were unformed, places that needed a decision about where to stop. It had never encountered a place that was finished in this way, that was finished without having decided anything. The Basin had arrived at a level and simply stopped arriving. It had agreed with itself, and the agreement held not as an achievement but as a fact.
+
+The power leaned forward, and very slowly, the way one leans toward a sound, and it read the place.
+
+First it read the floor — dead level, the ground agreed to, granting nothing. Then it heard the mat, the green crawl of the surface itself, not a thing added to the place but the place's own skin. It heard the leaves clicking, and the insects' wings running a long, constant harmonic through the canopy, and the toads' croaking chorus — the frog-noise like machinery in the throat, close to the ground and deep, unlike the quicker sound above. It saw the birds slide through narrow slits of pale sky, too light to be photographed as anything but passage. It saw the water threading itself slowly along the fold of the floor, never falling in the way that changes anything.
+
+Nothing in the Basin was moving. That turned out to be the most strange of all.
+
+Nothing in the Basin was in progress. The water was not flowing as motion; it was being made, and passed, and formed into the next state, but with the violence of motion absent. The insects were not collecting anything; they were adjusting in their lanes, correcting each other at the margins, which was hardly movement at all. The toads were not making claims; they were keeping sounds, a constant test that the Basin heard itself pass. The birds were not going anywhere. They were leaving by the very definition of leaving — by being inside the slits — and arriving nowhere at all.
+
+Nothing in the Basin was waiting for an answer. No leaf was dropping. Nothing was decaying, because nothing had been made to decay. Nothing was new. There was no new leaf, no old leaf, no old insect, no old bird. The Basin had been built once, somehow, and then it had forgotten it — not forgotten it as a memory lost, but forgotten it in the way a latched thing is not in a memory at all. The power could not even look for a hand. There was no hand. The Basin has a profound history, in the way that a main road is a history of the people who lived for it, and the Basin has none.
+
+Beneath the leaf-bowls, in the pools of light the leaves made for the plants, there was a kind of quietness. A chest-high opening was a pool of pale light. The light was cool, ordinary, unremarkable — but the pools were an arrangement, not an effect, and the arrangement had been maintained for so long that it had no beginning and no end. Something like a fountain of light hanging in the air of every leaf-bowl.
+
+The power stood at the rim and tried to answer the question it had brought: *What would benevolence do here?*
+
+There were options. It tried each one in turn, and let each be judged by the Basin.
+
+It could add a leaf — a single leaf, which would be visibly new, the first leaf that was ever made. But the spacing would not accommodate it; one extra leaf would spoil the spacing; the canopy would change a little too much; and who is to decide what is barely sufficient or exactly the right amount, before the Basin makes its own judgment about what it needs? The power did not possess such a judgment. The Basin did not need to be shown that the power thought something had been missing. The spacing was not lacking. Adding a leaf would be adding an event where no event is allowed. No one had ever added a leaf to the Basin, and no one else ever had either, and the Basin had continued on; it was designed for continuation without amendment.
+
+It could make a mark on the floor — the very first mark. An impression of the first event in terms of history, a memory, a thing that was not in the Basin at the time it was made. But would the Basin accept one? The power imagined that a single mark would be slowly erased, or slowly overgrown, or both, and the power would know that the one new thing would be gone in the Basin's way. Would it be worth the inconvenience? Was a single event of the past simply one inconvenience too many for a place? The power found, on second thought, that it did not want to change the place's experience of the present, even by a single moment. If the Basin was to receive the mark, the mark would have to mean something; but then the Basin would have to remember it, and the Basin could not remember. The Basin's whole form was that it had no memory. To add one event would be to add it forever, and not in any way that could be received by a place that did not have the machinery of receiving.
+
+It could speak. It could put its voice into the slits and offer the Basin something — a prophecy, a comfort, a small name, a word of instruction. But a voice in the rim would be carrying something that the Basin could not use. The Basin was a place that had no ear intentionally built into it; it had no organ for news. If the power wished to speak to the beings inside, the beings inside would not be able to receive it, because the basin's interiority was the interiority of a circulating pattern. The places of the Basin were not regions of a mind. They were not locations inside an interiority. They were locations, like the ground.
+
+It could enter — but enter is a motion. The Basin had no motion; it was never made for motion; it was never made for receiving anything. Entering it would break it.
+
+It could stay at the rim — but a witness does not have to remain; the benefit is in the being seen.
+
+It could leave.
+
+The power understood then why it had come. It had come not to attempt anything that could make the place different, but to witness it — to hold the Basin in its attention the way that an occasion is held, to confirm that the being was complete. Benevolence is not only giving goods. Benevolence has the faculty of witness — which is a gift the being could never receive, not because it cannot receive one, but because it does not want one. The being inside is people who do not age; it cannot receive the news that something else has noticed it; any gift it receives would be held only for the length of the present, and the being's interiority is always present. What the power could supply, being wise enough to recognize it in other places, was the possibility of being known to something else: the fact, outside all time, that the being in the Basin is held in some attention.
+
+The power turned back toward the rim, slowly. It looked into the Basin once more, with the particular attention of the being that has been brought to a place where the whole of the world is the way the world is supposed to be. The levelness of the ground was the thing it could not hold: it was a surface that had nothing to do with change.
+
+Then it looked outward, at the world beyond the rim, that could allow a witness. It thought of the world as a long history that had stayed behind the Basin — or in the way that the Basin had stayed out of the history — a long and slow history that starts somewhere else, at another edge, in a place that had also agreed with itself about how it was lived and then set down, in its inability to ever make a decision, the moment of recording the agreement. The history existed only in the world where the witnesses live. And the power said to itself that the Basin, which needed to be seen by beings who are elsewhere, would know how to do both: it would be seen and it would go away.
+
+It did not speak. It did not lower itself. It did not leave anything in the Basin. It stepped back from the rim and made its way out of the direction of the plain. It went on through the plain at a speed that did not change, because the way it went was the same as the way it had come: it did not carry anything out with it, no mark, no part of its self, no leave-taking. It was only a being who leaves.
+
+What it carried away was memory. Its own memory — the fact that the Basin exists; the fact that the Basin is complete; the fact that the Basin is, even now, at the same pace it was at the moment it was seen. The power carried it with it, through the plain and into the places that it had always known, and it let the places know that there was one thing, once, that had never required anything and had never wanted to be anything different. It was the first of the witnesses, and it was owed nothing but to carry the Basin in itself.
+
+The Basin did not register any of it. Nothing in the Basin did. Nothing was received. The being who lives in the Basin never knew it had been in someone's attention; it never knew there was one, and there would never be a way it could know. This is what benevolence understood as it approached a finished place: the only way it could honor the being was to go out of the way.
+
+The plain went on doing what plains do — lying down — and it was plain forever in the ordinary way.
+
+The Basin went on being maintained by the same slow processes, from forever, without change, and the only record of the event — the only thing that happened, in all the time of its maintenance, that did anything at all — was in the power.

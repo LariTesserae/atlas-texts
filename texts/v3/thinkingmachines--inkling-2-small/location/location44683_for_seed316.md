@@ -1,0 +1,49 @@
+# The Slough
+
+You feel it before you hear it, and you hear it before you see it. Six weeks out from the rim country, on foot, there is a pressure that arrives before description does — a leaning in the breastbone, a darkening in the back of the eyes. The rim people call it the Long Wet, or the Noise at the Bottom of the World, or just the Slough, though names do not hold well there and differ from village to village, the way pronunciation differs about anything that is constantly talking.
+
+What you are approaching is at once the largest wet place on the continent and the oldest. Imagine a basin where a sea drowned and never finished draining. The rivers that fed it have been delivering their cargo for longer than mountain ranges last. The fill is peat and bone and clay and ground-down basalt, kilometers thick — the mountains that rose over it have been eroded and passed through as mud, and what was once their height is now a levelness measured in hands' breadth rather than meters. No hill has stood here in an age. The nearest thing to elevation is the buried architecture of ancient levees and the leaning ring of some forgotten congregation, and these rise perhaps a body's height above the water.
+
+Your footprints fill behind you as you walk, and for a few breaths they stand, shining, before they vanish. Water is everywhere near the surface. Even dryness here is temporary employment: salt pans bloom in drought years, white and brittle and slightly ironic, and are reclaimed. The lowest place of any world tends to collect it, and the Slough has been collecting for so long that the collecting has become the landscape.
+
+The materials are unlike anywhere else because everything here is too old to be itself. The black peat, laid bare at the banks, is dense as felted iron, layered like a closed library, every stratum a delivered century. Stone is rare and badly behaved — basalt that has given up, porous and warm, bleeding rust-colored water down cliff faces that weep continuously, in all seasons, whether it rains or not. Sinter pans crust and collapse underfoot with sounds like crockery. Springs make islands of themselves, domes of clear water boiling slowly up from somewhere with no interest in discretion. Deposited matter glints — flint worn soft as soap, worked once by hands, ivory forgetting its shape. There is nothing made here anymore, nothing repaired, nothing with a fastening or a joint. Tech was never the character of the place. Whatever was built was built by hand, and the hand has been, mostly, relieved of its duties.
+
+The light comes bronze and green, filtered through moisture and a suspension of drifting spores until the sun is only a brightening, a coin behind a curtain of gold smoke. Noon is the light of a coin held in a closed fist. The heat does not depart; it recycles. Sweat never dries, because the air is already full of what sweat is. You are wet without raining, eyelashes beaded, until the place decides whether to rain in addition, and it usually decides yes somewhere within the hour.
+
+And it is never quiet. Newcomers, the rim people say, suffer it as pain. Insiders say you do not hear the Slough so much as you are incorporated into it — that the sound enters through the ribs and the tooth roots and takes a long time to leave, or never does. It comes in layers, and once you attend to them you can no longer attend to anything else:
+
+The Rain. It rains somewhere over the Slough at all times. The sound arrives ready-made from a hundred miles away — a roar with artillery in its throat — while the sky above you hangs merely heavy and bronzed.
+
+The Venting. Gas rising through the ancient fill bursts out at intervals ranging from a metronome's tick to a house-sized concussion. Tick, tick, tick. Boom. At night it sometimes flares, a low blue flame standing a moment in the dark, the only fire here that ever happens on its own.
+
+The Slumps. Banks shear and fall with the sound of a slow hand clapping, or of siege guns a week away, which it is not.
+
+The Ticks. Saturated stone contracting, expanding, releasing its patient chemistry, uncountable, everywhere, a applause with a million tiny hands.
+
+The Long Note. Beneath all of it, below hearing, a bass so deep it is located in the sternum. Its exact pitch shifts slowly, over years. The rim people check it the way farmers check the sky, and make small adjustments to their habits accordingly.
+
+And on the right evenings, the Recall. The packed fill is not inert. It stores. Whole storms of dead millennia surface as sounds when the vents are right, or when the wind hits the correct frequency — thunder from the mountain-building era, the last shudder of peaks that are now mud. Whether this is echo or memory or neither is not settled. What is settled is that it happens, and that it is deafening, and that it does not repeat, because the Slough is not in the habit of repeats.
+
+---
+
+Vegetation survives by agreement rather than abundance. Black reed stands, grey as pencil lines, occupy the holdfasts between water and mud. A moss like cooled glass covers the banks; it rings underfoot, softly, like struck plates. Floating islands of woven mat drift and merge and come apart, sailing in slow gyres until they are scattered and then, elsewhere, assembled from different material. The trees that remain are few, stunted, leaves like coins thin and pale, and already halfway to being the stone trees that dominate the deep center — arboreal skeletons so ancient and dissolved they look like melted towers.
+
+Animal life is sparse to the point of legend. There is the bell heron, seen perhaps once in a lifetime, heard usually as a single struck note out of the grey — and the glassfish, which beach themselves in certain gas-years, pale and soft and possibly from deep water, possibly from elsewhere in the arrangement of things. In the channels something large sometimes moves, and the surface knows about its passage, but neither the wake nor the absence of wake keeps good time. No bird flocks. No carrion-feeders. What dies in the Slough is received by the ground entire and without spectacle. Sparse does not mean empty, any more than a pack can be sparse; there is a continent-sized crowd here, and it is almost entirely made of everything that was ever here, pressed together, participating.
+
+The work of people is present the way handwriting is present in a soaked manuscript: faint, drifted, mostly gone. The Causeway runs across the widest water in the region, straight as an argument, stones fitted by hands that are not available for interview, nine days' walk of it — and it simply ceases, at both ends, without ruin or warning. No stump, no terminal, no reason on the stones. It may not have been a road. Perhaps it was built to demonstrate that one could cross, or to hold a line against nothing in particular.
+
+There is a ring of leaning stones, waist-high, that have lost their purpose somewhere along the way to leaning. There is a staircase descending into the peat, following its walls down past elbow depth until the architecture loses coherence, and on still nights the opening at its top releases a breath of warm air that smells, unmistakably and impossibly, of baking bread. There are places where a town went down — rooflines under the black water, like ribs under skin. Any inscription that existed has relaxed; the Slough does not keep letters, which it seems to regard as a form of nepotism.
+
+---
+
+The world's rules have not been repealed so much as worn smooth, like everything else, until they slip. Distance is negotiable here. The horizon stands close in certain hours and stands weeks distant in others; the north star wanders off position; maps from the rim country are regarded locally as fictions of confidence. Time pools like water in the low places — hours in the deep center stretch, and companions who set out together return on different days, according to legend and, rarely, according to counting.
+
+Reflection lags. Or leads. Rim people speak of meeting their own faces in the water only to find them... earlier, or later. They use the black water deliberately, as an elder does a mirror, in order to check the history of their own expressions. They say this lightly, and they mean it.
+
+And observation itself is subject to weight. The custom is not to watch anything too steadily. A stone observed without blinking for long enough begins to remember being other things. A bank watched from a single position over years begins to arrive at different bank-ness than the one recorded. Solid here is a mood that matter is in, and it does not hold still under eye contact.
+
+The rim people leave songs at the boundary because songs cost nothing and travel best. They sleep rarely, and never past dusk. They do not answer voices that know their name too well. They do not ask the Slough what it is, or it will answer, and the answer will take a long time to stop.
+
+Nothing about it is finished. Everything it takes it takes slowly, and in company.
+
+Asked what it is, the answers from the rim vary: a memory the world won't let go of, a wound that learned to breed, the basin where everything forgotten collects, the place the gods sent the leftover. The honest answer may be that the Slough is not at the end of the world. It may be its middle — what the world is made of when the world is no longer in a hurry. It is patient the way a sea is patient and loud the way a birth is loud, and older than either of those words. And under everything, always, the Note: the sound the world makes when it is too old to speak and too full to stop.

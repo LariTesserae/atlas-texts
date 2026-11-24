@@ -1,0 +1,23 @@
+I do not arrive at the upper rim so much as slip through it. The air is already saturated, carrying water not as storm but as condition, and the gray sky presses close—soft, diffuse, never sharpening—so that descent feels not like a choice but like the inevitable movement of something cool and heavy settling into its basin. The limestone walls, weathered to the patience of centuries, are rounded, enclosing; they do not guard the basin but cradle it, and I have already fallen inside the hold.
+
+Where I find myself: I am in the old central square, that rough grid of meeting and threshing, now a reflecting pool of ankle-deep water, crystalline with cold, fed by channels that have ceased to lead anywhere because they have become the circulation of the place itself. Near me is a submerged stairway—once carved by hand, pre-metal, patient—which has become a vertical waterfall of moss, each step softened into a breathing ridge where feet no longer belong.
+
+Who I am, at first: I am one of the sparse human remnants, one of the scattered island-figures who never left when the flood came generations ago. I wear woven reeds that have sagged into archways; my clothing is soaked to the point of weight, and my shoulders are colonized by moss, my skin acclimated to the perpetual chill. I wade slowly, displacing water with a sound—slosh, ripple—that is part of the loud, continuous acoustic saturation here. I navigate by touch through vine corridors that hang between structures, thick as arms, forming woven passages that must be pushed through rather than walked around.
+
+But I do not stay human for long.
+
+The aquatic trees rise from the stone terraces nearby—trunks darkened, descending through channels, branching silently below the surface—and their roots weave through the hand-carved retaining walls not as invaders but as replacements, the new masonry of a breathing grid. I feel my posture softening, my bones becoming part of the substrate, because in this basin life does not arrive; it accretes, layer upon layer, until the distinction between inhabitant and place dissolves entirely.
+
+I am no longer passing through the settlement. I am nested within it.
+
+The wooden posts around me—blackened, hollow, saguing into archways—have become trellises for fungal masses, and I feel my own hollow spaces resonating with the click and whir of insects that inhabit them. I am part of that mechanical drone that fills the gaps between rain and bird-call. The birds with long, echoing calls nest in the root-arches above me, where tree and limestone have merged into doorway-shapes, and their voices reverberate in the enclosed walls not as song but as announcement: we are settled, we do not pass through, we belong to this gray light.
+
+Silver fish thread the submerged streets where feet once walked, brushing the underwater branches of the trees; I do not disturb them because my movement is now part of the slow current. An amphibian with bright ventral colors—gold, orange—clings to a moss-covered stone near my feet, and I feel its warmth not as separate but as part of the shared temperature of this place, cool, crystalline, constant.
+
+The rain persists, a wall of water feeding the basin with unhurried persistence, drumming on leaf and surface, merging with the distant rush of the glacial stream that keeps the pools still and clear. The light remains normal, neither dark nor brilliant, allowing the green of moss and the blue-green of water to dominate vision. There is no urgency here, only gradual cycles, weak gradients, patient processes.
+
+What I am: I am a human form that has become architecture, a sparse resident who has been accreted into the settlement. My clothing is now reed and moss; my shoulders are part of the vertical gardens of ferns on the limestone walls; my breath is part of the fungal masses in the hollow beams. I sit at the edge of the reflecting pool—the old threshing floor, now a mirror of sky and canopy—and I watch the gray light diffuse through the surface, knowing that I am not observing this place from outside, but rather that the place is observing itself through me.
+
+I am the slow resident of a submerged hamter. I am moss-carpet and root-arch, water displacement and insect-drone, bird-call and crystal pool. I do not leave, because leaving is not a concept this enclosed basin recognizes. I am here, in the cool, loud, saturated balance, where time moves only as slowly as the rain, and where every layer—stone, root, water, skin—has become indistinguishable from the others.
+
+I am the stairway that has turned into moss. I am the canal that has become a street. I am the reflection in the pool, and the pool itself, holding the gray sky in its cool, unhurried depth.

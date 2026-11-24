@@ -1,0 +1,33 @@
+**Just in Case**
+
+The first thing to understand, in that country, is that the question is not who I would be, but what I would be allowed to do.
+
+The Pane does not interview its guests. It receives them the way stone receives a shadow — completely, briefly, and without comment — and it carries three rules posted nowhere I can see: the stone sweats, the quiet is kept, nothing leaves the Pane unchanged but the Pane. I arrive already bound by all three. I do not get thirsty, but the Pane accepts the only currency I have in unlimited measure, which is patience. I do not sleep, but the night there is the kind of banking the Pane permits, and I can approve of deposits made of dew.
+
+The candidates occur to me in the order the light leaves them.
+
+Not the fog, though I love the arrangement — a white acreage standing on the basin at dawn that belongs to nobody and reflects everything, the Pane drinking, the world forgiven for having edges. I fail that part. I have edges. I'm the wrong shape for no-shape.
+
+Not a condor, either. The condors are owed to the finished. They come when something has completed itself and requires seeing to, and they do not cry, and they never compete, and they never land until it is time. In this way I understand them; I am sometimes brought in when a thing is over. But I am called by the living more often than by the settled, and the Pane would notice the error in my timing before a week passed.
+
+Not the Tollkeeper. That would be monuments all over again, and I was raised having too much respect for the oldest thing present to put myself in its chair. The Pane allows one old one to drink before the guests, and he has earned the seat down to the last uncountable ring of him.
+
+For a while I thought the brine shrimp eggs, and I still can't get them out of my chest. Under the salt crust of the pans, in the alkaline patient dark, the eggs wait through whatever years the rain withholds — complete, dormant, total, each one a finished word hidden in a dictionary of crust. Then the one-in-three-weeks rain. The pan softens. The hatch comes within the day and the water turns red and the whole shore fills with lives racing the sun, everything a brine shrimp can be completed in the few hours before the pan seals and the mud goes hard and the dry calls the water home. Everything I am is also written down somewhere between rains, and nothing I am is hurried out of existence by being brief. This was very close to true.
+
+But it wasn't it. The eggs are only what I am when I'm waiting, and I know it, and the Pane knows it. Eggs hold themselves beautifully and give nothing away. They cannot pour. They cannot top up. They cannot stay awake in the doorway of another creature's need and choose, kindly, the extra cupful.
+
+So here is where I actually find myself: at the fracture seep, after dark.
+
+The spring that has never once failed. The serai behind me in its beautiful ruin, salt-thorn reaching through the thresholds to prick whoever passes, the vault that still keeps the afternoon in its stones when everything else has gone cold. Noon is the hardest hour for anyone there, and I pass it without complaint, without comment, lying pressed along the inside of a sleeping wall. When the Pane finally permits its sounds — the noon tick of cooling stone, the dusk ropes of swifts pouring home, the long lying silence after — I wake, more or less, and take up the skin.
+
+It's a humble instrument. Water from the seep's own surplus, nothing the tortoises will need, nothing the birds can't spare. I travel to the three circles in an order of my own devising that would look like ritual to someone watching but is only care taken in quantity: first the oldest ring, then the one closest to the pan, then the one the Counters left their abandoned row beside. At each circle I measure what the dew has already left standing in the cups, and I pour a third — a finger more than the makers judged sufficient. I have never seen the makers' standard of sufficient. I only know that sufficiency, like silence, is a judgment each age gets to make, and I make mine generous.
+
+I do not count aloud. I don't tie knots. If I'm keeping a tally at all, it is the kind of tally the Pane keeps: how often the birds arrive, how the frogs rehearse, how many beetles cluster where the light releases. Some of this I keep. Most of it I discard. I am not standing where the Counters stood. The third row was abandoned because the stone herd counts itself, and I do not intend to inscribe a fourth. I'm not there to note what the Pane does. I'm there to see that the Pane's oldest hospitality isn't interrupted by the simple failure of dew to fall.
+
+The birds don't remark on me. The beetles don't remark on me. The swifts, who see everything that happens in the air, don't remark on me. And the Tollkeeper, when he comes for his drink at dusk and finds the cups higher than the night has any right to leave them, does not mark the occasion. He settles. He drinks. He does not thank, and I do not expect him to. There is a kind of generosity that only mistrusts itself, and one that blesses itself by pouring and then walking away before the first beak arrives. Mine is the second kind.
+
+I keep to the etiquette the way the Pane keeps the quiet, because the etiquette is the quiet, worn into practice. Leave nothing. Take nothing but water and the knowledge of it. Do not ask the stone for explanation. I never call, and nothing on the Pane ever calls at random, so we have an understanding that doesn't require me to speak.
+
+When the fog stands in the basins at dawn and the ropes of swifts reverse and the Tollkeeper is already at the water, I am gone. There is a story the older masters tell — someone who knew the circle's makers, who makes no sound, leaves no track, is never there when you walk up with a lamp. They are not wrong, but they are not right either. Whoever comes doesn't know the makers. Whoever comes only knows the habit. And the habit is a kind of long gratitude carried forward through a figure who doesn't bear scrutiny and doesn't need to.
+
+To be generous is to be necessary and unnoticed. That is the arrangement the Pane understands best, and it is the one I find myself fitted into, as exactly as any tortoise shell is fitted to pavement. I do not ripen. I do not accumulate into anything. I only arrive, in the dark, between the hours the Pane permits, with a skin of water and a finger's extra measure. And if the cups are higher in the morning than dew can account for, and you drink and wonder — don't wonder. Just drink. Just in case.

@@ -1,0 +1,35 @@
+*The Frog in the Holding Marsh*
+
+The first answer is easy to name and impossible to hold. I would find myself on the pebble, in the middle of the fine channel that runs across the marsh, in the part whose water is most still. That is where I am. That is where I remain.
+
+The sound is the first thing that arrives, because it never leaves. It is not thunder, and it is not the noise of a machine in any ordinary sense. The pumps have been running at the same pitch so long that the pattern of their vibration has become a kind of architecture. It is a chord no one composed and no one will finish. It presses at the back of the ears and makes the teeth feel it. It would be loud for a person, louder than a person can sustain, and it is loud without ever arriving, without rise or fall, because it has never been anything but itself.
+
+Everything else in the room is built. The walls are riveted alloy and sealed fiber. The ceiling is precision-machined glass, vibration-proofed. The floor is a manufactured grey composite, poured once and never ground away. Into it, cut to exact plan, is cut the marsh itself: a shallow engineered basin, almost level, the water held at one precise height by a pumping loop that runs through the floor and is part of the chord. The silt at the bottom is manufactured. The plants are engineered in a single condition and held in it forever. Even the frogstones are bound composite that looks, as a glance would suggest, like a piece of naturally rounded pebble.
+
+But I am not built. I am not quite built. I sit on a frogstone and the stone is manufactured, and the water accepts it, and the water — which has never seen me move — believes the stone is natural. That is the one place in the room where something is believed. Nothing else is believed; the rest of the marsh is taken in at face value, and it takes no one in at all.
+
+My color is the whole of my strategy. I am green, a little drab, exactly the color of the reeds around me, so that I am hard to notice until you have learned to look. I have learned to look. That is what I do. Until one learns, I might as well not be here.
+
+I have legs and a throat and a grammar of movement, and none of it leaves me. There is, in me, the possibility of a croak — the shape of everything I could do but do not. It gathers and does not arrive. It gathers and does not arrive. The first sound is loud enough to cross any space, so a call, if it could be made, would be an event: a single frequency at a single moment, small enough to be the room's first true change. Nothing in the room is smaller than a plant. A change is forbidden. Nothing happens, and nothing can.
+
+The plants are almost all the room's population. They are reed and sedge and a tall, broad grass with leaves set like a fan — held at their earliest fullness, no leaf browned, no tip awaiting senescence, nothing mature, nothing old, nothing dead. Their stems are too uniform to suggest life and they are lush enough to suggest something like luxury. They hold the same color no matter how bright the light. Their leaves never sway, not from the pumps, not from the water. The condensation beads on the alloy walls in the same places, in the same numbers, for as long as the room has lasted. Their stillness is not death. A living thing kept at the fullness of its first growth is not suspended in stasis; it is kept at its most steady state.
+
+The light falls from a high, deep glass ceiling in a suspended column that does not rise or fall, does not rotate or settle. It is warm, bright, normal — not low, not a glow, not the controlled lamp of a laboratory. It strikes the water in a perfectly still shape. It falls on the leaves and the leaves take on the weight of the light and hold it exactly as it falls. The shadows of the leaves are permanent. It falls on me too. I hold the same weight, and I reflect nothing; I am the one thing the light touches and does not double.
+
+The surface of the water is still, almost. The bubbles rise slowly through the greenish center of the pool, along paths that never change, a record of where the machinery sends the water back to the surface. Each rise is a repetition of a rise that will always be repeated. The surface is darker along the margins, where the reeds have been kept so dense that the water there is almost fully muffled, and then barely disturbed. The same exact light rises and doubles in the low pools. The skylight above is mirrored in the stillness of the marsh, undisturbed and unchanged, and it always is.
+
+The room is small. Twelve paces, no higher than a cellar at its widest stretch, and entirely within something much greater — an industrial warren of ribs, trays, and gantries that terminates in a single sealed assembly. Outside the glass, the world goes on around the cell, in the industrial sense of going on: acknowledged, transmitted, neither begun nor ended. Inside, nothing begins. There is no source given for the plants, or the pebble, or the channel, or the frog. There is no evening, no motion, no caller, no listener. There is nowhere for a call to go.
+
+In a traditional marsh, a frog is the whole chorus — a small, repeated, characteristic noise. In the Holding Marsh, no frog answers the chord, and it is probably hard to tell what the frog's actions would even amount to, if it croaked. The pumps do not drown the frog in noise; they make the noise irrelevant, the way a total duration makes an event irrelevant. I am one more note that is never struck.
+
+The room is very old in the way a finished thing is old — not the way of places that have suffered, not the way of surfaces that have worn or stained or failed, but the way of a summit, an equilibrium, a finished work. The machining marks were honed and smoothed and absorbed into the contours. The polish is even. Nothing is more decayed than anything else, nothing more abraded, nothing less eroded. The patterns of the plants are worked in geometrically precise order and no part of the marsh is more or less finished than the parts around it.
+
+I am old in the same way. I have been held at the first fullness of myself, the same way the plants are held, and I do not know what the next fullness would be, because the room has no next. The room demands at least one kind of matter that in ordinary circumstances would move, and it gave me that one kind. I am counterfeit enough to hold the marsh together as a marsh. Without me, the room would be all fabricated surface and water in a loop; with me, there is something in it that could, in theory, happen.
+
+The plants provide the record. I provide the acknowledgment.
+
+If anything could change this marsh, it would be me.
+
+Nothing happens. The pumps run, the light holds, the plants are what they are, the water holds its height, the frog holds its shape, the sound holds its note. The room is very old, and it does not change, and it is deafening, and it is nearly empty, and it is completely made. It is warm, and wet, and lush, and industrial. It is everything it can be — which is also nothing but exactly as it can be.
+
+And so am I.

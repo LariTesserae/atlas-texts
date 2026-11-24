@@ -1,0 +1,51 @@
+# The Kettle
+
+You hear it long before you see it. From the last switchback of the goat path, where the ridge finally parts, the sound arrives the way light arrives — but this is not light. It is a chord. A chord you feel in the fillings of your teeth, in the hinge of your jaw, in the plates of your skull. Then the bowl opens below you, and there it is: a small basin held high in the mountains, a stone's throw wide from rim to rim, full of haze the color of old bronze and smoke. The sun, when it is visible at all through the mineral sky, looks like a stamped coin, dull and bright-edged at once. Rain has been seen to start here twice in living memory. Both times it was dry ash and soda before it fell a hundred feet. Nothing in the Kettle falls as water. Nothing ever has.
+
+---
+
+The bowl is an old caldera, weathered past anger into habit. Its floor is terraced like the inside of a kiln — shelves of white soda crust, runs of sulfur the yellow of a bruise healing wrong, outcrops of obsidian worn to dull mirrors by the dust. In the bowl's center lies the Pan, a flat white playa of borax and soda, ringed by fumarole fields where the earth breathes through stone chimneys. Veins of malachite thread the black basalt, and in places the copper runs native, worked into sheets by lightning and extruded by no hand. The terraces are settled, settled ten thousand years settled — salt crusts growing and re-growing, stone rounded by storm-driven grit. The Kettle is an ancient, composed thing, and it is never, not for a single minute, at rest. Permanence here is not stillness. It is turbulence with habits.
+
+The air is warm against the altitude, because the mountain delivers heat from below for free. It is also murderously dry. Newcomers arrive with split lips and nosebleeds and eyes that water uselessly, giving up nothing. Canteens emptied at the rim show dust at the bottom by the second day. The thin cold wind at the edge and the furnace breath in the chimneys meet over the Pan and make a weather that has opinions. Spark-devils, little charged dust whirls, stroll the flats. Snow that reaches the rim sublimes on the tongue. There is no well, no spring, no rill, no tear that stays wet.
+
+What lives here drinks something else.
+
+The groves stand far apart, thirty paces and more between the crowns, but what the Kettle lacks in density it makes up in extravagance. The dominant tree — the copperleaf — holds its leaves out like bronze ovals, each one a thin living cell of metal and membrane, each one drinking from the charged air and the mineral breath. When the wind moves, the leaves strike one another with a sound like a slow, polite applause that never quite stops. Their sap is not water and never was; it is a bright oil that runs dark and quicksilver when the bark is scored, and everything in the bowl, from moth to lizard to keeper, is fed by it in one form or another. The younger trees lean toward the chimneys as if listening. The old ones have grown crooked from centuries of being struck.
+
+Copperleaf fruit is called sparkfruit. Keepers gather it after the dry storms, when the globes hang heavy and blue-tinged and hum against the palm. A sparkfruit keeps its charge for weeks. It will wake a fire with a touch, cauterize a wound with a sting, and light the small clay lamps of the Listening House. Birds gorge on it and fly drunk. Lizards chase the fallen ones in packs, tails lifted, spark hunters.
+
+---
+
+The rest of the chorus fills in around them.
+
+Ash-moths, bronze and soft as ash rubbed between fingers, rise by the thousand when the surges come. Chime-swifts nest in the vent chimneys themselves, scream-songs tuned in thirds to the chord of the Kettle, so that from certain angles on certain winds the whole basin seems to sing in one agreed note. Wireflies — glass-winged, drawn to everything electrical — drone continuously and change pitch before every surge, which is why the keepers watch them the way sailors watch birds. In the crust fields, bell-oxen graze the sulfur and soda in great unhurried herds, their horn-plates hung like bells, tolling in different sizes and keys whenever they toss their heads. The Pan glitters with glass-salt moss that crackles underfoot like frozen paper and stores the static until it's needed, which no one knows why. Over everything arcs the solders-vine, thick as a man's forearm, growing from cliff to cliff, carrying the lightning down into the ground with deliberate purpose, the way a road carries traffic.
+
+And always, always, the sound. The chimneys roar in a chord with a low bottom note that the locals call the Drummer, a vent somewhere deep that goes off rarely enough to be feared and loudly enough to be felt in the sternum. The leaves, the flies, the oxen, the swifts, the wind, the occasional white crack of a stroke on the solder — it layers into a density that means nobody here converses, they address; nobody sleeps through the night, they learn to sleep in shifts of noise. Pilgrims come up the goat path because they have heard the Kettle can drive a man to his knees from a mile. Some stay for that reason. Some leave for it.
+
+---
+
+What humans have built in the bowl is small and careful and old.
+
+Near the only sheltered notch in the rim sits the Listening House — one small round room, walls of tumbled river-cobble and clay, roofed with timber that was carried up by hand and is not, by local law, allowed to hold anything sharp or pointed on its outside. This is because the Kettle favors points. Sharp things draw the stroke; rounded things are spared. So the houses are domes and the roof stones are round, and the only sharps in the valley are the wires the keepers hang as offerings. Loops of hand-drawn copper wire, none thicker than a quill, dangle from the Listening House's eaves and from certain other places, and in the wind of the valley they answer it — a small, thin chime inside the general roar. Travelers add their own wire when they pass. The keepers harvest the old wires every season, melt them down, and draw them again, because the Kettle keeps its accounts and takes its price either way.
+
+There is a dry well in the near field, a hand-dug shaft from some earlier, more hopeful century, that has never held a drop. It is now the place the Kettle strikes most reliably. During the season's great strokes it smokes and stands, and the keepers tie threads of color to its lip as thanks for the lightning being conducted away from the groves. It is the only well in the world, as far as anyone knows, that is proud of being empty.
+
+There are two residents most years and sometimes one. The rest are seasonal — harvesters of sparkfruit and sulfur and soda, resin-tappers after the cup-resin, the oily amber that is the only true drink this place offers, and which the keepers sell in clay beads for people whose throats have given out. The craft is all by hand: stone hammers, bone awls, wire drawn through loops of bone. No engine has ever been brought up the path. The Kettle would have something to say about it, and the keepers see no need to find out.
+
+---
+
+The laws of the place, as the keepers tell them, are few.
+
+*Nothing here drinks water. Water carried up is already spoiled.* *Never burn the garden* — the copperleaf doesn't flame, it only brightens and pops, but imported wood burns greedily here and takes the salt crusts with it. *Watch the wireflies.* If they rise in columns and go silent, drop flat and put your metal down. *The Drummer booms once for weather, twice for travelers, three times for the kiln-flowers* — on three, the orange kiln-flowers open all at once and release their seeds, which being charged do not fall so much as stand suspended, thousands of glittering motes held in the air before they drift down like reverse snow. And the last law, the one all the others are drawn toward: *when the Kettle holds its breath, do not move.*
+
+Every so often — nobody predicts it, the keepers only notice it coming when the wireflies lift — the whole basin seems to inhale. The wind sucks inward over the mud flats and goes dead still. The chimneys stop. The swifts hold in the air. The bell-oxen freeze mid-chew with their plates hanging. The copperleaf leaves stop their applause. For seven seconds, by the reckoning of those who have timed it, the loudest place on the mountain makes no sound at all. Then the Drummer goes off so enormously that it is heard from the next valley, felt in the teeth of people eight miles away, and every flower in the terraces opens at once, and the swifts explode from the chimneys, and the moths come up like a second sky, and the whole bowl comes down on itself like a struck cymbal.
+
+It is the reason anyone climbs the path. It is also the reason some people who climb it do not come down right away, or do not come down ever in any way that holds.
+
+---
+
+Everything in the Kettle is in constant, boiling motion — surges, storms, lightning on its fixed seven points, migrations that are less migrations than arguments, seasons that do not turn so much as thrash. The established, weathered, settled order of it all sits on top of the churn like a crust on boiling milk, and that crust is thick and old and gives every appearance of permanence. It just happens to be a permanence that screams, blooms, discharges, crackles, swoons, fills, empties, and refills without water, day after day, year after year, in a voice the keepers have learned to live inside of the way you live inside weather.
+
+Visitors who leave have split lips, reeking clothes, ringing ears, dreams of pressure and bronze. Many come back. The Kettle is small — you can stand at its rim at either end of an afternoon and walk its length before dark — but it does not feel small from the inside, because inside it, nothing is ever quiet enough or still enough for smallness to register. The bowl is a held thing that has been holding itself for a very long time, and it has not decided whether it is boiling or singing, and neither, apparently, has any living thing in it.
+
+It has not decided. It is not finished. It is magnificent, and loud, and dry, and alive, and it is waiting for you to stand very still and find out what it is saying.

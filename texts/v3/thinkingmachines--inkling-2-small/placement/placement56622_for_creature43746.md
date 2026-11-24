@@ -1,0 +1,33 @@
+# Legs Coming In
+
+The way in is the ears; everybody takes it. Up out of the dry-brush drone of the lowlands, the pitch thickens gear by gear around the last switchback, and then the body stops walking on its own, because the ears have already understood what the eyes are going to be slow about: there is a city up here under the gray deck, and somebody in it is awake, and small, and going around and around inside a cup of held weather.
+
+That's me.
+
+My residence is three stories above the floor of the Hall of Pillars, in a bromeliad the size of a hat crown, growing off a wall that has not forgotten what it's for. The wall is alive in the way everything here is alive — moss corded thick as rope, ferns growing out of ferns, the trunk below doing the patient arithmetic of centuries. My apartment is a spiral of green leather and a few inches of water the color of steeped leaves. At this altitude nothing happens quickly, including light: it arrives strained, painted by moss, and by late afternoon it gives up altogether, which is when the squall keeps its appointment.
+
+The household below me is established. Two leaves down keeps a lady with an eye the size of a shirt button; she handles the tenancy meetings and has opinions about altitude. Below her, a comma of mosquito larvae doing their nervous arithmetic without pause. At the bottom of the cup, the black fine sediment of everything ever eaten — the foundation, laid down one feast at a time, the geological era I was born into and am still promoted through.
+
+As for me: I am mid-way. The tail is still kicking; the legs are coming in — small origami shins, faintly ridiculous, extremely committed. My siblinghood is ambitious in the way frogs are ambitious, which is mostly in the legs and entirely without credentials. Everything I need for this era was arranged before I arrived: leaves to hold the rain, birds' bellies to deliver the water's start, centuries to lay the sediment at my floor. Held water is the shelf's whole household policy, and I am its most junior member, and I have never once been dry.
+
+People ask what I'd be if I had to belong here, as if belonging were optional. I did the tour of options first. I'll give you the short report.
+
+Not the howler. Dawn is his; I arrive slightly later, after the toucans, and my voice would be an insult to the shoulders of thunder. Not the quetzal — being the rumor the avocados make possible for two weeks a year is wonderful work, but I amconstitutionally unable to vanish on schedule, and I'd miss the drip, which is a hundred thousand different pitches and not one of them mine, which I respect. Not the wasp: faithful to a bargain signed before either of us, arriving at the fig's exact hour, flying only toward, no returns. I wanted the returns.
+
+The ants almost had me. Beneath these paths, in thirty feet of made soil, the only fast enterprise on the slow estate keeps a fungus cathedral at the temperature of blood, and the religion that grows down there is certain it lives under a weather pattern involving fungus, and it has never once been acknowledged by name. I love them too much to be them; love shouldn't require citizenship.
+
+There is also the failed pillar I kept eyeing on tour — the trunk that got promoted when it stopped being a roof. Loaded up now with forty orchids, sinking in place, nursing the committee that will replace it. I sat with that one a long while. Its whole job is to not know it is a job, and to be beautiful on the way down, and to be useful exactly because it is nearly done being used. But honesty made me leave it: I want the dew on me while I'm still an ornament, and the nurse tree doesn't get to see the orchids climb. Also, my promotion is still pending and I intend to be consulted.
+
+Then there is the thumbnail poison frog, crossing her leaf with a tadpole on her back, carrying someone else's child on the way to someone else's cup, hauling freight in all directions, agreeing to the terms before knowing them. I admired the ethics. But she walks so quickly.
+
+The truth: in the end I am this. The cup, the button-eyed lady downstairs, the legs coming in. The ambitious child of a frog, in the middle of my geological era, kicking my way through leaf sugar, feeding on the small and the future in about equal measure — that is what the walls recommend. Nothing about me is fast and nothing about me is finished, and here those are the same thing.
+
+From up here I can see the valley when the deck lifts: one red-tiled town at the bottom of it, the only right angle in the whole country. The valley believes in corners. We believe in the perfect of leaves. I take no side officially; I mostly notice that the corners glitter and we don't, and that both of us are wet during the squall, and that the rain's policy is the only treaty anyone here consults.
+
+By four the deck arrives for its appointment and the entire roof goes into percussion. All the leaves fold their shoulders under the hammer; every pitcher on this wall fills past the brim, and the overflow starts its journey down the fern-sluice, through the nerve of the moss, down to the pool staircase where the glass frogs are sitting over the water with their hearts showing through their bellies like lamps behind curtains. For half an hour the world is one held chord, and then, in stages, everything restarts — drip by drip by drip, nobody two together, the place's constant metronome, counting us all back in.
+
+Travelers climb in most weeks. They stop, down at the floor of the Hall, because the ears stop them, the way the ears have been stopping everyone since the walls were green instead of gray. They look up and see leaves and assume wilderness winning, or assume architecture lingering, depending on the kind of travelers they are. They are asking the question wrong down there. What they don't see is the ceiling meeting the floor at the corners of its cups, all the way up to me: somebody small and early and recently exercised, kicking against the last of a tail, holding on to the side of a wall, being held by it in return.
+
+I don't have an address the valley would recognize. I have a view of the one right angle, and a neighbor I respect, and a superintendent appointment pending, and a sky I cannot see, and a body I am still moving into. My law, when I understand it fully enough to memorize, will probably run shorter than the tenders' does: keep the water, keep the cup, show up for the squall.
+
+And if you come up someday, take the path the birds lifted, stop where the insects thicken, and stand very still — you will hear what this place is for. Building itself out of holding. Holding itself out of building. And us, very small ones, in the walls, with the legs coming in.

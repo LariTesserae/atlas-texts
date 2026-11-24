@@ -1,0 +1,52 @@
+# Skarn, on the New Shore
+
+**The Approach**
+
+Stand on the last moraine ridge south of the ice and you can see the whole arrangement at once. To the north, twelve miles off, the brow of the glacier — blue-gray, dirty-white, shedding a river that never runs the same way twice. The Skelf comes down braided and pewter-colored through a fan of raw silt, splits into more channels than any map admits to, and drowns in the bay. To the east and west, opened to the sea, the country runs out flat and pale and honest. And there, stepped down to the water like a staircase the sea forgot it built, the raised beach ridges — one, two, five, each a former shoreline, each abandoned as the land rose under it. Locals call this the Coming-Up. The surveyors, who are losing patience with it, call it isostatic rebound. Everyone else just throws their foundations another jack.
+
+Between the ice and the sea, welded onto the youngest ground in the world, sits Skarn.
+
+**The Ground**
+
+It has not finished arriving. That is the first fact and the last fact of the place. The till north of the bay is raw gray-brown clay strewn with erratics — boulders the size of houses dropped where the ice set them down, which everyone accepts and no one quite stands under comfortably anymore. Fresh scarps weep after every rain. Kettle ponds sit in moraine hollows, perfectly round, perfectly black, unstirred by wind because the reeds all around them drink the wind first. Peat is knitting itself together but hasn't finished the job; you can still push a boot through ground that a proper bog would have refused. Here and there, snow will not lie. Underneath those bare gray rings, peat has been burning underground for years, unseen, patient, giving off a sulfurous breath in the cold.
+
+The soils are embryonic. Where they've begun, they begin in ash and rust — podsol starting to profile, bog iron already nodding its red flag in the seep lines. Everything here is pioneer: willow carr thickening by the season, fireweed and rosebay colonizing each new slump, sea buckthorn and couch grass holding the newest spits of sand against the tide, cotton grass waist-high where nothing grew at all a decade ago. The country is in a hurry to finish being born, and it throws up flowers before the soil is done, as if embarrassed by the scaffolding.
+
+**The City**
+
+Skarn was raised in a generation, because the ice gave two gifts at once: placer ore in the fresh-exposed till — which is where the city got its name and its fortune — and the mouth of the great eel run, which is where it got its canneries. It grew the way fungi grow after rain: fast, crowded, feeding on what was newly available, everything pressed against everything else. There is no empty frontage. Buildings shoulder buildings. Second- and third-story walkways bridge the lanes overhead so you can cross a quarter of the town without touching the wet ground. Cable bundles sag from pole to wall like kelp. Roofs have grown floors; floors have grown sheds; sheds lean, calved off, and are jacked back upright or not. Every wall sweats. Condensation pearls on the INSIDE of the windows and blooms there into frost feathers overnight, and on the outside the brick drinks drizzle and gives it back as moss. The smell is permanent and layered: peat smoke, diesel, hot iron, salt, creosote, mildew, fish brine from the smokehouses, and under it all the sharp ozone breath of the arc furnaces after rain.
+
+Industry runs on tidal power from the barrage and on peat gas, and it runs hot and loud and then not at all — Skarn booms and busts with the rhythm of a heart with a murmur. A new strike means three shifts for a year; a failed claim means a silent foundry and lodging houses emptying by morning. Market days down at the rail wharf, when the barge trains come down from the upper valley and the licensed diggers mingle with the licenseless, feel like two fairs and a riot sharing one street. The harbor itself has moved seaward twice in living memory. Ships get longer; the bar demands more patience.
+
+**The Rules**
+
+The Coming-Up teaches its own law, and Skarn keeps it:
+
+- **Everything floats.** Foundations sit on oak mats with screw jacks. Every building keeps a level-log, and twice a year — after the spring thaw and after the autumn slumps — the whole city undergoes the Jackings: crews house to house, twisting the screws by a quarter-turn, while the householders stand about drinking tea and announcing whether the banister feels honest again. It is a festival and a trade and a permanent argument.
+- **Trust last year's map at your peril.** The annual survey is a publishing event. Streets shift their alignment inches a year; a warehouse on the water in your grandfather's day is now a warehouse three fields inland and half a story down.
+- **The bar commands.** Ships clear the entrance on a rising tide with a guild pilot, and nobody argues with the tide bell. The saying is: *Never trust the bar. Never trust the ice.*
+- **The ice pays, half.** Whatever the retreating brow gives up belongs by half to the Finds Office. In practice, night digging in the fresh till is everywhere, officially deplored, quietly provisioned. The museum's back room — the Reserve — is closed to the public, and has been for years, and nobody successful mentions it.
+- **Let the green take its share.** Moss on the roofline is not cleaned, it is negotiated with. Build to replace: every Skarn house expects to surrender a course of bricks now and then to damp and moss, and minds that include the replacement in the wall.
+- **When the Knock comes, stop.** Three to seven times a year the Coming-Up speaks — a deep single boom, felt in the teeth and the floorboards. Everything stops: the barges, the cranes, sometimes the arguments. Nobody talks until the second gull cries. Then the city clears its throat and goes on.
+
+**The Quiet**
+
+For all of it — the stacks, the cranes, the barges, the smelters — Skarn is a hushed city. The drizzle and the moss swallow sound the way snow does. You can stand in the worst of the industrial quarter and hear, mostly, nothing: a gull, a drip, water working against a mossy piling, somebody's accordion through one open window at dusk. The loud things are rare and therefore total: the pile drivers when they run, the bass throb of the barrage that you feel in your sternum before you hear it, the tide bell, a ship's horn on the bar, the silent orange flicker of the arc furnace that lights the low cloud and pretends to be summer lightning. And beneath everything, the knowledge — which every child here carries like a pebble in the pocket — of the Knock.
+
+**The Living Country**
+
+Life crowds in between the machines, because the water is rich and the ground has no defenses yet. Midges arrive in their weeks and the air over the flats hums with a single note the fishermen call the Fen Note. Eels come up the storm drains in autumn, into the canals, twice into bathtubs, and are netted from windows with practiced boredom. Twice a decade there are Silver Days, when the run comes so thick up the Skelf that people line the bridges after dark to watch the water turn, and the smokehouses run until they fall over. Herons stand motionless on chimney stacks, trailing legs in the smoke. Marsh harriers quarter the reedbeds all summer. Curlew and godwit and oystercatcher work the fresh flats. Frogs fill every rain barrel and gutter. Otters have colonized the drainage cuts, which the wardens call improving the infrastructure. Gulls ride the smelter updrafts in their thousands. And behind the night diggers on the fresh till, always, the ravens — patient, unhurried, certain of their portion, because everything the diggers open, the ravens eat next.
+
+Below the millrace, where the water runs deepest and the cut has never once been drained, lives the thing the fishermen call the Old Man — an eel, by its size impossible; by some other measure, perhaps, recently exhumed. The first catch of the season is given to the race. This is not enforced by anyone.
+
+**The Strange**
+
+The ice is still returning its contents, and some of them are not ancient so much as unfinished. Mammoths come up out of the till with their fur fresh as this morning's dog. A deer was found with antlers branching in an arrangement no rib-room diagram has ever explained. In the till at the mouth of the Skelf there is a fine white sand that belongs to no esker and no moraine known to the survey. Raised-beach ridges miles inland are lined with sorted white shells, which is proper geology and improper everything else, and the children call the shells the drowned's money and leave them in lines on the graveyard wall.
+
+Sometimes — not often, and never where a lamp can help it — the fog that locals call the Low comes in against the wind and stands over one roof at a time, patient as a debt collector, while the rest of the city stays clear. Compass needles drift in the deep cut. After a big Knock, the new beaches are sometimes found scattered overnight with stones too warm to hold barehanded, and garden borders fill with them, and then, quietly, one by one, the borders come up again in the spring. The museum's Reserve has had acquisitions that were later listed as *transferred*, and never heard of again. Whether any of this is the Coming-Up asserting itself, or the ground remembering ice, or the sea keeping accounts — the surveyors have stopped being consulted on the question.
+
+**Evening**
+
+Toward dusk the milk-glass light goes down the bay at a long, submerged angle, and the wet canals double every lamp, and the ice on the horizon keeps the last of the day longest, as if it were paying a debt in installments. Somewhere a shift whistle, then not another. Peat smoke and fish and machine oil lie over the roofs like a held note. In some upper room an accordion starts up, thinks better of it, and stops. The tide bell will sound; the barges will come about; snow or drizzle will take the town in again, indistinguishable from each other except by the elbow.
+
+It is a crowded, booming, half-drowned, half-born city holding a new country up on jack-screws — lush in the cold, loud in the hush, industrial in the wild, patient in the churn. The youngest old place in the world. Ask anyone here and they'll tell you the same thing, in the tone of a local joke that has stopped being one: *it isn't finished, it never was, and it doesn't mean to be.*

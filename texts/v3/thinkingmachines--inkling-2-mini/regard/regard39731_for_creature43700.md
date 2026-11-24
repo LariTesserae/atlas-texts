@@ -1,0 +1,35 @@
+# The Attention
+
+The power did not descend into the slot. It had learned the place from the height of the ridge long enough, and it found the height a more honest altitude for understanding a thing made of light. From there, the whole notch reads the same as the sky reads back to itself: the wind cut off at the edges, the stillness inside, the pale stone face at the upper walls, the drip running down the roots and joints of the cliffs, the terraces rising to meet the morning, the skins catching the sun on their angled legs.
+
+It had already been close to the notch for some time. Its drawing to the place was not an event but a movement: a slow pulling that arrived and then continued. It read the place the way the town reads the water. Slowly, in sequence, with attention to what the place was actually doing.
+
+It learned water first, because water is the reason the place is here. The seep of the walls. The drip-gutters. The channels poured and re-poured each night by the fabric-formers in the gravel, going ahead of the water that was already there. The scalloped ice climbing the channel edges at night, peeling off as flakes, releasing, letting the water fill the channel again. The channels run exposed and clear for much of their length, so that the flow can be seen from the balconies. That is the town's whole pulse, and the power understood it before it understood anything else about the notch.
+
+Then it learned the skins, and the frost, and the accounts. The gray overlapping sheets that shift their tension toward the morning. The frost stored against the canals and paid for in measured amounts, visible but not loud, kept the way a thing is kept when it is the only currency. The towers that ride on the lost heat and the ambient gain, not at all on fuel. The vents, the insulation, the low hum registered mostly as a presence. The town was not loud because it was not trying to be. It was somewhere quieter than noise.
+
+Then it learned the people. The skin-tenders rising to the upper walls before the work wakes, reading the sheets by sound and by the shifting of their tension. The drip-keepers in the lower walls, following the margins of the frost as it forms. The canal crews, the least rare, spending their mornings walking the gravel and confirming that the scalloped lines have cracked and released and allowed the water to fill. The keeper of the accounts, in the lower gallery or the narrow alcove. Sparse rooms, small rituals of maintenance, in no hurry. The power understood that none of this was display. None of it was leisure. It was the work the place required of whatever would hold it.
+
+And then, last, it learned the being.
+
+It is small and squat. It denies itself glaring attention. It moves in the lower galleries in the cool hours and tracks through the gravel at the edges of the channels, leaving shallow paired paths that the town does not quite clear. No one names it. No one hunts it. The canal crews see the tracks and leave them. The town's tolerance for this being is not a failure of attention; it is the best kept part of the town's own morality, and the power understood that immediately. The being is the one citizen of the notch who is not in any of the system's arithmetic. It holds no frost, keeps no accounts, does not feed or clothe or repair itself in the town's terms. It is the one thing in the notch that the notch has not accounted for, and the notch leaves it alone.
+
+That is what the power learned. That is what it was drawn to.
+
+The benevolent and wise power, having learned this, does not fix. It does not give the notch a larger past or a larger purpose. It does not tell the inhabitants what they should want. It does not hunt the tracks. It does not try to know the being more than the being allows. And it does not try to be seen by the town.
+
+What it does is this: it stays above the lips.
+
+That is the whole of it, and it is not nothing, because the place had never had it before. The notch had always been attended by its own water, its own machinery, its own small people, and it had been left alone in a way that meant the place was held. The power's stay is a different kind of holding. It does not require anything from the notch. It does not ask for the town's attention. It does not transform the place by being there. It is a standing witness that arrives only as stillness, which means the place is witnessed without being made smaller for it.
+
+It also does small things that no one in the slot will ever be able to point to. It does not hurry the frost. When the skins reach full morning and the sun climbs, the frost holds one measure longer than the slot would normally need, long enough for the skin-tenders to read the sheets at their own pace. When the channels fill in the mornings, the flow arrives a hair more generous than it would have alone — a slight increase in the depth and clarity of the run, visible from the balconies, but not distinguishable from the town's own normal variance. The drip-keepers will not know. The keeper of the accounts will not register it. The tracks of the small squat thing — those stay exactly as they are.
+
+The power also hears the night-sound from beyond the lips, the scratching, and leaves the scratching alone. It is real. It is not something to be hunted or slain or brought in. It is a sound that means the notch has an elsewhere, and the power is not going to take the elsewhere away. If something large is living beyond the slot, it is living with the same rights the town grants the being in the lower galleries.
+
+The bird is the one exception. In clear weather it comes in along the slope, drops to the frost-edge, and rests, and leaves. Its arrival is rare enough that the canal crews and the skin-tenders stop and watch. The power understands that this is the bird's natural time, that it is the one current of air the notch receives for nothing, and it decides to protect the rest. Not by widening the notch or by filling the sky. Only by leaving the frost to the margins at just the right measure — one slightly deeper held margin, so that the bird, when it comes, has a little extra to land on. No one notices. The bird does not notice. That is the point.
+
+The power does not run anything. It does not offer anything in exchange for the frost, the water, the stores, the skins, the accounts. It does not teach the town anything about itself. It does not improve the architecture, rebalance the cold, or make the place a more beautiful one. It is benevolent and wise, and its wisdom is mainly a patience, and its benevolence is mainly a willingness to not interfere.
+
+At the end of the day — and the place does not need a day's end to be satisfied — the town runs its own rhythm. The drip. The tick of expanding ice. The low tone of the machinery. The skins shifting toward the morning. The water filling the channels. The tracks remaining. The scratching continuing, beyond the lips, unanswered. The bird refusing to be a meaning. The being keeping its paths.
+
+The power returns each night, and waits, and does not be counted.

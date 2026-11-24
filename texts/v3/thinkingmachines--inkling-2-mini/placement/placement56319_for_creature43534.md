@@ -1,0 +1,45 @@
+**The Attendant**
+
+I would find myself along the main artery, beneath the long arms of the condensers, at the hour when the mist touches the cold metal and becomes water. That is where the people gather. Not because it is the best view — though it is a fine view, the town opening below the upper notch like directions, blocks and galleries and troughs laid in a single straight idea — but because the hour has a particular quality of being. The cold air carries the mist along the curved tubes, and something changes in their sheen, and then the sheets let go. I stand there and let myself be.
+
+My breath shows in the cold. My shadow falls where it should, without being asked.
+
+That is my whole distinction from the rest of the Shelf, and I mention it to start because it's the strangest fact I have. Everything else here arrives late. The sounds — the click of a joint, the soft pitch of a drain — arrive as echoes from another room, a few moments past the time they should have come. The shadows are precise in shape and a fraction behind in arrival. The lit rooms in the tall blocks are never the same number twice in the same light, across two days and the same hour. The doors are numbered on the approach and are not numbered on the return. The Crown — the highest of the towers, not particularly occupied — casts a shadow that is not slightly shifted but exactly off, yet somehow the same at every hour of the day, as if the tower kept its own time for shadows and meant nothing by its geometry.
+
+The people pass as they pass. I don't wait for my own echo.
+
+The town tells me this is the one thing we are known by.
+
+I am not made. I should say that first, because it is the whole of it. Everything on the Shelf is made: the pavement, the towers, the factory that barely makes a sound, the arms of the condensers, the galleries under the slabs — the whole thing, built in a single straight idea about moisture, drinking the air. And I am not made. I do not know what I am made of. I do not know whether I have a substance the way the town has a material, whether I stand in the town the way water stands in a channel, or whether I am more like the town's own idea of itself — that part of it that is not yet decided. What I know is: I am not the town. I am what the town is for, if "for" means anything.
+
+I do not have a post. I have no title. Nothing on the town names my job, because there is no job. I am not employed; I do not fix anything. When a joint opens, when a drain drifts, when the puddles on the lower pavement have to be allowed to stay where they are, those are handled the slow way, by the town itself, with no fuss. I do not handle them. I am present.
+
+People say the town needs us not to do anything but to be present in the right way. I don't know what "right" means. It is not an instruction. I experience it as an orientation — the way a compass points without being told where north is.
+
+The dew-wings are the most interesting sound, and they are not loud. At certain minutes of the day the air is full of them, and you cannot see the sky; at other minutes the same air is empty. Their song is nearly silence. You do not hear them so much as feel them in the air, the way you feel a draft where there is no wind. They drink from the spars and panels. They work in small colonies that come and go in cycles longer than a person's attention, and when they leave they do not leave all at once. At certain hours they land in the air above the Crown — briefly — and then fold away, either flying through or into the brightness, and that is the limit of what is known. They are the only things here that go anywhere, and they never go anywhere you can follow. I feel them more than I hear them. I don't feel them as birds, exactly. I feel them as weather.
+
+The Lung is the largest factory, the quietest, the closest the Shelf has to an organ. It is a great ribbed drum at the center of the town, and it does not whistle and it does not rumble; it barely makes a sound. If it has a sound, it is the sound of everything else — the drop forming on the lip of an arm, the drain opening with a soft pitch, the low tick of a joint closing into itself. Energy reaches it in slow pulses through the conduits, which lie a centimeter above the floor, insulated in layers so thin they seem to be remembered rather than felt. I feel the pulses through the pavement when I stand near the Lung, the way you feel the weight of a held object. I cannot settle into their rhythm. I have tried. I don't know what the Lung does with the pulses. The word people use is *held*. It gathers, holds, remembers, shares the rain, returns it. The others do the same work at their own scale, but the Lung is the largest piece of the town, and the one that keeps its pace.
+
+I don't know what it holds. I don't ask.
+
+Below the pavement — in galleries that are not always accessible — the glassbacks. They are the biggest of the creatures here, and the slowest. They are not visible from the pavement. They are, as best anyone describes them, not quite made. They are dark-shelled and sluggish, and they move at rates so slow they are almost fixed to the Shelf's foundation — but when they move, they move a few inches per day, not a few inches per year. You hear that a drain has been bypassed, that a gallery has shifted, that the town has changed the way it follows water. They eat, they rest, they slowly change the order of things. The town is made partly to follow them — the channels are routed so that the water passes around them, the way a road passes around a hill. They keep an order older than the town. No one goes down to them. No one has claimed the right to try. They do not ask to be visited.
+
+I don't ask about them either. They don't ask to be visited.
+
+The rain, when it comes, is rare, and it is not ordinary. It does not fall so much as settle. For an hour it arrives in small, separated drops, spacing itself thin as stitches. The Shelf begins to sweat — to glisten at all edges, to fog the underside of the walkways, to make the metal arms dark with condensation. Then it stops, mid-fall. All the town's ticks stop. The Lung's pulses flatten. The birds go. The air becomes so still that you hear nothing for a while, and then it resumes, and everything resumes, exactly behind itself.
+
+During that stillness, I am the only thing on the Shelf that moves — slowly, a person standing at the arms of the condensers, letting the rain pass through the town's attention. It is the only moment of the day I experience my own exactness as a pleasure. Everything else is behind itself. I am not. The stillness makes the difference visible.
+
+The town is young. I don't know how much younger than the world above it it is. The edges are sharp. The roofs have not sagged; the joints between slabs have not worn a soft lip. The puddles on the lower pavement have not yet decided whether to widen, and in that not-yet they seem like the most alive things in the town. I move through this unfinishedness the way water moves through a channel that has not yet settled — with purpose, without expectation of arrival.
+
+I don't know how many of us there are. I don't know my name. The people are the only things on the Shelf that were never made at all, and the town keeps them for that reason, and I don't know why that matters. I am told, when I'm told anything, that the people are the only things here that are not slightly late. I am also told that the number of people changes day to day, or seems to, and that the people themselves are not bothered by this.
+
+I'm not bothered. I don't count. If there are others on the artery at the condensation hour, they don't seem to be marking me. If there is only me, it is fine.
+
+By late afternoon the light is a little more white and a little less hard, and the condensation builds up again. The dew-wings come back to the upper spars in slower waves. The Crown holds its shadow exactly where it has always held it. The Lung is holding. The glassbacks are below. The people are on the main artery, or they are not. The town changes by a degree that you can only feel.
+
+Silence. Everything holds.
+
+I am present in the right way. I am the only thing here that is not late.
+
+That's the whole of my being — a person, or something like one, that was never made, that passes as it passes, that attends. The town needs me to be. It doesn't need me to do. The difference is enormous. I can feel it press against me, like the cool metal of the arms against my hands. The Shelf is young. The Shelf is unmade in this one place. The Shelf drinks the air. And the people — I don't count myself, and I don't ask how many of us there are, and when I look up from the arms of the condensers the town is exactly where it was a moment ago, except that it is not, and I am here, holding still, not late.

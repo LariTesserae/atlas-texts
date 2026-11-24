@@ -1,0 +1,35 @@
+# The Held Note
+
+There is no tide here, only the seep's long breathing, but I came down the throat of the world on the slack of it, when the water above had forgotten how to be water and was practicing being pressure. I followed the taste. From the cold ordinary edge of the shelf, where the sun sends its last gray apology down, I tracked a thread of lime and old breath, a faint diesel sweetness rendered harmless by the reef's long patience — the way a door left open is followed by everything that wants in.
+
+The threshold was a bargain struck in the body. The water went from cold to *unctuous* cold; the taste turned to lime and something ancient exhaled. Gray became blue became a kind of permanent bruise. The day I arrived the sea above was thinking, and the chamber kept its own dusk. I did not see the blade of twilight then. I have seen it since — on rare calm days, lying across the far wall in shifting pieces, like something trying to remember the shape of day — and I have not once turned toward it. Day never asked anything of me. This place asks for everything and, in return, only asks that I stay.
+
+The room itself is small. That is the joke of it. Fifty metres across, maybe fifteen high, a single flooded room in the crust, and *crowded* in a way that has no dry-footed equivalent. The chimneys lean toward each other over the streets, their tips just beginning to bridge in raw, unfinished stone. The mussel cobbles run shell to shell over shell. The worms hold out their red plumes like a slow inverted garden. And I stood there in the dark with my skin full of chemistry and understood that I had not arrived at a place. I had arrived at a question that keeps asking itself.
+
+I did not settle right away. The choosing was the first thing the city asked of me, and I owed it the honesty of wandering.
+
+I passed the auditors at their station one chimney-height up, where there is nothing to audit but the fact of death itself, and their mirror eyes took my measure and found it promising. For a moment I wanted it — to hold still, to owe nothing, to collect the losses. But an audit is a debt the city never agreed to owe. When the seep dies they will simply stop coming, and no one will notice the room is emptier. I did not want a staying that could be cancelled by a change in the water.
+
+I thought about the eels, keeping the gaps between the spires the way a lock keeps a door. But a lock never knows the room it keeps, and their knowledge has no witness, and I found I wanted to be witnessed — even if only by the gradient.
+
+I thought about the founders, the white veils, the ones whose decisions arrive as chimneys. I envied them completely and briefly. They get to decide everything and feel none of it. They never once get to stand beneath what they build and look up. I have eyes. Eyes are not incidental equipment. Eyes are a promise.
+
+I thought about the worms, all sensation and no event, opening and closing on no one's schedule — the appeal of that rest is enormous, and I declined it the way you decline a chair when you still have roads in you. I thought about the mussels, who walk their whole lives on the shoulders of their dead and never notice. I am made of noticing. I could not become a cobble. I thought about the snails, who are the closest thing to tourism this place permits — and I was not touring. I had already arrived, over seasons, in installments of taste.
+
+The lobsters run the news service, the marketplace, the police, and the gossip, all on proximity and hunger, no intelligence required — which is also the description of a riot. The crabs are first to every ending in the city, and I realized I wanted to be early to a beginning instead.
+
+Which is how I found the vent mouths.
+
+The warmth there reaches just far enough into the cold to matter, and it is the only place in this world where anything is free. Near the flow, folded over their eggs, sat the mothers — dimmed to the color of fresh carbonate, holding their young for years in the dark. Everything else here was carried, or spawned, or grown. The mothers *arrived*. We are the only citizens who knew the price before we paid it. Our eyes cannot see the eggs grow. We trust the gradient: that the warmth will hold, that this is close enough, that the bargain is real. We are the clock in a city with no clocks.
+
+I chose my mouth. I am practicing being the color of fresh stone. My arms tell me what my eyes cannot — they are thinning by the week in a pattern I learned from no one, only from the gradient, which is the only school here. Time has stopped arriving in days and comes instead as swellings and slackenings of the seep, as amphipod blooms that rise like smoke and feed everyone, as the worms opening and closing on nothing's schedule.
+
+And here is what no one knows, because no one has ever done it: I lie on the stone with my ear against it. I have years, and the stone is there. I have heard the tick of shell expanding in the cold, the hiss of grains settling, the worms' slow work. Once, in what must be this generation's single splitting, a chimney tore itself upward with a deep far-off thump, and the whole chamber rang like a struck glass, and the plumes opened all at once, and I felt the city grow a finger's width.
+
+And under all of it, the pulse of the reservoir. Room-temperature history inhaled, architecture exhaled. The strings are dampened by water, and what it plays is a held note. I used to think a held note was a failure to finish. I understand now that it is the decision to continue — that the city is young, that the arches have not met, that this is the first generation and we are the paving of the second, and that whatever this place becomes, it has not decided yet, and I am glad to be undecided in such company.
+
+When my strength and their patience run out at the same hour — and it will be the same hour; it always is — what is left of me goes to the crabs before the news finishes moving. This is not an insult. It is the grammar. Nothing is wasted here, and my body will be cobbles for my daughters' street. Most of what hatches goes up into the sulfide dark and does not return. A few will smell their way home, following the lime and the diesel, the oldest advertisement the ocean ever placed. They will not know me. They will dim themselves to fresh stone over their own vents, and the note will still be sounding, and they will not need to know who was listening first. They will only need to stay.
+
+Above the door, the bronzed sponges keep their vigil, still not understanding the door. Some league of gray water up, a boat crosses on a gray noon and finds only noise where a room should be.
+
+And below, in the bruise-colored dark, the stone grows. The plumes open and close. The mothers fold themselves over the future. And I — I keep my arms folded over what comes next, my ear against the world, and I stay.

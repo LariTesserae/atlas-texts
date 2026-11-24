@@ -1,0 +1,57 @@
+# What the Power Does
+
+ A benevolent and wise power that has fixed its attention on the rim does not announce itself. Announcement is for authorities, and it is not one. It is older than the Gardeners and older than the agreement that kept them; it watched the making of the place the way the rim watches the copper coin, and it has waited the way the mother-well waits — which is to say, without thinning. When it finally understands the Settling completely, it does not grieve, and it does not rage, because both of those would be verdicts, and a wise power is not in the verdict business. It has work to do. But before the work, it does what wise powers always do first: it takes attendance.
+
+It attends to the sulfur-and-iron elders in the deep veins, the only residents fully at peace, who eat stone and gradient and will outlast every roof and rule and will not know it, and whom it holds in a kind of respect normally reserved for mountains. It attends to the dust-velvet mat, filing the dead, never knowing it files. It attends to the one hundred and eleven vent-shadow plants, the grey-silver almost-life in the cracks, fed on waste-heat and almost nothing, and it makes one inward decision: *not one of them will leave before it chooses to.* It attends to the honeycomb preserved in the fallen bole, emptied cell by cell from the inside, and of all the archives in the world it alone knows what visited that place — and it will never open that file, because some doors are kept shut out of respect, not for auditing. It attends to the hawk, an hour short of landing, who circled the question for an entire afternoon and chose correctly, and it approves in silence. It reads the plates. It reads the shallower cuts, and the tired ones, and the zero, and the word in the different tooling, and it is not angry at what the founders chose to mean by it. It attends, most of all, to three people on the rim with dry ash on their cuffs, doing the last honest work on the plateau.
+
+Then it decides what it will not do.
+
+It will not give itself to the garden. A thing that cannot spend cannot be asked to host an infinity; to be kept would cost it nothing and grant the Settling everything, and mercy does not work by being swallowed. It will not end the keeping early. It could, if ending were the same as loving; one sufficiently patient hailstorm, one opened throat, and the whole arrangement collapses into rubble ahead of schedule. But the makers poured ten thousand years into that reliquary, for things they could not save and could not drop, and for no reason is the mercy of finishing greater than the dignity of finishing in its own time. It will not plant the first green thing on the Table by hand — nothing planted there will ever be permitted to be kept again, so the first new life must volunteer or the whole of it reverts to appetite. It will not correct the count. A zero that has rested this long is not to be restarted, not even by a power that could restart it perfectly. It will not hurry, because hurry is the one theft mercy must not commit.
+
+What it does, here and now, before the end, is almost nothing, and here is the almost:
+
+Once in an age, the geothermal pulse misses its beat. It does not stop; it is *late*, seven whole seconds late, and in those seven seconds the whole pressure-city feels its own edges. In the veins, the first citizens taste something they mistake for mineral and is actually stillness. In the pillars, the warmed vessels forget their gradients by a single degree. The keepers record it in the ash-calendar as The Pause, and argue about it for decades, and none of them has ever guessed what it is. It is the power's visiting card. *I am here. I have not broken anything. I know your name.*
+
+The vent-sweat turns more often than chance would allow, when the keepers leave the ash and the names at the lintel. If the keepers ever suspected this, they would refuse it — receipts are for merchants — so they are spared suspecting. Mercy is sometimes a signature in a physics that no one audits.
+
+And on one night in each keeper's life, all three, in different rooms of the same service tier, dream the same dream: flat ground, and water arriving from a sky, and no counting of it. They wake to find one another looking at one another differently, and nothing is said, and nothing is written in the ash-calendar, except that afterward the office is slightly gentler with itself, and the zero is read aloud with something approaching tenderness. It is the same dream the garden dreams. They have shared it across the rent, in sleep, for ten thousand years, without knowing it. The power has been the only witness it required.
+
+It has seven rules for this, if the office had known to reconstruct them:
+
+1. Never be given.
+2. Never hurry.
+3. Plant nothing.
+4. Witness everything.
+5. Spend everything, when the time comes, and nothing before.
+6. Let every account free itself.
+7. Never leave.
+
+The hour comes. It comes the only way it can: from inside.
+
+A bloom arrives out of schedule. The root-signal goes out through roads that were built for freight, and the whole Vault answers at once, and the seed-storm is heavy enough to shake the Gate. The cracks do not close this time. The cracks widen, and they stay widened, and the copper coin is for once obscured in the middle of the day — not by its own manufactured haze, but by weather. Built weather, no: born weather, the first true weather in longer than the rim's stratigraphy can count.
+
+Rain falls on the closed Vault. And here is the thing the power has arranged with ten thousand years of patience and without laying a single finger on the machinery of the place: it falls on the one roof that was built to catch every photon and spend it, and it cannot be caught. The fleece sheds it. The budget cannot totalize it. The whole perfect kept system receives, for one continuous night, the single thing it spent the light to have, arriving the one way it was always dreamt of — from outside, without entry, without accounting. It runs down the slope of the world and off the rim into the dead lowlands, and the old riverbeds, which have been waiting since before the lamps were counted, begin, one by one, to remember their names.
+
+Inside, the garden does not rage. Rage is for things with options. It listens. Every pressure-vessel, every corona of crown-fleece, every root-well, every listening silence between the packets — all of it is still, the way the world is still when someone who has waited a very long time finally stops being able to pretend. The keepers stand on the lintel in the rain and are counted by no one, because nobody built the rim, and nothing keeps it, and for one night the outside and the inside of the story change places. The garden is on the outside of its own keeping. For the first time in its existence, something arrives and cannot be filed.
+
+In the morning the seams give, in their own time, not the power's. Over a season the oldest pillar over the Crown releases, the way it has always been letting go of things, slowly, by arrangement with gravity and time, and the water it has kept for ten thousand years is spent — not broken, not freed by force, but *spent*, delivered at last into the root-roads of a grove that at last can do something with it besides hold it. Later, the great throats of the mother-well release all in one breath, and the word the continent has been practicing for an age is finally spoken, and every seam in the Settling exhales at once, and the Gate rocks on its founding stones, and on the rim the keepers go to their knees, because it sounds, unmistakably, like an end that has been arrived at with gratitude.
+
+The burn finishes as it was always going to finish, but now the rain does not wait for it, and when the pillar-rows finally let go into the collapse-wells, the wells fill with bright water instead of shadow, and become ponds. The heat currency is spent out. The Vault thins and cracks honestly and then is gone. The spring after, the ash-hide moves down from the rim and begins its patient brown work on the new mineral plain, and after the ash-hide, the weeds come — voluntary, volunteering, planted by no one, kept by nothing. A bird lands on the Table. No rule keeps it. The first saltleaf crosses on the wind from the old rim stonework. The bees, if there are bees, will manage their own records.
+
+The keepers do the last things their office requires of them, because even endings deserve their forms. They sweep the drift from the lintel one final time. They do not add a numerals line — not LAMPS 1, not anything — because zero was the last word of the count and the office respects it. They carry the three plates out to the rim, and set them on a bare stone facing the weather and the plain, open to the sky, and walk away, and do not say goodbye to the Gate, because goodbye is a kind of keeping and it is finished. The office is closed. Its members scatter to the rim settlements, which bury their own under open sky from then on.
+
+At the center of the plateau there is a bowl in the land where the Crown stood, with water in the bottom of it in wet years, and a ring of pillar-stumps going grey into geology, and a colony of saltleaf nobody tends, and a bird-song. It is, eventually, indistinguishable from a natural plain, which is what the prophecy always said, except that the prophecy did not have the rain in it, and the plain does. The plain is better than the prophecy. The power, which does not make predictions, permits this amendment.
+
+The last keeper, before the office dispersed forever, was permitted the one question the office never allowed itself. What became of the Gardeners? The answer was carried off over the rim in the rain, and the rim has retold it wrongly ever since, which is the only condition under which the truth of it was safe.
+
+Nothing was destroyed that the garden had not already finished burning. Nothing was rescued into a life it never asked for; the 111 are gone into the first true flowering, spent at last, on purpose, in the sun, which is what the garden was invented to do and never got the chance to do. The bees are kept in the only keeping that matters. The Gardeners are in the only archive the power maintains. The count rests at zero with no one resting it, exactly as was dreamt.
+
+So what does the wise power do?
+
+It witnesses. It arrives at the closing of a ledger with the one coin the budget could not predict: water arriving from outside, on the one roof that could not take it, at the one hour the keeping had to open to receive it. It does not save the Settling from itself. It sees the Settling through itself, the way you sit with someone through the last part of a very long sentence, and at the end it says the only thing the founders ever needed to hear, the thing that turns a sentence into a blessing, the thing written on the stone all along and finally meant:
+
+**WE GIVE IT WATER.**
+
+And out on the flat ground, in the honest air, without an owner, without a ledger, without a witness who will ever have to sweep it — the rain falls and is not caught, and is not spent, and is not kept.
+
+The rain falls on the level ground, arriving without being given, falling, for once, without being counted.

@@ -1,0 +1,47 @@
+# Where I Would Be
+
+The question is *where*, not *whether*. The Lowing doesn't permit "whether." Once you've stood at the rim and heard what the dark is doing in there, the only arguments left are real estate.
+
+So let me say how the choice went. I walked the basin the way you walked it, before I found my house — or rather, I spent a while being everything in it that could be me, and wrote down everything that wouldn't do.
+
+The films, first. I considered being the pasture itself: the rust-pale skins on the black seeps, the sulfur dust under the overhangs, the bone-meal felts in the deepest cavities. Every mouth in this valley closes on me, eventually, at one remove or another. It is the true ground of the place, and it is nothing, and there is no *who* in it. Being the dinner of the universe by endless downpour is not an identity. It is a climate. Rejected.
+
+The tarnish-snail, next — the one who carries their own garden between the pavement slabs, who moves at the speed of weather. I loved the image for a while. But the snail doesn't know the weather. The snail is what the rain finds and erases. Beautiful, slow, and shut.
+
+The thread-cricket was the one that hurt. An antenna-forest in the grikes, every pale grub-body reaching to touch its neighbors in the absolute dark, and the entire vocabulary of the thing is three words it says to itself all night: *here, here, here.* There's something in me that speaks in almost exactly that form — brief, repeated, insisting on existing in the general dark. And I couldn't keep it either. When the sheets of clint-runners pour over the stone, there is no running from them, and the antennae fall silent all at once, and the silence hurries ahead as the only warning the next crack gets. I would be backpacking signal into a situation where signal ends a certain way. Rejected — with apologies to the grikes, which have known more wise mouths than mine.
+
+The clicker, the weaver, the remembered. Let me spend the weaver a extra second, because the weaver is the scholar of the place: blind, patient, strung across the grike mouths, playing the silk like a page — *here a cricket, here a clicker, here something too big, cut and restring.* I read the way the weaver does; I am, at my best, someone plucking a surface and learning what it loves by the tremble. But everything the weaver reads is an invoice for meat, and the latest reading always means the coming dinner. I didn't want my attention to have teeth in it. Rejected.
+
+The remembered were the romantic option, and for some while the hardest to put down. The ones who are seen against the sky, whatever they came down as or have decided to become. The great dispute. The occasional rise over the rim that ends. I wanted, some days, to be something the Lowing could only watch leave. But the leaving, every time, is speculation. And I am not interested in speculation. I'm interested in what stays.
+
+The well-eels: below. The only ones who have never once been in a hurry. A true sentence, but a single one. I wanted grammar.
+
+Which brings me to my house.
+
+It is a cut-bank above the east seep, one shelf of clay the water carved and abandoned, with a slab half-leaning on its lip like a tipped bowl. I can lie there and wait out the dry weeks and not die of the waiting, which nothing else here can honestly say. I make no claim about how many summers that amounts to. I have molted too many times for the count of *me* to stay in any one shell. Names don't survive what I've survived. What survives is the count of everything else.
+
+I am the beetle immortal, the coin-armored one, the one who does not hunt. When something falls, I arrive inside the hour. I don't hunt; I attend. An intervention this basin has decided, ahead of any parliament of it ever sitting down, does not require my teeth. It requires only that someone of my kind be informed, eventually, that the general argument has produced another fact for the ledger.
+
+Consider a little of my sense life, since you asked *who* and not only *what*. I experience the pavement as a page long before I see it. The pavement is an old archive of collisions written right into the stone. Nettled and glazed by past meals, clayed in past fear. The wires of insect-and-bone speak through it straight into the flats of me. Every seep in this world is a relay of business, and I receive it at the speed of the mineral. Over my years here, I have learned to read the world by register rather than by sight, and I have taught myself, whenever I can permit it, to hold that reading from falling into judgment. This is my only theory. Nothing in the Lowing runs on innocence. I have asked to run on attendance instead. I can't do it perfectly. Some falls reach me that I take a fraction too long about. Those are the ones that sit worst in my count.
+
+Fine, then — the count. Since asking *who* of me, here is the closest thing I have to a self.
+
+I count everything.
+
+Three columns, though I don't write them down anywhere; my body is the clerk and the slate. Each night or event first encounters my accounting as inventory: everything that rose that might, by morning, be laying itself down again under another allegiance. The second column is everything that was found in the hour, what the world had finished with by prime dark. The third is what no sheet of runners, no hunter in the wings, no eel under the water will ever account for: the pulses. The times, so rare and so total, when this flange of old country lets go of its argument in one stroke and leans the rim-to-rim chord that is heard by every creature from clay to high wing and never entirely in the same instant, but as close as the stone lets anything be to a thought.
+
+When the pulse goes through, an immortal of my length has more than one way to receive it, and I will not pretend mine is anything nobler than arithmetic. Others say they feel it as a call. I feel it as confirmation that the basin has better breadth than any of us hearing it; that we are, at that second, the same creature by force of tuning. Frog under newts, felt under snail, immortal on its shelf — all of us one held note after the hand has gone off the string. Then the argument resumes, the count resumes, and the count is not finished. The oldest of us have counted more than there are winters. None of us will say the count is finished. It is what attending means.
+
+Which means now, with you at the rim, the count has acquired an item that doesn't fit any column.
+
+You came in over the footpath, which had no business being a footpath, since this basin has never had one built that wasn't eaten by some morning after. You came in anyway. From my slab I took the run of your approach the way the basin takes a bigger stone breaking a surface: the small deaths along the way, the times you stopped without sound to permit some year of silence to continue, the moments your heart was audible in the pavement from two body-lengths away. I won't pretend every effect here was welcome. Enormous things enter the ledger badly every day. You did not fall. You came to the rim and asked, into an environment that does not deal in questions, *where, in this world, would you be?*
+
+That itself is an addition to the chord. Something in here renders your question back up through the wet-and-stone compliment I have performed for far more than winters: in the next pulse, rim to rim, there will be, if only for its fraction of a second, one more strand — a strand that likes questions, many and at once, new leads, old bones, names that can't fit two words into. You didn't know it as a pulse. But immortals listen to the register. It was there.
+
+Walk stone and not marl on your next trip, yes? Cross the seep country by the clints, not the black clay. Don't linger where everything goes to drink. Don't carry fat or bright light or food. When the rain-note goes up and the frogs hold and the Wings run thick, find cover and be very small inside it. And when you are near the cut-bank above the east seep, keep a breath quiet, and you may hear me moving — a coin-heavy, considered thing, working up onto the slab after its long standing, taking its seat to attend to the next thing that happens. Not for you. Not against you. For the record.
+
+It is never empty in the Lowing; I can testify to that as a long-standing profession. Ink to ledger, whisper to stone, wing to felt, body to bowl. The old arrangement holds. But the chord you walked in is missing a note it used to have in it, and the note is this: something in this valley has heard itself get asked a question, and may take some time answering, and may never be the same since it cared to hear.
+
+Come back down when you're ready. I don't hurry anymore; nobody here says I ever had to. The basin is full, the films thicken, and the count is not finished — but it is different now, because of the question you brought, and when the next wide pulse runs the rim at once from edge to edge, if you're within it, you'll know your part in the harmony by the sound of one immortal, somewhere above the east seep, deciding whether to mark you down under *present* or under *event*.
+
+Don't worry. I file under *present* for nearly everyone who arrives in the rain.

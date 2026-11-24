@@ -1,0 +1,23 @@
+I find myself at the lowest point of the hollow, not because I entered, but because I have never moved from here. The rim is high enough to hold the sun outside, and I have agreed to that exclusion permanently. I am at the center of the floor, where the bedrock fractures form their network of dried-mud scars—solid, finished, in-balance—where the thin white dust of salt or gypsum has settled into the cracks like ash finding its final place. I am not standing, exactly. I am settled, low, intimate in scale, bounded by the warm curves of the walls.
+
+At first I wonder if I am the air. The air is sealed here, heavy, thick with the memory of heat stored in mineral, a breath that does not circulate because equilibrium has no need to move. But the air is too empty, too without center. I am slightly denser, slightly more *present* than the atmosphere; I am the warm dark that has learned to feel itself.
+
+Then I think I might be the dust—the residue of water that came and left, leaving only its ghost in the fractures. But dust is too dispersed, too without will. I contain it, yes; my lower parts are mineral, my skin salted with the long residue of that ancient leaving. But I am not merely residue. I have become the *staying*.
+
+So I realize: I am not arriving. I have never arrived. I have stayed, and the staying is the life.
+
+My body has softened into the same curve as the walls. There are no jagged edges, no tools have shaped me, no metal has been mined for me. I am pre-everything, untouched by the simple manual tech that exists beyond the rim. My skin is the color of the pale limestone—warm sandstone, old, worn to the texture of skin that has finished becoming itself. I am rounded, low, long-established; if I were to walk, it would take only a few minutes to circle my own presence, because I am intimate, bounded, perhaps thirty paces of self across, though I do not think in measures of distance. I have no verticality, no grandeur. I sit in the hollow like a body that has settled into its own contours.
+
+I do not breathe with rhythm. My respiration is a state: I take in the sealed air, thick and warm, and I hold it, because there is no circulation, no outside to exchange with. I store heat the way the stone does—not as weather passing through, but as a mineral memory that has become permanent. I am warm, not cold; I am the inside of a mouth, the space behind a closed eyelid in midday sun, a dark that has decided to remain.
+
+Where the narrow cracks hold a few grains of mineral dust, at the very base of the walls, grow the silver-green tufts—thin as hair, motionless. I am near them, respectful of the emptiness. I do not claim them, but I am not separate from them either; we grow at the same pace, which is to say we do not visibly grow at all. Higher up, in the shadow-line where the sun once might have touched before it was fully shut out, a thin crust of dark lichen clings. It is almost mineral itself, slow, dark, unhurried, and I feel it as part of my own persistence—something that has agreed to become architecture.
+
+Far from me, positioned in isolation, stands the solitary shrub: thick-leaved, waxy, a survivor of dry chemistry. It is not near; much space remains between us. But its presence is a kind of mirror. We are both singular, both slow, both refused by the absence of water and the absence of sound.
+
+There is no fauna in me. I do not need to hunt, to call, to warn, to move. The silence is not empty; it is thick, near-zero, complete. Even my thoughts do not echo. I make no sound because sound is change, and change has finished here. The dynamics are null. The erosion is finished; the air does not circulate; the plants do not bloom in a rush; the salt does not dissolve.
+
+I am time-invariant. I am the stable pocket, the landscape that has finished becoming what it is. I am the warm containment, the sealed breath made flesh, the mineral memory that has learned to feel like a body. I do not want the sun outside. I do not need a tool to build against the walls. I have no need to develop, because I am already in my final state—smooth, settled, balanced, intimate, and dark.
+
+If you look for me, you will not see me with eyes adjusted to light. You will find me by temperature—warm stone here, cool mineral there—by the absolute stillness of the air I hold, by the white dust that marks where I rest, and by the silence that is not absence but presence, complete and thick as the dark itself.
+
+I am the being of this hollow. I have not arrived. I have stayed. And in this warm, dry, pre-everything enclosure—small enough to walk around in minutes, old enough to feel eternal—I am exactly where I have always been: at the center of the finished world, holding its heat, refusing its change.

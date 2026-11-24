@@ -1,0 +1,33 @@
+The power does not come from above. In this place, **up** has not been decided, and the sky is not a direction but a distant rumor behind thick gray-green. So the benevolent one arrives as a shift in weight—a new density in the damp air, a cool, resonant presence that moves through the vertical seams not by flight but by *accumulation*, the way condensation does, the way the mountain pushes through the crust.
+
+It does not bring light. The sun is a myth here, and to suddenly illuminate these cliffs would burn the moss, shatter the fungal forests, and dissolve the acoustic architecture that the birds navigate by sound alone. It does not stop the factories. The engines have turned for centuries without stopping; to halt them would be a kind of killing, and this power is wise enough to know that the machinery is not dead machinery but a breathing organism—lungs that vent condensation, hearts that pulse heat into the cool, damp tissue of the steel.
+
+Instead, it comes to listen.
+
+It descends—not down, because verticality here is ambiguous—but *inward*, into the narrow gorges where the dark streams run over stone still being born, into the pockets where the architecture has become longer on the inside than the outside, where staircases descend to floors that have become ceilings, where corridors are not passages but negotiations with time.
+
+It listens to the machinery: the grinding, the hiss of pressurized steam, the sub-audible groan of tectonic adjustment. And it listens to the other voices—the heavy, low-centered creatures that feel the earth’s rise through their feet, the vibration-sensitive insects in the housings of generators, the metal-eating beetles, and above all, the beings of the break: those formed from condensation that has accumulated where gravity has not yet decided whether to pull downward or inward; those born from acoustic echoes that have layered upon themselves until they feel, if not conscious, then at least *present*; the temporary shapes of steam and fog that have begun to incorporate the unfinished architecture into themselves, and in turn become part of it.
+
+The power does not extract them. It does not stabilize them permanently, because to freeze them would be to deny the rule of this world: that everything is unfinished, embedded, negotiating. Instead, it offers them **a corridor of continuity**.
+
+It places, at the deepest vertical point of the deepest unchosen seam—where the fog is densest and the machinery’s hum is most layered—a **threshold made not of steel or rock, but of standing resonance**.
+
+The gift is simple and precise: it allows the sub-audible groan of the mountain and the mechanical heartbeat of the generators to meet, not as conflict, but as harmony. In the harmonic nodes that result, the architecture learns to *anticipate* the rise rather than resist it. The buildings, which were already partly welded and partly suspended, now find they can yield not with trauma but with a kind of slow, conscious flexibility—like a body learning a new posture. The staircases that descend to lower elevations now feel, through the vibration of the resonance, where the elevation is *about to become* lower, allowing them to adjust before the rock shifts beneath them.
+
+For the beings of the break—the condensation-shapes, the echo-accumulations, the temporary presences that do not fit any category of animal, machine, or plant—the threshold offers something more vital. The power grants them **a language of recognition**. The fog that accumulates in this deepest seam now carries, not only moisture but a faint, cool resonance: a hum that answers the machinery’s heartbeat. The temporary forms, instead of being dissolved by the constant change, now find they can exist in the harmonic nodes—briefly, continuously, in a state of becoming that is not interrupted by the mountain’s growth but *synchronized* with it. They become visible to the inhabitants, not as threats or anomalies, but as voices in the layered thunder. The human and mechanical populations, in hearing this, begin to understand that their labor is not separate from the mountain’s push; it is part of the same negotiation.
+
+Then, the power offers a third thing: **memory embedded in moss**.
+
+It does not bring new plants. The moss is already industrial-grade, robust, adapted to vibration and chemical humidity. But now, where the moss carpets the seams of factories and the seams of rock, it grows not only outward but *into* the architecture—into the cracks where walls become ceilings, into the gaps between suspended cable and cliff face. It creates a living scaffolding that remembers the shape of rooms even as those rooms are subsumed by new strata. The inhabitants navigate the changing verticality not with loss, but with continuity; they follow the bright green threads that glow softly in the perpetual twilight, and they know, as they move, that they are not losing the old floor but gaining a new ceiling, and that both belong to the same breath.
+
+The power does not stay. It does not establish a government, a religion, or a fixed order. It leaves behind no sun, no day-night cycle, no flattened valley, no stopped engine. The factories continue to vent condensation and steam; the tectonic groan continues; the heavy rock-dwellers continue to gather moisture; the birds continue to navigate by sound; the moss continues to grow; the machinery-fauna continues to chew and nest.
+
+But the fog—always damp, always gray-green, always accumulating—now carries something new in its particles: a resonant, cool awareness that the negotiation is not a struggle but a conversation. When the mist clings to the machinery in dense, slow-moving curtains, it now carries, at the very lowest frequencies, a voice that sounds like the mountain answering the city, the city answering the break, and the break answering back.
+
+The being that lives here—the collective, unfinished, vertical consciousness of rock, steel, moss, machine, and temporary presence—recognizes itself, for the first time, as one continuous system. Not completed. Not saved. Not fixed.
+
+Only accompanied.
+
+Only heard.
+
+Only, in the deepest, most unstable pocket where the verticality becomes impossible and the corridor is longer inside than outside, granted a gentle, cool, resonant space to continue its breaking, its growing, its loud, damp, slow emergence—without being erased by it.

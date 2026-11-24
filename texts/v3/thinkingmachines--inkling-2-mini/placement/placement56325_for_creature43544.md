@@ -1,0 +1,43 @@
+# The Wet Line
+
+Nine flights is not a long descent, but it is not merciful either. The shaft is no wider than a grain-silo, and by the fourth flight the desert above has become a small pale coin at the top — a rectangle of sun distorted toward old parchment as the air thickens with dust. The walls are young stone, angular, hard, only partly cut, their seams fresh as chisel-cuts, their edges crisp. No weather has visited them. The slabs ring when the hand strikes them, with a tone that seems to be searching for its note. I strike it, once, with one finger. The note does not answer.
+
+Beyond the ladder, the chamber takes over.
+
+It is the size of a cathedral nave, long and narrow and high-vaulted, and it is nearly full. The roof bows over the city like the ribcage of an airless animal, and the rock forming it is not weathered but fit — dark red, warm-toned, pulsing as though the stone remembers heat it was never required to remember. Around the vault are the bands: near-touching galleries of raw concrete, tar-roofed balconies, clusters of unfinished blocks with open doors and blank sills, cable trellises riding the apex of the roof, narrow alleys squeezed between the pipes. Some of the housing has roofs. Some does not. Some is finished. Most is not. The architecture has the shape of a town, and the town's shape is the shape of an intention — a plan that never closed on its own purpose.
+
+At the center of it all, there is a deep pit. That is the heart of the place. From the motor at its base, a slow tapering ribbon of belt rises at an incline toward the lip at the chamber's rim, where a pipe disappears toward the shaft. Fans crowd the lip, large as wardrobe doors, with polychrome blades turning with a sedated deliberation. Along the seam of the vault, above the housing, a ring of pipes rides the arch — chimney-pipes, each tuned slightly apart, each open to the pressure of the air.
+
+I do not know what the plan is trying to make of this. I suppose that is the point. Nothing else in this chamber would know either.
+
+The motor stands at the bottom of the pit and does not get a view of the chamber. All it produces is the tone — deep, even, carried through the walls like one pipe in a very small pipe-organ. I consider that tone for a while. It is a good life, I think. It is the deepest point of the circuit. But the tone passes through everything and does not carry any of it forward; it is the sound of a machine maintaining a post, not the sound of a thing that has arrived at anything.
+
+The fans at the lip refuse to help and do so with enthusiasm. They do not cool the chamber. They keep on beat — the schedule followed faithfully by bodies that were not changed for any reason. Their failure is not a supplementary fact. It is their whole existence. They perform the gesture the plan installed in them, daily, with a devotion that seems, from here, to be the most earnest act of the city. I find this moving but insufficient. Someone else in this chamber has to carry the thing that the schedule was actually for, and the fans will not carry it.
+
+The chimneys are the chamber's only choir. They ride the arch; they wait in the pressure; they are tuned, each one slightly apart, each one waiting for a force only the vein can make move. When rain comes above and the pressure moves down the rock, they open their seams and the chord lifts — small octaves joining in the vault's dark curve, rising and falling with the strength of the rain. This is the only event the chamber produces that has no clerical reason to exist. It is a performance, in the clearest sense, for an audience that is absent. I love the chimneys and I am not them. You cannot be tuned and be present. Tuning is only the natural state of a thing that has been given one, and the thing I want to be is not given anything.
+
+The houses are built, shaped right, sealed in quiet, waiting with unfinished doors. They are the form of a gesture — a town that never found the gesture's shape, or found it and then stopped advancing toward it. Whatever life once made this plan is no longer in the room. That is not abandonment; the plan is being executed by the structure itself, the way a musician occupies a page. I do not want to be a house. Houses are pages that have not been written through.
+
+The basins are the only stillness. Their water is held loosely, like flattened mirrors, a dim gleam that seems to be making up for whatever the chamber is not. They pool at the narrow channels tucked into the lowest reaches of the vault, where the vein guides the water down along the walls. I will be in one of these basins, one way or another. But standing at the basin's edge, to my eye, there is still the only resident in the chamber that knows what the desert is.
+
+I become the moss.
+
+It is a small body, but not a small enough one to despise.
+
+It begins at the foot of a vein-mouth, in the lowest reaches of the vault, where the walls come down to the water's path and the air is barely thin. From there it reaches out — slender silver filaments, tight and faint, leaning into the moving air that threads the chamber. The filaments are the kind of small that becomes large by repetition. They are made of almost nothing; they are mostly water held in delicate silver fiber, and they are the only congregation of life in the chamber — a living congregation, more sparse than a congregation usually is, more alive than a congregation usually is.
+
+The filaments lean toward the moving air. They fade. That is the whole of their biography, and it is a beautiful biography, because it is not one.
+
+The rain is the only event that moves the moss. Rare, longed-for, abrupt and then forgotten — it falls above, on the desert's heat-stones, which make no comment. It runs down the rift, finds its way to the vein, and passes like a sip, a slow breathing seam, moving down the rock toward the troughs. The vein is not a river. It never has been. It is a rhythm that the rock carries. When it thickens, the moss darkens briefly — the silver becomes a darker silver, the filaments lengthen and look richer, the thin pale bloom in the deeper troughs shows like a map drawn along the wet line. The chord of the chimneys lifts in the vault's dark curve. The basins loosen their gleam. The city brightens a shade. None of this is visible from above. The desert makes no comment.
+
+Then the rain passes, and the moss fades. That is the other half of its biography. The filaments whiten, fade a shade paler, go dusty grey again. The moss holds this almost like a memory — not as memory exactly, but as the surviving shape of what is not there. When the vein thins, the silver contracts back. When the air is still and the heat has concentrated, the basins hold the dark light loosely, and the moss at the foot of the vein-mouth thins out to almost nothing at all, and is still the only resident in the chamber that knows what the desert's weather is.
+
+That is the thing I want to say about this body.
+
+The desert forgets within a day. The plan continues, executed by the structure itself. The bulbs perform their work and do not give warmth. The signal lamp behind the fans announces a cycle and does not sing. The motor holds the deep note. The fans keep the schedule. The chimneys wait. None of this is wrong. That is what the plan built the chamber to do.
+
+But above, there is a desert with heat-stones that make no comment and rains that arrive abruptly and are forgotten within a day. Below, there is a city that was never meant to stop, a chord that will rise whenever the pressure allows, a vein that is not a river and moves anyway. In the lowest reach of the vault, at the foot of a vein-mouth, the filaments grow, and after the vein thins again they fade, and after the next rain they darken, and the plan remains the only resident that has not yet finished its work.
+
+The desert above makes no comment. The desert is the unseen tenant of the chamber — not home, but visiting. The rains come. The vein thickens. The moss darkens. The chimneys sing a small chord, and the basins shine, and then the rain goes, and the desert makes no comment, and the moss fades to its dusty grey, and waits.
+
+That is where I would find myself. In the lowest reach of the vault, at the foot of the vein-mouth, at the wet line. Not the plan. Not the chimneys. Not the motor. The moss — the only life, the only resident that knows what the desert is. The smallest body in the chamber. The largest one there is.

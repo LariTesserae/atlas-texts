@@ -1,0 +1,25 @@
+You crest the ridge and step into a mouth that has been open for millennia.
+
+The air is thin and violent—a glare of 2.6 that strikes like a white sun doubled, reflecting off every wet surface until the valley glows with its own translucent light. The temperature is oppressive, 2.9 of pure humid heat, and the wetness is everywhere: 2.3 of it, seeping from black basalt, collecting in shallow pools, turning the atmosphere into a heavy, glowing chamber where mist hangs thick but never obscures the sun. There is no soil here, only mineral crust—smooth, rounded ridges like river stones magnified to hills, slick with dissolved salts, crunching underfoot with the sound of old porcelain.
+
+What lives here does not grow upward. It sinks, crystallizes, and burns softly.
+
+In the pools—hot water shimmering at the surface, fringed by sulfate and silica—there are the small ones. Translucent amphibious beings, mouthless, moving through the heat with liquid grace. They do not call; they write in chemistry, leaving traces in the mineral broth, communicating through heat pulses and dissolved gradients rather than sound. They feed on the films that grow at the marsh-edges, the chemical byproducts of the factories above, and they are utterly silent, as all things are here.
+
+On the ridges, larger creatures move as shimmering distortions in the bright air. You see them only because their bodies are different temperatures from the valley around them—thermal signatures caught by the violent glare. They crawl across the slick basalt, feed on thermal gradients where rock meets waste heat, on mineral films glistening like wet paper. They do not breathe audibly; the air is too dense, the stone too absorbent, and their biology is tuned to a world where sound died long ago, replaced by heat, chemistry, and visual shimmer.
+
+The rock itself is clothed in silver-gray membranes—fungal mycelium spreading thin as wet paper across the hot stone, holding moisture in a place with no vegetation, no grasses, no trees. From geothermal vents, chemical gardens grow in slow spirals, mineral architectures that turn heat into form, feeding on pressure and time.
+
+And then there are the others.
+
+The settlement is sparse—0.7 density scattered across the floor—but unmistakably urban at 1.7 scale. Dark brick is layered with brass piping, ceramic insulation, and obsidian foundations, all weathered to a uniform greenish-gray by centuries of hot steam. Factories sit open to the sky, their roofs long gone, walls turned smooth and porous by corrosion, machinery still turning inside them: engines running not on combustion but on geothermal differentials, sealed magnetic drives humming at frequencies below hearing, a technological system of 1.7 scale that integrates scaled production and electrified machinery into the rock itself.
+
+Aqueducts of ceramic and sealed brass run between buildings like veins, carrying hot water from spring to pump to cooling tower in continuous cycles. The infrastructure is dense where it exists, but the spaces between are vast, allowing the valley to breathe.
+
+The inhabitants of this town do not crowd; they organize. They move through the mist that hangs thick in the lower air, a glowing translucent chamber, working with the machinery in a silence so complete that even wind is muffled by the humid, heavy air. What they hear—if they listen— is not a noise but a vibration in the jaw: the faint, wet hiss of hot water moving through pipe and rock, a sub-bass rumble felt in the bones rather than heard in the ear. They live within architecture that is itself a continuation of mineral growth, industry not an intrusion but an extension of the chemical gardens and fungal membranes.
+
+The dynamics are active, 1.5 of constant motion despite the silence. Hot rain cycles down from condensing atmospheric moisture; pools evaporate and refill; pumps move water continuously through ceramic channels; fauna migrate between thermal zones; machinery turns with the patience of geology. The weather moves in cycles of steam and cool condensation, and the valley breathes with it.
+
+Here, life does not climb. It sinks into the hot pools, crawls as heat-shapes across black ridges, spreads as silver membranes on weeping stone, and builds factories that turn without sound. The light is unyielding, bright and violent, catching every shimmer of life in a place where the energy base is chemical and thermal rather than photosynthetic, where industry has been integrated into the mineral growth for centuries, and where sound is a lost sense.
+
+You stand on the ridge of weathered basalt and see it: a constellation of dark brick and brass scattered across a glowing, weeping valley, factories open to the sky, chemical gardens spiraling from vents, translucent pool-dwellers writing silent chemistry, heat-shapes moving in the glare. The water is near the surface everywhere. The creatures move without noise. The machinery turns, weathered and in balance with the long erosion that shaped the ridges, as if the valley has always been both hot marsh and working machine, and no one remembers which came first.

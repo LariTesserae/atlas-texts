@@ -2,7 +2,7 @@
 
 Every endpoint folder in this repository, grouped by model family for browsing. Grouping is a convenience; the folder name (the requested endpoint) is the authority. See `SCHEMA.md` for what an endpoint means and the evidence grades.
 
-- **192** source folders · **205,813** texts
+- **195** source folders · **209,038** texts
 
 ## aion-2.0  ·  1,072 texts
 
@@ -727,6 +727,24 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
 | `thinkingmachines--inkling` | 1,068 | 2026-08-16→2026-09-24 | advisory·75, creature·250, location·250, placement·248, regard·245 | route | event-observed 1,068 |
+
+## inkling-2-mini  ·  1,075 texts
+
+| endpoint (folder) | texts | dates | types | granularity | evidence |
+|---|---:|---|---|---|---|
+| `thinkingmachines--inkling-2-mini` | 1,075 | 2026-11-23→2026-11-24 | advisory·75, creature·250, location·250, placement·250, regard·250 | route | event-observed 1,075 |
+
+## inkling-2-small  ·  1,075 texts
+
+| endpoint (folder) | texts | dates | types | granularity | evidence |
+|---|---:|---|---|---|---|
+| `thinkingmachines--inkling-2-small` | 1,075 | 2026-11-23→2026-11-24 | advisory·75, creature·250, location·250, placement·250, regard·250 | route | event-observed 1,075 |
+
+## inkling-small  ·  1,075 texts
+
+| endpoint (folder) | texts | dates | types | granularity | evidence |
+|---|---:|---|---|---|---|
+| `thinkingmachines--inkling-small` | 1,075 | 2026-11-23 | advisory·75, creature·250, location·250, placement·250, regard·250 | route | event-observed 1,075 |
 
 ## inkling:no-reasoning  ·  632 texts
 

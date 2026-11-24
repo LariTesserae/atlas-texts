@@ -1,0 +1,43 @@
+**What Would Be Done**
+
+The attraction did not announce itself. There was no message or alarm, no list on which it appeared. The power simply turned toward the place the way the floor itself turns toward the green — slowly, not quite uniformly, in a way no one could be said to have decided. It was not being called. It was being directed.
+
+It had been drawn before. It knew what drawing meant: that attention is a kind of force, that a thing attended can be received into a person's life as something literal, that the watched can be made to answer. But this was different. Here, what was being watched did not want to be answered. The power understood this only slowly, and the slowness was of a kind it had not known before.
+
+At first, it thought it would help. That was its strongest instinct. The world it came from was a world of finished things — things that had happened, things that held, things that could be completed with clarity. In that world, attention is a tool. It is careful, then decisive. It knows where to go. But something was wrong with its approach here. It moved, and the place did not move with it. There was no edge where it could take its place and begin. The rim did not appear where a rim should. The raw floor ran in its bladed bands of cream and chalk and blush without offering a threshold, and the walker's route had always known, somehow, that it was not a path.
+
+The power pressed its attention closer, and the place resisted the way a question resists an answer. It was not forbidden. It simply was not designed to be answered. The heat from below did not yield a reason for existing. The sun burned through the thin air at its ordinary altitude, and the place did not need to be made more illuminated, or more secure, or supported. It needed nothing.
+
+The green clusters held their apparent moisture, their dense, quilted leaves, their expensive green — and did not feed. They processed. They were not food, not decoration, not a display. They were the visible portion of a working place, and the working place was not a factory in any honest sense. It was a process. A process is not installed. It arrives, it continues, it does not wait for an owner. The power, which had held a thousand finished things in its hands, had not seen anything quite like it.
+
+And then, not loudly, the power felt the chest-hum. Not a sound in the ear. Not a place of sound in the mind. A low, patient presence, layered, like something that is not a being but is the closest thing to a being this place has. It was not a resident the way a creature is a resident. It was a resident the way a task is a resident — not in the space but in the time. The work did not think. It did not rest. It adjusted its temperature — faintly, as a soldered joint would adjust — and waited, and held, and held, and was enormous in the way an effort is enormous rather than in the way a body is enormous.
+
+The power wanted to make a gift. This was its temptation, and it was an honest one.
+
+But the gifts available were all wrong. Time, it could offer — but the Emergence had its own time. It was a time that moved like a decision, slowly, between small choices that didn't force themselves. No added time could fit it; it would not be the time that the place was using, and to impose a different time would be to falsify the process. Knowledge, the power could offer — but the place did not need to be told. Its green did not need to be fed; its floor did not need to be moved; its process was not a question the power should answer. It was a task, not a puzzle.
+
+What remained was presence — the one thing that could not hurt, the one thing that could be given freely. But presence was also the most useless thing the power could do, because the place did not need an audience. The time it moved would not be changed by the way it was observed. The raw floor would not become more finished. The green would not process faster. The clusters would not glance up.
+
+So the power — which was benevolent, and wise — did not make the gift. It withdrew the gift. It was the only useful thing it could do.
+
+This was the first thing to understand about what the power would do. It did not help the work. It did not complete the place. It did not build a wall or a rim or a path or a seat. It left the ground as a draft of land, the green as a ratio, the pressure as a process. It did not even tell the place what it was — because the place would not have looked up to hear it, and a name imposed on it would be the one thing the process had not yet earned the right to be called.
+
+But the power did not leave empty-handed either. It came away from the place with something the place itself did not possess: the capacity to hold the unfinished. The Emergence had no memories. Its floor had no accents beyond the accents of not being finished. Its green did not wait for a feeling to pass. It had no one who was keeping its possibility open. The power could do that.
+
+It became, in a sense, the power's final act: a witness without a task, an heir to a question, the one thing that would carry the Emergence into the world without betraying it — not as a memory of the place as a success, not as a map, not as an emblem. Not as anything finished. It would simply hold the memory that this place existed, and that it existed in an unfinished state, and that this state was not a condition of failure. It was a condition of possibility.
+
+The power was not a founder. It was not a keeper. It did not come to own the place, because the place did not need to be owned, and to claim it would be to interrupt the work of a process that did not need it. The power was not the one who would arrive at the end of the Emergence and find it. It was the one who would be there if the place continued to be there, because the power did not think the Emergence was a question the world needed answered.
+
+So the power stayed near, and did not enter. It did not push the rim across the place or open the floor into a path or offer a seat. It did not make the place more navigable for walkers who were already walking with their own lives. It simply waited — patiently, in the presence of the being who did not quite have the shape of a being. The walking of walkers would remain a way of carrying; that was their consolation. The power would remain the thing that does not need the place to be made into something it is not.
+
+And it would not forget it. That was the one promise the power made to the place: not a promise of help, not a promise of completion, but a promise of continued attention. Not a promise of ending. A promise that the place, and the being who works in it, would not slip away from the world, even if no one in that world ever spoke the place's name. Some things are made to be received by readers. Some things are made to be kept. The Emergence had not chosen either. The power would be the one who kept it, and kept it without being asked.
+
+At the highest point of day, when the light goes hard and white and the clusters remain unchanged, the power is there. It does not welcome the noon any more than it welcomes the morning. It simply sits in the air, in the light, in the space that is not a space, in the time that is not a clock. When the air moves around no edge, the power does not look for the edge. It simply stays.
+
+The process continues. The hum settles into its chest, not an ear. The tick sounds — faintly, as a joint adjusting. The floor develops its rougher details and loses them. The green is rationed and not fed. The sun rises and reaches its highest point and goes, and the place remains unaffected by the going, because the place has already accounted for the sun the way an ongoing thing accounts for the sky — not as a thing that comes and goes, but as a thing that is there when it is needed, and when it is not.
+
+The power, in the end, was glad of it. Not because it could do more, but because it could not — and because the not-doing was itself an act of care. The world was not a better place because the power could have fixed the Emergence; it was a better place because the power knew that this place needed nothing from it, and the knowledge that mattered was not the knowledge of how to fix but the knowledge of what not to fix.
+
+It stayed by this place, in the way that patience stays. Not as a keeper. Not as a founder. Not as a visitor. Not as a reader.
+
+Just as the one thing, in that room, that was not finished — and was, for that reason, the most faithful thing there.

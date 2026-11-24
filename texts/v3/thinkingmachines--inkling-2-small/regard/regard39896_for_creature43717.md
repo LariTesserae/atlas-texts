@@ -1,0 +1,53 @@
+# If Anything
+
+It noticed the way it notices everything: not at first, and then entirely.
+
+It had not come looking for it. It had come through the delta the way weather comes through, idly, attending to the large slow arithmetic of sediment and sea, and in the hour before dawn it reached the eastern edge and stood on the old clay and watched every pool and seep and dark seam in the ground drain away from a center it could not locate. It is not an entity that needs to find centers. But this one pulled at its attention, the way the hottest star in a cold field pulls an eye that was not assigned to any particular field.
+
+The thing that lived in the peat dome was not any of its residents. It was not the oldest ramin, though the power lingered with it longest, reading its rings like a held breath. It was not the great central fig, whose wasp had crossed it three centuries. It was not even the last helmeted hornbill, who appeared one grey-first-light at the dome's eastern emergent and performed its complete, unpriced existence, crimson casque and all, without once acknowledging that it was being attended to — which was wise, because it wasn't, exactly; it was only being witnessed, and witnesses don't get thanked in this forest.
+
+The being was the process itself. The water table was its heart. The archive below was its memory. Everything above the water was its brief, loud, temporary clothing. If it could have been asked to speak, it would have spoken in hydraulic gradients and answered every question with the same slow word, which in the grammar of water means only one thing: *not finished.*
+
+The power stayed. It stayed for one year, then five, then eleven, which was the first act of will — attention, held still against the whole sky's worth of other claims on it. And what it found, staying, was this:
+
+Nothing in the dome was haunted. Nothing in it was invincible. It was being eaten from the outside in, at roughly the speed of a lifetime, by a process that was not evil, which was the difficult part. The canals were not demons. They were arithmetic done by tired men paid by the week, and the estate was not a villain; it was a machine with no patience, designed to take the one thing the dome had never once spent faster than it earned. Machines don't need to be destroyed. They need to be answered by something the same size. And the dome's only answer was five thousand years long and moving at the pace of peat, which, however holy, is not a match for an axial pump.
+
+So the power considered its options, as it had considered them at the drowning of every other slow and holy place.
+
+It considered declaring the place sacred, and declined, because a declared-sacred place is a museum, and this one was not being preserved; *nothing preserves it; it stands because it is not finished.*
+
+It considered surrounding it in a light no fire could cross, and declined, because an invulnerable forest is not a forest; it is a diorama with a gift shop implied.
+
+It considered taking back the tapir, the orangutan, the casque, the last wasp — and set its face against all resurrection. Extinction is the one debt no one in creation is allowed to repay by wanting to. A brought-back species would be a specimen, not a lineage; it would teach only that the world expects to be bailed out, and the world had never once been bailed out. It could, however, fight to keep from owing that debt again.
+
+It considered doing nothing. It considered this seriously, because the place had clearly never needed doing anything for five thousand years. But *considered* was the honest word. Doing nothing is only mercy when the pressure arrives at the same speed as the patience. The canals arrived faster. Someone had to hold the seam between speeds. Holding the seam of speeds is, at this boundary of the world, the only form justice can take for the slow — not to make them fast, not to make the fast vanish, but to stand exactly on the line and say, in the only language gravity respects: not this much, not today.
+
+It found, by sitting still enough, that it could not smite anything, and it was relieved. Smite the pump and the man who oils it loses his wages; smite the estate and a hundred kitchens downstream lose the cheapest cooking oil they know; and the canal network, struck down, would simply be re-permitted by a new board in a new meeting room, because evil is not what was happening here — *throughput* was what was happening, and throughput regenerates. What does not regenerate, once lost, is the water table.
+
+So the power did the following, which sounds like nothing and is, at this boundary, exactly what would have made the difference.
+
+It bent the weather, never against the laws, always with the grain. Miracles are for places that have stopped working; this place worked — it was only being worked against. So in the worst weeks of the worst drought years, the thunderhead that was forecast to break somewhere always broke east of the canal, and the fire crew's maps showed a convenient (and honestly logged) anomaly, and the core dome held its skin damp by a whisper. Not once did it break a law. It just noticed, over and over, that it could remember which way to lean.
+
+It became, quietly, interested in paper. In a provincial planning office, on a surveyor's desk, a 1994 concession map met a 2021 hydrological re-survey, and the profiles did not match by half a meter — because the dome has spent thirty years raising itself while the sea spent the same years asking its own rising questions, and dry-season surveys had drawn the boundary where the water had since withdrawn *from.* The surveyor — one of the few creatures his profession has ever produced who kept his integrity intact on a government salary — flagged it. A review followed. The canal widening was not approved. A judge read an affidavit so plain it might as well have been taken down from standing water, and the law, which very occasionally bends toward what is actually true, bent. The whole thing took eleven years. The power had all of them.
+
+It allowed the sea to take the canal mouths in what the engineers logged, in careful language, as an *anomalous surge year,* and which did it gently, claiming the drains and sparing the villages, coming in years the pumps could not bail a tide. It could not have arranged that alone. But the sea was coming anyway, and the power asked it to come here first, and kindly, which is what the sea does when asked.
+
+A carbon fund, rowing for a flagship story, bought out the deepest, most acidic, least productive palm block at the dome's edge — the one no one could make yield. It almost fell apart twice, negotiated through a deal-maker whose passion for the project began, though no one at the fund ever learned this, with a child who used to sit on the creek mudbank at dusk, not fishing, simply attending, with an intensity the power had rarely found in anyone that age except monks and birds. The fund's chairwoman was that child, grown. The remnant links the dome to the surviving hill forest, and hornbills found the way across it inside four years. The fund, to its credit, credited only itself, the market, and arithmetic. The power permitted this. A miracle that asks to be thanked is a loan, not a gift.
+
+It kept its attention on the fig whose wasp could ill afford to lose its corridor. It kept the morning count of gibbons from doing what it had been gently doing. It did not save the drowned beetle or the failed seed. Benevolence is not micromanagement; interruption is its own habitat destruction.
+
+And in the year of the long drought, once, it missed. The fire took a strip of the southeastern margin the width of a road, and gelam fell there by the hundred, and the power went so still that the ants on the blackened stumps paused around it like a tide around a stone. But it did not stop. It watched the dome do what the dome always does — open, vault, wall, canopy — which was the reason to keep watching. Its faith was not in itself. It was in the process, which was the being, and the being closed over the wound in less time than the canal era was old, and the power counted that failure a success, the way the peat counts itself a success made entirely of fallen things.
+
+People noticed small mercies and named them. A weir asked after, at the creek mouth, by an old fisher praying to whoever protects such places, was approved in his sleep — with the condition attached, which took him six months to understand and then a lifetime to honor: the seam left open for the climbing perch, which walk overland from a dying pool to a living one, clicking like a tool carried off at its own momentum. The dome's house rules, extended, in one clause, into the one legal document the power ever helped write.
+
+The being never thanked it. Gratitude requires an address, and the dome has none. But the flood pulse rises, every big-rain year, a deliberate hand's breadth higher than the hydrologists predict and retreats exactly on time, and the gibbons hold at nineteen, and the ramin seedling in the tree-fall gap has started to close the light a decade early. The dome does not know it is being held. It only continues, which was always its only way of saying anything at all — including, if the power was honest, *thank you.*
+
+Nothing, in the end, was saved. Saving is a word for places that end. What was done was smaller and more durable than saving: the dome was accompanied. The power did not lift it out of history or crown it with glass. It stood at the seam between the fast century and the slow 5,000 years, and it kept the water where the water rules, and it kept its hands off the patience.
+
+In its vast recollection it holds many places, and it will be honest that most were witnessed and few were helped, and that more were mourned than mended. But this one — this tea-black, seedfalling, slowly building, never-finished one — it declined to file away. It visits on the humid mornings when the light comes in coins, and it stays for the torn-cloth hour when the bats leave for the boundary orchards, and the dome, which has never once required a witness, tolerates this one the way the canopy tolerates a blade of noon: partially, and on its own terms.
+
+And if anything was asked of the power, in the end, it was the one thing the dome has always asked of everything that enters it.
+
+It left lighter than it arrived.
+
+It is still there.

@@ -1,0 +1,59 @@
+# The Kettle
+
+You hear it before you see it. The causeway across the Wick — crushed shell and slag, a single crown of high ground no wider than a farm track — carries the sound to you for the last half mile: a low, mortgaged hum with a heartbeat inside it, pressure working somewhere under all that salt air. The Wick itself is old country, a drowned flat of glasswort and grey pools where the sea breathes in audible sighs, and it is accustomed to wind and tide and the occasional curlew. It is not accustomed to this. Coming down the causeway you feel the difference physically, the way you feel a doorframe with your shoulder in the dark. Then the fence shows ahead, and the faded sign — HOT BRINE, AUTHORIZED ONLY — and below it a newer one, and then the first white flash of the pans, and you are inside the Kettle.
+
+---
+
+The ground here is the youngest thing you will have ever stood on. Nine years ago, when the shallow bore first came up hot, the whole shoal heaved like bread rising — two metres by the survey, though the old men on the Wick say you can see it and they are right. The pre-Lift admiralty chart shows this as tidal shoal. The company's chart shows it as a level pad with a staff gauge painted on the base of Tank 1. Both are accurate; they simply describe different worlds.
+
+Everything about the flat shows its agelessness. The sinter apron in the west yard is paved in new mineral terraces, rims still razor-sharp, scallops still wet and grey with their own deposit. Polygonal mud cracks in the clay cut at the north corner are sharp-edged as broken crockery. The fresh scarp where they cut the pipe trench last spring still shows ochre bands with blocky slumps, faces that have not yet slumped again. Rust on the newer steel is still orange, not black. There is not one soft corner anywhere in the compound. The world has not memorized its own edge yet.
+
+Dig anywhere outside the raft foundations and the hole fills in within minutes. The whole flat has a water table a forearm deep, warm and briny and a little sulfurous, so nothing here has a cellar. The pumps sit on concrete plinths over grillage, the tanks on pads laid straight onto white crust, and the office container floats on a raft of its own, which everyone finds funny and everyone respects.
+
+The pans — the great shallow evaporation terraces at the yard's west end — are the reason for all of it. Hot brine comes out of the ground at the bore well in the northeast corner, flashes, drives the binary unit, and leaves its silica behind on the terraced pans, which is to say the station slowly whitewashes itself to death and has been doing so for nine years. In the fresh cut at the north boundary, the raw clay sweats. It has wept steadily since the shovel first passed through it, a line of damp down the ochre face that never dries and never quite becomes a flow. It is the one sound in the compound that is only water. After rare rains, the whole apron uniformly whitens for a day and the air smells like a shellfish stall. Then it goes back to steam.
+
+---
+
+The built things are few and widely spaced, and the spacing is deliberate: everything with pressure stands alone here, and everything that sweats is given room to drip. The flash vessel on its plinth — the Kettle proper, the word feeding the whole site's name — is a squat horizontal drum painted white and then re-painted white, because white paint and white deposit are almost indistinguishable from twenty feet away and nobody has found this funny yet. Two condenser banks lie alongside on trestles, long steel trunks with frayed insulation jackets leaking grey fibre at the joints. A pipe bridge runs from the bore well to the pans on A-frame supports, the pipes themselves sweating in shade and bone-dry in sun. Two big tanks stand at the east end: Tank 1, live, so cold in places that it sweats steadily in the heat and has its own private weather; Tank 2, retired and in drain-down, weeping one long ribbon of orange oxide down its flank. At the south fence sits the Old Lady, the first pilot boiler, rolled off her platform last year and left where she fell, her cut faces still bright where the torch passed. Nobody has scrapped her. Nobody can quite say why. Her tubes scaled solid in eight months — silica does that — and the current works is essentially an argument against her memory.
+
+A substation pad holds the transformer with its steady bee-hum. Two masts carry sodium floods, dark by day. There is a tool shed with chipping guns hanging in a row on nails, a clipboard chained to the platform rail at waist height, a radio on channel 3 in the container office, a fungus of extension cords under it, a bucket under the air-conditioning unit that drips on the hour whether anyone empties it or not. Afternoon light comes in normal, honest noon light, nothing theatrical about it — the white pans throw the sun back at your eyes until you squint through it, shadows under the structures run blue where the reflected sky gets in, and the steam draws itself as a pearl-edged sheet in the morning and as nothing at all by afternoon. It is not a beautiful place, exactly. It is a factual one.
+
+---
+
+The sound is the thing you carry out with you. Two of the three pumps run, always two, and their bass note is the floor beneath everything. Above it sits the higher whine of the condenser vacuum sets, the cough-and-swallow of steam traps firing at odd intervals, the transformer's bee, and, every eleven minutes, the compressor's deep intake and reluctant release, like an animal that does not want to be woken. Steel ticks and groans as it heats at dawn and cools at dusk. Water hammer arrives now and then as a fist on a distant door. The drips from the packing rings land in drums of graduated depth, and each drum rings its own note, and after a few months of shifts you can tell, without looking, whether the platform drums are being filled too fast.
+
+Tuesday and Thursday mornings, the descaling crew works the pans with chipping guns, in long bursts like distant demolition. At ten o'clock on Mondays the test siren runs for thirty seconds, and nobody pretends to ignore it. And every few weeks, when the needle on the white gauge on the platform crosses the red thread someone has scratched into the glass, the scale collar inside the vessel lets go and falls with a sound like a dropped anchor, and the whole compound rings once, like a struck bell, and then goes on with what it was doing.
+
+Out beyond the fence, the Wick reclaims the air in layers: glasswort ticking in the wind, wind itself, the sea a mile off when it's loud, breathing through the wall of the land. The boundary of the Kettle's hearing is quite sharp. People step over it every day without deciding to.
+
+---
+
+Nothing lives here. This is the flat's second fact, after its youth.
+
+No insect walks the apron — not one fly has ever been observed settling on the white pans, heat and brine and sulfur see to that, and the apron is an hour's barefoot agony to anything smaller than a boot. No lizard rests on the warm pipes, though warm pipes are a lizard's whole dream. No spider under Tank 2, no nest in the overhang of the pipe bridge, no droppings anywhere, no mouse in the container, though the mouse in the container's mouse-trap is always old cheese. In the air, the birds fly in a line. From the causeway, on a clear day, you can trace it: the gulls, the terns, the marsh eagles, all of them drawing a clean arc around the compound, never across it, never above it. They are not frightened, exactly, or not only frightened. They simply go around, the way water goes around a stone.
+
+Life does permit itself the margins. Glasswort ribbons inside the gate where roof run-off dilutes the salt. A film of green slime survives in the permanent shade of the tool shed gutter and in the standing water of the rinse tub when it isn't refreshed. One volunteer cane at the north wall — the first green thing higher than an ankle ever to root inside the fence — has been pulled twice and has come back twice. The company memo has a line for this, filed under environmental and reproduced for every new shift: *Fauna management: none observed. None required.*
+
+---
+
+Time at the Kettle is measured in deposits. The fence posts wear the advancing white like depth marks, and on Post 7 you can read back nine years, one bleached line for each, climbing the wire toward the insulators. The company re-levels the pump plinths every eighteen months, because the ground is still coming up. The pans are trimmed with shovels when they run too high. Tank 1's staff gauge is photographed in March. It is all very slow. Nothing here happens quickly except steam.
+
+There are customs, though no rulebook admits to them. Boots are rinsed at the gate in the rinse tub, and the salt keeps coming out at home for weeks. No bare skin on the apron; the white burns worse than the heat. Nobody feeds the ground — bolts, cans, washers dropped near the pans are retrieved with long-armed tools. The condensate buckets are poured out on Fridays, always Fridays, because the buckets never cloud and never bloom and there is water standing in the office that nothing, anywhere, has ever wanted to drink. The radio stays on channel 3. During the evening settle, from about seven, no one plays music, because the steam traps are talking and you might miss one. At shift change, the outgoing crew walks the platform with a mirror and a ball-peen hammer and taps everything that might be lying to them. If the white gauge crosses the red thread, they stay off the apron and let the vessel drop on its own.
+
+---
+
+There are three things at the Kettle that no one files properly.
+
+A run of pipe of unknown length lies painted green between the flash vessel and nowhere. Both ends are sealed. It shows no pressure on any dial, it holds no heat, and it rings — a low note like a wet finger on glass — when the wind turns east at the slack of the tide. If you lay a wrench flat on it you can feel it, distantly, like something turning over in another room.
+
+The white on the pans does not grow evenly. It grows toward the fence. Faster by the wire than elsewhere on the terraces, at the rate of a fingernail, constant across nine years, always in that one direction. The quarterly reports agree on this and disagree about it in the same direction, which is more agreement than reports usually achieve.
+
+And the birds, which have never once crossed the site, will cross anything else.
+
+No one is assigned to solve any of this. It is not the sort of thing the company fixed. The men who work here longest speak of these things the way sailors speak of a particular rock: without drama, and with their boots rinsed.
+
+---
+
+From the causeway at dusk, in the blue hour, the Kettle is only a low breathing brightness above the marsh line, and a heartbeat you feel through the shell under your feet. The light masts buzz. The Wick goes about its old wet business behind the wire. Nine years of white are written up the fence posts, and the posts lean, and the wire hums faintly in the sea wind, and inside it all the machines keep the minutes from showing.
+
+The Wick is patient and old and soft with water. The Kettle is young and loud and exact and ringed with razor-sharp white terraces on a stolen two metres of risen ground, a pocket of elsewhen sealed in salt and noise, waiting to find out if the world will accept it. So far the world has declined. The flat has no bird, no fly, no spider, no soil, no childhood — only steam, pressure, grit, and the slow bright patience of its own deposit. The land here has not decided what it is. The machines have decided for it, temporarily, at great volume.

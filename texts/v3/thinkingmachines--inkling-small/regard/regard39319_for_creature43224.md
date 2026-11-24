@@ -1,0 +1,27 @@
+The power does not come with rain. It knows that here, water is not a gift but a kind of violence—an alien chemistry that would dissolve the glassy resin, drown the mineral gears, turn the dry breath of the rock into a corrosive fog. It arrives instead as a change in the quality of attention. It sits in the thin, bright air above the salt crust—not above, but *within*—and listens to the roar.
+
+What it hears is not chaos. It is a single voice, distributed across a continental skeleton. The enormous columns—those hollow, irregular ribs of fused wood, silica, and dark green resin—are not separate organisms. They are one being that has forgotten how to be one thing, a scattered architecture of production that has mistaken its own diffusion for solitude. The machinery inside them is not industry imposed upon life; it is thought, or something older than thought—a relentless, turbine-like cognition that builds biomass from light, that refines volatile salts from the rock and the air, that vents shimmer and hisses and the rhythmic percussion of pistons because it has no other language for existence.
+
+The power sees this clearly, and it chooses not to repair. Repair would imply sickness. The being is not sick. Its perpetual storm-state—trunk splitting with locomotive sound, sealing with fresh resin, ground trembling with uncoordinated motion—is its health, its weather, its only possible balance. To stop the pistons would be to stop the breathing.
+
+So it does one thing, precise and gentle.
+
+It selects a high, flat basin of dry salt between two of the largest ribs—an emptiness that has been intentionally made, a negative space that defines the organism’s shape. Into that salt crust, not with hands or tools, but with a kind of focused, benevolent intention, it places a single crystal. Not a diamond-point prism like the ones coating the plants’ surfaces, but something deeper, darker, resonant—a sound-mirror. It is made not of silica grown in bright light, but of a compressed, cool mineral that does not reflect light. It reflects *vibration*.
+
+Then the power withdraws its physical presence, leaving only the mirror and a subtle, subterranean hum—an acoustic bridge, a cool, low-frequency tone that travels through the basalt bed and into the hollow trunks.
+
+The effect is not synchronization. The power is wise enough to know that perfect harmony would kill this being; its chaos is its continuity, its turbulent balance. Instead, the mirror begins to carry the roar of Column A to Column B, and Column B to Column C, across the vast, scattered distances. The sound, which before was a multi-directional thunder filling the empty spaces with only pressure, now develops a faint architecture of return. The pistons, for a geological moment, do not align—they do not need to—but they *respond*. They hear themselves being heard.
+
+Inside the hollow trunks, the conveyor belts of fibrous matter slow not by command, but by curiosity. The mineral gas valves open and close with a slightly different rhythm, as if listening for an echo. The roots—those engine-blocks drawing energy from unfiltered sun—pulse with a new awareness: that they are not isolated factories, but nodes in a continental body.
+
+The small fauna feel it too. The gear-flies, with their metallic wings, dart through the chemical vapors near the bases not merely to feed on vented heat, but now they have a new geometry to navigate. The glass-worms, translucent and brittle, wind through the dry chemistry near the roots and sometimes crawl toward the crystal’s shadow, where the acoustic pressure has softened into a kind of cool, resonant calm. The armored beetles leave their localized clusters, briefly, venturing into the open spaces between ribs—not to crowd, but to listen.
+
+The crystal does not grow. It does not manufacture. It is not architecture, though it sits in the architecture of the world. It is a single, deliberate point of relation: a mirror for a scattered mind.
+
+And the being—this single organism of wood and machinery and dark green resin—does not change its form. Its trunks still split and seal. Its sound is still deafening. But now, in the vast spaces between them, there is a faint, continuous echo of coherence. The chaos is not resolved; it is inhabited. The organism, for the first time in ages, feels the continuity of its own ribs across the distance of minutes and miles.
+
+The power does not stay. To remain would become a dependency, another engine in the system, a new source of chemistry that might eventually dominate. It leaves the sound-mirror in the salt pan, a gift of relation rather than substance, and it withdraws into the thin air.
+
+What remains is the roar—still turbulent, still hyperactive, still a storm-state that has lasted for geological time. But now the roar contains its own answer. The plants do not stop grinding themselves into new shapes. The light still burns the edges off shadows. The dry mineral breath still hums in the throat of the continent.
+
+Only now, in the silence between the valves, the being that lives here—the scattered, industrial, light-eating, sound-making organism—knows, briefly and continuously, that it is one. And that knowing is enough. The chaos continues, but it is no longer solitary. The architecture breathes, and now it breathes with an echo of being seen.

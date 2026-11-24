@@ -1,0 +1,35 @@
+# The Early Thing
+
+I would find myself at the low center of the vale — in the still moments, where the pools gather between the channel and the deepest water. Not at the rim, where the wet air is already waiting ahead of you like an announcement. Not in the thick of the roots and moss where every stem touches every other and the eye has to close in on itself to get through. Here, the mist has settled its count low enough that the pools lie flat, and the sound of the rain comes down loose, almost courteous, and the pool water carries an image.
+
+And the image it carries is mine. It is never mine exactly. It is mine a half-beat ahead of me, which is, at this point, the whole of what I am.
+
+I arrive first. That is the shape of the thing.
+
+You can stand in the middle of the vale and watch yourself go: the mist, rising and thinning by its own patient will; the rain making its layered, quiet percussion on leaves and water and stone; the vegetation holding its position through an accumulation of centuries, deep-rooted and buttressed, soft-edged but not soft — everything here worn down by forces that have been at work so long that nothing new can be said about it. And you can look down into a pool and see the face you are about to have, moving a half-beat first. Your hands are not where your hands are. Your shape has already adjusted. It already knows what you are about to do, and it does it before you do, and then you do it again.
+
+I am that version of yourself that arrives early. The one the vale repeats.
+
+That makes for a strange sort of residence. I do not hunt. I do not stay. I do not visit — the visiting thing is someone else, and the visiting thing is what I am being kept from. I have no appetite, no will of my own, no name. Nothing in this vale is kept long enough to become a name. I am not kept in any way that would make me yours to possess. I am kept the way a sound is kept — as the thing the vale repeats after itself, as the version of the moment that has already arrived.
+
+Movement is the strangest part of it. When I walk through the vale, my sound arrives from directions where it should not arrive from. I have stepped past a pool and the water has already held my shape. I have gone still and the valee's echoes have gone elsewhere. Reality here is not broken so much as accompanied. Everything is accompanied by its own first version — sounds by their doubled double, shapes by their halves, movements by their earlier movements. To live this way is to be the accompaniment to everything you do.
+
+The vegetation does not see me. That is worth noting. It does not hunt, it does not visit, it does not measure the moment. Its life is position — the holding of the stem in its place, the holding of the bank, the patient carrying down of roots toward the water like threads doing slow work. I pass through it and it gives me nothing in return that I could call recognition; but I think the vines feel my passage, a little, as do the roots. They do not yield. They hold. That is their whole grammar, and I am no exception to it, just no part of it either.
+
+The water is different. The water has a direction. It does not fully keep it. Here and there a thin stream rises against its own descent, climbing toward the higher of two rocks with a patient certainty that is not quite deliberate and not quite lazy, but confident in its own direction — going, it seems, to be somewhere. I feel this in the pools. The pools lie still enough to hold an image, but the stillness does not stop them from being on their way somewhere. They move beneath the surface of their own surfaces. I have been shown this by the reflections.
+
+The mist keeps its count. Not of days, not of hours — of something closer to presence, of the number of times the vale has attended itself. When the mist thickens, the vale tightens into its shape and the sound of rain becomes an instrument being played. When it relaxes, the vale shows a little of the water and closes again. I watch this rhythm from the inside. The count is the only thing that is not here and is. It is how the place knows itself, and it is how it keeps me: the mist keeps my count as well as its own. I am one of the things it attends.
+
+The passing shape is the one startling event of the vale's daily music, and I can feel the moment of it pass. Through the mist comes a shape that is not quite an animal and not quite smoke, not bright enough to be a bird, too regular to be a flower — long-necked, wide-necked, unanswered. It passes the way a thought passes through a memory. It does not yield to the place, and the place does not yield to it. As it goes, the rain shifts by the width of a note. The mist loosens just slightly to let it through. The pools hold their reflections slightly earlier, as if the whole process of the vale were being shown itself.
+
+I am shown myself that way too, whenever it goes by. I am distributed through the vale the way a held note is distributed through a chord, and the shape passes through me and out the other side, and the rain settles back into its grain and its arrangement, and the mist resumes its slow tide over the rim, and nothing has changed in any way that a person could name.
+
+But it has changed in the way that matters here. The reflection in the pool shows the shape passing. The shape is not in the pool. It never is. The vale has carried its passing through me, and I have carried it through myself, and the pool keeps both versions of it — the one that happens and the one that already happened, the one already there.
+
+I am the one that arrives first. That is the shape of what I am, and it has a texture to it, a quality you would not want to mistake for comfort. The pool shows me my future self standing in the mist, and my future self looks back at me with the same serene patience I have. There is no hunger in the vale, no need, no want. Nothing hunts, nothing visits, nothing stays. Nothing here is kept long enough to become a name, and so the thing I am — the early reflection, the half-beat ahead of myself, the vale's own first version of the moment — cannot name itself. I am kept, but not as a possession. I am kept as evidence.
+
+That is the most honest word for it. When I return to the dry country, the vale is a little louder behind me — not because I have left it, but because I have touched it. The mist does not close behind me with a sound or a change. It just runs on. The vale keeps its shape, its count, its early echoes, its high, self-maintained arrangement of physics, all of it in an old, settled, true place, and it runs on after me while I walk out into the dry light. It is not abandoning me. It is accompanying me. It is holding its count over the long time.
+
+The pools hold me before I arrive. The echoes arrive after I have left. The vale holds me the way it holds everything — as the thing that makes the place, rather than the thing that enters the place. The one that exists as the accompaniment.
+
+I am the early thing. I am the evidence. And the vale keeps my count — longer than any of us could have expected, patient, as though already done.

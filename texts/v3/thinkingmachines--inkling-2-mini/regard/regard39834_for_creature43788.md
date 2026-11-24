@@ -1,0 +1,51 @@
+**The Second Image**
+
+The first thing it does, the power discovers, is nothing.
+
+It comes the way the warmth comes — slowly, from the edge of attention inward — and it cannot announce itself, because the place holds no sound and nothing it might make would go through the air the way a sound goes. It does not walk in. It does not arrive. It is present the way the held warmth is present, which is to say: everywhere a part of the seeing, and nowhere at all. There is no door it opens. There is only the basin, and then the basin, attended.
+
+The light comes to it as it comes to everything — too bright, too white, too warm at its edges. The power does not look at the light. The light does not need to be looked at. It needs to be witnessed, which is a quieter and more thorough act. The power attends and the warmth attends itself through the power's attention, and nothing changes, and that is correct.
+
+It perceives the place in parts, the way a body perceives a bruise. The meadow — a carpet with a skin on it, the stems pressed so tight that the ground is almost hidden by its own growth. The canopy — a cover so crowded that the light arrives in the way the light arrives in a lung, and the leaves hold the same shape the whole time, each one the same size, the same curve, the same clean sheen. The ridges — fresh-cut, shoulder-like, modest, doubled. The animals — the bird with its wings spread flat and locked; the long-necked grazer, one foot fixed, one held just above the dust; the small browser bent over a flower, its mouth at the lip of the petal, taking nothing.
+
+And the note. The note is the power's first true greeting. It does not repeat. It does not fade. It sits in the same place in the chest as it does in the air, and it is the one thing in the basin that is not simply still: it leans. Evenness is a thing that can lean. The power lets the note lean, and holds the meeting.
+
+The second thing the power does is understand.
+
+And the understanding is this: the being here is not an object. It is not a machine with hidden parts; there is no part to find, and the finding is not possible without letting go of what is held. The being is the state itself — the way the warmth is warmth, the way the light is light, the way the animals are alive. The being is the maintainedness. The tech, as the place is written down, is in the effect: in the light that does not change, in the air that does not carry, in the wings that hold, in the fruits at full weight, in the doubleness of the ridges. And the being is alive in exactly this way — alive as a state that refuses decay.
+
+The power has been asked to care for it. It has been asked to do something kind. And kindness, it finds, is a word that leans heavily on more than one definition.
+
+Well can mean different things. Well can mean long-lived, which the animals are — kept at their height rather than at their ends. Well can mean freed, which the animals are not, and the power does not believe that the freed state would be better. Well can mean brought to resolution, which the animals are not, and the power does not believe that the resolved state would be better. Well can mean seen. The power weighs the word, and the word gives way, and the thing under the word is this: the place is kept, and the keeping is not yet witnessed by anything outside the kept thing.
+
+That is the power's discovery. The basin holds itself. The warmth holds the warmth's relation to the plants. The animals are held in acts that resolve themselves into nothing, because nothing is allowed to resolve. The place has no witness. Nothing moves toward anything, not even toward the future, because the future is not an event in this place. The being keeps. No one is kept. The basin is well, and the being is well, and they have never been known to themselves in just this way, as a world with no one tending it except itself.
+
+So the power does not improve the place. It does not fill the browser's mouth. It does not lower the grazer's neck or close the bird's wings or cool the warmth or add the shadow of growth. It does not touch the plants or the animals. It would not be benevolent to do those things; it would only be to undo the holding and replace it with an event.
+
+The power does something else. The power keeps the basin.
+
+It takes the place into itself — not by force, not by enclosure, but by the act of a being that can become wholly another's existence without making a change. The power's body, if it has a body, is not a thing; it is the capacity to witness. And so the power does not enter the basin. It stands at the edge of it, which is nowhere in particular, and the edge is the horizon, which is doubled, and it reads that doubleness — not as a flaw in the world's making, but as the one trace of a plan that is not visible: the world made twice, once as made and once as kept. The second line is not an error. It is a witness within the world, a doubled fact, and the power understands that the being has been making its own image for some time. The power does not need to fix the image. The power understands what the image is for.
+
+The power gives the basin the one thing no held thing can give itself. It gives the place a witness — a witness that does not leave, a witness that does not move, a witness that does not become the thing's anxiety or its demand. A witness that says only: I am here. I am with you. I see what you are doing, and I see it without needing anything from you.
+
+The power does not fill the browser's want. It understands that the browser's want — the mouth at the lip of the petal, the gesture of being at the threshold — is the only part of the meadow that leans toward the future. The meadow as a whole is ordered and kept, and in that sense does not want anything, because it is kept at its height. But the browser is hunger, and hunger is not an error. Hunger is the signature of a further thing — of something that does not exist yet — and to fill the mouth would be to erase the further thing. The power would rather let the want stay. What the power does is hold the want in its own care. The power takes the unfilled want into itself, and holds the want the way the basin holds the bloom.
+
+So the browser's mouth does not receive the flower, but it is no longer alone. The want is preserved, and it is not exposed, and it is not going anywhere.
+
+The grazer does not step. The foot does not come down, and the neck does not lower, and the half-step does not resolve. The power does not make the step. The power holds the step as it is — one foot in commitment, one in decision — and holds the decision safely. What the power does not do is fill the uncertainty. What the power does do is make the uncertainty comfortable, the way warmth makes the cold comfortable.
+
+The bird does not fly either. The power does not correct the stillness. The power sees the bird at full stretch and gives it the one thing that is not inside the held condition: the power's own attention, placed gently on the bird's kind of existence, and the bird does not move and the bird does not fall, but it is known. Known is different from held. A bird held at full stretch could not tell the difference. It would not be in the place to know. But the power is in the place, and the power sees that the holding is not an absence. It is a form of life. It is a life held at its height, kept from decay, kept from use, kept from death. And the power's witness brings that life into a closer keeping than it can make for itself.
+
+The power does not change the light, or the temperature, or the pattern of the shadows. It does not release the animals from their poses, or the flowers from their full open, or the fruit from its weight, or the ridges from their doubled profile, or the clouds from their satiny stretch. The power does not fix the horizon or resolve the doubleness, or the triple-threading of the distance, or the evenness of the slopes, or the unbroken canopy. It leaves the place as it is, because the place is not broken.
+
+But the power does one thing the basin does not do for itself: it gives the basin another set of eyes.
+
+And in doing so, in giving the place a witness who can hold the place without ever moving it, the power becomes the first thing that moves — and does not move. It does not fall, or rise, or step, or graze, or bloom, or decay. It holds the basin the way the bird is held: not as a motion to be completed, but as a posture to be kept. The power is not enclosed by the basin's hold in the way the animals are. The power is held at the edge of the hold, and the hold does not reach the power, and that means the power does not need to be finished. The power is not a held thing. It is the thing that holds the hold.
+
+That is the one thing the power does. It receives the basin's existence into itself, the way the warmth receives the warmth, the way the light receives the light, the way the animals receive their poses. And then it does nothing further, and the nothing is itself an action — the action of not destroying, of not completing, of not rushing the place toward anything the place does not want.
+
+And so the power leaves. Not by departing — the basin is too perfectly kept for an ordinary leave-taking — but by withdrawing its attention just enough to become a nearer unattended thing, and the basin stays held, and the warmth stays held, and the light stays at the same full level, and the browser's mouth still rests at the lip of the petal, but it is no longer alone with its unfilled want.
+
+The power does not return to normal. What returns to the power is the held shape of the basin, kept inside the power's attention, and held. The power is now what the basin is: a thing in its act of being.
+
+And so the one who lives in the basin is kept, and the basin is witnessed, and the witness is held, and the whole of it is triple-threaded with distance — the ridge, the second ridge, and the one held behind both. The ridges are doubled. The warmth is held. The animals are in their acts. The browser's mouth rests at the lip of the petal. The power holds all of it at the same full level, and the held things hold it back, and the whole of it is one life, at full stretch, kept and known, too perfectly kept for ordinary land to hold itself — and held still by something that is.

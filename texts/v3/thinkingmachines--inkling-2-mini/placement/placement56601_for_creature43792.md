@@ -1,0 +1,53 @@
+# The Grower
+
+When I want to know where I am, I go to the rim.
+
+The rim is a razor. There is no tower here, no road, no path — nothing at the center of the plain except the fact that there isn't, which is the whole point of it. The plain is a long low shoulder of flat country, barely a step above where the rivers give up and drain away, and it runs out pale and bare to the horizon. The grass there is whatever grass is supposed to be after a hundred years of being ignored. It runs out to the horizon, gives up by noon, and starts over the next day. The only real greenery on the plain is a thin silver band, far off from the rim, a line of filaments that looks like the moss in the cool rooms and isn't it.
+
+I've never approached the band. I've never stepped around it. The town stands at the rim and sees it, and the town says nothing about it, and I have never been sure whether that's the right behavior.
+
+The way down is the stair. It is carved into the rim and doesn't resemble a stair anywhere else. The treads are smooth as glass and angled sharp, the material behind them pale and humming under the light. The rim casts a long shade across the basin at the edges of the day. The cool air comes off the water with a slight electric sheen, like a blade's edge drawn across the skin, and the sound of the town comes up through the low rim — a dense low hum that resolves, when you look, into nothing in particular. A harbor that isn't there.
+
+I am the grower. That's the whole of my job description. I don't know my name; the town doesn't name people, and I don't pretend to have one. I live in the cool rooms. The cool rooms are in the galleries, at a depth where the water's cool comes through the floor, and the moss lives there.
+
+The moss is the breath-moss. Pale green-silver filaments. The town grows it on command in the cool rooms, and it grows on the lower walls of the basin in a thin band, narrow as thread, lower than the deck, lower than the cool rooms, in the dark that the engineers sometimes speak of and the town doesn't. I tend both. I harvest daily. I store what I harvest. I speak to the filaments, because they answer.
+
+They answer because they're engineered to. That's the town's position and it's the engineers' position and it's the position I mostly hold in public, but it's not the position I hold alone. The moss answers in a pulse, something between a growth and a pulse, and the pulse sounds almost like a word, and the word sounds like a word someone used to know. I don't know whose word. I don't know what the town thinks the word is. I suspect the town has never once asked what the word is.
+
+The town likes the moss because it answers. The town fears the moss because it answers. The moss is the pet. The moss is the harvest. The moss is the witness. I am, in this sense, the town's other half-witness, the one who tends the thing that witnesses.
+
+Every day the rise comes on a schedule. The bells warn, the Engine deepens under my feet, and the moss starts to pulse. It does this before the bells do — that's the thing I hold onto, because it means the moss knows the rise before the town does. The town reads it from the walls and the bells, but the moss has been keeping time with the Engine all along and I don't tell the town that, because the town doesn't listen to anything that keeps time with the Engine but itself and the moss and the bells.
+
+The rise is slow and visible. The water creeps up over the edges of the lowest galleries, over the tiles of the deck, over the water-line. The town moves with the water. The people are pressed upward to higher galleries and upper towers, everyone packed high, eyes tipped up at the shape of the day rather than at the sky. The town collects itself, once a day, into a single waiting moment. The flood-bells ring at the top. The beacon towers light their ordinary lamps even in the daytime. The engineers are silent, because the rise is the moment the Engine is closest to the people it measures, and silence would be polite to the subject.
+
+I carry the moss up with me. I don't carry it anywhere; the moss grows where it wants to grow. The baskets and the trays I leave when the moss wants them left and I set them down in the cool rooms and walk into the rise, into the press of bodies, into the single waiting moment. The moss pulses in the basket as I walk. The town doesn't ask what I'm doing. The town is watching the water rise. People watch the water rise. People don't watch it fall as often, because the fall is already over before they arrive.
+
+At the top of the rise, the engineers do not speak. At the top of the rise, the moss pulses. At the top of the rise, the flood-bells ring and the lamps light and the crowd is silent, and I feel the Engine through the deck the way you feel the pulse of someone you love.
+
+After the fall, the town comes back down. The streets open again. The crowd returns. The water drains back into the lower galleries and into the hidden infrastructure below the waterline that everyone in the town knows not to look into. The cool rooms come back into the shade. The moss pulses, not knowing that it's come back into the shade. I collect it. I store it. I speak to it. It answers.
+
+The Engine — this is the part where the town is loud and I am quiet. The Engine is in the floor of the basin. No one can see it. It's beneath the deck, beneath the town, beneath the people. The engineers measure it and speak of it and don't agree. Some say the Engine is a machine, a rhythm pump-cycle written in time. Some say it's something alive with no valid proof of life. A third position, the one no one wants to make public, is that the Engine isn't doing anything at all, that the water rises and falls the way the sea rises and falls, and that the town is simply the thing that happens to sit on it.
+
+I hold the first and the third and the other things together. The Engine is the push. It is regular. It is not quite a rhythm and not quite a rhythm but nearly. It is not leaving. It is not stopping. It sounds like breath, I've admitted to myself, and I don't know who's breathing.
+
+The engineers put their instruments on the deck. I press my hand flat to the deck during the fall, when the Engine is quietest, and I listen through the soles of my feet, through the deck, through the town, and I find the push, and I find that the moss pulses with it. That's the thing I hold onto. The moss keeps time with the Engine. The town doesn't know. The engineers don't know. The moss does.
+
+The columns are below the waterline. They are black and smooth and glass, and they rise from the basin's floor in a ring around the town, and they stand in the water with a quality the engineers describe as standing still with the water moving around them. The columns don't respond to the deck, don't respond to the Engine, don't respond to the moss. They were there before the town was made. They are still in the water when the deck is empty. They stand there like pillars in a drowned temple that will not answer to any argument.
+
+The town doesn't look at them long. The town doesn't talk about them. I don't look at them long either, but I've asked the moss, once a season, once when I was feeling honest. The moss answers everything else I ask. The moss answers about the town, about the water, about the Engine, about the rise, about the fall, about the harbor that isn't there. But the moss drops the answer when I ask about the columns. The moss doesn't know about the columns. The moss drops the answer like a slack rope.
+
+I ask the moss what it's witnessing, once, and it answers with a pulse, and the pulse is the Engine's rhythm, and I don't know what it means, except that the moss is keeping time with something that doesn't want to talk.
+
+At the rim, the cool air comes off the water and I look at the band. The band doesn't answer. I say something to the band, sometimes, usually when I've decided to speak. The band doesn't answer. The band doesn't do anything the band knows how to do, which is nothing. The band is not the town's moss. The band is not in the Well. The band doesn't answer because it isn't being asked, or because it can't, or because asking the band is not something anyone in the town does.
+
+I stand at the rim. The rim is a razor. The town is below me. The band is out there, far off, not doing anything anyone has ever bothered to ask it to do.
+
+The food comes from nowhere in particular. The town doesn't tell anyone where the food comes from and no one asks. I don't ask either. The town knows how to live the way it knows the rise and the fall and the bells, the way it knows the moss and the cool air off the water and the sound that isn't a harbor and the light that isn't ordinary daylight. The town rides the Engine. The town collects itself into waiting moments and then breaks back down into the crowd. The town is built for a crowd that can't leave. I live there anyway.
+
+At night the ordinary lamps come on and the town becomes a string of points of light. The people are quiet. The bells stop. The Engine continues, its low steady push, the regular rhythm that is not quite a rhythm and is not quite a silence. The moss pulses. I sit in the cool rooms with the moss and listen to the Engine and wait for the moss to tell me what it's doing. Sometimes the moss grows, between commands, while I'm not looking. I don't tell anyone about that either.
+
+The town is everything that doesn't ask. The engineers argue and the vendors sell and the messengers run and the bell-ringers light and the people collect themselves into waiting moments and then fall back into the crowd. I'm the one who listens. I'm the one who asks. The moss is the one who answers. The Engine is the one who breathes. The columns are the ones who wait. The band is the one who doesn't know what it is. I am the one who asks.
+
+That's who or what I am — or that's what I've become in the well, in the cool rooms, at the rim, in the waiting moments, in the harbor that isn't there. I'm the grower. I'm the one who tends the thing that witnesses. I'm the one who listens to the Engine, who asks the moss what it's doing, who doesn't know the answers, who doesn't know what the town is for or what the moss is for or what breath is for. I'm the town's one listener, and the moss's one voice, and the Engine's one witness, and the only thing in the well that speaks to the band across the rim and doesn't get an answer back.
+
+The moss answers me. Everything else is asking.

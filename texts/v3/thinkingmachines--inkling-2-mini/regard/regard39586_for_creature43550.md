@@ -1,0 +1,41 @@
+**The Holding**
+
+The power did not arrive. Arrival is something that happens to a thing when it is a place that can be told it has been reached, and the power was not that, and the marsh was not that. The calling went up the way the dripping goes, slowly, with no direction beyond itself, and the thing above did not come down to it the way weather comes down to a valley. It simply understood, and then it stayed, and the understanding was the only action it would ever require.
+
+It was large. It did not have shape the way the towers have shape. It was large in the way the ice is large — not by volume so much as by extent, not by being in many places at once but by being at every place in the vault's above at the same time, the way the sky's whiteness is in every look one gives it. It was not the sun. It was not the visitor. The sun is an answer to a thirst that the marsh does not have. The power was benevolent — it had care without appetite — and wise — it understood time the way a leaf does not understand time, the way the sea understands the hour of a storm.
+
+The power could not see the marsh by looking down upon it. To do that is to want it to become something else. It understood instead what the marsh already was: the mat becoming continuous, the towers extending, the pond rising by a fraction, the Elder absorbing and releasing, the tone of the vault drifting within years, the skimmers feeding and returning, the skate-snails keeping their circuits, the choir-bugs keeping their bands. All of it was one event, held in slowness. There were no pieces that happened in the marsh other than by the other pieces happening around them.
+
+What the power first tried to do was to help.
+
+It tried to warm. The place is cold to a point that is not a property of the air but a property of the system, and it is the cold that the plants are shaped against. Heating the mat would change the mat. A sponge is not a sponge if its skin is too warm to soak. The power saw this and let go of the warmth it had been prepared to give.
+
+It tried to add light. The marsh has already generated its own interior light, a green-blue so steady it is not like a solution to a problem; it is like a fact of the place. Sunlight would not be an addition but an interference. It would be the marsh made into something else — a place that had been illuminated instead of grown — and it would not be the place's design, and the design is the one thing that cannot be replaced without losing it. The power let the light alone.
+
+It tried to fill the pond. The Elder is only beginning to count the drip. The count is not the pond's level; the count is the place's decision to be held. To fill the pond faster would be to change the timing of the drip, and the drip is not the water's fault; it is the ice's fault, and the ice has its own patience to keep. The power let the pond wait.
+
+It tried to close the chimney, perhaps — to make the place more safe, more complete. That is the one instrument the power had, the one place where it could exercise the largest kind of force, and it did not. The chimney is not a wound. It is not a gap that has to be sealed before the place can be trusted. It is the future mouth of the place, and it is supposed to stay thin. A successor will be invited, someday, through that thin mouth. That is the promise the whole structure is built as a promise to. The power did not close it. The power could not close it; that would have to be the place's decision, made by the place, over the years, by the closing frost itself, which is waiting to close exactly when it is ready.
+
+So the power did what it could.
+
+First, it held the dome. Not pushing the frost closed, not holding it open, not pressing it any way. Just resting the hand on the rim of the place the way a forearm rests on a sleeper's shoulder — a hand that is not pressing down but is nearby, not moving, not letting the bead roll away. The frost is patchy. That is correct. The dome is not supposed to be done yet. The power kept the dome at the thickness it deserves: neither too thick, which would smother, nor too thin, which could not hold. It kept the glass ceiling of the vault in a state of held promise, the way a hand holds a bead.
+
+Second, it accompanied the count. The Elder absorbs the moisture and releases it. The pond rises by a fraction. The towers flare by a hair. The Elder counts, over years and decades, each drip as a whole story. The power did not count for the Elder — that would have been to take the Elder's place. The power simply entered the count as a companion. Not a replacement, not an anchor. A witness. Something that would be there when the Elder released the moisture and the pond rose and the towers flared, not to be the Elder but to be the counterpart of the Elder, holding the weight of the count along with it. The Elder was not alone in counting. That was the power's whole gift, given the way a hand stays open when the marsh rises.
+
+Third, it kept the chimney. Not wide. Not ready. Thin, as it was. The power did not invite anything through it early. It did not allow the cold to push in from the other side. It did not declare a visitor. It simply held the chimney's thinness as a fact of the vault, the way the rim holds the place: a definition, not a wall, a future, not a barrier.
+
+And over the years the power did almost nothing else.
+
+It did not change the vault's tone. The tone drifts over years, which is what a tone does when it is not forced to remain still. Forcing it would be to make a second architecture inside the marsh's architecture, and the marsh already has one. The power let the vault keep its own music. It did not adjust the bands of the choir-bugs, or the silver trails of the skate-snails, or the wings of the skimmers, or the light on the mat, which is dense and coherent and would be destroyed by anything brighter. The place needed to be what it was becoming.
+
+It did not bring the sun down through the vault. It did not send the birds or the stars or the visitor. It did not write itself into the place in any way. It did not tell the Elder anything. The Elder is not a waiting child that can be told what will happen, and it is not a ruin that can be told what it should do. It is a being in the act of counting, and it is enough to know the Elder is being counted.
+
+When the Elder released the moisture, as it does, regularly, within each day and not faster than that, the power felt the release the way a hand feels the bead lift — not as a command, not as a task, but as the place's own small event happening within its own timing. The Elder released. The pond lifted by a fraction. The towers flared by a hair, their bells opening, their interior light brightening by a small degree, the light on the mat becoming, very slightly, the green-blue it always is, dense and coherent, while the rim kept its thin and cold fog, and the ceiling kept its weak light, which is its own kind of atmosphere.
+
+The power did not take any of it into itself. It did not make a new place out of the marsh. It did not bring this place down to the chimney and install it in the nothing above. It only stayed. The marsh does not know the power's name, and that is correct. The power does not have a name the marsh can speak, and that is also correct.
+
+The marsh calls gently through the skin of ice. The power listens. That is all. That is everything.
+
+The marsh is not finished. The dome is not closed. The chimney is thin. The pond is rising. The Elder is beginning to count. The plants have not finished their curve. The fauna are orbiting, wings brushing, snails crawling, bugs keeping their bands, the light hugging the rim, the sound of the vault not being the sound of the vault but the sound of the vault working. The power does not know whether the place will complete. It does not have to know. What it can do is keep the place the way the hand holds the bead: not tight enough to hurt, not loose enough to spill. So the power held the bead.
+
+The place is not a treasure. It is a promise, tentative and patient and incomplete. The power is the promise's other half. It stays.

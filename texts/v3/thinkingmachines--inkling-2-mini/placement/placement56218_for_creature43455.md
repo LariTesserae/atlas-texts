@@ -1,0 +1,41 @@
+# The Watch on the Spout
+
+I am the watch on the spout.
+
+This is not a fine office. It has no building and no routine beyond itself. The roof-keeper has his stone, where he keeps the hour. I have no stone — I have the breach, a gap in the raw bank at the rim where the drain ends and the marsh begins. Narrow. Not a door, but a low stone throat cut into the black-green layers of the peat that the ice or the collapse left behind. The raw bank goes steep above and below it, grey-green-lavender in its sharp sediments, and on either side of the gap there is no path. There is no path anywhere on the outside. There is nothing for me to kneel on, nothing soft to sit beside. The breach is the one place in the Kettle that is neither floor nor slope nor wall. It is the one place that is all rim.
+
+I sound the spout. This is done with a rod of rush, hollow, its rim cut smooth, longer than a person is tall. The people go to watch me sound it when the hour comes, and then the people know the note — they know it by hand, in the rod, the way you know the weight of something you've held many times. I take the rod to the throat and I sound it — not loudly, never louder than a clearing of breath, never loudly enough to be the question it might be. And the throat gives back a low note, and the note comes up the arm and into the fingers, and the note tells the people what the bowl is doing with its water.
+
+The note is low when the level is right. When it begins to rise toward the teeth of my mouth, the level is too high, and the people pour. When it thins, when it sinks into the throat like a sound going down into deep water, the level is too low, and the people pour water back. When it settles, when it sits the way a settled thing should sit — easy, patient, like a cow breathing through its nose — the keeping is happening and I am doing my part.
+
+I do not look out through the throat. The plank walk tells me what the people are doing — the planks tell the people where the others are, and they have a thin music of their own — but the breach is not on the walk and the planks do not tell me where the people are at the moment they are under my eye, so I watch. I watch the trickle that drops out of the bowl and down the peat-edge and is lost in the channel that carries all the marsh's moisture out. That sound is the only sound that leaves the Kettle without being carried by a foot, or a moth, or smoke. The smoke hangs against the walls of the bowl. The peat does not darken the mist. The ghost-moss does its green-blue in the dark. The fires flare and go out. And the trickle leaves, and I hear it.
+
+The trickle is thin. That is what I have learned in all my years at the breach: not what the marsh is like, but how the water leaves. It is thin the way the bowl is quiet. And I do not look out, and the people do not look, and the marsh does not look back.
+
+I am not a person in the way the roof-keeper is. The roof-keeper has an office and a bucket and a long stem, and the moss drinks from his press, and he keeps the hour with the regularity of a bird at a feeder. I am the one who knows the level. I am the one who holds the note. Other keepers also know the level, in their way, but they know it by the fires, by the moss, by the state of the bowl as they pass through it. I know it by the rod, and by the low note, and I know it always.
+
+The ice-skin sometimes forms at the center of the bowl, a thin film that holds the water still, and then sometimes it fails all at once — a distant crack, the whole bowl shuddering once, a small internal shrug. When it happens, I stand at the breach and feel it travel through the ground and the raw bank and into the rod, and the planks overhead tick, and the sink-mice stop, and the kettle-frogs swell their throats, and the ashmoths lift very slowly, as if briefly deciding not to respond. The people on the plank platforms are quiet. They do not find it shocking. It is not shocking. It is what the bowl does.
+
+But the note does not change. I wait through the whole of the shrug and the people look at me, because the shrug is when they come to be told the level. The level does not change. The shrug is something below the keeping, and the keeping is only the level, and the note comes up my arm and into my fingers and says: level. Level. The bowl breathed. The bowl said: nothing has changed.
+
+There is no sun above me. The mist above the bowl hangs in a lid, soft at the edges, lower at the center, and the peat does not darken it. The light is a pearly dim, like the ash coal in a wet room, and the fires flare very slightly into the dark, and the ghost-moss answers the dark with its thin green-blue. The moths lift at a certain level. The mist tightens. This is the morning, or the evening, or neither, and I don't keep that time. I keep the note.
+
+The brim is rising.
+
+I have felt it at the breach. The lip of peat has built itself above the original line of the bank by a foot and a half and more, and I have watched it come up by handsbreadths over the years, and the people live at the upper edge of the bowl now where the ground rises, in the bark-roofed houses that need only to be smoked before they are inhabited. The lip is rising toward the breach. In its own time — I do not know how soon, I have never been told an estimate of it — the lip will meet the breach. The trickle will be carried up into the peat. The drain will fill with peat. The note will not go out.
+
+The people do not say much about the lip. They do not say much about anything about the rim, or the lip, or the breach. They keep the brim the same way they keep the roofs and the spout. I keep it the same way.
+
+Occasionally, in the channel below the breach, there is a barely-felt knocking from deep inside — the eels lie with their backs to the light in the still bends, almost black, and sometimes the water moves, and sometimes the rod picks up a note that is not the level's note, but something quieter, something further down. I do not sound the eels. Nobody sounds the eels. The bowl has means for feeling things, and the eels are one of its means. I keep the rod. I keep the note. I keep the trickle. I keep the lip.
+
+I have never left the breach. I have never taken the plank walk down. I do not know what the marsh is like. I only know the sound of the trickle going out of it.
+
+The ice-skin forms again sometimes, and holds for a day, or a night, or a time that is neither. The water settles under it. The condensation fills every hollow, even as the fire eats at the center. The cold is deep and the condenser is always arriving to refill. The ghost-moss does its green-blue on the standing stones. The planks tick. The frogs ride in their dimples. The moths settle in the thatch above the Pan and make their low hum for the ear. The sounder has no time to keep beyond the note, and I have learned to keep it by it.
+
+The keeping is what I am made of. A pond is made of its water. The Kettle is made of keeping: the roofs filling with moss, the fires being fed and never fanned, the water pouring, the lip rising, the trickle leaving, the note sounding through the rod into the hands. The people are the ones who keep it. I am the one who holds the level.
+
+I should say, before I end, that there is something I do not know about myself, and I do not ask to know it. If there was once a way of leaving the breach, I never took it. If there is anything beyond the marsh, I have never sounded it. The trickle is the only sound that goes out, and it is thin, and I do not look out through it. In this place, there is no outside to know about, and every keeping is of the thing itself. The bowl has no one above it. The bowl is the thing, and the bowl is keeping itself, and I am part of it.
+
+I sound the spout. The note comes up my arm and into my fingers. The people know it by hand. The lip keeps rising. The ice-skin forms, and sometimes the ice-skin fails, and the bowl shudders once, and the note remains. I pour nothing, and ask nothing, and keep the level.
+
+The sound that leaves the bowl is thin. Everything else stays.

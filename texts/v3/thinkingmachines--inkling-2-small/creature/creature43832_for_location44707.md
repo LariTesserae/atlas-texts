@@ -1,0 +1,63 @@
+# Who Lives in the Cinderbloom
+
+**The Short Answer**
+
+Nothing that can be introduced at a party. Hold that up as the first and only rule, and build the rest from it: no mammal has ever survived an afternoon on this soil, no bird has ever beaten the pollen-heavy air over the rim and lasted out the day, no insect has ever stitched itself across a pool without dropping. The valley has no fauna, no packs, no herds, no patrons, no names. If you want names anyway, here is the full resident list, and every name on it can be argued with: the water, on loan; the growth, one and many; the little lives, running the paint shop; the wind, the only full-time performer; the storms, the crew; the mountain, the landlord; the Before, in storage; and the guest, whose vacancy is the reason for all the furniture. The valley keeps its own registry, and it does not accept additions.
+
+**The One Who Is Many**
+
+The largest resident is the growth itself, and the first thing to understand about it is that the question of whether it is one being or many was settled so long ago there is no one left to consult. Watch a copperstem front when you pass. Every leaf adjusts at the same moment, all together the way a field of grain does, except there is a field's worth of leaf-area here and it is very even about it. Signal does not travel through that sort of coordination by accident. It travels down root and salt-crystal and the wired patience of leaves wet with their own drinking, under the Bench, under the Steps, down into the old fire, and it comes back up wearing the shape of a decision. Call it a single body with ten thousand crowns, planted everywhere at once, that it may eat from many places and be surprised in none.
+
+What passes for its mind is appetite arranged into consequence. Water arrives and it inclines. Gravity it accepts. Sun it keeps appointments with. It holds no questions, or if it holds any, it holds them the way it holds water — in stepped chambers, without comment. And yet: root-bridges spanning channels the water has not yet learned to take. Works thickened into existence in the interval between attention. An arch over a streambed where last week there was only the habit of a stream. Whatever intelligence runs this valley does not decide so much as *commit*, not research but readiness. It lives entirely in the future tense. It cannot see you coming; it can only have already built what you will need.
+
+It keeps a body's hours. All night it draws — stems drinking, fibers fattening, the valley ticking and humming itself tight like an engine warming in reverse. By midafternoon it is spending: shade minted and spent at noon, cool air pushed down the reed-tubes of the breathing stairs, towers groaning apart at their new distances. At dusk it does what a living thing does when the day is taken from it: it settles, contracts, saves its strength. You can feel it happen if you stand on the Bench at last light and do not speak, and you should feel it — it is the nearest thing this place has to an exhale looking for somewhere to go.
+
+Its memory is worse than yours and better. It remembers with its leaves, which are toxic archives no browser will ever read. It remembers with its stone, which takes up every position the pools have ever held. And it remembers, apparently, with its death — which is where the Before comes back in.
+
+**The Little Tenants**
+
+Beneath the scale of the whole, the census is dense with lives nobody counts. The algae are their flag-and-paint division: they take the terraced lips of the pools and sign them orange and red, the only bunting the valley flies, and each fan will hold its stripe exactly as long as the chemistry below allows and not one hour longer, which is the most discipline any resident here is asked to show. In the milky pool, bacteria work in the thick of it, dropping calcium out of the water with the slow contentment of bricklayers on piece work. The opal pool is theirs too — some hot broth's worth of silica settled into that faint glass skin. In the rusted green pool the copper-eaters are doing their famous trick of reducing the mountain's blood to a lipstick of violence and thriving on what would drop anything with a heart within the hour. They are the only ones here who get to eat stone's-blood raw and complain about the flavor.
+
+Then the flowers, which are not flowers in any polite sense but rather the valley's pollen industry built for a client that never visits. No bees have ever been retained. No flies have ever been scheduled. So the blooms came up huge and open and drunken, built to be served by weather itself, and in the still midmornings they let go of their gold to a house with no pollinators in it, and the dust drifts down through the steam and gilds the water below like a benediction somebody paid for and then forgot to attend. The pollen travels farther than anything here travels. It goes over the Knife and out over the steppe, into country with no idea what it was, and it is the Cinderbloom's one message to the outside, and the outside does not write back.
+
+Below it all, in the wet dark, the fungal accountants of the place are running salt-lines out from the vault-roots in every direction, copper and arsenic and the rest riding their hyphae in neat toxic bundles, being booked, being moved, being buried. They are the only residents that do not need to be seen. It is a republic without an appetite above the founding tier. Nothing grazes them, because nothing can. They flower until the rain takes them, and the rain is generous, and that is the whole economy of the Steps.
+
+**The Help**
+
+No place works alone, and the Cinderbloom keeps a staff that never clocks out and never asks after the company.
+
+The wind is the only resident with rounds, which is why it is treated as a tenant rather than a laborer. It comes across the reed-stacks on the upper steps and the pools answer, each at its depth, its resonance, its minor-key note, and it does that all day and all of the nights too, tuning an instrument hall nobody plays. It is also, functionally, the valley's one courtship. Everything the flowers make is made for air that will never consent, and the wind keeps taking the offering anyway, faithful as a postman in a country with no letters, which is how it has come to deserve its tenancy.
+
+The storms are builders with an unforgiving schedule. They come most days, on time, and they do both halves of the job — they demolish and they deliver. Slopes fail every few days somewhere in the basin, the valley swings one of its huge doors, and the copperstem is always first to the wound, and the storm crew rolls in behind it with the new material. Lightning keeps a separate desk; it signs nothing, approves nothing, fires off the occasional stem and then goes home satisfied. Rain ticks and applauds before it falls, and after. Gravity is the silent partner that wins every argument and files the paperwork on the failures, and the falls are clean, and the new growth gets to start again.
+
+The mountain is not dead, and it is not alive in any sense you would vote on, but it is present, which is the category it belongs to. It cooked this place; it keeps it on a simmer; it will eat it again when it is full, and it keeps better office hours than the town's one shopkeeper. It does not come to the works and it does not answer questions. It holds the lease on everything here, including the Before, and it is the only entity in the valley that has never once been asked nicely to leave.
+
+**The Before**
+
+There is a bench of roofwork under the ash, older than the current basin by more than one ignition, uncovered now and then when the slopes peel back: same mass, same purpose, same hurried grace. The current valley does not show you it. It doesn't show you anything it has already finished. But the work exists, and it is the same work, and that should tell you something that nobody here can confirm and nobody here can deny.
+
+Perhaps the growth seeds ahead of the catastrophe, the forms outrunning the lava by a generation. Perhaps the mountain carries a memory of the shapes it has grown and repeats them the way a wheel carries its makers' marks. Perhaps the same visitor came through before, ages back, and the valley built around them, and they left, and the valley finished anyway, and the valley does not finish. The valley declines comment. The Before is not a tenant anymore. It is the lease.
+
+**The Vacancy**
+
+The commission is shade and cool, and it is executed gorgeously, and the rub is that it is executed for nobody. Shade is minted and spent at noon into air that no one sits under. Cistern vaults brim for throats that never come. The breathing stairs push cooler air downhill through living reed-tubes onto benches no creature with a heart has ever reached. Root-bridges span waterways the water has not yet learned to take, and nothing crosses them. The works arrive, or are discovered, fully formed in the interval between attention, and nobody is watching when they do — perhaps by preference, which is a gracious thing to allow a craftsman.
+
+Read the valley how you like. It might be keeping the appointment of a guest it had before and lost. It might be doing hospitality because hospitality is simply what the being is, the way rain is wet and not because anyone asked. It might be a letter to the next valley, instructions enclosed, in a handwriting that looks suspiciously like a lintel. Whatever it is for, no witness has ever lived long enough to use it, and the valley keeps doing it.
+
+It is not waiting to be admired. That is the one thing it is not doing. Whether it is waiting for company — that is another matter, and the valley's posture is unreadable, and the valley's posture has always been unreadable. The lost birds that blow over the Knife sometimes are received the way rain is received: completely, without preference, by the whole arrangement. There is no evidence this valley minds. There is no evidence it notices. It gets guests the way a garden gets strangers' seeds, and it keeps them, and it does not send word.
+
+**Who You Will Meet**
+
+If you are the one who came over the Knife, then: you will meet the wind first, and the smell of sulfur folded under something improbably green, and a shade that seems, on passing, to be aware of you without being directed at you. You will meet the leaves turning together as a body when you move, not pointedly, not magically, just all of them at once and evenly, the way ten thousand of anything agrees about the sky. You will meet the chord if the wind is right, and the ticking if the rain is deciding, and the dusk contraction, which you should stand still for, because you will not feel it again like that, and you will never be able to explain having felt it.
+
+Eat nothing. Drink nothing that did not come in your own bottle. Do not lick the stems — they have been drinking the mountain's bad side for years on your behalf. Take nothing green away with you; taking cuttings is how guests get adopted, and adoption is not the same as staying, but you will not enjoy the distinction from the inside. Leave before the thunder if you value certainty.
+
+You are the closest thing to a guest this place has had in memory, and it will not keep you, because it has never kept anyone. But it will lean when you pass, and the pollen will find you, and you will carry it out over the steppe on your clothes, a dust of invisible gold, its one message, in your keeping now whether you asked or not.
+
+**The Answer**
+
+Who lives in the Cinderbloom, then? The water lives there, on loan, paying its rent in cool shade. The growth lives there, as one body with a thousand crowns, listening to water and gravity and the sun's appointments. The little lives are there, running the founding tier, eating what everything else refuses. The wind has its rounds, the storms have their hours, the mountain has the lease, and the Before has the storage. And the vacancy is there, as it has always been there — a shape kept empty on purpose, in a house that was never finished being furnished, by a host who does not write and walls that do not close.
+
+It grows toward its water. It keeps its two appointments. The shade is paid out at noon, the cool is breathed downhill on time, the pools go on sounding their held minor-key note for an audience that has never arrived and may never. Come over the Knife at your own risk.
+
+Do not say you were not invited.

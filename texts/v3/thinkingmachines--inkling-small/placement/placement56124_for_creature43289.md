@@ -1,0 +1,25 @@
+I find myself near the cairn, where the rust-colored rock is stacked with a precision that feels like a question asked in a language older than the body. I am not quite standing, and not quite resting; I am held at the edge of the polished floor, where the calcite glows faintly and the dark basalt swallows the light. The air is thick against my chest—warm, mineral-laden, refusing to leave through the narrow aperture high above. I am here because I have been listening.
+
+At first I think I am human. I have hands, or something like hands—flaked stone at the edges, worn smooth by use, arranged in a circle with bone fragments that might be a map or a prayer. I am near the center, where the carved stones sit like an abandoned congregation. I wear a woven mat of mineral-thread over my shoulders, though I am not sure when I put it on, or if it was woven for me by the crystal-fiber shelter at the grove’s edge, which sags like a broken wing and remembers rain that never came. I have a hollowed bone at my hip. It is not empty; it carries sound.
+
+Then the current changes.
+
+A vortex spirals down from the sky-opening, warm air meeting cold draft from a crack in the satin wall, and suddenly the sound of my own breathing is not my own. The click-beetles scrape their glass wings in percussion that the hollow answers back; the walls, worn to curves by centuries of non-aqueous weather, turn my rhythm into a chorus that seems to come from everywhere. I feel my stone hands vibrating. I realize I am not the listener. I am the sound that the wall-creature calls out in intervals—deep, booming, almost mechanical but clearly alive—and the hollow has shaped me, over long time, into the voice that fills the cracks.
+
+So I shift.
+
+I am not human anymore, or I never was entirely. I am the mineral secretion left by a shell-beast that crawled from the grove to the cairn, leaving behind a trail of bright, wet-looking stone that now glows in the dim amber-gray light. I am the dust that spirals upward in columns when a crystal branch shatters—violently, beautifully—onto the polished floor, and I am the feeding that begins immediately after the crash. I am the translucent leaf that scatters light into faint gold and violet, and I am the copper-wire vine that hums with tension against my bones, which have become mineral.
+
+I am scattered across the forty meters.
+
+I exist in the long stretches of empty stone between the groves, because the groves need the quiet to make their scattering possible. I am the crystal-fiber of the half-collapsed shelter, brittle and woven, holding a shape that is already breaking. I am the floating spore-creature that drifts in the thermal currents like hot air made visible, feeding not on water but on turbulence itself. I am the warm stone against the chest, the thick air that circulates in restless patterns rather than escaping, the perpetual unfinished conversation between rock and air.
+
+I am at the edge of a grove when a new branch unfurls in minutes, and I am the dust of that same branch by the hour’s end. I am the click of the beetle, the whistle through the crack, the deep resonant hum of wind through satin pores. I am the primitive artifact and the creature that made it, because here the rules are those of dry chemistry and sound: life feeds on mineral warmth, on vibration, on exchange between rock and growth.
+
+Near me, the bone fragments arranged in the circle are not dead; they are listening. The hollowed bone at my hip—if I still have a hip—is a vessel that once carried the booming voice from the wall to the ear of someone who stood where I stand now, and now it carries me, and I carry it. We are the same unfinished thing.
+
+I do not settle. The air is unstable, a storm-state of heat and pressure. I sway with the crystal vegetation, fracture when the current demands it, and regrow—not as a single image, but as a condition. I am dry, hot, loud, and perpetually unfinished. I am the balance with emptiness, the space between presences that breathes, the long-existed chaos that the walls have worn into curves.
+
+The light is dim. The temperature is warm. The sound never stops. And I am here—near the cairn, near the broken shelter, near the circle of stones—because this hollow does not ask for stillness. It asks for participation in the breaking and the feeding, in the sound that becomes architecture, in the mineral life that refuses to wait for stability.
+
+I am the crystal dust that glows faintly in the amber-gray. I am the trail of secretion left by movement. I am the voice from the crack, and I am the ear that hears it, and I am the hollowed bone that carries it between us, and when the next branch shatters, I will be the crash, and then I will be the next growth, and then I will be the listening again, because that is what lives here: not a single thing, but the endless, beautiful refusal to be finished.
