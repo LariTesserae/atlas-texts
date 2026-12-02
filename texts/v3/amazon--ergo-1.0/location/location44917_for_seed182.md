@@ -1,0 +1,29 @@
+## Vey, the Under-Town
+
+Vey lies less than sixty metres below a dry hillside, in a cavern that did not exist twenty years ago. A steam pocket opened it in a single night. From the western survey stair, the whole settlement is visible: an irregular lens of black basalt, four hundred paces at its widest, roofed with freshly fractured stone. Nothing has been rounded by age. There are no stream-worn cobbles, no soft galleries, no ancient curtains of flowstone. Fallen blocks still match the scars above them, as though the roof could be reassembled from the floor. Beside the hoist, a narrow crack carries three dates in white paint, each marked a little farther along the wall.
+
+The town is small but unremittingly urban. It has ward numbers, pressure regulations, municipal stairs, standard door fittings, and alleys that appear on maps although two people cannot pass in them without turning sideways. No building stands entirely alone. The pump house is also a retaining wall; the survey office occupies the space above a duct; dwellings have been fitted into the angles between cisterns, their windows opening onto other windows or onto ventilation slots barely wide enough for a hand. Pipes cross the lanes at head height. Walkways pass through what were once the upper floors of workshops. A new wall is rarely built without an older wall being used as one side of it.
+
+Beyond the outermost white survey marks, construction is forbidden. The rock there is still settling, and occasionally a fresh plate of stone drops from the ceiling with a sound like a slammed vault door. Within the marks, Vey cannot spread, so it thickens.
+
+Heat rises through the floor. It is a dense, mineral heat, carrying the smells of wet basalt, hot oil, compost, and crushed stems. Metal handrails are warm. Clothes never quite dry. Paper must be kept in tins, and the older residents can tell where they are by the temperature of the walls: furnace brick, deep rock, cistern concrete, insulated pipe.
+
+Water is everywhere as a condition and almost nowhere as a feature. There is no river and no open pool. It films the rails, gathers in the seams of leaves, and blackens the lower courses of masonry. At long intervals, condensation on the cool roof becomes heavy enough to fall as a brief indoor rain. For a minute or two, drops tick through the grates and gardens, too scattered to soak a shirt. Then it stops. The gutters continue whispering for a while afterward, carrying what they have caught into roofed cisterns. Even in the wettest cycle, there is seldom enough water on the ground to reflect a light.
+
+The only daylight enters through a narrow shaft near the centre of town. It arrives as a grey, dust-filled column, divided by gratings before it reaches the streets. Low amber lamps in wire cages supply the rest. Many are switched off when no one is working nearby. Light in Vey is not darkness’s opposite so much as another material that must be routed, shielded, and conserved.
+
+And yet the place is lush.
+
+Ferns grow from the settling tanks. Vines follow the warm undersides of pipes, their roots wrapped in mineral wool. Broad-leaved plants fill old quenching basins, and every stairway not actively kept clear acquires a fringe of seedlings. The foliage is so dark that at first it looks black; after the eyes adjust, deep greens emerge, some with purple veins or pale, almost silvery undersides. Gardens occupy roofs, niches, disused flues, and strips of made soil no wider than a boot. Nothing organic is discarded. Dead leaves, furnace dust, stone grit, and carefully rotted fibre are combined into a black compost more valuable than much of what the town exports.
+
+The gardens are not wild. Their beds are numbered, their soils tested, their seeds saved in labelled tins. Because there are almost no insects, pollination is done by hand with small brushes. No flies gather around the lamps. No rats trouble the culverts. A few translucent moths live near the daylight shaft, and the cistern keepers speak of a blind salamander beneath one of the intake grates. It may always be the same animal.
+
+Some of the strongest growth occurs where the lamps barely reach. Those plants turn their leaves toward the warm machinery rather than toward the light. The gardeners have several explanations for this, none entirely satisfactory.
+
+Vey’s official industry is the manufacture of basalt fibre. Behind armoured doors, rock is melted and drawn into coarse, dark filaments. Most of the output insulates the town’s own pipes and ducts; the surplus goes up the hoist in dense, canvas-wrapped bales. When a furnace is opened, white glare shows around the door and for an instant the surrounding leaves become transparent at their edges. Then the door closes, and the amber dimness returns.
+
+The machinery is enormous but seldom hurried. Second-hand beam engines drive line shafts through the walls. Flywheels tall as houses turn so slowly that their spokes can be counted. Belts disappear into one building and emerge from another. Pumps change pressure with a muted internal knock. Even the cutting of new rock is done with patient wire saws rather than blasting. Fast vibration is discouraged, and quiet is partly a matter of public safety: the survey service listens to the cavern through contact microphones fixed against the stone. In a small office, needles tremble over paper drums while listeners sit beneath headphones, waiting not for catastrophe exactly, but for the rock to become familiar.
+
+A dropped tool may return an echo several seconds late, and from the wrong wall. Residents have learned not to judge distance by sound. They trust chalk marks, survey lamps, and the painted dates beside cracks.
+
+Consequently, Vey is mostly quiet. There is a low sensation in the soles of the feet that might be an engine or might be the hill itself

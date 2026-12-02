@@ -1,0 +1,55 @@
+# The Old Table
+
+The Old Table is high without being mountainous. It is a continent of elevation, a single plateau raised so long ago that height and age have become almost the same fact. Its original mountains survive as broad, rounded welts of gneiss and quartzite, their roots exposed, their summits forgotten. A traveler can walk for weeks without seeing anything that could honestly be called a peak, yet the air remains thin, the cold remains severe, and clouds collect in basins below the level of the surrounding land.
+
+Nothing is sharp except new frost. Boulders have the soft profiles of sleeping creatures. River cobbles lie in pavements miles from any water. Ancient escarpments have slumped into long, dark stairs, each step holding a narrow garden of moss. The rock has had time to try every form of fracture and settle at last into these patient curves.
+
+Its scale defeats the usual meanings of distance. A rain system can be born over one district, spend a summer crossing it, and dissolve into snow before reaching the next inhabited place. Beyond the last surveyed road, the same low swells and clouded hollows continue. No reliable map shows an edge. Maps instead show sequences: this spring, then this stone forest, then three days without landmarks, then—if the road has been kept—the city.
+
+Water is everywhere as a film and rare as a body. It beads on leaves, darkens the undersides of stones, and gathers in the seams of old paving. Fine rain crosses the plateau at intervals, seldom lasting long enough to soak the ground deeply. During the brief thaw, streams appear in channels that have been dry for years. Some run for an afternoon; some for a whole summer; some divide around a boulder and never rejoin. There are lakes, but most are shallow, temporary things, lying in frost-split basins or the bends of abandoned rivers. Even the permanent springs are not entirely trustworthy. A spring may continue for centuries and still move a few paces each year, leaving its stone basin behind like an empty cup.
+
+The old river valleys are immense by comparison with their present contents. Their courses overlap and contradict one another, a gray script of meanders, cutoffs, and dry falls. After exceptional rain, one may briefly remember itself. Water then travels through a landscape that has otherwise forgotten it, spreading across gravel bars and disappearing into the ground before it can reach anything resembling a sea.
+
+Cold limits the height of the vegetation, not its abundance. Summer is not warm; it is merely less cold. In sheltered hollows the ground vanishes beneath a lush, low growth: dwarf willows pressed flat by wind, dense sedges, dark grasses, fleshy-leaved herbs, white flowering mats, and mosses so deep that a footprint can remain visible for years. The forests rarely rise above the knee. A trunk no thicker than a thumb may contain three hundred annual rings. In the wettest basins, these miniature thickets are almost impenetrable, their branches woven together over black peat and clear, cold seepwater.
+
+Elsewhere, the vegetation withdraws. A single green basin may be surrounded by a day’s walk of lichen, gravel, and frost-sorted stone. From high ground, these basins look like islands in a mineral ocean. Their edges shift slowly with moisture and exposure. Some years the green advances uphill; some years it retreats without any obvious change in temperature.
+
+Apart from people, there is no animal life. Nothing grazes the sedges. Nothing nests in the low forests. There are no fish in the temporary streams, no insects over the pools, not even worms beneath the stones. No plant waits for a pollinator. Seeds travel by wind, by water, or not at all; many plants simply extend themselves sideways, root by root. Fungi perform the patient work of dismantling what frost and age have killed. Their white threads lace the peat, and in autumn certain hollows are filled with pale fruiting bodies that collapse at the first hard freeze.
+
+Consequently, there is no dawn chorus. Morning begins with light alone. There is no wing-shadow, no distant calling, no sudden movement in the grass except the movement of weather. Most days the only sounds are wind passing over stone, the faint ticking of water under ice, and the occasional knock of frost tightening inside timber. Near a settlement there may be the scrape of a stone hoe, the dull report of a wooden mallet, voices speaking close together, the runners of a hand-drawn sledge. These sounds do not travel far. Silence closes behind them without effort.
+
+The cities are sparse, but they are cities.
+
+One may contain only a few thousand people and still possess paved courts, covered markets, public cisterns, granaries, bathhouses, tool yards, archives, and neighborhoods built at different angles upon one another. Urban life here is not a consequence of crowding. It is a technique for remaining in one place.
+
+Vey is typical in its materials, if not in its arrangement. Its lower walls are drystone, fitted without mortar and broad enough to blunt the wind. Above them stand frames of dark, slow-grown timber packed with turf or clay. Roofs are turf, split timber, or heavy stone flags. Houses share walls for warmth. Narrow lanes open unexpectedly into communal yards, where hardy grains and roots are dried under cover and fungal beds reduce woody waste to food. Drains run beneath the streets, some belonging to the present plan and some to older cities whose buildings have entirely disappeared. After heavy rain, an ancient drain may empty faithfully into the middle of a room constructed centuries after its outlet was forgotten.
+
+Almost every city stands on the stubs of an earlier one. Sometimes the older foundations are useful. Sometimes they make construction impossible and are left as low platforms among the houses. No one consistently claims that all these earlier cities were built by people.
+
+Tools are made to be repaired rather than replaced. Polished stone still does most of the cutting. Native copper is hammered into awls, needles, rivets, and small ceremonial blades; rarer metal is treated with caution rather than reverence. Clay is pressed into tablets before it is made into pots. These tablets hold inventories, boundary descriptions, genealogies of streets, and instructions for finding roads. There are no beasts of burden, so everything that enters a city has been carried, dragged, or floated. Cloth comes from plant fiber. Cord comes from twisted stems. There is no leather, horn, or bone in the ordinary tool kit.
+
+Beyond the cities, the emptiness is not merely geographic.
+
+The plateau has grown so old that erosion has begun to affect distinctions: between one place and another, between a road and the memory of a road, between what happened and what was nearly built. Reality does not usually shatter. It hesitates.
+
+The inhabitants call these hesitations the Revision. Most are small. A cistern is found six paces farther from its house than it was the previous winter. A street acquires an additional dwelling, narrow and cold, with ashes in its hearth that have never been warm. A boundary stone is discovered on the wrong side of the boundary, though its inscription still faces the correct direction. Sounds may arrive before their causes, or return long after everyone has stopped listening.
+
+Larger Revisions alter the country itself. The rounded stumps of ancient mountains may exchange positions without appearing to move. A dry valley may be heard running with water at night and found wet the next morning, though no stream is visible. A road may deliver travelers to the city they departed from, but through a gate demolished centuries earlier. Beyond that gate, the streets may be busy with people who recognize the travelers and reproach them for being late.
+
+These are not necessarily ghosts. The Revision does not reliably distinguish memory from matter.
+
+Against it, the cities have developed rules.
+
+Repetition resists change. A path walked every day is more securely located than a monument visited once a generation. A drain cleared each season remains more certainly connected to its outlet. Names must be spoken, boundaries paced, measurements retaken. Mere existence is not enough. Stone is not enough. An abandoned district can become optional while its walls are still standing: roads cease to approach it, rain ceases to fall inside it, and eventually even its former inhabitants can remember it only by reading old tablets aloud.
+
+Maps, therefore, are not pictures of the land. They are instructions for persuading the land to remain as described.
+
+Morning light is the most trusted condition for this work. The sun rises with ordinary regularity. Shadows agree with one another. No one has yet known dawn to fail, whatever else the night may have altered. Treaties, foundations, marriages, and the calibration of measuring cords are all conducted in the first clear light. Difficult judgments are postponed until morning, not from custom alone but from an understanding that daylight is the closest thing the world possesses to a common witness.
+
+Nothing here is static. Continental weather crosses the plateau in slow processions of drizzle, clear cold, fog, and dry wind. Thaw unlocks the surface while the ground beneath remains frozen. Plants grow with sudden intensity during the brief summer, then withdraw into root and seed. Fungal fronts advance through the peat. Streams migrate. Roads require walking. Buildings require repair, but repair alone does not preserve them; they must also continue to be used.
+
+The roads between cities survive only when both ends participate. Each settlement sends out its pacers, carrying cords, tablets, food, and the names of intermediate places. If the two parties meet, the road is considered present for another season. If they do not, they return home. Searches are seldom useful. The missing travelers may have taken a road that no longer exists, or reached a city that has temporarily ceased to be reachable, or arrived safely somewhere from which no message can presently be sent.
+
+The Old Table is not a ruin, though it contains ruins. It is not dead, though almost nothing animal moves upon it. In summer its basins are intensely green, its cities loud with small industry, its high air crossed by ordinary clouds and ordinary sunlight. It is a world near the end of geology, not near the end of activity. The mountains have finished becoming mountains. Reality has not finished becoming singular.
+
+At dusk, the watch of a city does not look outward for long. They walk the inner boundary, touch each gate, clear the mouths of the drains, and speak the names of the streets in order. Then they wait for dawn—the one arrival that has never yet failed—and begin again, in the pale morning light, the work of being somewhere.

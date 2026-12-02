@@ -1,0 +1,31 @@
+## The Undertown
+
+Below the surface, the rock opens into a chamber scarcely a hundred and fifty paces across. *Opens* is not quite the right word: nothing here has the patience of a natural cave. The walls are fresh, dark, and sharply fractured, with pale ceramic fused across them wherever the construction bites deepest. There is no rubble slope, no dust, no rounded gravel. Even the narrowest ledges keep their crisp edges. Water has arrived before weathering has.
+
+The whole place would fit within a city block, yet it is built with the density of a town. Three galleries circle the chamber at different heights, connected by steep stairs, slender bridges, and channels that cross one another without ever touching. The lowest level is mostly drain: broad grates, inspection niches, and round sluice mouths sealed by membranes of clear material. Above it run narrow walkways, equipment plinths, empty doorframes, and rows of recesses too shallow to be rooms. Higher still, pipes disappear into the rock beneath a lacework of rails and root guards. Every surface supports another structure; every structure seems to have been placed according to some exact and joyless plan.
+
+But there are no houses, no signs, no furniture, no crowds. The center of the chamber is almost entirely empty.
+
+Warm rain falls through it in separate bands.
+
+Each band descends from a long slot in the ceiling, perhaps ten paces wide, and strikes the flooded floor with a continuous silver hiss. Between the bands the air is merely wet. Condensation gathers on the galleries and weeps from their undersides in quick, irregular drops. Water sheets down the walls, threads the stair treads, and hurries through channels barely wide enough to wet their bottoms. The floor itself lies beneath a shallow, perfectly even flood, broken only by the dry walkway and four raised planting beds.
+
+Nothing has cut a valley. Nothing has had time.
+
+At the center stands a ring of matte-gray material, twice the height of a person and narrow as a wrist. Water approaches it across the floor, climbs its outer face, and passes over the upper rim in a smooth, unbroken skin. There is no tremor in the flow, no spray, no visible mechanism. The ring gives off a low note that can be felt in the teeth. At intervals, the note deepens; the rain thins; and for several breaths the entire chamber seems to inhale. Then water bursts from a different set of ceiling slots, and the old bands collapse into drifting mist.
+
+The ring is the only obvious impossibility, but it makes all the other infrastructure suspect. Channels that appear to slope downward sometimes carry their water swiftly uphill. A bridge wet with rain will be dry again before the shower has ended. Drops occasionally hang beneath a gallery a moment longer than they should, trembling without falling, then resume their descent as though nothing had interrupted them.
+
+Vegetation occupies the four beds and almost nowhere else. Where it grows, it is extravagantly lush: tree ferns leaning over dense colonies of broad-leaved plants, reeds packed so tightly their stems click together, white roots spilling through the beds’ grates and combing the water below. The largest leaves are wider than outstretched arms. Their surfaces are dark green near the lamps and almost black elsewhere, with a waxy shine that holds the rain in separate beads. New fronds uncoil visibly during the wetter parts of the cycle, not quickly enough to watch move, but quickly enough that the shape of a bed changes between one visit to a gallery and the next.
+
+Between these four masses of growth there is nothing but wet construction. No moss softening the stairs, no seedlings in the cracks, no floating mat of algae. The plants do not spread. They rise, thicken, and fold back into themselves.
+
+There are no flowers. Nothing needs pollinating. No insects trouble the lamps, no fish dimple the channels, no birds nest in the high recesses. Old fronds collapse into translucent ribbons and are drawn toward the floor grates before they can blacken. The air smells of wet stone, green sap, and a faint clean metallic sharpness, but never of rot.
+
+The light is local and insufficient. Amber seams beneath the handrails show where to put one’s feet. Blue-green points beneath the water reveal the mouths of drains. A weak gray radiance surrounds the central ring, brightening just before the rain changes. Beyond these sources, color disappears. A figure on the opposite gallery is only a darker interruption among dark arches, and the ceiling exists mostly as the place from which water emerges. There is no day here, only variations in the cycle: a dim gathering of fog, a brightening of the ring, the brief silver violence of rain, then the long dripping afterward.
+
+It is never quiet. The rain produces a broad hiss that fills the chamber without echoing cleanly; the galleries break it into separate streams of sound, so that water falling behind one shoulder seems also to be falling across the room. Channels knock and tick. The ring’s note passes in and out of audibility. When the flow changes, a deep concussion travels through the floor, followed by a rapid metallic chatter as hundreds of small streams find new paths. Speech would require effort. Silence, when it almost arrives, lasts only long enough to make the next drip sound deliberate.
+
+Nothing accumulates for long. A fallen stem vanishes through a grate. Grit appears briefly in a channel, then is gone. The planting beds remain exactly full; the flood remains exactly shallow. Yet the place does not feel maintained so much as *kept in agreement with itself*. Rain feeds the roots, the roots strain the water, the drains return it, and the ring lifts it again. Growth, flow, sound, and light all belong to the same slow mechanism.
+
+Its youth is everywhere: in the unsoftened fractures, the unworn stair nosings, the absence of silt and staining, the sharp brightness of metal that has never known corrosion. This is not a ruined city, nor even an abandoned one. It feels like infrastructure encountered in the narrow interval after the water has been switched on and the gardens have begun to grow, but before whatever the city was built to receive has arrived.

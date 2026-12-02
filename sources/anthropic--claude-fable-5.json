@@ -3,17 +3,17 @@
   "requested_endpoint": "anthropic/claude-fable-5",
   "endpoint_granularity": "house-tag",
   "date_first": "2026-06-09",
-  "date_last": "2026-07-10",
-  "texts": 2223,
+  "date_last": "2026-12-01",
+  "texts": 2292,
   "by_type": {
     "location": 265,
     "creature": 252,
     "regard": 618,
     "placement": 620,
-    "transmission": 234,
+    "transmission": 303,
     "elsewhere": 234
   },
   "evidence_grades": {
-    "event-observed": 2223
+    "event-observed": 2292
   }
 }

@@ -1,0 +1,31 @@
+## The Old Roof
+
+The first thing is the noise. It has no single direction and no clean beginning: a roar from beyond the horizon, a hiss passing through the grass, a deep intermittent booming that seems to come up through the soles of the feet. On clear days it is merely immense. When the wind strengthens, speech becomes impossible, loose pebbles shiver across the rock, and the surface of a pool wrinkles before the rain has arrived.
+
+Under that noise lies an improbable country: an ancient lowland lifted bodily into the sky.
+
+Its flatness is older than its height. When the region still lay low, rivers and weathering planed it almost smooth. Then the whole crust rose, carrying that finished surface into thin air. The result is not a jagged mountain range but an immense high plateau, gently rolling, open to every horizon, ending here and there in escarpments that drop through cloud. A few residual hills survive—steep-sided, rounded, worn down to their hardest cores—standing far apart like the last teeth in an old jaw. From the plateau’s edge, lesser mountains can be seen below, their summits scattered through the blue air like islands.
+
+The underlying stone is pale gneiss and gray quartzite, crossed by veins of milky quartz and seams of black ironstone. In places the surface is polished; in others it is pitted with holes, narrow shafts, and winding cavities left by roots and water. These openings are part of the plateau’s voice. Wind enters them from the canyons, pressure changes draw air through them, and whole districts of rock resonate. Some slabs ring under a heel. Others answer a blow with a note felt in the teeth rather than heard.
+
+The green is the next surprise.
+
+There are few tall trees. The wind would not permit them, and the warmth does not require them. Instead, the plateau carries a dense, low lushness: waist-high thickets of small-leaved shrubs, broad rosettes beaded with condensation, black-green mosses, fleshy cushions, and grasses whose flowering stems stream sideways in the gale. In sheltered basins the growth becomes almost impenetrable, a shoulder-high tangle of crooked trunks no thicker than wrists. Leaves are dark and waxy above, pale or rust-colored beneath. When a gust turns them over, entire hillsides change color.
+
+You can stand knee-deep in flowers and watch three separate storms cross the plain.
+
+Open water is scarce. Rain comes in brief, violent processions, often wetting one basin while the country around it remains in sunlight. For an hour afterward, old channels run red with soil and the escarpments grow temporary white waterfalls. Then the streams shrink, divide, and disappear. Some water sinks into fissures; some is taken up by the plants; some rises again almost immediately as cloud. The reliable moisture arrives quietly, at night or in the gray morning, when condensation gathers on leaves and drips from stone ledges. Shallow pools may survive for weeks in the deeper basins, but there are no great permanent lakes and few rivers worthy of the name.
+
+Cloud often behaves like water here. It pours over the plateau rim from below, fills hollows to their brims, and drains away through canyons in white, silent-looking cataracts. From a distance these cloud rivers appear more substantial than the actual streams.
+
+Life is overwhelmingly vegetable. Most plants are wind-pollinated, and many can flower and set seed within a few days of rain. Their roots are deep, knotted, and old out of all proportion to their visible stems. A shrub that looks newly sprung up may be sitting on a root crown that has survived centuries of storms. Broken branches root where they fall. Seeds with corkscrew awns drill themselves into cracks as the wind shakes them. After a severe gale, the plain can look flattened and ruined; by the following afternoon, much of it is rising again.
+
+Animals are rare enough to feel like events. A slate-colored grazer may stand alone on a rise, tall and narrow-bodied, its splayed feet hidden in the grass. Small transparent creatures sometimes appear in the temporary pools, hatched from eggs that have waited out the dry intervals. A bird crosses now and then, flying very low, working hard against the air. There are no great herds, no continuous insect chorus, no busy canopy. Most of the fauna seems to live below the rim, underground, or at hours when the plateau is wrapped in cloud.
+
+The built works are rarer still. In a long day’s crossing there may be one low shelter, a cairn, or a few stones arranged beside a sounding hole. The shelters are corbelled and mortarless, sunk into hollows with their roofs covered in turf. Their entrances turn sharply rather than opening directly to the wind. Inside, the roar does not vanish, but it separates into bearable parts: a hum through the floor, a flutter at the roof vent, a distant booming beyond the walls. These places were built as much against sound as against weather.
+
+Their makers used stone hammers, wooden wedges, grass rope, bone, and occasionally small pieces of soft copper. A shelter may contain a clay lamp, a worn scraper, a bundle of withies, or a slab marked with cups and short grooves. There are no roads joining the structures, no fields around them, no villages. Some are ruined; others show signs of recent repair, though no one need be seen repairing them. Nothing built here is large, and nothing large has been attempted twice.
+
+Above it all, the weather remains furiously young. Cloud towers assemble themselves into cliffs and valleys, collapse into rain, and are replaced within the hour. Warm wind gives way to cold spray; sunlight returns while water is still blowing horizontally through it. The same basin can be dry grass at dawn, a bright lake at midday, and steaming flowers by evening. Yet the old rock beneath hardly changes. Gravel moves, plants are torn up, pools appear and vanish, but the great planed surface endures.
+
+It is a country where geology has nearly finished, weather has not, and life has learned to grow low, drink from the air, and hold on. The emptiness is not absence. It is the space left for wind, cloud, and sound to keep making a world without ever making the same one twice.

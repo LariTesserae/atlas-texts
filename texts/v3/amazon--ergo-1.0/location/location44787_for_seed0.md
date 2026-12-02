@@ -1,0 +1,45 @@
+The basin is new, and it has not yet learned to be quiet.
+
+It stretches for tens of kilometers at low elevation: a broad, uneven floor of pale limestone and dark chert, only recently lifted above the water that shaped it. Salt still whitens some of the deeper fractures. There has been no time for long rivers to organize the country, no time for hills to soften or valleys to acquire graceful profiles. The rock breaks in blades, stair steps, narrow fins, and sudden vertical-sided sinks. Natural arches stand with their edges still sharp. Fresh collapse scars shine gray-white through the vegetation. A distant escarpment, low but continuous, gives the basin its only definite boundary; within it are mesas, channel networks, fields of broken blocks, and clusters of holes that seem too numerous and too purposeful to be natural, though nothing made them.
+
+Almost none of this bare rock is visible for long.
+
+From the rim, the basin appears covered by a single dark, rumpled pelt. Closer, that pelt separates into layers: low, many-stemmed trees with roots spread over the stone rather than driven deep into it; shrubs growing from cracks no wider than a finger; broad herbs overlapping one another in heavy tiers; hanging roots, fallen fronds, fungal shelves, mats of moss, and vines whose newest growth is always reaching into the space just vacated by something else. The canopy is not high. Its density is lateral and volumetric. Stems nearly touch. Leaves lie over leaves. Roots cross in the air. Every fallen trunk becomes a ridge of soil before it becomes soil itself, furred with seedlings and insects while its heartwood is still hard.
+
+There is very little old growth because there is very little old anything.
+
+The darkness is not absolute, but it is persistent. A deep overcast smothers whatever sky lies beyond it, and the brightest part of the cycle is a dim, directionless umber dusk. At ground level, pale rock and the undersides of leaves provide most of the visible contrast. New foliage is yellowish and almost translucent; mature leaves are such a deep green that they read as black. Flowers are seldom colorful. They are large, warm, and powerfully scented—yeast, carrion, crushed fruit, wet fur—because color would be wasted on much of what visits them.
+
+The vegetation should not be able to maintain itself on so little light and so little dependable water. It does so by wasting almost nothing.
+
+Rain is intermittent and local. A warm cloud may drag itself across one corner of the basin, hammer it for an hour, and leave the rest untouched. Between such visits, moisture comes as condensation: beads gathering on leaf wax, films creeping down cold chert, root mats staying damp after the surface has dried. The channels are usually empty or reduced to separate pools. Some hold clear water over white gravel; others are green, warm, and crowded with larvae. A few are roofed by vegetation and can be heard before they are found.
+
+When rain does come, the basin changes state rather than merely becoming wet.
+
+Dry channels fill from wall to wall. Water vanishes into one sink and rises, minutes later, through another hundreds of meters away. Pools that had been shrinking for days suddenly brim over. Hidden animals emerge in such numbers that the water seems to generate them directly. Roots tear free under the new weight of their own leaves. Banks collapse. Calcite crusts soften and slide. For several hours the whole country is in motion; then the channels begin to empty, the pools separate again, and the exposed mud is green before it has finished shining.
+
+The lushness is therefore not the lushness of a stable forest. It is the lushness of continual replacement. A mat of vegetation may spend weeks accumulating over a slab, drawing its substance from dust, droppings, shed exoskeletons, dead roots, and the bodies of its own previous inhabitants. Then the slab tips, or the hollow beneath it opens, and the entire mat slides into a fissure. What looked like ground becomes a hanging curtain. What looked like a hillside becomes white rock and running animals. Within days, the scar is dark again.
+
+Animal life is not distributed through this place so much as packed into it.
+
+Insects form the first and most continuous mass. There are clouds of minute bituminous midges, each one negligible, the whole column dense enough to bend light. Beetles move through the litter in clicking streams. Moths rest so thickly on the pale undersides of leaves that some branches appear wrapped in fur. At certain hours the air fills with winged bodies of several sizes at once, and the larger flying predators pass through them with their mouths open. Larvae occupy every pocket of water. Worms and crustaceans work the wet root mats. Snails rasp at algae, fungi, and one another’s empty shells. Small amphibious things travel through the vegetation during damp periods, laying eggs in leaf bases and hollow roots, so that even a plant holding no visible pool may contain a complete aquatic nursery.
+
+Larger bodies move beyond the immediate screen of stems. Browsers force their way through the thickets with a continuous cracking and squelching. Something heavy wallows in a sink out of sight. Predators announce themselves less by roaring than by the abrupt local displacement of everything else: a patch of vegetation shaking against the prevailing movement, a burst of wings, a spray of small animals across a rock face. Then the surrounding growth closes over the event.
+
+Every surface is used. Every use attracts another user. A carcass is skeletonized before its smell has traveled far; the skeleton is then gnawed, bored, filmed with algae, and colonized by plants. A leaf may be food, shelter, a hunting platform, a egg-laying site, and finally a fragment of soil without ever reaching the ground.
+
+The sound is enormous.
+
+It is not a single roar but a structure of roars, each occupying a different band and distance. Insect wings and stridulation make a high, needling shimmer. Frogs, crickets, and less familiar clicking things fill the middle distances. Hard-shelled bodies knock against stone. Browsers tear at fibrous stems. Water mutters inside channels that appear dry. Rock ledges creak before they fall, and their falls arrive as deep, flat concussions felt through the feet. During major hatches, the wingbeat noise becomes so dense that individual calls survive only as pressure in the ears.
+
+Yet the sound is full of detail. A change in pitch can mean rain three kilometers away. A rattling descent through the leaves may be nothing but a discarded seed pod—or an animal dropping toward prey. The sudden absence of chewing in one shrub can be more informative than a roar. These local lulls never spread far. Something always fills them.
+
+There is also an acoustic peculiarity that the terrain alone does not explain. Sounds occasionally return after too long, from the wrong direction, and in the wrong order. A dry sink may give back the hiss of rain that fell into it hours before. The groan of a settling ledge may be followed by the sharper crack that preceded its collapse. Once in a while, a whole corridor repeats a passage of insect chorus after the living chorus has moved elsewhere. These are not dependable echoes. They cannot be used to judge distance. The animals behave as though the phenomenon were ordinary weather, which may be exactly what it is to them.
+
+Nothing constructed lasts here. There are no walls, posts, hearths, roads, or deliberately cleared grounds. A slab set upright would soon be a root-split slab lying down. A shelter would become a concentrated food source. A path would survive only while enough feet kept using it, and the basin’s feet are always being redirected by water, collapse, scent, and swarm. The nearest approach to craft is slight and perishable: an animal wedging a shell against one stone and striking it with another; a climber testing the depth of a pool with a broken stem; a broad leaf folded once to hold water and then dropped. Nothing is fired, hafted, stored, or built upon. A battered stone among shell fragments may be a tool, or only the remains of an accident. By the next wet season, the distinction has usually been erased.
+
+The rules of the place are consequently simple. Open water cannot be trusted to remain open. Bare stone cannot be trusted to remain bare. Sound is evidence, not location. Every collapse is also a feeding event. Every feeding event is also a planting. Anything that becomes abundant will shortly attract something that treats abundance as a resource.
+
+For all its violence, the basin is not hostile. Hostility would require a kind of attention it never gives. It is simply busy at a scale that leaves no room for monuments. To stand within it is to be touched continuously—by leaves, legs, spray, spores, falling fragments, and sound—and to become, for as long as one remains still, another surface on which the basin can grow.
+
+It is not a ruined landscape. Nothing here has been abandoned, and nothing is being reclaimed. It is a place still happening too quickly for loss to harden into history.

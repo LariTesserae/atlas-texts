@@ -1,0 +1,41 @@
+## The Hollow Understory
+
+The bright underworld has no soil, and almost nothing in it is dead.
+
+It lies beneath a continent of ice: not a chain of caves, but a single hollow so large that its farther reaches belong to weather rather than geography. Every solid surface below the ice is plant. The floor is a woven mat of roots. The hills are roots that have swollen upward without breaking that mat. The cliffs are the rinds of hollow stems. Overhead, translucent leaves overlap in pale vaults, some broad enough to roof a valley, their veins branching into smaller and smaller rivers of green shadow.
+
+At first, the brightness seems to come from everywhere. Daylight enters through the glacier and is scattered by ice, water, and living tissue until even the undersides of things are lit. At its strongest, the light is dazzling. There are no hard shadows, only gradations of ivory, sage, cold blue, and deep green. A traveler can see for an extraordinary distance, which makes the emptiness more unsettling: there is so much light, and so little in it.
+
+A single stem may be wider than a town and rise through a thin local cloud. Beyond it stands another, and beyond that another, each separated by gulfs of clear air. There are avenues here in which a mountain could be lost without touching either side. The far wall of the hollow is never visible. Distance ends in a white shimmer that might be ice, plant, or a storm too remote to have acquired sound.
+
+The plant is not lush in any warm, familiar sense. Its youngest growth is almost transparent. Mature surfaces are smooth and taut, sometimes flushed blue where sap moves beneath the skin. Nothing is furry with moss; nothing trails in tangled curtains. The vegetation is architectural: buttresses, tensioned sheets, tubular galleries, suspended vanes, root buttresses. It fills the world completely without crowding it. Most of that world is open space.
+
+Underfoot, the root-mat gives slightly and then returns. A heavy step may draw out a soft, hollow note. In places the mat is stretched over voids and trembles like a drumskin. Elsewhere it has buckled into fresh ridges, glassy along their crests, with fibers still splaying from the tears. Nothing has been weathered round. There is no gravel, no sand, no humus, no accumulation of fallen leaves. Split surfaces remain splintered and pale. The cavern itself is young—a glacial void opened by collapse and melt—and the plant seems to have grown into it almost as quickly as the space appeared. Even the oldest-looking structures have the rawness of something made yesterday.
+
+Water is present mostly as a condition of surfaces. Tool handles become slick with condensation. Cold metal acquires a skin of moisture, then a rim of ice. The air smells of clean glacier and crushed stems, with a faint peppery sharpness where sap has been exposed. There are no dependable rivers. Instead, water gathers in lens-shaped pools along the folds of leaves, or stands in root hollows with a thin white crust over it. A ceiling may release rain for ten minutes, filling the air with fine cold needles, while a district beyond the next buttress remains dry. At other times an entire region is drenched and steaming faintly where water meets less-cold sap.
+
+These waters rarely stay. A pool may drain through a pore too small to see, or vanish when the surface beneath it changes angle. Within the translucent stems, water can sometimes be watched moving in dark veins: a pulse, a pause, then a long dim thread ascending toward the ceiling.
+
+Stillness is local and temporary. At any moment, some part of the visible world is changing.
+
+A root ridge may rise while being watched, not smoothly but in jerks, each movement throwing sheets of condensation into the air. A leaf the size of a lake may unfold over the course of an hour, altering the wind around it. A passage may narrow as its walls thicken, then close without leaving a seam. Elsewhere, a stem under intolerable tension opens along its length, revealing chamber after chamber that were not there before. The new surfaces glisten. Within minutes, they have begun to move.
+
+Growth and collapse are not opposites here. A tower of plant tissue may fold into itself, slowly and almost gracefully, while the fragments torn from its upper reaches are carried away as living seed. Where those fragments land, they stitch themselves into the floor. What looks like destruction from a distance is propagation at close range. What looks like erosion is often the beginning of another structure.
+
+This turbulence makes surprisingly little noise. There is no stone for falling things to strike, no dry timber to snap, no hard ground to receive an impact. Great tears produce a long fibrous exhalation. Collapses arrive through the feet as a deep throb. Wind displaced by a moving wall passes through slots and vanes with a glassy singing, sometimes the only warning that the terrain is about to change. Ordinarily there is less sound than that: a drop ticking into a pool, the faint creak of cordage, breath inside a hood. A storm of living fragments can cross the vault in near silence, whitening the air and altering the landscape without ever producing a roar.
+
+Animal life is an event rather than a population. A pool may contain a few colorless, threadlike crustaceans. A leaf may bear one patch of rasped tissue, already sealing at the edges. High overhead, a single pale shape may pass between stems, too far away to resolve, gone before it can be followed. There are no flocks, no choruses, no busy clouds of insects. Nothing here seems numerous enough to make a food web in the ordinary sense. The plant retrieves most of its own shed tissue. Wounds either close or become new growing surfaces. Death leaves very little residue.
+
+Scattered through the immensity are the only things that do not belong to it: a fire-blackened hearthstone; three poles supporting a little platform; a hand adze with a dark stone blade; a length of twisted cord disappearing into a wall. The structures are all small. A hut may be crossed in six steps, its roof weighed down with pieces of ice. A ladder of notched stemwood may lead to an opening that is no longer there. A cord bridge may span a tremendous gulf, only for both its ends to terminate in smooth, uninterrupted plant.
+
+Whoever made these things used stone edges, fire-hardened points, cord, and patience. There is no metal, no machinery, nothing that could not be carried or abandoned. Their works were never large enough to resist the hollow. They borrowed space from it. The hollow has since revised the terms.
+
+It is not predatory. It does not hunt, and there is no evidence that it notices individual travelers at all. But it has no category for a permanent object. Anything left motionless becomes a surface; a surface is enclosed; what is enclosed is carried elsewhere. A knife set down and forgotten may reappear a season later inside a translucent wall, higher than anyone can reach. Steps cut into a root heal into shallow dimples. Roof beams take root. Marks spread and blur as the tissue beneath them expands.
+
+Consequently, a path is not a line across the ground. It is a practice. Shelter is something to be abandoned without regret. Distance is difficult to judge because the landmarks used for scale keep growing: a bridge that seems a morning away may take three days to reach, while a distant wall may arrive before the traveler does.
+
+Toward evening—if evening is the right word for a dimming of the ice—the light turns blue without greatly weakening. Somewhere across the gulf, a tower folds in upon itself. The collapse takes a long time. A cloud of bright fragments lifts from its summit and drifts sideways on the wind created by its own falling. No roar reaches the near shore. There is only water ticking in a pool and a slow tightening of the floor underfoot.
+
+By morning, the tower will be gone. The pool may be gone. The place where one stood will have become somewhere else.
+
+Nothing here is ruined. Nothing here is finished.

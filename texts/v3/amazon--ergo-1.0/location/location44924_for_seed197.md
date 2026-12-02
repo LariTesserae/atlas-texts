@@ -1,0 +1,45 @@
+## The Hollow Borough
+
+The Hollow Borough occupies a basin no larger than a few city blocks, so low that the grasses around its rim look down into it. From above, it appears to be little more than a sunken wood: a dark green canopy, several root arches, the occasional flash of water. There is no skyline. Most of the settlement lies beneath the leaves, in the warm hollows between trunks.
+
+Nothing has been built here, if building requires tools, and yet the place is unmistakably urban. Trunks have fused into piers. Aerial roots descend in regular colonnades, anchoring themselves wherever footsteps have repeatedly passed. Braided stems form walls; overlapping leaves form roofs. There are avenues, courts, stairs, narrow service passages, small raised galleries, and bridges whose living cables tighten almost imperceptibly under weight. Gutters are curled leaves. Downpipes are hollow stems. Cisterns swell like green jars from the bases of the largest trees, each with a lip polished by generations of drinking mouths.
+
+No object has been added to any of this. There are no cut boards, no fasteners, no vessels, no lamps, no mechanisms. A leaf may serve as a cup, but it remains attached. A root may serve as a bench, but it is still feeding the tree. The borough’s infrastructure is entirely digestive, circulatory, photosynthetic. It grows because growth is how it performs maintenance.
+
+For all this vegetal substance, the place feels empty. Its streets are broad and bare. Its rooms contain no furnishings. Its central court is a great volume of shaded air with nothing in it at all: no monument, no pool, no tree growing opportunely at the center. Even the plant mass is concentrated into surfaces, leaving the interiors hollow. One can stand beneath a vault large enough to hold a house and see only green pavement, green walls, and a few coins of ordinary sunlight.
+
+There is no exposed soil. What resembles dark earth is a dense felt of roots and decomposing leaf matter already being stitched back into the living floor. What resembles stone in the oldest foundations is rootwood compressed and pale with age, still faintly warm. The whole basin is underlain by the same continuous negotiation of root and stem. Individual plants exist, certainly, but the borough makes it difficult to say where one citizen ends and another begins.
+
+Water arrives without ever quite establishing a climate of wetness. Brief rains cross the basin, sometimes daily, sometimes after several dry days. The canopy catches the first fall; for hours afterward, the town experiences a second, private rain of drops released from leaf tips and bark channels. At night, condensation gathers in the cooler upper passages and runs down at dawn. Shallow water may spread across a court for an afternoon, reflecting the whole green vault, then disappear so completely that only darker root-felts remain. The permanent reservoirs are hidden in cisterns and in the cupped junctions of branches.
+
+The air is warm and close, but not stagnant. It smells of wet chlorophyll, bruised stems, and the faint sweetness of roots actively breaking down their own dead outer layers. Occasionally a current moves through the avenues—not quite wind, more a general turning of the borough’s breath—and carries away the heavier scents.
+
+The light remains ordinary. The sun rises, crosses the openings in the canopy, and sets; nothing glows for the convenience of the night. At noon, white shafts strike the root pavement and raise a brief mineral glitter from the water films. By late afternoon the interior is deep green and brown, though still daylight. After dark, the settlement is simply dark.
+
+The sound is not ordinary.
+
+It is deafening at every hour. Leaves with stiff, waxy surfaces tick and drum under dripping water. Hollow stems resonate at different pitches as animals move through them. Frogs packed into the cistern mouths produce a pulsing roar; insects draw long metallic threads through it, though there is no metal anywhere. Seed cases snap. Grazing animals tear shoots with a sound like cloth ripping. Wings strike the still air of the courts. Far above, the canopy seethes.
+
+The architecture distributes this noise with terrible fairness. There is no sheltered side of a wall, no quiet room behind a bend. Passages act as speaking tubes. Domed courts collect sounds from districts that cannot be seen and return them enlarged. A listener’s own footsteps may arrive a moment late, accompanied by the footsteps of something taking a different route.
+
+The fauna is abundant, but abundance here is a census, not a crowd. Life keeps to the thickness of things. Transparent frogs no larger than fingernails line the cisterns. Midges rise in brief brown weather from the root floors. Snails rasp algae from the undersides of leaves. Long-legged predatory insects wait inside wall crevices, and small birds pursue them with surgical violence. At dusk, bats pour from high vents in such numbers that the canopy seems to exhale smoke. Yet from the middle of an avenue, the borough can look deserted for minutes at a time. Its animals are small, quick, camouflaged, and precisely scheduled: one district swarms while the next stands vacant.
+
+Their activity keeps the settlement in motion. Grazers prune the fastest shoots. Pollinators force open flowers that would otherwise seal a passage with their swelling ovaries. Burrowing larvae aerate the root felt. When a wall grows too thick, insects find it; when a cistern sours, a different congregation of frogs appears. Nothing is finished, but nothing is raw or new. The borough has the settled balance of an old river: always transporting, always depositing, always changing the location of its banks without ceasing to be itself.
+
+Erosion has worked here on more than matter.
+
+It has worn channels through sequence. Cause and effect do not always share the same bed. The sharp crack of a breaking branch may sound three days before the branch falls. A procession of wet footprints can continue across a bridge after the animal that made them has turned aside. Sounds occasionally arrive before their sources; reflections occasionally remain after theirs have gone.
+
+Space has developed meanders and oxbows. An alley may be cut off at both ends and still open, during humid weather, onto the court it once served. One arcade is sometimes absent—not invisible, not ruined, but absent—while its shade remains: a cool, dark band across the pavement at noon, with condensation beading along its edges. Insects walk around the missing pillars. Moss grows thickly on a doorsill that only intermittently has a door. After rain, the arcade returns, and its shadow takes most of a day to catch up.
+
+None of these impossibilities feels recent. They have flood marks, worn edges, seasonal habits. Animals have established paths around them. Plants have rooted in their consequences. They are not wounds in the world; they are part of its mature topography.
+
+There are rules, though they are closer to the rules of a watershed than the laws of a machine. Rain restores agreement. During a shower, and for a little while after it, every path leads where its wear suggests it should, every echo follows its sound, and every cistern holds exactly what the gutters deliver. As the surfaces dry, small discrepancies return.
+
+Use also keeps a place definite. The main animal routes remain reliable because so many bodies repeat them. A bridge crossed every hour is almost always the same bridge. The empty quarters are less supervised. Leave a court entirely alone and it does not vanish dramatically; it becomes optional. Its entrances may continue to open onto it, but they may also open onto one another, or onto the damp green reverse of the surrounding wall.
+
+Sound seems to be load-bearing. Where the chorus is strongest, distances hold. Around a hunting predator, the animals produce a moving region of reduced noise—not silence, never silence, but a thinning—and within that region the pavement sometimes appears farther away than it is. Whether the animals maintain the borough by sounding it, or merely exploit a law older than themselves, the place does not explain.
+
+At evening, the low sun enters beneath the canopy and turns the empty courts gold. For a few moments the whole small settlement can be taken in: wet root pavement, bare green rooms, water slipping from leaf to leaf, animals pressed like bright grains into the walls. Then the evening chorus begins.
+
+The basin does not merely resound. It insists. Every surface answers, every hollow repeats, and the noise passes through the ground into the feet and through the air into the teeth. It is not loud because the borough is full. It is loud because the borough is hollow—and because every hollow, over a very long time, has been grown into an instrument.

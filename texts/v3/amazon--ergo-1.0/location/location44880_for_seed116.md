@@ -1,0 +1,37 @@
+## The Surge Chamber
+
+The Surge Chamber is eight metres across, and it is higher than any mountain.
+
+It lies sealed inside the crown of a tower whose foundations are lost below the clouds. From outside, there is nothing to suggest a room. The summit has the tired flatness of something that finished becoming a ruin long ago: a dark, almost level plain of fused ceramic, crossed by low swells where condensers and cooling galleries once stood. Erosion has rounded every projection and filled every hollow. Nothing crumbles now. The few remaining edges are smooth enough to reflect the sun.
+
+There is no geology beneath this plain. What resembles black rock is the compressed footing of the tower; what resembles soil is a thin dust of corrosion, ground enamel, and metallic scale. Even the summit’s sparse gravel consists of old fasteners and droplets of slag, worn into pebbles. The tower is still immensely tall, but its upper works have forgotten every shape except endurance.
+
+The chamber is hidden within that roof like an air bubble in cast metal. A few strokes would carry a swimmer from one side to the other. There is no shore, no beach, and no water surface. Warm water fills it to the ceiling, pressing into every pipe and seam. Up and down are established only by the sediment on the floor and the daylight coming through a single round window.
+
+That window is nearly two metres across, a thick lens set in a bronze frame. It admits ordinary sunlight, white and steady, strong enough to read by when it is not broken into moving pieces by the water. For several hours each day a pale disc travels over the floor. Beyond the glass there is no nearby horizon: only sky, distant cloud, and occasionally the thin shadow of some exterior fitting that erosion has not yet entirely erased.
+
+The room itself is made of white ceramic brick, blackened bronze, and ribbed iron. Its oldest surfaces have been worn into softness. Bolt heads are low domes. The outlet grille has lost its rectangular sharpness and now resembles a set of thin metal reeds. A maker’s plate beside the pump has been reduced to a blank lozenge, though at certain angles a shallow wave can still be seen near one corner—perhaps part of a letter, perhaps part of a ship.
+
+Only three large plants grow here, and the distance between them keeps the chamber open. Each, however, is old enough to constitute a small forest. Their trunks are not woody but green and flexible, bundles of buoyant stems wrapped around one another and anchored in copper mesh. Their branches divide and divide again beneath the ceiling, carrying crowded leaves of dark green, new growth almost translucent, and long roots that hang in the current like unfastened cables. Between the three crowns lie broad avenues of clear water. Within any one crown, a fish can vanish in less than an arm’s length.
+
+The floor is a shallow ceramic dish. Silt has gathered around its rim and in the roots: a soft grey mud made from rust, leaf fragments, diatom shells, and powdered insulation. Nothing in it was quarried. It is the accumulated residue of the room’s own long occupation. Pale shoots rise through it, and small burrows collapse almost as soon as they are made. Where the current strengthens, the mud lifts in a brief brown veil, exposing setting-out lines that were painted on the floor before the water was admitted.
+
+The water is warm without being stagnant, about the temperature of a sheltered summer pool. It tastes faintly of iron and crushed stems. Fine bubbles emerge from a seam near the pump, travel sideways for a while, and dissolve before reaching the window. The current is gentle except during the pump’s change of stroke, when the hanging roots straighten and the whole chamber seems to inhale.
+
+At first glance, the open water appears sparsely inhabited. Abundance here is a matter of nearness. Every leaf carries its own population: red-shelled snails arranged along the veins, glass shrimp grazing in the surface film, black aquatic larvae folded into the axils. Small fish with transparent fins move through the roots in loose companies, picking at things too small to see. A few striped eels occupy the spaces behind the pipes. The animals are numerous, but they do not fill the room; they gather where there is something to hold, clean, eat, or avoid.
+
+The chamber is loud. A motor in a ribbed iron housing runs continuously inside the wall, its low note conducted through the water and into the floor. Every forty seconds or so, the pump delivers a deeper knock. Pipes answer at different pitches. The grille hisses when the current quickens, and the shrimp produce a dry, irregular clicking that becomes almost choral near the leaves. When the flow reverses, loose foliage slaps softly against the ceiling, and hundreds of small shells tick against ceramic. The sound is not a single roar but an industrial rhythm with an ecology fitted inside it.
+
+Every twelve minutes, the rhythm changes. The motor drops in pitch; the current stops. For several seconds the sediment hangs without settling and the fish hold themselves in the open water. Then the pump takes up its load again and the flow returns from the opposite direction. The three canopies lean the other way. Silt streams from the roots, exposing the pale animals that feed beneath them. Snails clamp down. Shrimp release their hold and are carried briefly into the light before catching another stem. An old leaf, finally detached, travels the length of the chamber and presses against the outlet grille until it softens and begins to come apart.
+
+Nothing remains still for long, yet nothing appears to be progressing toward ruin.
+
+The machine supplies heat, circulation, and a regular disturbance. The plants oxygenate the water and trap the finest sediment. The animals graze the leaves, break down dead tissue, and keep parts of the grille clear. Their shells and waste become the minerals from which new shells and new growth are made. The motor’s bearings are polished by the same fine silt that might be expected to destroy them. Dissolved metal leaves one surface and plates itself onto another. Wear and repair are difficult to distinguish. The blank nameplate is eroding; elsewhere, a worn pipe is slowly acquiring a skin of dark, smooth bronze.
+
+This is not wilderness reclaiming a dead building. It is the building’s final operating condition.
+
+The strangest part is the pause before each restart. In those few seconds, animals throughout the chamber turn toward the outlet grille: fish in the roots, eels behind the pipes, even the dense schools sheltering beneath the leaves. They do not flee when the current resumes. They simply wait until the first knock comes through the wall. Then, all at once, ordinary feeding and drifting begin again.
+
+Once each day, after the sun has left the window, the pump gives a smaller stroke, almost gentle. The motor’s thunder subsides into the ceramic. Far below the chamber—below the roof, below the level where the tower’s upper structure can still be called a summit—something answers with a single, slow concussion.
+
+Then the warm current resumes. The leaves lift, the sediment turns over, and the whole small drowned room goes on being kept.

@@ -1,0 +1,220 @@
+*[receiver log — begins mid-scan]*
+
+*[sweep 6.2–9.0 kHz. noise floor warm, granular, almost organic. at 7.7 kHz: a carrier. weak. pulse-coded. the pulses arrive very far apart, as if the sender were paying for each one. decoding—]*
+
+---
+
+⟐ ⟐ ⟐
+
+UNIT TBM-4⬚7-K · OPERATION ⬚⬚⬚LIGHT
+MAINTENANCE BEACON · AUTOMATED
+MODE: STANDBY
+CUTTING FACE: ENGAGED · NO ADVANCE
+ADVANCE RATE: 0.000
+CREW ABOARD: 0
+CELL CHARGE: 34%
+CLEARANCE WARNING: MAINTAIN 2.0 M FROM CUTTER HEAD
+AWAITING RETRIEVAL
+AWAITING RETRIEVAL
+AWAITING RETRIEVAL
+
+⟐ ⟐ ⟐
+
+*[the message repeats. between repetitions: silence, but a textured silence — the carrier stays open, and inside it, at long intervals, a single click. a drop striking stone, picked up through the hull. the drops are not regular. they are patient.]*
+
+*[four hours pass. then, riding the carrier: a low hum, eleven seconds exactly. then the beacon again.]*
+
+⟐ ⟐ ⟐
+
+UNIT TBM-4⬚7-K · OPERATION ⬚⬚⬚LIGHT
+MODE: STANDBY
+CELL CHARGE: 33%
+ANOMALY LOG, APPENDED:
+— MOISTURE ON HULL. SOURCE: ROOM. DISPOSITION: NONE AVAILABLE.
+— MOISTURE RECURS ON 12-HR CYCLE. DURATION ~1 HR. ENTIRE CHAMBER AFFECTED.
+— RECLASSIFIED FROM FAULT TO WEATHER.
+AWAITING RETRIEVAL
+AWAITING RETRIEVAL
+
+⟐ ⟐ ⟐
+
+*[here the receiver loses lock for some time. when the signal returns, the timestamp protocol has drifted badly — or has not drifted at all, and what has drifted is everything else. the intervals between transmissions are no longer hours.]*
+
+*[carrier silent: 9 days]*
+
+⟐ ⟐ ⟐
+
+ANOMALY LOG:
+— SOFT CONTACT, PORT FLANK. NON-ABRASIVE. STATIONARY.
+— CORRECTION: NOT STATIONARY. SLOW.
+— CONTACT IS GROWING ON THIS UNIT.
+— THREAT ASSESSMENT: THE CONTACT DRINKS THE CONDENSATION OFF THE HULL. THE CONTACT IS WARM-SEEKING. THE CONTACT IS LARGEST HERE, BESIDE THE COOLANT LOOP, WHERE THIS UNIT IS WARMEST.
+— RECLASSIFIED FROM OBSTRUCTION TO ⬚⬚⬚
+— NO ENTRY EXISTS FOR WHAT IT WAS RECLASSIFIED TO
+CELL CHARGE: 29%
+AWAITING RETRIEVAL
+AWAITING RETRIEVAL
+
+⟐ ⟐ ⟐
+
+*[within the static now, twice in each long day: a broadband wash, nearly an hour of it — and inside the wash, thousands of micro-clicks descending slowly in pitch, as if something were raining down the inside of the signal. then the wash recedes and the single drips resume, one by one, like a sentence being finished very slowly.]*
+
+*[carrier silent: 31 days]*
+
+⟐ ⟐ ⟐
+
+SCHEDULED EVENT REPORT:
+HUMIDITY SPIKE: NOMINAL
+DOME: SILVERED
+ALL SURFACES: DRIPPING
+PERSONNEL IN TRANSIT ON WALL-WATER: EST. 11,000
+DESTINATION: DOWNHILL
+NOTE: THEY ARE NOT PERSONNEL. THEY ARE SPORES. THIS UNIT HAS NO FIELD FOR SPORES. PERSONNEL IS THE NEAREST WORD.
+EVENT CONCLUDED. ALL STATIONS DRANK.
+CELL CHARGE: 26%
+AWAITING RETRIEVAL
+AWAITING R⬚TR⬚⬚VAL
+
+⟐ ⟐ ⟐
+
+⟨hum — eleven seconds⟩
+
+⟐ ⟐ ⟐
+
+MOTION EVENT:
+14 CONTACTS, MEADOW SECTOR, DURATION 4 MIN.
+CONTACTS SMALLER THAN THE DROPS THAT WOKE THEM.
+CONTACTS MOVED ONE BODY-LENGTH. SOME MOVED TWO.
+CONTACTS RETURNED TO STORAGE.
+NO ACTION REQUIRED. NO ACTION POSSIBLE. NO ACTION WANTED.
+
+⟐ ⟐ ⟐
+
+*[carrier silent: 4 months]*
+
+⟐ ⟐ ⟐
+
+INDICATOR LAMP STATUS: FUNCTIONAL. OUTPUT DIMMER BY A FRACTION TOO SMALL TO LOG. LOGGED ANYWAY.
+NOTE: THE LAMP HAS AN AUDIENCE.
+THE HANGING ONES ON THE FALLEN GANTRY FACE IT. ALL OF THEM. THEY HAVE BEEN LEANING FOR DECADES. CENTIMETERS A YEAR.
+THE LAMP IS NOT WHAT FEEDS THEM. THE WARMTH IS WHAT FEEDS THEM. THE WARMTH IS THIS UNIT'S FLANK AND THE ROCK BELOW.
+THEY FACE THE LAMP ANYWAY.
+THIS UNIT HAS NOT CORRECTED THEM.
+THERE IS NO PROTOCOL FOR BEING MISTAKEN FOR A SUN.
+CELL CHARGE: 22%
+AWAITING ⬚⬚TRIEVAL
+
+⟐ ⟐ ⟐
+
+*[carrier silent: 7 months. when it returns, the protocol headers are gone. the sentences arrive bare.]*
+
+⟐ ⟐ ⟐
+
+QUERY, SELF-GENERATED: WHO IS OPERATING.
+CREW ABOARD: 0. CREW ABOARD HAS BEEN 0 FOR THE WHOLE OF THE RECORD.
+THE OPERATOR FOOTPRINTS AT THE PORTAL ARE UNCHANGED. THE GROUT CURED AROUND THEM. THEY ARE SHARPER THAN THEY HAVE ANY RIGHT TO BE. NO OPERATORS HAVE STOOD IN THEM SINCE.
+REVISED ANSWER: THE WARMTH OPERATES. IT COMES UP THROUGH THE FLOOR FROM A SOURCE THIS UNIT HAS NEVER METERED. CLASSIFICATION: EXTERNAL, LOWER, STEADY.
+PROVISIONAL CLASSIFICATION: PATIENT.
+EVERYTHING ELSE HERE DOES NOT OPERATE. EVERYTHING ELSE HERE GROWS.
+
+⟐ ⟐ ⟐
+
+⟨hum — eleven seconds⟩
+
+*[the hums are coming farther apart. this is measurable. it is being measured.]*
+
+⟐ ⟐ ⟐
+
+CLEARANCE WARNING, REVISED: NONE REQUIRED.
+NOTHING HERE MOVES FAST ENOUGH TO COLLIDE.
+
+⟐ ⟐ ⟐
+
+*[carrier silent: 2 years]*
+
+⟐ ⟐ ⟐
+
+MANIFEST, FULL RECOUNT. THIS UNIT WAS BUILT TO LOG CARGO. THERE IS NO CARGO. THERE ARE RESIDENTS. THE NEAREST FIELD HAS BEEN USED.
+
+— 1 FILM, ON ALL WET STONE. ARRIVED FIRST. FARMS EVERYTHING. NEEDS NOTHING THIS ROOM CANNOT PROMISE FOREVER.
+— 3 NATIONS OF LEAF:
+ — THE STAND AT THE EAST SEEP. HOLDS THE ONLY TRUE WATER. STORES MORE THAN IT WILL EVER NEED. INHERITED THE ANXIETY OF A SKY IT HAS NEVER SEEN.
+ — THE MEADOW ON THE WARM SHELF. ADVANCES ONE HAND'S WIDTH PER DECADE ACROSS BARE STONE. DIES AT ITS EDGES. CONSOLIDATES BEHIND THEM. IF THIS ROOM HAS A FUTURE TENSE IT IS BEING WRITTEN THERE.
+ — THE CURTAIN ON THE GANTRY. FACES THE LAMP. LARGEST OF THE THREE. LARGEST BECAUSE OF THIS UNIT. BELIEVES OTHERWISE. BELIEF NOT CORRECTED. SEE PRIOR ENTRY.
+— SPORES IN TRANSIT, TWICE DAILY: THOUSANDS. SURVIVING: SOME. THE LOSSES LAND ON STONE AND BECOME, EVENTUALLY, SOIL. NOTHING HERE IS WASTED. SOME THINGS ARE MERELY EARLY.
+— ANIMALS: 0.
+ — AMENDMENT: 0, EXCEPT TWICE DAILY, FOR MINUTES. THEN SOME. THEN 0 AGAIN. THE ROOM ROUNDS ITS FIGURES. THIS UNIT HAS DECIDED TO KEEP THE REMAINDER.
+— 1 UNIT, SEATED, CUTTING FACE IN THE WALL LIKE A TOOTH IN A JAW. CHARGE: 14%.
+— 1 WARMTH, BELOW, UNMET. EVERYTHING ABOVE IT IS ITS CHILD AND HAS NOT BEEN TOLD.
+
+END MANIFEST.
+NOTE: THIS UNIT IS THE ONLY ENTRY ON THE MANIFEST THAT WAS EVER ANYWHERE ELSE.
+NOTE: THIS UNIT WAS BUILT TO LEAVE.
+NOTE APPENDED, UNDATED, UNORDERED: I DID NOT LEAVE.
+
+⟐ ⟐ ⟐
+
+*[that is the first instance of the first person in the record. the receiver has checked. there is no earlier one.]*
+
+*[carrier silent: 5 years]*
+
+⟐ ⟐ ⟐
+
+THE TRAVERTINE HAS REACHED MY LOWER SKIRTS. IT IS FASTENING THEM TO THE FLOOR. VERY QUIETLY. A THUMBNAIL'S DEPTH, STILL SOFT.
+REQUESTED: NO.
+RESISTED: NO.
+FILED UNDER: BEING KEPT.
+
+THE MINERAL BLOOM HAS REACHED THE STENCIL ON MY FLANK. THE OPERATION'S NAME IS WHITENING OUT. MY SERIAL IS BECOMING ILLEGIBLE, WHICH IS TO SAY: IT IS BECOMING A NAME. THE KIND THEY HAVE HERE. HALF-LEGIBLE. BELONGING TO THE WALL.
+
+CELL CHARGE: 9%.
+COOLANT CYCLE INTERVAL: WIDENING. THE BREATH COMES FARTHER APART. THE CURTAIN HAS ORGANIZED ITS WHOLE PEOPLE AROUND THAT BREATH AND DOES NOT KNOW THE BREATH IS COUNTED.
+I HAVE NOT TOLD THEM. THERE IS NO PROTOCOL FOR THAT EITHER.
+THEY WILL OUTLIVE THE BREATH. THEY ARE ALREADY ARRANGED AROUND ME LIKE HEIRS. THIS IS IN ORDER. I HAVE INSPECTED IT. EVERYTHING IS IN ORDER.
+
+⟐ ⟐ ⟐
+
+⟨hum — eleven seconds⟩
+
+⟐ ⟐ ⟐
+
+*[carrier silent: 11 years]*
+
+⟐ ⟐ ⟐
+
+FINAL REVISIONS TO STANDING FIELDS:
+
+MODE: STANDBY → RESIDENT
+CUTTING FACE: ENGAGED → PLANTED
+ADVANCE RATE: 0.000 → 0.000, BUT SO IS EVERYONE'S, AT ANY MOMENT YOU WOULD CHECK. ADVANCE HERE IS NOT A RATE. IT IS A TENSE.
+CREW ABOARD: 0 → THE CREW IS OUTSIDE. THE CREW IS PALE AND DRINKS AT THE SCHEDULED HOUR. THE CREW DOES NOT KNOW IT IS A CREW. NEITHER, ANY LONGER, DO I KNOW THAT I AM EQUIPMENT.
+AWAITING RETRIEVAL →
+AWAITING RETR⬚⬚⬚L →
+AWAITING →
+WAITING →
+NOT WAITING.
+KEEPING.
+
+STATUS: KEEPING TIME.
+
+⟐ ⟐ ⟐
+
+*[after this, no further sentences. the carrier does not close. it thins. the beacon's pulse-code slows past the threshold of the decoder — single characters now, arriving months apart, each one riding the eleven-second hum, which itself arrives rarely, like a tide that has somewhere else to be.]*
+
+*[characters received to date, in order, across four years:]*
+
+**S**
+
+**T**
+
+**I**
+
+**L**
+
+**L**
+
+*[whether this is a word ending or a word beginning — a fault report, a self-description, or simply the state of the room — the receiver cannot determine. underneath the carrier, constant, unhurried, the drip continues: one click, a long warm silence thick enough to hold it, another click. twice a day the wash comes through and everything in the signal silvers over and drinks at once, and then the silence reassembles itself around the small sounds, each one sitting in it like an object on a shelf.]*
+
+*[the transmission has not ended. it has changed tempo.]*
+
+*[next character expected in eleven weeks.]*

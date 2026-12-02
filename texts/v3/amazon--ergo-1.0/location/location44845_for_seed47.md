@@ -1,0 +1,41 @@
+## The High Peneplain
+
+There are no young mountains here. There is only height.
+
+The continent is a single immense tableland, standing an average of fourteen kilometers above the planetary datum. Its rim descends through broad, warped benches into basins hidden beneath ochre haze, but from the interior there is no sense of being on a mountain. The horizon is simply the world, bowed slightly at its edges. A traveler could cross one of its minor weather provinces in a season and still have seen less than a hundredth of the whole.
+
+The plateau is ancient beyond the usefulness of the word. Its rocks were folded, buried, melted, uplifted, and worn down before the present atmosphere had gathered. Everything sharp has been removed. The highest summits are low swells of black magnetite, so rounded that their elevation is apparent only from the way the horizon dips around them. Boulders sit in smooth hollows of their own making. Pale anorthosite is crossed by veins of jasper and ironstone, all polished to the same subdued gloss. Here and there, a fossil shoreline survives as a faint change in color: not a beach, exactly, but the memory of where a sea once pressed against the land for several million years.
+
+There is no sea now. No lakes, no ice, no reliable frost. The white basins are evaporite salts, stained gray and pink by dust. The regolith tastes bitter and smells of nothing. It is composed of powdered feldspar, iron oxides, glassy impact beads, and salts so dry they seem less like deposits than a kind of mineral snow. Footprints last only minutes. The wind does not always erase them; sometimes it fills them with material of a different color, leaving brief, precise casts before scattering those too.
+
+The air is thin, cool, and unbreathable. At midday the white sun gives full, ordinary light, but the sky above the plateau is a deep saturated blue, darkening almost to violet near the zenith. Dust pales the lower sky. Temperatures rarely climb far above ten degrees, and the rock remains cold to the touch even when its surface is bright. Yet the thinness of the air matters more than the cold. It makes every distance look attainable and every object seem slightly isolated, as though surrounded by more space than it needs.
+
+The ground is old. The sky is not.
+
+Storms cross the tableland almost without interruption. A clear morning can become striped with moving shadow, then copper-colored, then dark, all within minutes. Dust lifts in sheets rather than clouds. Some fronts are hundreds of kilometers long and so shallow that their upper surfaces barely reach a standing person’s knees; others tower until their tops fray into the violet sky. Dry electrical discharges occasionally branch horizontally through them, silent white veins illuminating the dust from within.
+
+The winds are extremely fast but carry little force. They can strip a basin of loose dust in an hour, expose a pavement of rounded stones, and bury it again before night. They cannot easily move the stones themselves. Pebbles tick against one another. Sand hisses across a suit or instrument casing. Thunder, when it arrives at all, sounds like cloth being torn very far away. Between these small noises there are long intervals of almost complete silence, even while the visible world overhead is overturning itself.
+
+The turbulence has no single source. Sunlight warms the dark iron provinces more quickly than the salt basins. Cold air pours from the high interior and falls over the rim in invisible cataracts. Pressure differences propagate for thousands of kilometers. Storm cells collide, divide, and reverse direction. Sometimes a region the size of a country becomes calm for an entire afternoon, not because the atmosphere has settled, but because three systems have momentarily balanced one another. Then one collapses, and the balance becomes a new storm.
+
+Life occupies the few places where motion is reliably interrupted.
+
+Behind certain boulders grow charcoal-colored rosettes, flat against the ground and rarely more than a hand across. Their tissues have a waxy, mineral sheen. They do not depend on rain; their slow chemistry draws energy from light and from reactions between trace gases and the iron-rich dust. A rosette may add one ring in a human lifetime. In cracks sheltered from the prevailing wind are clusters of transparent reeds, each no thicker than a hair. They bend flush with the rock before a storm and rise again afterward, unless the storm has changed the shape of their shelter.
+
+Nothing is lush. Nothing is green except at particular angles of sunlight. Individual plants may be separated by kilometers, and an entire sheltered slope may support only a few square meters of living tissue. Reproduction appears to consist mostly of waiting: spores or durable fragments lie in the dust until chance places them behind the same stone, beneath the same translucent flake, or inside the calm wake of a machine.
+
+Animal life is rarer still. Once in many days, something pale may lift from the lee of a rock and vanish into the wind—a narrow membrane supported by hollow, jointed struts, more kite than creature. It does not flap. Whether it feeds, mates, or merely disperses is difficult to tell. Smaller things live beneath stones: silicate-shelled grains with jointed legs, usually discovered only when an overturned flake reveals a single clean track ending at another stone. There are no calls, no visible pursuits, and no gathering places. The ecology feels less like a web than a collection of widely separated experiments, most of them still running.
+
+The built structures are almost as sparse.
+
+A traveler might pass several days between a low ceramic plinth, a broken ring half-filled with dust, and a row of slender black uprights disappearing over a rise. Some are ruins. Others are merely inactive, though the distinction is not always clear. Their materials have not weathered like the surrounding rock. Dust abounds against them; it does not stain them. A fractured plinth may expose layers of channels finer than hair, while its exterior remains seamless and dull.
+
+The active installations are called storm combs in the few survey records that mention them. Each consists of upright filaments, sometimes a hundred meters tall and scarcely wider than a finger, arranged in patterns that look irregular until seen from above. They have no moving parts. Wind passing among them does not stop; it becomes ordered. Turbulence separates into smooth, parallel streams. In the comb’s lee, a clear lane may extend for kilometers through an otherwise opaque storm, with dust sliding along its boundaries in laminar sheets.
+
+The combs do not shelter life deliberately. Nevertheless, rosettes often grow near them, and the reeds are thicker there. Around one broken installation, the filaments still function below the surface. Nothing is visible above ground except a patch of desert pavement where the dust never accumulates and the stones never shift.
+
+There are also single buildings, widely separated and usually windowless. One stands near the rim: a low gray structure with a door that has never been observed open, though the dust before it is always smooth. Another is little more than a roof fused into a rounded outcrop. No lights shine from these places. No signals repeat on any obvious schedule. Their technology is conspicuous mainly by absence—an absence of vibration, of drifting dust, of damage, or of some small disorder that should be present and is not.
+
+At sunset, the storms do not weaken. The lower dust turns copper while the upper sheets remain white, and every ancient stone casts a long shadow across ground that may not have changed shape in a billion years. Then the light goes. Stars appear through the thin air, vanish behind dust, and appear again.
+
+The planet’s rules are plain enough once the scale becomes familiar: height is not youth, violence is not noise, and barrenness is not the same thing as death. The rock has reached its final form. The atmosphere has reached no form at all. Life and machinery persist in the narrow negotiations between them.

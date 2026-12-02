@@ -1,0 +1,25 @@
+## The New Cistern
+
+Beneath a paved court, with nothing above to suggest water, a stone hatch opens onto a stair barely wide enough for one person. The descent is short. The cistern’s vault lies just below the pavement, and its floor only a few warm, bright metres beneath that. Seven paces long, five wide, it is less a building entered than a pocket of weather uncovered.
+
+Almost its entire volume is water.
+
+Air survives only as a low crescent beneath the vault. The upper steps are wet but usable; the rest descend through clear water until their edges waver and disappear. There is no shore, only the place where steps cease to be useful. The floor below is a submerged plane of hand-moulded brick, every joint still sharp. A person can cross the chamber’s surface in a few strokes, but its real extent is vertical: warm water, pale masonry, and the distant floor visible through both.
+
+Nothing natural is exposed. The floor is brick, the walls are rendered brick, and the ceiling is a shallow barrel vault. Even the corners are constructed, precise right angles rather than the rounded hollows of a cave. Whatever earth surrounds the structure has been completely excluded. The bricks vary slightly in size and bear the drag marks of the moulds; the plaster carries overlapping arcs from the trowel. There is no silt in the joints, no mineral crust on the steps, no smoothing of the masonry. The place has not begun to wear.
+
+Light enters through a single shaft in the crown of the vault, capped above by pierced limestone. For several hours a day the sun comes directly down it, not as a narrow beam but as a solid white column that seems to continue underwater. The new plaster reflects almost everything it receives. Brightness rebounds from the walls, the steps, and the trembling surface until even the air appears illuminated. Moving caustics travel across the submerged brickwork. Under the steps there are a few blue shadows; elsewhere, the chamber is almost shadowless.
+
+The inlet supplies the noise. A clay pipe, no wider than a wrist, projects from the wall and pours a continuous rope of water into the cistern. It strikes hard enough to raise a small standing fountain and a ring of bubbles. The vault returns the sound a fraction late, multiplying one stream into several. Near the stair, conversation would require a raised voice. Underwater, the splash becomes a deep, granular roar felt through the teeth as much as heard. Droplets falling from the warm ceiling make separate bright ticks, but only between the louder pulses of the inlet.
+
+The air is humid and bath-warm, with a faint smell of wet lime, clay, and the cedar of the outlet gate. The water is a little cooler than the air, though still warm enough that entering it brings no shock. Condensation gathers on the vault without ever making the place feel cold. It is not the stale damp of a cellar. The chamber breathes through its light shaft, and the constant inflow keeps the water clear and faintly moving.
+
+This is not long-term storage but a measuring and relief cistern. Water arrives from a covered channel, rises within the chamber, and escapes through a row of drilled overflow holes before it can reach the vault. A cedar gate in simple wooden guides provides the only manual control. There are no cast pipes, threaded fittings, or metal machinery: only fired clay, lime, timber, stone, and hand-worked joints. A knotted cord beside the steps records the useful levels.
+
+The system never becomes entirely still. After rain, the inlet thickens and the chamber fills with a lower, heavier sound; in dry weather it narrows to a glassy cord, though the surface continues to shiver. Overflow strengthens and slackens. Warm currents slide along the walls. The reflected net of light opens and closes over the floor. These are the chamber’s processes: admission, rise, release, evaporation, and the slow passage of heat through brick.
+
+Its furnishings are otherwise extremely sparse. Steps, pipe, outlet, measuring cord—nothing else interrupts the water. A thumb-sized patch of green, probably algae, has established itself immediately below the light shaft. A few hair-fine strands darken the overflow lip. There is no soil in which anything larger could root, and the green is not yet enough to soften a single constructed edge.
+
+There are no fish in the clear depth, no insects dimpling the surface, no birds nesting in the shaft. This is not the absence left by a catastrophe. The cistern is simply new, enclosed, and almost sterile, without enough accumulated debris to support a food web. Apart from that minute green stain, its activity is entirely hydraulic and thermal.
+
+Everything here has been placed, including the apparent wilderness of the water’s movement. It is not a ruin and not a buried natural wonder, but a small piece of infrastructure performing exactly the task for which it was made: a sharp-edged hollow below the surface, filled almost to its ceiling, loud with falling water and bright with reflected sun, still too young to have become anything other than itself.

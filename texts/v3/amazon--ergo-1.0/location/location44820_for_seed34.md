@@ -1,0 +1,33 @@
+The high basin has no single horizon. Its rim is so far away that on most days it is only a darker line beneath the cloud, and the country between is divided among different weathers: rain standing in gray columns over the western meres, sunlight on the central pavements, snow vanishing before it reaches the eastern pools. The air is cool even at noon. It smells of wet limestone, with now and then a sour thread of peat.
+
+From a distance, the middle plateau looks inhabited. Low walls enclose shining courts. Narrow passages run between rounded towers. What might be cisterns descend in pale terraces, each holding a little water, each overflowing into the next. Long ridges cross the open ground like aqueducts that have settled comfortably into the earth. In some places these forms are isolated, no larger than sheepfolds; in others they gather into dense quarters where the upper storeys nearly touch and the lanes below remain in shadow.
+
+It is urban without architecture. No stone has been cut, no channel lined, no wall mortared. Water does the building.
+
+The springs rising through the plateau carry dissolved lime from the rock beneath. Where the water spreads into air, slows behind some minute obstruction, or passes through the dark films of algae clinging to a stone, a little of that lime is left behind. A grain fixes itself to another grain. A rim becomes a lip; the lip becomes a wall. Porous tufa accumulates in rounded courses, stained cream, ash, and faint ochre. The oldest structures are broad and fused, their openings narrowed by centuries of deposit. Newer ones are more delicate: thin partitions, perforated screens, little columns with water still threading down their sides.
+
+Nothing looks newly made, even where the stone is newest. The softness of the material takes age quickly. Frost rounds every edge. Wind polishes the exposed faces while leaving the sheltered ones rough and pitted. Weeping water draws pale verticals down the walls. Growth and wear have reached an old agreement.
+
+The city is only the densest expression of a much larger wetland. Beyond it, the plateau opens into shallow lakes and dark gravel flats, then closes again around another cluster of towers and walled pools. A traveler might cross an hour of empty ground and believe the construction had ended, only to find the next district rising ahead: lower, perhaps, or more widely spaced, but made by the same patient joinery. There are no trees. Sedges stand in sparse, separated tufts. Moss occupies the deepest joints, where it stays wet after the surrounding stone has dried. Much of the ground is bare, but bare in many colors—wet black, chalky white, iron brown, the gray-green of submerged rock.
+
+Water is never far beneath the surface. A pavement that looks solid may tremble slightly underfoot. Press down, and clear water rises around the pressure, then drains away through some hidden passage. The apparent streets are often the driest lines in the landscape: narrow ridges between basins, or the crests of old dams. Elsewhere, passage means wading. The pools are seldom deep, but their bottoms are uneven, alternating between firm gravel and soft marl that clouds around each step.
+
+In the central quarters, the structures stand close together. Walls divide and rejoin. A tower may have grown against another tower, leaving only a vertical slot between them, wide enough for water and shadow. Some enclosed courts are dry except for a central spring; others hold lakes whose surfaces are broken by the tips of older, submerged walls. There are no roofs, yet many of the narrower places feel covered. Light enters them indirectly, reflected from water and pale stone, and the air inside remains cold.
+
+The whole plateau is active, though little of its activity announces itself.
+
+Before dawn, thin ice may skin the highest basins. As the sun strengthens, the ice loosens with small ticking sounds and slides against the tufa rims. Meltwater finds the channels blocked by the night’s freezing and spills sideways, making temporary streams across ground that was dry the evening before. By afternoon, clouds may have gathered over one district while the next remains in full sun. Rain darkens the porous walls almost at once. They deepen from white to gray, and every hollow begins to overflow.
+
+A blocked outlet can raise a pool through a whole season. A breached rim can empty it in an afternoon. The escaping water does not necessarily destroy what it has made; often it simply begins building somewhere else. Fresh sediment gathers behind a fallen slab. A new pale line appears along the edge of a channel. Meanwhile, elsewhere, an unsupported wall softens at its base and settles into the marsh without drama.
+
+Change is local and continual. Permanence belongs to the whole.
+
+For all this movement, the place is very quiet. The porous stone absorbs sound rather than returning it. Water does not often fall far enough to roar; it slips, seeps, and brims. Wind passes over the low walls with a dry, intermittent hush. Now and then a piece of ice drops into a pool, or a loosened slab subsides with a soft report, and the silence closes again before the sound has traveled far.
+
+Large animals are rare. A single bird may stand in an outer pool for an entire morning, so still that it seems to belong to the mineral uprights around it. There are no flocks moving across the sky, no fish troubling the surfaces, no insects gathering in the brief warmth. The abundance of life is smaller and less visible: the films that help lay down stone, the moss in shaded crevices, the sparse roots binding a little peat above the waterline.
+
+Under ordinary daylight, the plateau has no color that could be called strange. Morning is blue and pale gray. Noon is white stone, dark water, and the hard glitter of wet surfaces. Toward evening, the walls take on a brief warmth while the pools remain cold-looking and deep. Shadows lengthen through the dense quarters until wall and passage become difficult to distinguish.
+
+There is no center to be reached and no gate by which the city is entered. Its order does not depend on arrival. Water rises, spreads, leaves something of itself behind, and moves on. The result resembles streets, rooms, towers, and works of supply because those are the shapes that ordered water can make when given enough time.
+
+Nothing maintains it. Nothing needs to. It is always being built, always being worn down, and always, from any distance at all, recognizably itself.

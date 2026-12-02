@@ -1,0 +1,33 @@
+## The Condenser Court
+
+The court is easy to miss. On the low coastal plain around it there is only a concrete housing, a steel door stenciled with a number, and one tamarisk leaning away from the wind. The land is flat, pale, and almost dry. The place itself lies six steps below that plain, at the bottom of a roofless service well scarcely larger than a generous room.
+
+The descent changes the air before it changes the view. Below the third step, the warmth becomes close and damp. It carries smells of wet dust, hot insulation, tamarisk bark, and the faint metallic sweetness of condensation on copper. The concrete is new. Its edges are still sharp enough to graze a hand, and the formwork seams and drill scars remain crisp. Nothing has softened into age. Even the crack crossing the floor is only a hairline, not yet a channel, and the shallow drainage cuts look as though they were sawn yesterday.
+
+There is no pool. Rain arrives in brief warm showers, darkens the floor, and vanishes within minutes. For the rest of the time, water exists as beads on the undersides of pipes, as a trembling film inside glass tubes, and beneath the rear edges of the little crabs’ shells. The upper surfaces of things are usually dry. Press a fingertip into a seam, however, and it comes away shining.
+
+The court is packed almost to solidity. Black cooling fins stand in dense ranks around a central condenser. Copper capillaries thread between them, crossing and recrossing without any apparent interest in economy. There are cable trays, porcelain insulators, valve wheels no larger than coins, and bundled sensor wires disappearing into fresh concrete. Narrow mineral tubes occupy the gaps between the metal pipes; snails occupy the tubes; algal films occupy the snails’ abandoned shells. Every surface has been claimed, and most surfaces have been claimed several times. Crossing the court means turning sideways, ducking beneath a warm manifold, and placing each foot exactly where the last person placed theirs, although there are no footprints.
+
+Human construction is scattered through this congestion like a few unfinished thoughts: a green control cabinet whose diagram has bleached blank, a brass tap attached to a dry pipe, three steps leading to a bricked-up opening, and a short length of narrow-gauge rail that disappears beneath the wall. Beyond that wall, an automatic pumping station works to keep the lowlands dry. No road reaches it. Once or twice an hour, its fans begin turning with no more noise than an indrawn breath. Cold passes through the court’s pipework. Every pipe sweats at once. Then the valves reverse, and the gathered moisture is drawn away through an outlet too small to account for all of it.
+
+The dryness outside is manufactured. So is the damp within.
+
+Vegetation has found only two concessions. The tamarisk above the stair sends one root down through an expansion joint, where it ends in a wiry, fruitless knot. Inside the court itself, a second plant—perhaps its seedling, perhaps something else—grows flat against the wall: three gray leaves, none longer than a grain of rice. There is no grass. The green traces in the shaded corners are algae, and even these are kept thin by grazing.
+
+The animals are under no such restraint.
+
+Button-sized crabs emerge whenever the pipes begin to sweat. Each carries a bright drop of water beneath its shell, and each spends the damp interval scraping mineral film from the concrete with one claw while defending its position with the other. Rust-red moths rest on the warm insulators in overlapping hundreds. Their wings are the color of the cabinet’s corrosion, but their bodies are pale and soft. Geckos move among them without haste, taking one moth at a time and pausing between captures as though the supply were a problem rather than a blessing.
+
+Wolf spiders nest in the empty cable ducts. A thin brown snake lives behind the control cabinet and is sometimes seen crossing the court with a gecko’s tail protruding from its mouth. Flat beetles dismantle the tamarisk leaves almost as soon as they fall, carrying the pieces away to line nests in the wall. Nothing remains unused long enough to become litter. Shell becomes grit, grit is worked into the pale deposits around the drains, and the deposits are grazed again before they harden.
+
+For all this activity, the court is mostly quiet. The crowded fins and porous scale absorb small sounds. The pumps are felt more than heard, as a brief pressure behind the ears. Even the moths produce movement rather than noise. What sound there is arrives separately and distinctly: a drop releasing from copper; the scratch of one crab losing its footing; a gecko’s small click from inside a pipe; the tamarisk root ticking against concrete as the wall warms. Rain is the loudest event here. When it comes, the whole court seems to tighten around its brief hiss.
+
+The light is entirely ordinary. At noon it falls white and direct into the well, leaving one hard rectangle of illumination and exact shadows everywhere else. Later it turns honey-colored on the eastern wall. Nothing glows that should not. Every strange thing casts an accurate shadow.
+
+The first strange thing is the condensation. On still days, beads form most heavily on whichever side of a pipe faces the nearest concentration of living creatures. The second is the pale scale accumulating around the older drains. It resembles lime, but it is threaded with bright metallic lines. Beneath it, in several places, new tubes are emerging directly from the concrete. These are not corrosion channels or exposed reinforcement. Their bores are clean, their walls concentric, and their bends match the curvature of the installed copperwork. When the station exhales, air moves through them.
+
+The station may be extending itself into the court. The court may be teaching the station how to grow.
+
+Its governing principle is not decay but conservation. Water is never permitted to rest, yet it is never entirely absent. Heat passes from machine to animal, from animal to wall, from wall back into the air. Vacancies do not remain vacant. When the machinery stops, the crabs retreat and the moths gather tightly against the pipes, as if listening. When it starts again, every process resumes at once.
+
+From above, there is still almost nothing to see. The steel door remains shut, the plain remains dry, and the tamarisk moves faintly in the wind. Only the door itself is warm to the touch, and faintly damp, although the day around it is not.

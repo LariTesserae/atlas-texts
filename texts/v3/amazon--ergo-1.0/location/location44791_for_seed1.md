@@ -1,0 +1,47 @@
+## The Sluice
+
+The Sluice lies so low that the sky seems to have settled into it. From its highest ground—swells of black ironstone rising only a few metres above the water—there is no clean horizon, only successive bands of vapour turning from pewter to charcoal. Beneath them the country repeats itself with regional patience: black pool, white salt rim, rust-red channel, crowded ice, black pool again.
+
+Nothing green grows here. There are no reeds at the margins, no cushions of moss on the weeping stones, not even a skin of lichen. The rare colours besides rust and metal—violet films in the brine, gold stains around the seeps—belong to life of a less comfortable kind.
+
+Water is everywhere, though seldom deep. It beads on vertical rock and runs upward through saturated sand. It condenses inside hollow stones, which drip steadily in dry weather. Shallow meres overlap one another so closely that their shores are often nothing but a bright seam of salt. Between them, channels divide and rejoin around bars that may vanish during a single cold rain. The air is cold enough to silver every breath and make bare iron fasten itself to skin, but much of the water remains liquid: brine, acid seep, mineral-heavy sludge, each freezing according to its own chemistry. Clear ice grows through some pools in branching lenses while, beside them, other water continues to steam faintly.
+
+The flatness is an achievement of erosion, not an absence of history. Whatever highlands once supplied this basin have been reduced, sorted, and distributed. Quartz lies in one district as pale gravel, iron in another as black sand, clay somewhere beyond sight as an impervious blue floor. Pebbles in the ancient channels are worn so small and regular that a handful looks manufactured. Flatness has not ended erosion; it has only deprived erosion of mountains. It now works on arrangements, then on processes, and finally on distinctions.
+
+Open in extent, the plain is congested in occupation. Pools press against wallows; wallows cut through older channels; channels are choked with mineral drift and the bodies of animals. Erratic boulders stand crowded among hummocks of chemical ice. Even the air is occupied—by sleet, vapour, metallic dust, arc-flash, and flying things whose wings tick against one another. There is no broad, clean emptiness. There is only the crowd continuing beyond the limit of sight.
+
+The first impression after cold is that something is at work.
+
+At intervals too regular for ordinary weather, the ground shudders. A dome of ice over an artesian cavity rises, splits, and drives a plume of slurry through a spiral channel. The channel sorts the slurry by weight: coarse shot settles near the vent, bright flakes travel farther, and a red colloidal stain spreads across the mere. Then pressure falls, water returns through a siphon hidden beneath the ice, and the engine begins again.
+
+Elsewhere, beds of carbon and sulphide-rich rock form immense natural electrodes. Brine completes the circuit. Current crawls through wet fractures until the potential becomes intolerable, then discharges in violet sheets above the ground. Around these arcs, stone ticks and sheds molten threads. Flowing water draws the threads into wires; freezing traps them in blue ice; later thaws deposit them in combed, glittering beds. Other seams produce hollow iron nodules, black glass beads, rust so fine it behaves like smoke. The output accumulates in deltas, buried pavements, and long tailings ridges. It is measured by the district, not by the workshop.
+
+This is industry without intention: power, repetition, specialization, and surplus, with no hand applying any of them. There are no factories because there are no walls, no foundations, no pipes laid in trenches. A shape that resembles a part continues seamlessly into the bedrock. A straight channel is straight because the fracture beneath it was straight. Nothing was surveyed, assembled, or maintained. There are no ruins because there was never a building phase.
+
+Life feeds on the same gradients that drive the works.
+
+The violet and gold films are neither plant nor fungus, though they can spread like either. Some fix carbon from the seep-water; some live on sulphur; some appear to store electrical charge and darken just before an arc. Where they thicken, the herds gather.
+
+The largest common animals resemble low, oval cattle armoured in concentric plates of magnetite and clear ice. Their mouths are combs of black crystal, and they move through the films with a continuous rasping. A herd may cover several pools at once, individuals packed flank to flank, each animal’s breath adding to a low ceiling of fog. When frightened, they do not scatter so much as change state: the whole mass begins to flow, shells knocking, ice cracking, water forced ahead in a brown wave.
+
+The channels belong to arc-eels. These long, ribbon-bodied predators coil around conducting seams and drink until their skins shine. They hunt by completing a circuit through another animal; the prey stiffens, the eel unfolds like silver wire, and every pool nearby flashes once. Above them, clinkerwings ride the heated discharge—small flying things with vanes of glassy mineral instead of feathers. Their wings make a dry, shingled rattle. They nest on warm fractures and fight over beads of newly made glass.
+
+There are slower predators, too: paired shells lying half-buried in the slurry, almost all hinge and mouth. They wait beneath the crossings used by the armoured herds. A migration can pass over one for hours without triggering it. Then the shells close, the channel changes course around the struggle, and clinkerwings descend in a rattling cloud.
+
+The noise never resolves into separate events for long. Pressure engines chuff and gasp. Ice reports like distant artillery. Stone mills clatter under the water. Arc discharges tear the air; eels tick beneath the ice; the herds rasp, click, bellow through hollow plates. Every surface seems either to strike another surface or to transmit a blow from somewhere else. When one nearby engine stops, there is no silence. A farther district takes up the rhythm. Silence exists here only as a change of shift.
+
+The light offers little relief. Day is a sourceless brightening behind the cloud, enough to show texture but not distance. Colours remain dark and saturated: rust red, iron black, old ivory, the brief poisonous blue of an electrical fire. Some animals carry a faint internal glow, especially after feeding. At night their migrations appear as dim seams moving through the ground. An arc may illuminate the whole plain for an instant, revealing thousands of bodies and dozens of simultaneous weather systems, all closer together than the darkness had suggested.
+
+Beyond the pool country lie the Arc Barrens, where discharges walk slowly across a pavement of black glass. Beyond those are districts of white tailings combed by wind into parallel ridges, and low blue country where the water stands beneath a single transparent sheet of ice. Each province is days across. None has a boundary higher than an ankle. Storms can be watched crossing from one into another, and the animal migrations ignore them all.
+
+The deepest strangeness is not that the laws fail. It is that they fail in worn, dependable grooves.
+
+At one pool, every ninth blow of the expanding ice is heard before the ice moves. At another, the sound arrives on time but the crack appears in a neighbouring pool. Certain channels preserve direction while losing distance: travellers can walk straight for an hour, never loop, and still return to the split boulder from which they set out. At the next change in water level, the same channel may become obedient again.
+
+Reflections are especially old and unreliable. Some continue moving after the animals that cast them have gone. Others show the crowded plain as empty water. An arc-eel frozen into a conducting seam does not always die; the following season, its body may be gone while the current repeats its hunting pattern, and a new eel may condense where that current crosses a pool. Around such places, the distinction between an organism, the mineral that housed it, and the process that consumed it is only a local convenience.
+
+These are not random convulsions. Where a law breaks, it tends to break in the same place and in the same manner. The derangements have banks, seasons, and migration routes. They are among the oldest features of the Sluice, more permanent than the channels. Reality did not recently shatter here. It shattered so long ago that the breakage has weathered into infrastructure.
+
+To stand still is not to remain outside the works. Water begins sorting heat from the body. Footsteps are answered from pools not yet reached. A shadow may be left behind on a salt pan, thin and black and still moving after its owner has turned away. Nothing immediately attacks the distinction between visitor and landscape. The Sluice is simply not obliged to maintain it.
+
+The plain is not running down, and it is not waiting for builders. It has reached the state in which running and remaining are the same thing. Another cloud crosses the arcs; the herds take up their rasping; the pressure engines gather themselves for the next stroke. Beneath the racket, erosion continues on the last materials available: sequence, distance, selfhood, and the brief wet spark by which one instant is distinguished from the next.

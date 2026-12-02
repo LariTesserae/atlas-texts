@@ -1,0 +1,29 @@
+## The Drowned Works
+
+The whole world is under water. There is no shoreline because there is no land, no island because every foundation was laid level with the rest, and no natural outcrop rising through the silt. As far as the cold sea extends—and it extends around the entire low globe—the bottom is paved.
+
+It was not always a plain. The oldest districts were built as basins, covered channels, low courts, and streets just wide enough for the passage of materials. Ages of subsidence and patient erosion have translated that architecture into terrain. A hill is usually a buried roof. A long depression marks a collapsed arcade. A ridge, followed far enough, betrays itself as the last course of a wall. Most slopes can be crossed without using one’s hands. Nothing stands high enough to interrupt the greater flatness.
+
+Every loose stone was once cut. Every handful of sediment was once brick, mortar, tile, or root. Borings pass through soft gray silt into rubble, through rubble into an older floor, and beneath that into the packed fragments used to level a still earlier construction. No unquestioned bedrock has ever been reached. The Works do not rest upon geology; they have become it.
+
+The construction itself is simple. The blocks are small enough to have been moved on rollers and sledges. Their faces still carry the shallow, overlapping scars of stone mauls. Clay tiles were pressed in wooden molds, and some preserve the print of a cord or the side of a maker’s thumb. Timber centering, lime mortar, wooden pegs, and occasional copper or bronze fittings were sufficient for the whole vocabulary of arches and vaults. No individual span is remarkable. No tool implied by the work is more sophisticated than a wedge, a lever, a kiln, or a patient pair of hands.
+
+The immensity comes only from repetition. A chamber that a small crew could build becomes a district; the district is repeated until it has its own currents; the currents cross regions in which the same joint, the same coping stone, and the same shallow step recur without visible end. Nothing here is cyclopean except the accumulated labor.
+
+The water is cold, usually only a few degrees above freezing, but it does not freeze. It is clear in some basins and faintly milky in others, depending on how much powdered brick the slow currents carry. At the surface, beneath a permanent ceiling of cloud, midday amounts to little more than a directionless gray lessening of the dark. A short distance down, even that is gone. At the bottom there is no visible distinction between day and night. Darkness is not an event that passes; it is the ordinary condition of the place.
+
+Yet the bottom is lush.
+
+A dense turf of black and brown algae covers the older pavements, so deep in places that it softens every edge beneath it. Stiff ribbons grow from the expansion joints, and broad, thin fronds rise above them in a sparse upper story. In the dimmer upper basins, the vegetation uses what little light remains. In deeper regions, pale rootlike growths gather around mineral seepages, drawing energy from iron and sulfur compounds in water moving through the ancient fill. Their pigments are nearly black, their tissues tough, and their growth almost imperceptibly slow.
+
+There are no leaves in the bright terrestrial sense, no flowers, no fruit. Reproduction occurs by spores, by fragmentation, and by fallen sections rooting where they settle. The distinction between plant, algal colony, and mineral-encrusted microbial reef is not always clear. What matters is that the growth is continuous: turf over tile, joint-gardens through the turf, fronds above the joint-gardens, and fine brown detritus drifting down through all three.
+
+The thickets are dense without becoming impenetrable. Their tips may nearly touch overhead while their lower stems leave room for a slow current to pass. Between them lie long clearings of silt, sometimes following the line of an old street, sometimes gathered into smooth dunes behind a wall stub. Seen together, the pattern would resemble dark embroidery laid over an even darker floor.
+
+Nothing grazes here. No fish turn among the ribbons; no worms stitch the sediment; no small shelled things rasp at the algal crusts. There are no bones in the silt and no shells in the pale mineral deposits. Dead vegetation softens into floc, is worked upon by unseen decomposers, and disappears into the general sediment. Nothing watches, nothing flees, and nothing needs to be startled.
+
+Sound is correspondingly sparse. For long intervals there is only a faint granular hush, almost below hearing, where fine silt moves over itself. A frond may tear loose with a soft fibrous tick. Very rarely, a coping stone finally slips from its bed and strikes the pavement, sending a low concussion through the water; by the time it reaches a distant listener, it has become a rounded pressure rather than a crash. Then the silence closes again.
+
+Change is real, but it seldom resembles an event. A wall does not collapse so much as become less vertical over centuries. A channel does not silt up; it gradually acquires a preference for one side. Currents cross the greater basins like submerged weather, carrying cold water, spores, and brick-dust through provinces of nearly identical construction. A turbid front may persist longer than the life of an individual frond. A fallen block may remain poised for an age before settling the last few finger-widths into the ooze.
+
+The Drowned Works are not waiting to be repaired, nor are they picturesque ruins suspended between usefulness and disappearance. They have passed beyond that. Their final form is a cold, dark, living plain: architecture softened into topography, material returned to sediment, and vegetation growing without haste over the whole of it. The distinction between built and natural has not been violated. It has simply ceased, after so long, to describe anything important.

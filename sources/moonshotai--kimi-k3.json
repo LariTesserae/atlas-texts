@@ -3,16 +3,17 @@
   "requested_endpoint": "moonshotai/kimi-k3",
   "endpoint_granularity": "verbatim-route",
   "date_first": "2026-07-23",
-  "date_last": "2026-09-24",
-  "texts": 1066,
+  "date_last": "2026-12-01",
+  "texts": 1140,
   "by_type": {
     "location": 249,
     "creature": 248,
     "advisory": 75,
     "regard": 246,
-    "placement": 248
+    "placement": 248,
+    "transmission": 74
   },
   "evidence_grades": {
-    "event-observed": 1066
+    "event-observed": 1140
   }
 }

@@ -1,0 +1,14 @@
+{
+  "source_id": "amazon--ergo-1.0",
+  "requested_endpoint": "amazon/ergo-1.0",
+  "endpoint_granularity": "verbatim-route",
+  "date_first": "2026-12-02",
+  "date_last": "2026-12-02",
+  "texts": 157,
+  "by_type": {
+    "location": 157
+  },
+  "evidence_grades": {
+    "event-observed": 157
+  }
+}
