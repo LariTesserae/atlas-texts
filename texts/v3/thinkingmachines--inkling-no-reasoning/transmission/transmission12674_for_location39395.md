@@ -1,0 +1,33 @@
+**Transmission Log — Band: Open / Unassigned / Continuously Receiving**
+
+*Carrier detected at 1.9 vertical. Signal weak, wet, near-static. Locking.*
+
+...
+
+[hiss, then a low wet sound—like breath against cold stone]
+
+...bowl... cathedral-small... enclosed... shoulders of dark rock, all settled... 2.3... weathered past argument...
+
+*Air is 0.0. Not cold—emptied. Absence of warmth as a constant. Bite without source.*
+
+...bright... 3.0... unfiltered... high-altitude... reflects off every wet surface... every shadow shallow, brittle, wrong...
+
+...water... 2.5... not a lake... a condition... ground weeps... moisture condenses... beads on sparse vegetation... 0.6... refusal... waxy scrub, lichen veins... pools with nowhere to drain... post-rain... centuries of post-rain...
+
+...lower hollows... built... 1.7... stone-on-stone... primitive... 0.8... no metal song... flat slate, ropes, hands... thick walls, low... density 2.5... near-touching... bodies pressed into every dry corner... anthill... compressed bazaar... sounds only 0.4... footsteps on wet rock... drip... constant rustle...
+
+...but fauna... 2.5... abundant... translucent shells... black clouds over breath... furred, too many eyes... nest in the walls... boundary not drawn... shared... layered... intimate without ceremony...
+
+...strange... 2.1... pools do not ripple... shift color... slow oil... plants lean away from 3.0... downward into stone... some fauna move with planning... never speak... walls smoothed by unseen touch... settlement weathering into itself... 2.3...
+
+...turbulent... 2.9... hidden... chaos constant... water reroutes... walls crack... fauna swarm without direction... cease suddenly... stones fall... replaced... nests flooded... rebuilt... Solaris-like... compressed to one feature... this enclosed height...
+
+[silence—not absence, but 0.4—then a sudden crack, then drip, then nothing]
+
+...everything lives near everything else... rock, water, insect, wall... bodies move in silent hyperactivity... long-established... utterly alive...
+
+[static resumes—bright, wet, and continuous]
+
+...this is the bowl... 1.9... stay near... stay near...
+
+*End transmission / Loop imminent*

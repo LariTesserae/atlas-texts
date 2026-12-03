@@ -1,0 +1,29 @@
+—and in the shallow depressions the carbonate has dried in white rosettes, so that from the rim the floor looks like a field of dark flowers. Nothing moves down there at noon. The Low Chord does not reveal its inhabitants by movement.
+
+The first life is a skin on the stone. In drought it can be rubbed off as soot; after one foggy night it swells into a green-black felt, faintly warm and smelling of wet iron. It lives where the basalt and carbonate meet, drawing sustenance from the slow chemical argument between them. Where it has grown for centuries, the basalt is pitted and the pale stone stands up in little reefs.
+
+These reefs are built by the things that live in the felt: colonies of masons, each smaller than a grain of sand. A mason has no shell of its own. It takes carbonate into its body, keeps what it needs, and cements the rest above itself. The reefs are therefore part shell, part skeleton, part city. Their upper chambers hold dew long after the surrounding stone is dry. Everything else comes to them.
+
+In the wider fissures grow the chord-reeds. A reed is a hollow black stem without leaves, its lower half white with deposited salt. It grows in rings around the seeps. The oldest rings are hundreds of meters across and have died in the center, so that a traveler can walk through centuries of growth in an afternoon. Every broken stem has a lip, and every lip takes the wind differently. Their sound is not music, exactly. It is a slow pressure behind the ears, a trembling in loose tools and in the small bones of the feet. On certain days the whole basin beats like a single muffled drum.
+
+At night the reefs open.
+
+The commonest grazers are the buttons: animals the size of coins or the palm of a hand, each sealed beneath a low carbonate shell. They emerge on one wet foot and rasp the felt from the stone, leaving pale, wandering script behind them. Where thousands have fed, the floor looks as though it has been written over and then imperfectly erased. When two buttons touch, they exchange a click. In the mating season an entire reef ticks like cooling metal.
+
+Before dawn the larger animals arrive. Drumbacks are broad as cattle and no taller than a man’s waist, with four columnar legs and heads almost hidden beneath their shells. Their backs are roofed with three overlapping plates. Between the plates lie hollow chambers opening through slits along the flanks. A feeding herd does not low or bellow; it breathes. Each animal keeps a slightly different pitch, and the herd moves within a shifting envelope of sound. The calves, whose plates are still soft, make a continuous thin whirring so their mothers can find them in dust.
+
+Drumbacks hear chiefly through their feet. A solitary animal struck deaf is usually doomed, though it may continue grazing for days, unaware that the herd has gone. Their first warning of danger is often not a sound but the cessation of one.
+
+Where the herds drink, the vein-that-moves hunts them. It is flat as a belt and divided into hard, jointed segments, with a mouth that opens lengthwise. Its upper surface is white enough to disappear against a carbonate seam; its underside is black. It can wait through an entire dry season with only its mouth in water. Usually it takes calves, but old individuals have been found with the plates of adults inside them, softened and folded like leaves.
+
+The people of the northern seeps say that a vein-that-moves can imitate a calf by tightening its body inside a fissure. This may be true. It is certain that herds sometimes answer a note coming from empty ground.
+
+People live at a dozen places where fresh water leaks beneath the rim. Their houses are low and half buried, with thick doors facing away from the basin. They keep no drumback herds. Penned animals stop feeding, their back-chambers go dull, and within a few days they die without any mark on them. Instead, each settlement follows particular herds, harvesting shed plate, dead reeds, and the salt that gathers in the old reef-chambers.
+
+Visitors think the seep-people taciturn. Inside the basin they talk almost constantly, in low voices, and fall silent when the drumbacks do. Their word for a fool is *one who answers an unseen voice*. Their children learn to sleep through the chord; visitors rarely do. In wet years, when the seeps shift and a house may become an island overnight, the people simply move. They consider this an argument against owning too much, not against living there.
+
+The springs occasionally bring up animals that no one has seen in their proper dwelling places: transparent crustaceans with carbonate baskets around their eggs; white worms no longer than eyelashes; and, rarely, a vein-eel as long as a forearm. The eels are blind and jointed, flexible enough to tie themselves in knots. Their guts contain basalt sand. Placed in a basin of spring water, they turn their heads toward the Low Chord and remain that way until they die.
+
+Sometimes, after the wind has dropped and the reeds are silent, the chord continues. It is fainter then, and seems to come from underfoot. The drumbacks lift their heads. In the villages, people banking their fires grow still. No one goes out to look. There is nothing to see: only black stone, white veins, and perhaps the sea beyond the southern rim, pale as a scratch.
+
+By noon the night’s footprints are only faint marks in the felt. The basin appears empty again. But the masons are raising their reefs grain by grain, the reeds are filling with the next wind, and far below the seeps, in water that has never seen the sky, the oldest inhabitants are still turning toward the note.

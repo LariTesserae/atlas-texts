@@ -1,0 +1,51 @@
+# Vey, the Unfinished High
+
+The first thing to understand about Vey is that it is high without being old.
+
+Its mountains have not yet been carved into elegant peaks and valleys. They stand as long, dark uplifts and sudden fault walls, their summits sometimes broad enough to hold lakes. Fresh scarps shine pale where blocks of country have broken away. Below them lie angular fans of gravel, not yet rounded by rivers. There are cliffs without gorges beneath them, waterfalls without plunge pools, and high basins whose outlets change after every heavy thaw. The land has risen, but water has not yet decided what to do with it.
+
+From almost any prominence, the scale defeats the usual measures of a journey. A range that appears to close the horizon may be only the near edge of another basin. Weather crosses Vey in separate provinces: snow falling on one district’s roofs, rain silvering a wetland eighty kilometers away, and cold sunlight lying on a third range beyond both. Clouds gather against the uplands and pour over them like slow water. Some valleys make their own wind. A traveler can spend an entire day beneath a storm front without ever seeing its trailing edge.
+
+The air is thin, cold, and frequently wet. Rain often arrives as a fine, persistent wetting rather than a dramatic downpour. It beads on stone, gathers in bootprints, and returns an hour later as ground fog. Snowmelt keeps the high ground saturated long after the sky clears. Water weeps from apparently solid rock in bright threads. Hillsides carry marshes where no valley bottom exists. A traveler can cross what looks like firm gravel and find, beneath its thin crust, a cold lens of water moving almost imperceptibly toward some lake that may not have existed the previous year.
+
+Yet this is not a country of deep rivers and permanent shores. It is a country of near-surface water: films, seepages, shallow meres, branching channels, and wet gravel. Streams divide around stones and forget to rejoin. Lakes spread through grasslands without acquiring definite banks. During a hard freeze, the whole system becomes briefly legible—every hidden current outlined in white—but the next thaw may redraw it.
+
+The cold should make the place seem barren. From a distance, much of it does. Vegetation is sparse: black lichen on sheltered rock, gray-green cushions in the lee of stones, dwarf willows pressed flat against the ground, isolated stands of sedge where enough soil has accumulated. There are no forests marching up the slopes. The few trees are small, contorted, and usually growing beside warm water or in the shelter of a building.
+
+But the apparent barrenness is misleading. The wealth of Vey is in its water.
+
+Mineral-rich seeps feed algal films and cloudy blooms of microscopic life. Shallow lakes turn rusty with crustaceans in summer. Fish hold in the deeper pools, rising so densely on warm evenings that the surface seems to be simmering. Waders stalk the margins on long, careful legs. Flocks of small diving birds arrive before the ice has fully left, and their wings make a dry rushing sound over the water. Broad-hoofed grazers move across the wet gravels in loose herds, cropping sedge, drinking at mineral springs, and churning the shallows with their passage. Predators follow at a distance, seldom visible except when a herd suddenly changes direction.
+
+Abundance here does not mean crowding. One can walk for an hour through an immense silence, with nothing moving but cloud shadow, and then crest a low rise to find a lakeshore alive from end to end. A single flock may darken several kilometers of water. A herd may take most of an afternoon to pass a fixed point, not because it is densely packed, but because its outliers keep stopping to feed, sleep, quarrel, or investigate the ground.
+
+The animals are not an ornament added to an otherwise empty landscape. They are among its principal engineers. Their dung feeds the first patches of soil. Their paths concentrate drainage. Their grazing keeps some hollows open and allows others to close with moss. Fish carcasses carry nutrients far from the lakes. In winter, the packed snow of migration routes melts later than the surrounding ground, preserving moisture and giving the sparse plants a slightly longer season.
+
+The city of Vey has learned to build around these movements rather than across them.
+
+It does not announce itself with a skyline. A visitor may cross several districts without realizing they belong to one municipality. Vey is urban in its organization, not in continuous coverage. Its districts occupy warm ground, reliable water, and stable shelves of rock, separated by tens or sometimes hundreds of kilometers of open country. Each has housing, workshops, schools, public kitchens, repair halls, and at least one bathhouse or heated court. Between them run transit lines, power connections, water agreements, and a constant exchange of food, machine parts, medical supplies, and people. No district is self-sufficient. The empty distances are part of the city’s anatomy.
+
+Within a district, buildings stand close enough to make sheltered streets. They are low, thick-walled, and practical: dark ceramic, pale cast stone, metal roofs pitched for snow. Windows are modest on the weather side and generous where they face a court or a southern exposure. Public interiors are warm and often humid, full of wet coats, stone floors, and the smell of soup or machine oil. Outside, a street may end without ceremony at a gravel flat, with no fence or gradual thinning of suburbs—only a final doorstep, then water and distance.
+
+The infrastructure between districts is more extraordinary than the buildings. Transit carriages move without wheels touching a rail, enclosed in low tubes that cross wetlands on slender supports. Their passage is usually no more than a soft pressure change and a brief trembling in nearby water. Bridges span fresh fault valleys in single dark lines, their material laid down in filaments and stiffened on site. Foundations extend through saturated ground as dense networks of fine roots, spreading a building’s weight through a volume of earth rather than concentrating it on a few piers. Other machines work inside fractured bedrock, closing some cracks, opening others, and encouraging mineral growth where an embankment or anchor requires it.
+
+Power comes from orbital collectors and deep thermal wells. There are no smokestacks and very little visible machinery. A pumping station may look like a warm stone bench beside a lake. A major construction site may appear deserted until one notices that a ridge is becoming straighter by the week.
+
+None of this is treated as miraculous. It is infrastructure: inspected, argued over, occasionally vandalized, and closed for maintenance. Its principles are far beyond the visible mechanics of pumps and cables, but its presence is ordinary. A child waiting for a transit carriage is more likely to complain about the cold than to admire the fact that the carriage is suspended in a tube above an unstable marsh.
+
+The city’s real technical achievement is not making advanced structures. It is preventing them from becoming traps.
+
+Every road, heat exchange, and foundation must answer three questions: What water does it interrupt? What migration does it cross? What happens when the ground moves? Channels are built with broad, shallow alternatives rather than single permanent beds. Transit lines slow or stop for major animal movements. Warm wastewater cannot simply be poured into a cold lake; it must be cooled, spread, or used again. Buildings expected to outlast their sites are designed to be dismantled and moved. Some districts have occupied three locations while keeping the same name, archives, and public baths.
+
+This gives Vey an unusual relationship with construction. Nothing is provisional, exactly—the bridges are strong, the houses well made, the laws seriously enforced—but nothing is assumed to be final. Survey markers stand beside cornerstones. A new civic hall may have a foundation raft, a migration corridor, and a decommissioning plan before it has a roof. The half-built and the permanently maintained exist side by side.
+
+For all its activity, Vey is mostly quiet.
+
+Wind moves over stone with a dry hiss. Meltwater ticks beneath gravel. Ice contracts at night with small, startling cracks. Rain on a transit tube produces a muted drumming that can be heard only from inside. Bird calls arrive clearly across the cold air, but often singly: one harsh cry, a pause, an answer from very far away. Even the herds are frequently silent except for hooves sucking free of wet ground.
+
+There are louder seasons. During the great migrations, the shore can roar with wings and hooves. Spring breakup sends slabs of ice grinding against one another. Construction occasionally fills a basin with a deep mechanical hum. But these sounds pass, and the immense quiet closes behind them.
+
+The light is ordinary sunlight, neither enchanted nor dim. Under cloud it is soft and colorless, turning water, stone, and distant buildings into related shades of gray. When the sky clears, the thin air makes edges exceptionally sharp. Fresh rock glitter, wet roofs shine, and windows catch the sun one district at a time. Dusk lasts gently on the high open ground. Then the city appears as a sparse pattern of warm lights, each cluster separated by darkness, with no continuous glow joining them.
+
+At night, the mountains can look unfinished in the most literal sense: black masses without familiar silhouettes, their upper edges lost in cloud. Water continues moving below them, testing new routes through gravel. Somewhere a lake is gaining a shore; somewhere else, a shore is disappearing. A road crew may be adjusting a support by a few centimeters. Animals are crossing beneath a bridge whose designers expected them. In a warm public room, people are arguing over next year’s maps.
+
+Vey is not a wilderness with a city hidden inside it, nor a city that has preserved a few wild parks. Geology, animals, water, and settlement are all engaged in the same long act of construction, at different speeds and with different intentions. Nothing is finished. Almost everything is intended.

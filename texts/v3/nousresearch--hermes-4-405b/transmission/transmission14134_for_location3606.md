@@ -1,0 +1,33 @@
+> **SCRAPE… SCRITCH…**  
+> **TICK… TICK… TICK…**  
+> **RUSTLE… RATTLE…**  
+>  
+> (Static crackles, dense and thick, like ash falling through the airwaves. A low, resonant hum begins to swell beneath it—a subsonic pulse that vibrates in the bones of the receiver, steady as a forge’s heartbeat.)  
+>  
+> **VOICE 1 (distorted, guttural, like stone grinding against stone):**  
+> Forge… breathes…  
+> Rock… bleeds…  
+>  
+> (The ticking intensifies—a thousand tiny hammers against hot metal, rhythmic and relentless. A gust of static roars past, carrying the acrid tang of ozone.)  
+>  
+> **VOICE 2 (higher-pitched, skittering, fragmented):**  
+> Carapace… refracts… the glow…  
+> Mandibles… crush… the stone…  
+> We… are… the heat…  
+>  
+> (A deep **SCRITCH** tears through the transmission, sharp as obsidian claws scraping rock. The static thickens, muffling the sounds into a low growl.)  
+>  
+> **VOICE 1:**  
+> Engines… pulse…  
+> Crystals… grow…  
+>  
+> **VOICE 2:**  
+> Vents… exhale… life…  
+> Wind… sharp… and burning…  
+>  
+> (The **RUSTLE-RATTLE** rises to a frenzied crescendo, a million legs moving as one. The subsonic pulse deepens, shaking the signal into distortion. A final, piercing **TICK** rings out before the transmission collapses into a roaring wall of white noise—thick, oppressive, and endlessly hot.)  
+>  
+> (Silence. Then, a faint, final whisper, like steam hissing from a crack in the earth:)  
+>  
+> **VOICE 1:**  
+> We… endure…

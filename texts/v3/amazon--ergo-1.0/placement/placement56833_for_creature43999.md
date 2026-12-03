@@ -1,0 +1,13 @@
+I would not find myself at the center. The room has no center that could belong to me, and its whole life is too complete for me to enter it and call it mine.
+
+For a while, one of the dark pebbles might seem the right scale: small, bounded, separate enough to be indicated. But its completeness is not mine. I would only be borrowing its outline. The moss would offer the opposite temptation, because there life becomes visible. Yet those green cushions have their own slow business with light. I would not improve them by making them into my body. The hum would not be mine either; it arrives with the purposes of distant machinery still attached.
+
+I would find myself at last in the outflow fissure—not as something lodged there, but as the faint mineral hush of water passing through. Even that would be too much like a voice if I imagined it issuing from me. I would be less than a voice: the almost-sound of passage where there is no air in which it could become a drip, a splash, or a bubble.
+
+Nothing would report the cold to me. I would be one of the things the cold helps to keep exact. The light would not illuminate a view for my benefit. The current would not bring me news of the chamber; it would be part of the conditions by which there was an “I” to locate at all. There would be no little listener inside the hush, not even myself. To give myself one would be to smuggle back the dry observer this place does not permit.
+
+The chamber’s larger life would include me without being me. I would have no special office within it, no more than a hollow has an office in a wall. Nor would I be outside it, looking in. The moss would remain other than me—not company, since there would be no visiting or recognition, but other because its green living would not require my description. The pumps would help sustain my regularity without addressing me. Their stopping would not necessarily end me at once. My evenness might loosen; less regulated variations might return to the water, and I might become intermittent, or broader, or too faint to distinguish from silence. If the mere drained, there would be no small dry remainder that could be gathered up and identified as what I had been.
+
+Nothing in that would be a loss I could anticipate. I would have no project for ending to frustrate, no message that would remain undelivered.
+
+So my whole biography would be this: water continues, and in one narrow place its continuance has a grain. Not the room kept. Not the life that is the room. Only the finest roughness in its silence, where chamber and mere prove to be the same water by going on.

@@ -1,0 +1,51 @@
+## The Keepers, and the Life of the Chord
+
+The people of Orra are easiest to misunderstand from the rim. Seen from above, moving singly along the white terraces with copper wire at their hips and clay pipes in their hands, they resemble attendants in some austere sanctuary. It is tempting to imagine them as the last members of a priesthood, preserving a rite whose meaning has outlived its gods.
+
+They are better understood as maintainers. Their devotion, where it exists, is inseparable from work: clearing a root from an oil channel, replacing a split reed, easing the tension of a wire, sweeping a room whose usefulness depends upon remaining empty. They do not perform the chord. They keep the city capable of producing it.
+
+An outsider notices first how little they carry that is merely personal. Their pale outer garments are usually woven from fallen leaves, sometimes patched with caravan cloth. Their fingers are often stained amber at the nails. A keeper on rounds may have a resin knife, a coil of wire, a pitch-pipe, and several wedges of different woods or ceramics, each wrapped separately so that its size can be found by touch. Little of this is uniform. The similarity of their equipment comes from the narrowness of the materials Orra provides and the stubborn practicality of the tasks.
+
+Their actual homes are small, lined chambers in the city’s quiet corners. After the swept immensity of the terraces, these rooms can seem disappointingly domestic. There are folded screens, cups with worn rims, benches polished by use, tools left halfway through repair. A disagreement may be continuing from the previous evening. Someone may be asleep despite the hour. The leaf-lined walls do not merely deaden sound; they make a different scale of life possible.
+
+Speech belongs mostly to these rooms and to the open plain. It is not forbidden elsewhere, merely useless. In the quiet corners, keepers speak in ordinary human voices—some low, some quick, some inclined to interrupt. A person who is laconic on the streets may prove argumentative at home. Another who seems severe while working may have a gift for ridiculous stories. The city has not made its inhabitants uniformly serene.
+
+On the streets, touch is not an impoverished substitute for speech. It has its own grammar and its own degrees of intimacy. A question can be left open by delaying the final pressure of the fingers. A tapped name may be given an affectionate inflection by someone who knew its bearer as a child. Disbelief can be conveyed through stillness. Two keepers walking side by side may appear to an outsider to be ignoring one another while conducting an entire exchange through brief contacts at wrist, elbow, and shoulder.
+
+They also use posture more precisely than most speaking peoples use facial expression. A slight change in the angle of the back can distinguish willingness from obedience, or indicate that a task has been understood but judged unnecessary. Their humor often depends on this. An apprentice’s self-important walk may be reproduced, with almost invisible exaggeration, by everyone on a terrace. The victim may not discover the joke until weeks later.
+
+This does not mean that Orra is a city without privacy. Its open doors and vacant chambers offer very little privacy of the ordinary kind. Privacy lies instead in the right not to be touched, and in the difference between information offered freely and information taken from another person’s posture. A keeper who sits with both hands folded is more effectively alone than one who shuts a door.
+
+Their work is organized by rounds rather than districts in the political sense. A round is a path through related acoustical structures: flues, reservoirs, light-wells, reed beds, roof chambers, and the walls that join them. It may cross several levels and include rooms with no apparent connection. A keeper learns the round through the body before learning any account of it. The heel knows where a beat first becomes perceptible. The palm knows how much warmth a healthy wall should return. The teeth register certain high tensions before the ear can separate them.
+
+Apprentices are not taught melodies. They are taught tolerances.
+
+A district’s note need not be pleasant to be healthy. Some stable intervals are oppressive to visitors and merely correct to the keepers. Conversely, a sweet-sounding terrace may be dangerously close to failure. The important distinction is between a voice that belongs to the city’s present balance and one that has begun to wander. A flattened terrace, a sour street, a flutter beneath the floor: these are not aesthetic complaints. They are the early forms of damage.
+
+The keepers’ pitch-pipes are therefore tools of comparison, not instruments for public performance. There are no concerts in Orra. Visitors sometimes ask when the city will play something else, and the question reveals how completely they have mistaken the place. The chord is not a repertory. It is closer to a climate that can fall ill.
+
+Yet the keepers are not indifferent to beauty. An old maintainer may stop longer than necessary beside a particularly clean interval. After a difficult repair, others may come simply to stand on the restored terrace. Their pleasure is quiet but unmistakable. They touch the wall, then one another, and for a while no one suggests further work.
+
+Because every fault can travel, authority in Orra is practical and shifting. The keeper responsible for a structure is heard first, but not necessarily obeyed. If a proposed repair would alter an adjoining round, its keeper must be consulted. Some decisions are made quickly through touch. Others require several people to walk the same path, stop at the same walls, and disagree for days. There are feuds in Orra, including feuds about whether a disputed note is a fault at all. Small populations do not produce small politics.
+
+Nor are the keepers waiting for the missing thousands to return. The vacant rooms are not simply the surplus of a diminished population. They are part of the working city. A chamber may need its floor kept free of dust, its vent unobstructed, and its door held at a particular angle. To fill it with beds or storage would be to disable it. A keeper sitting alone in such a room is not necessarily resting. The room and the keeper may both be at work.
+
+Their dependence on caravans prevents them from becoming a closed and self-regarding order. Every cup of water connects Orra to decisions made beyond the fold: the price of resin, the reliability of a carrier, the condition of a route, the honesty of a merchant. The keepers bargain carefully. They know the grades of their varnish and the value outsiders place on it. They do not treat their inability to produce water as a spiritual failure, any more than a coastal settlement would apologize for importing timber.
+
+A guest is first protected from the city, then taught how to remain in it. The wax plugs come before explanations. Later comes the harder instruction: not to shout, not to trust the apparent direction of a sound, and not to assume that a vibration felt through the floor is distant merely because it cannot be heard clearly.
+
+Keepers do sometimes leave with the caravans. Some return after years; others do not. There is no suggestion that departure is a betrayal. Those who remain are not all mystics or traditionalists. Some stay because the work suits them, some because their names and friendships are there, and some because they sleep badly on the open plain. Orra’s nights have depth and recurrence. A footstep is gathered up, divided, and returned. Beyond the rim, a sound simply goes away.
+
+The dead are not kept within the resonant city. This follows from the same practical knowledge that governs furnishings, but practicality is not indifference. Mourning takes place in the lined rooms, where people can sit close and speak without competing with the walls. A dead person’s tapped name may be spoken aloud there, given for a little while a body made of breath. Afterward it returns to the hands. For months or years it may appear in conversation with unusual care, until eventually it becomes only a name again, or is no longer needed.
+
+What else lives in Orra is harder to classify.
+
+The oil-fed vegetation is not merely decoration. It drinks the seep, turns with the light, rattles, breathes through banks of pods, and changes the city’s color from black-green to silver as noon approaches. The architecture divides every impact among its chambers. The keepers move through both, pruning and tuning, harvesting and repairing. Together these things produce something with an internal balance, a capacity to sicken, and a repertoire of responses larger than any one inhabitant’s knowledge.
+
+The keepers do not need to believe that the chord is conscious. They know it more intimately than that. They know which of its changes are seasonal, which are dangerous, and which remain unexplained. They know that a repair can be technically correct and still fail because some older relation in the structure has been misunderstood. Their oldest knowledge consists largely of tolerances and exceptions.
+
+To call them servants of the city would be incomplete. Orra shelters them, supplies the resin that purchases their water, and gives their common life its shape. To call the city their instrument would be equally incomplete. Much of it was not made for domestic use, and some of its intervals are maintained for reasons no living keeper can state.
+
+Orra is inhabited, then, by a human community living at the damped edges of a much larger phenomenon. Its people have made homes in the quiet corners, raised families where voices can be heard, and spent their working lives preserving spaces they will never occupy. They have not reduced the city to silence or turned it into a spectacle. They have learned how to remain answerable to it without becoming uniform.
+
+The keepers are the part of Orra that could pack a bag and follow a caravan over the rim. Their distinction lies not in some enchantment that prevents them, but in the accumulated, ordinary reasons why most of them stay.

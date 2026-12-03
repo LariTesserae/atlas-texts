@@ -1,0 +1,41 @@
+## The Cold Assembly
+
+The Cold Assembly is what happens when a continent is uplifted faster than erosion can answer it. Whole provinces of rock stand on edge. The youngest cliffs are still pale where they have split; older faces are black, streaked with quartz and green copper salts. There are no rounded hills or valleys softened by age. There are blades, needles, immense fault steps, ravines with freshly fractured walls, and glaciers lying in the sharp angles like blue metal. Talus glitters in clean facets. Even the largest mountains look recently broken rather than anciently worn.
+
+The uplift is so broad that its opposite edges do not share a sky. It makes weather rather than merely receiving it. Along one horizon, clouds pile against an escarpment until they collapse as bright, intermittent rain. Along another, the air remains clear for months. Somewhere between them, a storm may spend weeks crossing a single high basin, fed by moisture rising from the forests below. Lightning can be seen flickering beneath the rim of a plateau, illuminating clouds from within while the rock above remains in hard sunlight.
+
+Rain is occasional, local, and quickly claimed. A shower may silver a cliff for an hour, then vanish into fractures before any stream reaches the valley floor. The few persistent rivers run hidden beneath root mats or inside the blue bodies of glaciers. Open water is scarce: black pools in leaf rosettes, condensation beneath stones, thin films spreading through moss, meltwater trembling in a cup of ice. Yet the country is not dry in the way a desert is dry. It is damp with breath, sap, fog, and the slow exhalation of densely packed life.
+
+For all its cold and sharpness, the Assembly is lush.
+
+The forest grows low where the wind is strongest, its trunks braided horizontally through one another, then rises in sheltered cirques as a solid black-green wall. Leaves are thick, translucent, and edged with silver hairs. Their sap remains liquid in cold that turns exposed water to stone; when crushed, they smell sharply green, faintly alcoholic, with an undertone of iron. Root systems descend through cliffs in branching sheets, splitting fresh rock while also holding it together. Glaciers are dark with algae. Cushion plants upholster ledges no wider than a leaf. Even a newly fallen slab acquires a ghostly bloom of lichens before its dust has settled.
+
+There are few bare surfaces, and no lasting clearings. Where one plant ends, another begins: moss over root, fungus through moss, seedling through fungus, a film of algae over the seedling’s shaded stem. The vegetation is not a covering laid upon the terrain. It is an additional terrain, with its own slopes, ravines, weather, and depths.
+
+The light is excessive. Thin air, white quartz, ice, and glossy leaves reflect it upward and sideways until illumination seems to come from every direction. Shadows are blue and shallow. Animals living on the undersides of branches are nearly as brightly lit as those above. Days can be painfully white; nights are seldom truly dark. Current moves through the forest after sunset, and billions of leaf tips answer with a faint blue discharge. Ravines glimmer. Ridges carry a crawling violet edge. The only complete darkness lies inside sealed seeds, deep rock, and living bodies.
+
+To say that the place is full of animals is too weak. The fauna is a pressure.
+
+A gray slope changes color as the animals covering it turn their bodies. A pool’s surface disappears beneath a weave of larvae. Flocks pass for days without visibly reducing the populations waiting in the valleys behind them. Large, shaggy grazers move slowly through the low forest, their coats occupied by insects, their insect populations hunted by smaller vertebrates, their every footprint becoming a temporary wetland crowded with still more life. Winged things fill the air at several heights. Threads of silk, spores, shed scales, and frozen breath drift with them. Every carcass is immediately subdivided. Every hollow is inhabited. Every inhabitant is also a habitat.
+
+The noise is continuous. Root mats tick and contract. Glaciers crack with reports like artillery. Fresh cliffs shed slabs that strike lower ledges and wake echoes from several valleys at once. Animals call through the thin air, strip foliage, clash horns, scrape mineral crusts, and beat wings in such numbers that a distant migration sounds like surf. Beneath it all runs a steady electrical hum, too regular to be wind.
+
+That hum is the closest thing the Assembly has to an engine note.
+
+Nothing here is manufactured, yet a great deal is produced. In the geothermal rifts, warm fluids pass through beds of graphite, metal sulfide, and porous microbial reef. The temperature difference between those depths and the frozen surface maintains electrical potentials across enormous distances. Roots have grown along the conductive beds and incorporated them into living tissue. Some sheath themselves in metal. Others use the current to drive ion transport, drawing mineral-rich water upward through the forest.
+
+Along warm fractures, bacterial films precipitate dissolved metals into sheets, hollow tubes, and hair-fine filaments. These are not cast, drawn, or assembled, but they occur with industrial repetition. Root sheaths become conductive veins. Veins become pathways for current. Current alters the chemistry of the surrounding rock, making new minerals available to new growth. On the slopes above, peristaltic contractions move sap and water through root arteries. Processions of animals carry mineral pellets away from the rifts and deposit them in poorer ground. One species performs a step, another consumes its waste, a third transports the remainder. An entire watershed can operate as a production line without containing a single tool.
+
+The closest thing to a road is a migration route. The closest thing to a cable is a root. The closest thing to a furnace is a geologically heated fracture. White plumes rise over the rifts, but they are steam, spores, and ice crystals, not smoke.
+
+There are no walls, roofs, dams, towers, or deliberate clearings. A copper vein may look surveyed, and a sequence of mineral terraces may look engineered, but neither has a maker. The order comes from repetition: growth following charge, charge following fracture, fracture following uplift. Metal does not imply artifice here. It may be root, skeleton, antenna, artery, or all four at once. The conductive bones of dead animals sometimes continue ticking for days after the flesh has been eaten, responding to currents passing through the ground.
+
+Nor is there any central control. A break in a root-vein can alter the electrical balance of a distant basin; animals there may change their movements generations before any chemical signal from the injury could arrive. From far away, the Assembly behaves like one interconnected machine. Up close, there is only hunger, growth, pressure, fracture, and charge. No part appears to know the whole. If the whole knows anything, it does so too slowly to be recognized as thought.
+
+For all its noise and activity, the Assembly changes with immense patience. A rockfall is over in seconds, but its pale scar remains sharp for centuries. A migration may look frantic, yet its route is older than the ridge it follows. Glaciers descend the fault steps by degrees. The great root mats advance, retreat, and rejoin across timescales that make individual animal lives seem like sparks. Even the electrical hum changes pitch gradually, as veins thicken, rifts cool, and new conductive pathways emerge.
+
+Life here is hurried. The world is not.
+
+From sufficiently high above, the continent gleams green-white and black, veined with copper and flickering blue. Storms turn slowly over its interior. Animal migrations darken whole basins. Fresh mountains continue to rise through the brightness. It looks like an engine built to produce wilderness on an industrial scale.
+
+Nothing built it. Nothing switches it off. And there is no outside to which its products are shipped.

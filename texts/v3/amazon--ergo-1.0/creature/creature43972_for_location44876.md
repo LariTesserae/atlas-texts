@@ -1,0 +1,45 @@
+The High Water is inhabited, but not populated. Almost all of its life belongs to the mat, the ribbon trees, the cup leaves, and the veils. Its persons are so few that an entire lifetime may pass without one clearing learning that another is occupied.
+
+The forest itself is the largest inhabitant. It is not a collection of separate plants so much as a long agreement among roots, fungi, carbonate, and water, with local disagreements continually being absorbed. A ribbon tree may stand for centuries after its original current has ceased; a veil may pass through a thicket without disturbing it; a cup leaf may carry a whole garden down into the mat and become, in time, the raised ground from which another garden grows. Nothing here lives entirely on its own. Even decay is a form of attendance.
+
+The pale, flattened animal is the only large creature most inhabitants will ever see, and many never see it at all. It arrives without disturbing the veils and departs without leaving a direction behind. The bare lines it makes in the mat are sometimes examined, but never deciphered. A life should not have to become a message merely because it leaves a trace. Of the presence that occasionally dims the light, even less is said. When the veils all lean one way, the inhabitants stop what they are doing and loosen their grip on whatever they are holding. They do not bow. They simply avoid being the only things in the forest insisting on a direction.
+
+There are people as well, though *people* is mostly a courtesy extended by one solitary household to another.
+
+There is nothing dramatic about their bodies. They are pale olive in the dim water, silt-gold where the light strengthens, and often furred at the shoulders with spores they have not bothered to brush away. Their movements are slow but not feeble. They can hang motionless for hours, then cross a thicket with a single continuous adjustment of hands, spine, and feet. Whether they are human is a question for someone with a reliable route back to humanity. They are born, they age, and they die, although age changes them very little until near the end. A child is rare enough to be news in several clearings, if news could be relied upon to arrive.
+
+They live singly, in pairs, or in households of three or four. A household occupies a clearing, a group of old cup leaves, or a stretch of forest made slightly more deliberate than its surroundings. There are no huts. A dwelling is produced by years of small permissions: veils allowed to gather on one side but not another, young ribbons braided and then released, cup leaves turned so that their overflow keeps a hollow open. From outside, such a place looks like a thicket with unusually good manners. Within, the water is still, the mat firm, and every object has been put where a hand can find it without searching.
+
+A visitor does not enter all at once. First comes a veil, then another, then a rim of leaf, then a change in the taste of the water. By the time host and guest can see each other clearly, each has had time to become accustomed to the other’s arrival. This is considered more important than privacy.
+
+Their food is gathered rather than hunted. They skim spores before they settle, lift small sheets of white microbial lace from the clearings, and take the clear inner growth from cup leaves without damaging the rims. Near the warm basalt fissures, leaf packets can be left in the current until their contents soften. Nothing is stored for long. A cache becomes a garden; a garden becomes mat; the mat feeds everyone. The most skilled gatherer is not the one who returns with the most, but the one who can leave a place looking as though no decision has been made there.
+
+An old cup leaf may attach itself to a household for years. Its occupants keep its rim clear and remove anything that might make it fold before its time. In return, they take a little of what grows in its suspended basin. When the leaf finally begins to close, they leave. No attempt is made to hold it open. That would be the one universally recognized cruelty: keeping a house by preventing a burial.
+
+They did not build the small blackstone structures, or if their ancestors did, the knowledge has not remained attached to the fact. Nevertheless, the structures are used.
+
+A stone ring is where cord is cut that must remain cut, where a broken bone is set, where an object is repaired whose later wandering would be dangerous. The ring does not make the work sacred. It makes it finished. Outside, a parting can acquire strange continuations; inside, two pieces remain two pieces, and a healer can trust the wound to heal in the ordinary way.
+
+Agreements are also ended there. Not made—anyone may make an agreement anywhere—but ended, when an ending is necessary. Outside a ring, people sometimes continue fulfilling obligations long after the other party has forgotten them, or left, or died. Inside, an obligation can be examined without the water adding a current to it. This is why some inhabitants fear the rings. Outside, a betrayal may be softened by distance. Inside, it remains betrayal.
+
+The steps, the pierced slab, and the low wall are treated differently. People visit them, sit near them, and occasionally sleep against them, but no household has found a use for them. Not every complete thing requires one.
+
+Travel is common, though arrival is not. A traveler carries a knotted cord made inside a ring. The knots do not record places. They record textures and sequences: resin underfoot, then effervescent water, then three contractions of a veil, then the bitterness of iron. A traveler follows the cord by touch, feeling for the world rather than looking at it. If the sequence fails, the cord is not considered wrong. The journey has simply become a different one.
+
+Hospitality consists in adding a knot. It may warn of a sour cup leaf, indicate a warm fissure, or preserve the texture of the host’s own clearing so that the guest may return if the ocean permits. No one gives directions with much confidence. To say *near* or *beyond* is usually a form of optimism.
+
+Being lost is not, by itself, an emergency. A lost traveler makes a secure place, eats sparingly, and waits to learn whether the country intends to become familiar. Sometimes it does. Sometimes a clearing returns after several days, apologetic only in the imagination of the person who missed it. Sometimes the traveler begins a new household where they are. An adult is not someone who can always find the way home, but someone who can make a home without declaring the old one lost.
+
+Their courtesy is a practice, not a temperament. They can be vain, impatient, possessive, and cruel in small ways. A quarrel may be conducted entirely through neglected maintenance: a veil left clogged that the other person usually clears, a cup leaf allowed to sour, an outer ribbon no longer tied back. Since these are also signs of age and weather, it can take years to determine whether one has been insulted or merely overlooked. Reconciliation is equally quiet. One day a person finds the lace around their dwelling cleared, or discovers an unfamiliar knot in their traveling cord, and understands that the argument has been allowed to fold.
+
+Serious wrongs are harder. There are no dependable courts and no witnesses who can always be produced. Sometimes justice is possible; sometimes the injured person must accept that a different life is the only compensation available. The rings are not used to punish. Their strictness is considered too valuable to spend on suffering.
+
+The dead are given to the mat, or placed within a cup leaf already beginning to fold. Their dwellings are not repaired afterward. Veils settle, ribbons lean inward, and the white lace crosses the cleared floor. A knotted cord may be divided among the living, not as a relic but because some of its journeys may still be useful. Mourners sometimes continue preparing a second portion of food for a while. This is not because they expect the dead to return. Habits should be allowed to decay at their own speed.
+
+They have no doctrine of the surface. Some believe the ocean repeats itself; some believe every ascent opens into another forest with an equal claim to being home; some regard the question as a form of weather, impressive mainly to those standing beneath it. Nor do they consider the High Water a god. It is too busy for that, and not sufficiently interested in them.
+
+Their attention is given to smaller things: when to clear a veil and when to let it sink, when to turn a cup leaf, when to add a knot to a stranger’s cord, when to enter a ring and when to admit that no further strictness will help.
+
+At the dimmest hour, inside a ring of five dark stones, a child may hold a pebble above the silt. The child has been told what will happen and wants, nevertheless, to see it. The pebble falls straight down. Around the ring, the courteous immensity continues: leaves grow after ceasing to be objects, clearings exchange their distances, and the plain is maintained without being preserved.
+
+The child picks up the pebble and lets it fall again.

@@ -3,14 +3,15 @@
   "requested_endpoint": "mistralai/mistral-large-4-0:reasoning",
   "endpoint_granularity": "verbatim-route",
   "date_first": "2026-10-07",
-  "date_last": "2026-10-07",
-  "texts": 448,
+  "date_last": "2026-12-03",
+  "texts": 523,
   "by_type": {
     "creature": 123,
     "advisory": 75,
-    "placement": 250
+    "placement": 250,
+    "transmission": 75
   },
   "evidence_grades": {
-    "event-observed": 448
+    "event-observed": 523
   }
 }

@@ -1,0 +1,23 @@
+[Transmission begins. The sound: a subsonic throb, felt before heard. Drip of condensation. Hiss of steam. Through the static, a voice—like an ancient recording, slightly distorted.]
+
+The city breathes. No green thing—only a slow, mechanical respiration from vents in the pavement and the flanks of factory husks. The light is perpetual twilight: an ochre ceiling seals the basin. Everything is damp. Metal sweats. Concrete weeps an oily sheen. The ground is cracked asphalt, exposed aggregate, slick filigree of water that never dries. The density parameter is near zero: vast, open thoroughfares empty of human form. Yet the fauna score is high. The ground moves—a flux of gray and brown. Rats, sleek, fat, waddling. Roaches in living varnish. Pigeons in dense mats. Cats ghost-slinking. Midges dance in heat eddies. The ambient noise: a low industrial hum, turbines on automatic cycles, stamping, regulating, throbbing subsonic. No voices. A hush that fills the space.
+
+[The static shifts. The voice draws in, closer, and under it: scuff of claws on metal, a soft chewing sound.]
+
+She moves. A doe rat, twenty-six centimetres, brown coat, pink naked tail longer than herself. Old—second year. Her nest: a hollow beneath a fallen slab, steamed warm by a subsurface pipe. Woven of cable insulation, pigeon down, roach husks. Scent of her alone. She grooms: foreclaws pull whiskers clean. The air she tastes: yeast, iron, the alkaline crust where puddles dry. She descends: spiral hop, I-beam trot, windowsill leap. Her paws know the mosaic: aggregate bite, puddle gloss, rust-scale powder thick as bark. She goes to the gutter. There, a broken valve weeps a trickle. The slurry is black, gelatinous—rich with the flesh of a fallen pigeon, the bodies of midges. She wades, the water warm to her elbows. She eats, caching gristle. Around her, the roaches part. High above, pigeons shift. The cat is there. Gray tom, torn ear. He watches from the rusted dumpster. She knows him. He took her last litter’s runt. She shows him her scars. He blinks, yawns. The truce holds. She moves on.
+
+Past the factory wall, where vents exhale wet warmth. The mycelium grows: pale lace tracing the concrete. She noses; the scent ripens. White knobs of fungus, soft as cheese. They burst on her tongue—watery, earthy. The city’s gut, breaking down the waste. She feeds.
+
+The drizzle begins. Fine, warm, hissing on hot metal. The canal waters dimple, reflecting oily rainbows. The water is warm, fed by upwelling springs, tasting of sulphur and steam. She drinks. Pale newts dart; she does not chase. Her bones are heavy with age.
+
+She climbs the fire escape, iron balusters swollen with rust-scale, flaking under her claws. From the high ledge, she sees the city: smokestacks radiating heat-shimmer, cooling towers exhaling perpetual plumes, streets becoming shallow marshland. The empty spaces teem with small motion—the true population. She is one thread.
+
+[The voice alters. It becomes direct, first-person, as if the signal has tuned into the rat’s own mind—translated, yet simple.]
+
+I am. The pipe hums in my jawbone. It is my sun. I wake. The air is thick, wet, warm. I groom my whiskers. I taste the air: yeast, iron, my own musk deep in the nest. The cat took my runt, but I am still here. I go down. My paws know the way—buckle, beam, sill. The street is a tarnished mirror. The roaches part before me. I wade in the gutter. The water is warm. I eat the slurry: the taste of pigeon, midge, the iron tang. I cache a piece of gristle. The cat watches; we have an agreement. I go to the vent. The fungus is ripe. The white knobs are soft. I eat. I drink from the canal—mineral, warm. The newts dart. I do not hunt them. I climb the rusted stairs. I sit on the high ledge. I watch the towers make clouds. I am old. My scars itch. The city is a body, and I am its cell. I return. I curl in the nest, nose to tail. The pipe hums my lullaby. I sleep. The city breathes. I breathe with it.
+
+[The transmission begins to fold in on itself. The hum grows, and the voice becomes a chant, a loop, layered upon itself, as if the city is speaking through her.]
+
+The city breathes. The machines turn. The steam rises, condenses, drips. The roaches stream. The pigeons roost. The cats prowl. The fungi digest. The rats waddle. The slurry oozes. The mycelium spreads. The drizzle falls. The towers exhale. The canals lap. The ochre light. The hot, wet air. The hum. The hum. The breath. I am the city. The city is me. One node in the web, one pulse in the slow, mineral-and-animal town. The breath. The breath. The breath.
+
+[The transmission fades. The hum deepens to subsonic, then static, then silence.]

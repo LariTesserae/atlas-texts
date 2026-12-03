@@ -1,0 +1,29 @@
+[the receiver opens not to a frequency, but to the air at a particular altitude, where sound has been thinned by cold and distance has stopped behaving]
+
+first: a sub-bass that is not heard but held in the bones, the plateau’s final form settling into its deepest age. it repeats every seventeen minutes, though time here is layered, older and newer coexisting in the same flatness. this is the sound of frost heaving through rock slowed until it is a single note sustained across all registers, and beneath it, the almost-silent tectonic breathing of the ground, a settling that has completed itself.
+
+then: your own breath, but also the atmosphere’s. a faint continuous hiss that does not dissipate, because the air is too quiet to disturb it. it hangs in the stillness like a mist that has become audible. this is the baseline. everything else must emerge against it.
+
+now: crystalline. the fungal stalks, thick as small towers, catching ordinary sunlight and turning it into prisms. this is not music but refraction made audible—high, pure tones that shift position as you move, though distance is unreliable. a chime arrives from a terrace that should be three miles distant, yet holds at a fixed angle against your shoulder. the horizon curves, or repeats, and the signal folds back on itself. you hear the same crystal tone from behind you, though nothing has turned.
+
+between them: the horizontal saturation. kilometers of moss and lichen, green and silver, rolling in silent tides as if breathing. the sound is not rustle—there is no wind sufficient—but a slow, subsonic expansion and contraction of the earth’s surface, a tide that takes hours to rise and hours to fall. it sounds like something heavy and green settling deeper into its final form.
+
+spore-clouds drift. they are not heard but felt as granular static, a gray mist of fine pressure changes, the sound of biological urgency that requires no predators, no prey, no animal life to validate it. it is a sustained, breathy drone that alters the air’s density without announcing itself.
+
+the settlement emerges in the static—not as voices, because they have none that carry, but as grammar. the click of hand-shaped stone upon dry-stacked terrace, not struck but placed, arranged in sequence. the rustle of woven reed being positioned across glassy depressions to catch dawn condensation. the thin, bright ping of copper ornamentation redirecting light into the fungal caps. these are spacing, not speech. you hear the gap between two cairns, and that gap is information. the organized paths of packed ash carry a soft, continuous foot-traffic that is barely percussion—lean, long limbs moving with the frost’s rhythm, never hurried, never leaving a footprint that persists.
+
+localized weather moves in its own physics. a pocket of cold gathers, and suddenly the static breaks into a localized, self-contained burst—rain that does not come from a consistent sky. it may fall sideways, and the receiver pans abruptly left-to-right. it may rise upward from a particular depression, a rising hiss of moisture being released as if the land is testing its limits, feeding a basin and then vanishing without draining, absorbed into fissures that lead nowhere. the sound of rain on moss is not impact; it is absorption, a silent drinking that makes no sound because the ground is thirsty, or because sound itself has been thinned by altitude.
+
+the beings move in the intervals. their presence is not announced by voices but by alterations in the crystal tones, by the way condensation pools differently near a stone circle, by the subtle shift in air pressure as they gather to witness the rain. they stand or kneel in silence, letting water absorb into clothing and skin that has the color of weathered copper, eyes that do not adjust to darkness because they see by refraction. you hear no crowd, only a convergence—bodies arranged in the acoustic field, bending light differently.
+
+navigation is heard in the repetition. a distant spire does not grow smaller as you turn away. it holds at a fixed angle. the transmission repeats, folds, encloses. you realize you are not moving across the plateau; you are circulating within its self-contained physics.
+
+time is layered in the sound. older foundations are buried under thick moss and fungal growth; newer markers are sparse and deliberate. you hear both simultaneously: the deep, buried sub-bass of the oldest rock, and the sharper, lighter clicks of continuous manual craft. the beings accumulate rather than replace. when one settles into the moss, becoming part of the buried layer, the sound is indistinguishable from the frost’s slow crack—no grave, only a slight rearrangement of stones, a copper fragment that catches light differently.
+
+at twilight: condensation blooming. thin films of water cling to glassy outcrops. this is a faint, spreading shimmer, like ice forming on glass but without sharpness, because the cold is absolute and the air holds its breath.
+
+the rain stops. the static returns to baseline. the fungal stalks grow slowly across the basins. the moss-tide continues its silent migration. the settlement remains—spread so thin that walking between cairns feels like traversing a thought not yet completed, a grammar of attendance across a finished world.
+
+the receiver does not find an end. the plateau has completed its life, yet it continues to grow, to condense, to settle, to wait in the quiet between its impossible, intermittent rains. the horizon holds its fixed angle. the chime repeats from the wrong direction. the breath hangs. the transmission is continuous.
+
+[sheld. fixed angle maintained. the next weather cell is forming in a localized pocket below the horizon.]

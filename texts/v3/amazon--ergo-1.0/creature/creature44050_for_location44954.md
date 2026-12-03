@@ -1,0 +1,43 @@
+## The Listeners
+
+No one lives in the High Cistern who could call it high. Its inhabitants know neither summit nor snow line, and the plants that make the place do not know anything at all. Yet this is not simply a wilderness with animals scattered through it. It is a settled world. Its settlement consists almost entirely of habits.
+
+The oldest inhabitants are the great plants. Whether a pier is one individual or many is usually impossible to say. Its bundled stems may share a holdfast, while its roots disappear into a pavement woven from countless earlier growths. A float on the surface may nourish structures far below it, but there is no reason to suppose that the whole sea is a single organism. The plants are not its hidden gardeners. They respond to contact, injury, shade, and the removal of tissue. They close over what presses against them and grow into what remains open. The animals, by feeding and occupying, help determine which spaces stay open. Neither side designed the result.
+
+Among the animals there is no hierarchy of importance. The red felt supports a nation of small things: crabs, worms, larval grazers, and creatures barely large enough to disturb the grains among which they move. The shrimp crowds are not herds but local thickenings of life. Snails pass through them without altering their arrangement. Eels arrive, feed, and depart. The blind fish hang beneath the vaults in agreements too precise to be called schools and too temporary to be called societies. Every surface is used, but nothing is used up.
+
+The nearest thing to a people are the listeners.
+
+It would be easy to mistake them for the authors of the arcades. They are not. They neither grow the structures nor maintain them, and the sea would continue without them. They are simply the animals that range most widely through it and carry the most from one place to another.
+
+An adult listener is usually no longer than a human hand, though exceptional old animals may reach the length of an arm. Its body is broad, soft, and shell-less, pale enough that the movement of its internal organs can sometimes be seen through the skin. It has a muscular creeping foot and a fringe of fine filaments along its sides. There are no eyes. The mouth is small and circular, armed with a rasping ribbon that is the only hard structure in the body. At rest, a listener looks almost formless. In motion it is firm and exact, able to creep along a root-wall, turn within a cell scarcely wider than itself, or release its hold and cross open water by slow undulations of its body.
+
+The overlapping sheets of translucent grazers on the inner walls are its youngest stages. A sheet may contain thousands of minute animals, each feeding independently, none aware of the multitude. As they grow, they leave the sheets for crevices, then the crevices for cells and arcades. Age takes them outward into larger spaces, not upward into authority. The oldest listeners are heavy, deliberate animals that spend much of their time along the broad root buttresses, where their bodies can rest without having to grip.
+
+Their sharpest senses are taste and vibration. Water brings them a continuous account of what is growing, spawning, dying, and being digested. A listener can tell that animals are feeding beyond a wall, or that a chamber has recently been vacated, without entering it. The filaments along its body register movements too slight to be heard as separate sounds. To another listener, the approach of a body through darkness is not a noise but a changing pressure, a sequence of small disturbances with a recognizable shape.
+
+They also make sounds of their own. Water passed through two small sacs at the base of the throat produces a low, brief note. No two animals sound quite alike. Some notes are rough at the edges; some break into two pulses; some seem to continue for an instant after the water has stopped moving. Listeners recognize one another by these imperfections. A voice is not a name, but it serves the same purpose.
+
+Most of what they communicate is immediate: presence, direction, the quality of a feeding surface, the fact that another animal is following. But they also learn routes, and a route can be long.
+
+A route is a sequence of sounds and silences. It begins with the particular resonance of a pier, passes through the rattle of a comb, crosses an interval of open water, and arrives at a vault whose note is lower and slower to fade. The silence between structures is as exact as the structures themselves. A listener learning a route does not memorize a description of the sea. It follows another animal until the sequence has become part of its own movement. Thereafter it can travel the route alone, or lead another through it.
+
+These routes are not roads. Nothing is cleared along them, and no one is obliged to use them. Many listeners spend nearly their whole lives within a few neighboring structures. Others cross repeatedly between complexes that may sound, to an outsider, identical. There is no route that every listener knows and no central place toward which the routes converge. The eldest animals are valued only in the practical sense that they often know the most sequences and can recognize the voices of distant places. They are followed when others wish to go where they are going. That is the whole extent of their authority.
+
+Listeners are social without being communal. They do not build nests, form pairs, or divide feeding grounds. Several may occupy one vault for years, each using a different hollow and keeping to its own feeding surface. Others meet only at long intervals. A chamber is not property. It is occupied, and when it is left, occupancy ends. There is always another recess, and a crowded wall is also a well-fed one. The usual response to too much company is simply to go elsewhere.
+
+Their only art is placement.
+
+A listener may choose to feed in a high, narrow cell because its small sounds answer the deeper note of a neighboring vault. Another may settle across from it, adding a pulse that falls between the strokes of the eels’ tails. Shrimp and snails continue around them. Bladders tick. The plants resonate whether anyone intends them to or not. The listeners do not compose the whole chorus and could not silence it. What they can do is choose where their own ordinary noises will enter it.
+
+Such an arrangement may last for years or dissolve in an hour. Nothing is recorded. There are no decorated surfaces, no objects set apart from use, no songs reserved for particular occasions. A route survives only while someone can repeat it. A pleasing combination of voices survives only while the animals remain in their places. When they disperse, it is not lost in the sense of being destroyed. It simply ceases to be performed.
+
+They have no creation story. Nothing in their experience suggests that the arcades were ever absent, or that another kind of world might replace them. A very old listener may remember animals whose voices have disappeared from the chorus and passages that were once too narrow for its body. It does not remember an age. The past is a store of individuals and journeys, not a sequence of changes leading to the present.
+
+Nor do listeners regard themselves as the sea’s owners. Eels eat them. Shrimp crowd into the same crevices. Snails rasp beside them without acknowledgment. The plants would continue their slow growth if every listener vanished. Their distinction is only that they connect places by experience. A sound heard in one complex may be answered in another because some animal has carried the habit of answering across the dark between them. In that limited sense, they make a commonwealth of separate structures. No message crosses the whole sea. No listener speaks for the rest.
+
+Death returns them to the felt. A body softens, is picked apart, dissolves into the common circulation. Routes known only to the dead animal disappear with it, but no necessary journey is thereby prevented. Others still cross the same water by other sequences, or do not cross at all.
+
+To a listener, the High Cistern is neither high nor deep. It is a wall beneath the foot, a hollow around the body, a current carrying the taste of another place, and a voice answering from beyond the dark. Emptiness is only the interval that gives the next voice its distance.
+
+The arches hold. The listeners feed and answer. No one is in charge, and nothing is missing.

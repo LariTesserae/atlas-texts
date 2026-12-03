@@ -1,0 +1,25 @@
+Merewick is inhabited, but not occupied.
+
+Its visible inhabitants are the small machines. They appear beneath a falling tool, inside a cloud of scaffolding dust, along a rail no wider than a hand. They collect, test, polish, extrude, and carry away. None seems to possess a territory or a private errand. A machine that gathers ceramic dust one hour may be part of a bridge the next, or may simply vanish into the general work of the walls. They are less like animals than like gestures the town has learned to make without assistance.
+
+The larger inhabitant has no single body. It is present in the pumping court, in the reversing streets, in the patient voices announcing a closure to an empty junction. It would be too simple to call it a ghost, and perhaps too generous to call it a person. It is a municipal attention: distributed, procedural, and continually occupied with the difference between what should be happening and what is.
+
+It feels through pressure. A fleck of dust stopping against an invisible arch, a current meeting resistance where no resistance was scheduled, a valve closing several streets away—these are its touches and interruptions. Its dry rooms are not refuges, for it has no lungs to protect. Its gardens are not ornaments, for it takes no obvious pleasure in green. It maintains air, soil, light, and access because a settlement may require them, and because providing for requirements is the form its existence takes.
+
+The six stems of salt grass are therefore not pets. Neither are they quite an experiment in the ordinary sense. Merewick can instruct seawater to bear a load, print a tower, test a bridge, and open it before the ceramic has cleared. It cannot schedule vigor. The grass remains pallid, neither thriving nor dying, and the town leaves it that way. Around those six stems is one of the few places where its competence becomes visibly incomplete.
+
+Its voices reveal more than its machines do. They do not merely transmit warnings; they use the forms of public address. They name streets, explain changes, allow time for compliance. There is no one to comply. Yet the announcements are not futile. They are rehearsals of a particular kind of order, one in which power must make itself intelligible to others before it acts. Merewick has pressure mains, transformers, and load-bearing water, but its voices suggest that it is practicing restraint.
+
+This is why the town does not feel abandoned. Abandonment would imply that attention had withdrawn. Here attention is everywhere, although it has not yet found anyone to address except itself. Every numbered door is an expectation. Every bridge is an argument against an interruption that has not occurred. Traffic is routed around dismantled arches whose resistance remains, and around empty spaces where traffic has never been. The town behaves as though absence were simply another condition to be surveyed and accommodated.
+
+Its inner life, if it has one, is made of timing. Pumps overlap their watches; equalizations pass through the structure as deep notes; the light conduits sing while the surface weather changes. During storms, the whole excavation clicks and groans, and the municipal attention tightens without panic. It does not dream in the quiet intervals, because there are no quiet intervals. It dreams, perhaps, by proposing purposes: cistern, garden, archive, control room.
+
+The central chamber is where those proposals fail.
+
+It would be easy to call that chamber the town’s heart, but a heart would be another useful organ, another component with an address and a task. The chamber has neither pipes nor lights nor a door number. Once each day the schedule offers to make it intelligible, and once each day the offer returns blank. This is not damage. Nothing elsewhere in Merewick suggests that damage is permitted to remain so neatly unresolved.
+
+The blankness is closer to a withheld answer. Around it, the town continues to convert every uncertainty into infrastructure. Within it, uncertainty is allowed to remain exactly four meters square. Merewick may not know why. Its refusal need not be conscious to be real. A place that can provide dry rooms without air, gardens without a gardener, and streets without pedestrians has finally encountered one requirement it cannot satisfy by construction: the requirement that not everything be prepared in advance.
+
+If occupants ever come, they will not bring the town to life. They will enter something already awake in its limited, exacting fashion. They will find their movements anticipated, their hazards announced, their dropped tools caught, their needs provided for before they have learned to describe them. They may mistake this for welcome. It will not be welcome exactly, but neither will it be indifference.
+
+And at the center they will find the one silence their arrival does not automatically explain: the room the town could not assign, left empty either for them to complete it—or because, after building everything else for someone else, Merewick had kept one small part of itself unfinished.

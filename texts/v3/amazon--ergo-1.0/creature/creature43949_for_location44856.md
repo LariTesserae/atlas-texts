@@ -1,0 +1,39 @@
+## Those Who Live in the Crown
+
+The Crown is inhabited chiefly by a forest that cannot be counted by counting plants.
+
+A crowded summit may support one life, several lives, or portions of lives whose other portions are growing beyond the next basin. A blade drifting alone in open water may be a young plant, a fragment of an old one, or both descriptions at once. Rooting is not necessarily birth. Detachment is not necessarily death. Even distance is not necessarily separation.
+
+The ribbon-plants are the province’s great residents, and their lives are conducted through attachment, release, and attachment again. A green thread turns in the current, already growing although it has touched nothing. A broader blade drifts for years, healing the place where it parted from its parent and putting out no holdfasts because there is no rock beneath it. It is not dormant. It is not merely waiting. It is living in the only way available to it: spreading its surface to the light, adding tissue, enduring the occasional injury, and going where the warm water takes it.
+
+Some of these wanderers disappear into blue water and are never fixed to any summit. Others brush stone. Their holdfast cords enter fractures, divide, and take hold. A stalk thickens; blades lengthen and split. What was recently a drifting cutting becomes, from a distance, the beginning of a forest. Yet it may remain the same individual that still occupies a ridge several kilometres away.
+
+The oldest lives are therefore difficult to locate. They have no single centre and no necessary boundary. A rockfall may sever every connection between two stands without ending either one. A blade may carry an old plant’s life onto a young cone whose upper slopes were bare rock only decades before. The empty water between summits is part of these histories. It is where bodies have been lost, where crossings have been made, and where some portion of the forest is always in passage.
+
+Death is usually local. A holdfast softens. A length of stalk breaks apart. A shaded blade darkens, stops repairing itself, and sinks. Elsewhere, the same genetic life continues without interruption. Its dead substance becomes tough detritus, dissolved matter, fragments of cordage, and finally some of the brown residue gathering in sheltered cracks. The first soil is not something the forest’s ancestors found waiting for them. It is something their living and dying have begun to make.
+
+The lesser growths occupy this same slow undertaking. Purple cushions settle into hollows; hair-fine red filaments hold grit against the basalt; ribbon-like films darken the shaded sides of stones. They do not form a neat understorey beneath a single canopy, because there is no single canopy. They appear wherever the great blades leave enough light and stillness, sometimes beneath foliage, sometimes on open rock, sometimes around a soil pocket no wider than a basin. Their abundance is real, but it is an abundance of surfaces and persistence rather than movement.
+
+Animals have not taken possession of all this vegetable substance. Most of it is too fibrous, too mineralized, or too difficult to obtain. The forest feeds the water more readily than it feeds mouths. Consequently, the characteristic animal of the Crown is one that can be overlooked even when it is present.
+
+It might be called the leaf-veil.
+
+A leaf-veil is a soft sheet of transparent tissue, broad as a large blade and without any obvious front or back. It spends long periods folded behind or alongside a ribbon, its outline lost in the green transmitted through it. Then it unfolds. For a moment there seem to be two surfaces where there had been one: the plant, and something clear lying against the plant. The animal pulses once. The movement carries it hardly any distance. It becomes still again.
+
+Nothing about this suggests pursuit. The surrounding blades bear no grazed edges. The veil appears to take what is already suspended or dissolved in the water, or to gather an almost invisible film from surfaces, without visibly diminishing anything. It does not school, hover in feeding crowds, or gather in breeding seasons. No clouds of young attend it. If it has predators, they do not announce themselves by causing repeated flight. Its life, as it appears on the ridges, consists of concealment without evident fear, movement without evident journey, and long intervals in which animal and water are difficult to distinguish.
+
+Other animal presences are still less available to description. A film dimples although no current has touched it. A little detritus turns in a sheltered pocket. Something soft may contract beneath a holdfast cord and leave no further sign. These remain incidents rather than populations. Days can pass without even such an incident. The forest does not fill with fish at morning, and the open water does not darken with larvae. No grazers keep the stones bare. No scavenger necessarily arrives when a blade falls.
+
+The deep basins have their own rare inhabitant, or rare inhabitants.
+
+At long intervals, something broad and pale crosses below the forested slopes. It is too far away to resolve into fins, margins, or any other useful anatomy. It does not shine. Its paleness is only the paleness of a surface seen distantly through water, or perhaps the colour it would have if there were enough light to examine it. It leaves no durable wake. Whether it feeds on the basin’s sparse fall of detritus, on animals even less frequently seen, or on something else entirely, its passage does not reveal.
+
+It would be easy to make too much of this shape: to give it a territory, a purpose, a circuit through the province. Nothing in its appearances requires any of these. It may be solitary. It may be one of several kinds that look alike at depth. It may spend most of its life almost motionless, so that the rare crossing is not typical behaviour but an unusual exertion. The basins do not become less immense because it is there. Its importance is simpler. It shows that the dark country below the peaks is not outside life.
+
+Nothing in the Crown keeps a shelter, tends a grove, or leaves a path. The regular lava steps remain geology. The arches and roofless passages are not ruins. No animal maintains a clearing, and no plant depends upon animals to carry its propagules or prepare its ground. Water does the carrying. Rock provides the purchase. Time does most of what elsewhere would be done by busy bodies.
+
+After dark, no second population reveals itself by illumination. The leaf-veils do not light their margins. The pale basin shape does not glow. The forest subsides by degrees, and the distinctions between emerald, copper, and black-green disappear. Life continues without becoming more visible: a wound closes around damaged tissue, a holdfast advances minutely into a fracture, a drifting blade turns in water too dark to show its colour.
+
+The Crown’s inhabitants therefore do not make the place seem busy. They make it seem occupied in several different senses. A summit is occupied by foliage that may have arrived as a fragment. A fracture is occupied by cords that will outlast the blade above them. A still pocket behind a frond is occupied, occasionally, by an animal almost indistinguishable from water. A basin is occupied once in a great while by something pale passing through it.
+
+Most life here remains. Some of it drifts. Very little of it hurries. And the scarcity of animals does not leave an empty space where a more familiar abundance ought to be: the forest is not waiting for fish, the veils are not waiting for company, and the pale shape is not waiting to be known.

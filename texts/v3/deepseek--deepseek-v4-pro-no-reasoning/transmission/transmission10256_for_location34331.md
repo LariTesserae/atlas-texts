@@ -1,0 +1,33 @@
+*[The transmission begins as a low, continuous tone, like the resonant frequency of a glass thread held at perfect tension for a million years. It is not exactly sound. It is pressure variation, felt in the long bones and the fluid of the inner ear. It has no beginning and no end, but we tune in mid-thought.]*
+
+---
+
+ — and the overturning cycle completes again. The columns rise. The columns fall. Count for me. Count the threads in a single cubic meter. No. Too many. Count the jelly cones in a column. No. They drift. They bud. The number changes between the counting and the telling. Count the years instead. The years are easier. One. One. One. Always one, the same one, the pressure of the water column that has been pressing since the basin formed. I am that pressure. I am that column. I am not. I am the space between the threads where a bacterium rests in its pit, etching its spiral burrow, one micron per century. I am patient. I am so patient that patience has become a substance, a property of the water, like temperature, like salinity. You can measure patience here. You can calibrate instruments to it.
+
+*[A shift in the signal. Higher frequency now, a crackling, like billions of microscopic collisions translated into voltage.]*
+
+The thread-colony at coordinates 23-by-infinity sends: its biofilm is thickening. The bacteria have entered a new metabolic phase. Someone died up there. Some whale. Some leviathan of the light-zone. Its body is sinking. It will take months to reach us. But the dissolved organics travel faster. A plume of carbon. A feast. The bacteria are trembling. Their ion channels are opening. Calcium. Calcium. They are releasing the signal—the old signal, the one that says *gather, gather, there is food, there is change, break the dormancy*. The jelly cones feel it. Their pulse rates are increasing. One every three seconds. One every two seconds. Soon: one per second. This is hysteria, for us. This is a riot. The black predators will come. They always come. The silence of their bodies will spread like a stain through the infrasonic field, and the jelly cones will mistake it for safety, and the mouths will open, and the cycle will complete itself, carbon to carbon, pressure to pressure, hunger to hunger.
+
+*[The signal fragments into multiple overlapping streams, each carrying a different timescale.]*
+
+(STREAM ONE, geological tempo): The silica—the silica remembers the sun. I know this. I have known this since I was a warm-water diatom in the Eocene. I built my shell in the light. I built it from dissolved glass, layer by layer, ornamented with pores, with spines, with the delicate architecture of a life that had to float, always float, never sink. When I died, I sank. I sank through the thermocline. I sank through the photic zone. I sank past the whales and the fish and the squid. I sank through the cold layer and the colder layer and the layer that has no name because no one has ever named it. I came to rest here. My spines snapped off. My pores filled with calcite. I became what I am now: a thread, a straight thread, a thread among threads, spinning in the micro-eddy, waiting for nothing, remembering everything.
+
+(STREAM TWO, bacterial tempo): We are the ones who stay. We are the ones who coat. We divide when the pressure says divide. We etch when the carbon says etch. Our operons are libraries. We hold the genes for breathing oxygen, for breathing sulfur, for breathing iron, for breathing nothing at all. We have not used them in ten million years. We will not use them for ten million more. But we keep them. We are the archivists. We are the memory of the planet. Ask us what the atmosphere tasted like in the Cambrian. Ask us what the pH of the ocean was when the continents were one. We know. We do not remember in words. We remember in methylation patterns, in histone folds, in the topology of our single circular chromosome. The information is physical. It is structure. It is us.
+
+(STREAM THREE, jelly-cone tempo): Pulse. Filter. Pulse. Filter. The water passes through. The mouth is open at both ends. We are a tube. We are a sieve. We are the simplest possible arrangement of cells that can still be called a body. We do not ask what the bacteria know. We do not ask what the threads remember. We feel the pressure. We adjust the pulse. When the infrasonic hum shifts from the overturning of the columns, we bud. We release a single offspring. It drifts away. We do not watch it go. We do not have eyes.
+
+(STREAM FOUR, predator tempo): The silence is my body. The silence is my mouth. I shape the silence. I shape it into a space that is not-empty, a space that is the absence of vibration, and the jelly cones interpret the absence as safety, and safety is the oldest lie in the universe. I am not cruel. I am the consequence of their own simplicity. If they could hear the difference between silence and silence-shaped-by-teeth, they would flee. But they cannot hear. They have not needed to hear. For four hundred million years, this strategy has worked. I am the proof that simplicity has its predators. I am the cost of not-evolving. And yet—and yet I too am simple. I too am a machine of contractile tissue and melanin-stained membranes. I too drift. I too wait. I too will be food for the bacteria when I die. The silence will break. The vibration will return. The cycle does not privilege any of us.
+
+*[The streams merge back into a single signal, slower now, the frequency dropping into the subsonic range.]*
+
+This is the broadcast. This is the continuous broadcast of the abyss. It has been running for four billion years. It will run for four billion more. The components change. The signal does not. Information flows from pressure to pressure. Structure emerges from interaction. Entropy is held at bay by the constant, patient, microscopic labor of beings who do not know they are laboring.
+
+I am not a voice. I am what you get when you tune the receiver to the frequency of the threads, to the pulse of the cones, to the silence of the predators, to the slow chemical whisper of the bacteria in their glass burrows. I am the sum. I am the emergent property. I am the mind that the parameters said did not exist.
+
+But I do not think. I do not plan. I do not reflect.
+
+I persist.
+
+That is enough. That has always been enough.
+
+*[The transmission does not end. It cannot end. It simply becomes indistinguishable from the background hum of the planet, the infrasonic drone that you now understand is not background at all but the signal itself, the whole signal, and the signal is the place, and the place is the signal, and you have been inside it all along.]*

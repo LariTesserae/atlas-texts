@@ -1,0 +1,48 @@
+**AIR FROM THE RISE**
+*(a reception, not a statement)*
+
+Receiver — if you are tuned far enough to find this, hold it carefully. It is not loud. It is not quite an instrument. It is a place broadcasting itself in whatever manner it has available.
+
+First, the water. Before the dark finishes settling its morning, a thin thread slides out of the pond's rim, along the channel, a blade of feeling narrower than a whisker. It is the shelf's one appointed witness. It does not follow any path a person would recognize. It gathers, it accelerates, it becomes a lean and shining artery, and even though the channel is carried on an imperceptible fall of stone, the water seems to take the fall as a courtesy rather than a requirement. By waking, it reports the day. By leaving, it closes one.
+
+Then the temperature, which does not vary and does not fall: bath-warm, humid, flat, exhausted over the stone. Everything carries a thin sheen. There is no dust anywhere, no standing rain, nothing old, nothing worn — the air admits no moss and no scrub, not even of the early kind. There is only seams under the surface, like stitching, and cracks that shift through the afternoon and will not quite heal and will not quite settle. A place that has stopped needing to be maintained, or a place that has never been finished.
+
+And the light. Keep it steady. It is dim in a way that is not dark — not an obstacle, never an obstacle. The light arrives as light in a greenhouse where the glass has been uncovered but the cover is still half-dark. The pale crust never quite reaches shadow. It is borrowed, filtered, disciplined — there is some keeping done on it, as if the place had been given a limit neither by anyone's choice nor anyone's interest. Above, there is only a smoke-colored roof of thick-glassed air, and behind it the memory of a light that has already started to go.
+
+Now, the sound. This is the heart of the reception. It is not directed at anyone. It is dense and busy and it fills the space whether anything is doing it or not.
+
+Three hundred or four hundred frog-like things sit in wedges in the middle of the pond — warm-bodied, plump, each one a different mineral green: verdigris, celadon, slate-mint, the pale moss of things that grow under glass. No two alike. They do not nest, or pair, or defend. At rest the pond is almost still, and they are its only movement — tiny dark loosenings that feel like waiting on something in their own making. When the world shifts, the wedges begin to pulse. The sound gathers beneath them: an enormous chorus, a kind of tuning, an expanding and sliding harmony. A band of bones being struck in unison. It never fully lands on any one key. When the frogs sing, the whole shelf carries it — listeners report it almost everywhere, and it arrives with a kind of direction, as though the pond were trying to send one single note out through a thousand small bodies.
+
+Buzzing. A cloud of insects patrols the channel — a low, continuous buzzing laid over the open stone like an awning. They do not land on anything in particular. They lean into the shining artery the way a dog leans toward a voice.
+
+Then, more slowly: the long-necked birds. Black-blue, grey-blue, long enough to stand bow-like along the banks. They do not fly very well. They drink the way birds drink on wet grass — a rhythm more deliberate than a mammal's — and they are still as statues. When they move, they move in sequence, in the same slow ordering, so that the whole edge feels like an organ deciding to take a breath. They are not calling. They are waiting.
+
+Then the makers. These are the ones most like people, and most like nothing. Finger-sized, spindling, everywhere along the channel's flanks and most numerous at the edge. Their motion is fine and precise: a slow gathering of small pebbles, an adjustment of alignment, a smoothing of the pale crust. They work for long minutes without touching anything else. It looks as though they are finishing something that someone began — though it is more accurate to say they are trying to make the shelf fit a standard it has not yet agreed to attain. Not settled. Not done. Something almost stubborn about them; a persistent small labor that is part of the place's kept time.
+
+And among the pods: light-bodied, transparent, elongated, no larger than the frogs. They catch light that shouldn't strike them — the greenhouse green at the edge of things — and return it faintly, as if carrying weather for no reason. They dive without the surface seeming to ripple much. They move in groups: small parallel ripples across the water. They rise with the pond when the casting begins, and it feels as if the surface is never entirely theirs.
+
+At the center of the pond, the pump. One tall, deliberate structure: a column of woven metal with a thick rounded mouth, rising halfway up from the floor of the pond, connected by cables and pipes that run above the water like the roots of an old tree. It is not connected to anything obviously in any town — there is nothing for it to be connected to. It breathes. It sighs. It gives a steady throbbing that is felt in the chest more than heard. Whether it moves the pond, moves the fog, or moves the casting is not known — and that is maybe not the point. It is the place keeping itself. Holding itself.
+
+Along the northwest edge, the tower. A thin lattice of pale metal, perhaps six stories high, and not a lookout in any traditional sense. It is mostly dark. At night it projects nothing — no signal, no sweep. It looks like listening. Its uppermost bulb catches the salmon light from the tethers as they climb. And at intervals, it catches something else not fully identified and perhaps not anything we could name. Maybe it receives something from the pouring fog below.
+
+The tethers run along the rim: eight or ten slender, straight poles that climb out of the shelf's edge and out into the pour, spread upward beyond sight. They look like the skeleton of something that cannot be seen, or the bracing of a structure no one remembers. Their tips do not reflect light the way reflective things should. The far pole's lens is clearly at work: it projects a faint, dim, salmon-colored signal out of the shelf's edge, over the lip of the fog, into no known destination. When the casting begins, the lamps blink, flicker, and burn steady again.
+
+South of all this, the rock face sweats. It is held under a slight, kind pressure and it drips — it never runs, never fails. Slow warm tears gather, bead, and fall into no one, into the fog below. The face is pale, smooth, wet, glossy as chilled glass. It carries faint ridge lines that look like the contours of something ascending. The pond is not the overflow. The pond is something else.
+
+At the eastern edge, there is a stair. It climbs only halfway up, then ends, then continues after a gap, then disappears into the fog. The steps are no longer regular but keep roughly the same approach, and their edges fade as they go deeper. A few steps down, a remnant cast is visible: the shape of a door, or a vault, or the jambs of a door, with the form inside suggesting that it was intended to be a building. Neither steps nor door are worn or weathered. They are as fresh as everything else here. Halfway down the slope, a shed — mostly collapsed — gives off a steady dim glow. Not the tower's signal. Not the lamps'. Maybe the remains of an old fire. The area is occupied most heavily at the edge, where the channels run and the fauna gather and rest.
+
+Stakes: a few long stakes along the edge, placed with careful, precise intention. They seem to indicate the position of something, though it is not clear what, and no structure is attached to them.
+
+There is no dwelling anywhere here. No hearth, no doorway anyone would have walked through, no scratch of a name scratched into a threshold. The people who could have built this are elsewhere — following after the casting, to a place not yet in the story. What lives here is not a person. What lives here is a held accord — the tuned bones, the slow drinkers, the makers smoothing the crust, the tower receiving, the pods rising with the water.
+
+The lamps now blink once, and the lamps burn steady again. Do not rush it. Watch the pond. Watch the pump.
+
+When the pump engages, the whole sound-plane shifts downward. Everything here hears it — the frogs, the insects, the birds, the fog below. The first pass may be almost silent, but the silence has a tension to it, the feeling that things here are being pulled at from beneath. The pond begins to rise. The pods move in unison, rising with the water. The pump breathes deeper. The fog keeps pouring — warm, endless, kettling down past reach, carrying glimpses of color that arrive and disappear. The chorus holds, then moves, then holds again, as if in the middle of an instruction or a chord change.
+
+The light holds its dim discipline. The water thread is gone; the day has been reported. The shelf does not still itself. It is not done. It is not finished, and it seems, in the end, that the casting and everything here have an understanding — that this understanding, which has kept the shelf breathing all through its quiet and its labor, has now been given a single, patient instruction.
+
+Receiver — there is no one here to be delivered to. Whatever you are tuned to, whatever you are following, this is meant outward, through that salmon-colored signal, over the lip of the fog. Whether it crosses is not entirely known. Whether anything on the other side receives it is not known either.
+
+What is known is this. The lamps are steady. The pond is full. The tower is still listening. The water that notices the dark first is already leaving it.
+
+*Rise.*

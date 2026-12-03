@@ -1,0 +1,61 @@
+## The Inhabitants of the Gradients
+
+Life in the high country is easiest to underestimate because so much of it is mistaken for something else: a black shine on a cavern wall, a reddish dust at the bottom of a basin, a boulder field that has changed position. It does not occupy the land as a tenant occupies a house. It gathers where one condition gives way to another—hot to less hot, wet to dry, charged to uncharged—and often its body is little more than a way of keeping that boundary open.
+
+The oldest and most extensive inhabitants have no limbs at all. They are the living films that darken seep stone, line fissures, and coat the floors of pressure chambers. Some are black and slick; others are rusty, chalky, or so thin that the rock appears unchanged until it is scraped. A film may spend years as a brittle skin, metabolizing almost nothing, then thicken visibly after a single wetting. When a chamber discharges, fragments tear loose and are carried into narrower passages, where some die and others find a fresh gradient on which to spread.
+
+These films are not one organism, nor even one kind of organism. They are crowded successions: builders that fix carbon, feeders that consume their exudates, mineral-precipitating layers, and things that live by dismantling what the others have made. An animal grazing across the surface does not simply remove food. Its rasping mouthparts take some layers and leave others; its feet crack insulating crust; its droppings introduce concentrated material elsewhere. To call this cultivation would be to invent a cultivator. The grazer eats. The film responds. Between those facts, an entire economy can develop without anyone presiding over it.
+
+Rain makes a briefer and more extravagant census possible.
+
+In a filling basin, the first visible animals are often the red crustaceans. They emerge from eggs that have waited in salt skins and compacted dust, sometimes through several false wettings before hatching. At first they are little more than a discoloration in the water. Then the pool begins to move against the windless air, and the red cloud resolves into jointed bodies, feeding limbs, and the quick, backward dart of creatures that have not yet learned whether the basin contains enough water to be a world.
+
+The soft filterers follow, or appear to. Some unfold from knots buried in the mud; others expand from pale rosettes on submerged stone. Their bodies are mostly water and appetite. Anchored by a mineralized holdfast, they open fans or pleated bells into the current and close them at the slightest pressure. Thread-worms unwind beneath them, stitching through the newly softened bottom. Other animals arrive as eggs in dust, as dormant cysts attached to a grazer’s scutes, or as winged adults that seem to condense out of the dark above the pool.
+
+Predation begins before the water has cleared. Flat, muscular things creep from beneath stones. Long-jawed swimmers hatch among the crustaceans and begin feeding while their own siblings are still emerging. Some of the filterers are not filterers at all, but traps that open only after smaller animals have mistaken them for shelter.
+
+The blue light of certain pool creatures belongs to this crowded interval. It appears when their bodies are crushed, outlining a predator’s mouth or the closing seam of a larger filterer. Whether the flash startles, warns, or merely accompanies the chemistry of injury is not always clear. It is brief enough that the darkness afterward seems to have acquired a color.
+
+When the basin shrinks, there is no single retreat. Some animals follow the water downward through fissures. Some seal themselves beneath the mud in cysts or folded skins. Others die in the open, and their bodies become the concentrated food on which the next hatching will depend. A dry pool is therefore not empty. It is a congregation whose visible motions have been postponed.
+
+The broad grazers are the largest inhabitants the surface regularly reveals. At a distance, a resting herd can be mistaken for a boulder field; the mistake is corrected when the whole field shifts.
+
+Each animal is low and wide, with mineral scutes overlapping from shoulder to rump. The scutes grow from the animal’s own secretions, incorporating dust and dissolved stone, and their edges are polished by years of rubbing against rock and other bodies. Jointgrass may root in the seams of an old individual. Pale lichens sometimes spread across its back, so that it carries a small, slow pasture while searching for another.
+
+Beneath this armor the body is less massive than it appears. The legs are set well out at the corners, long-jointed and economical, with broad feet that spread over soft ground and find purchase on rounded ledges. A grazer is not swift, but it can continue through conditions that would strip the flesh from a lighter animal. Its mouth is turned downward and works with a rasping patience, opening dark crusts, scraping films from warm stone, and drawing in jointgrass one wiry stem at a time.
+
+Its most important senses are arranged along the lower jaw, throat, and the soft skin behind the forelegs. There, pits and fine sensory folds register electrical differences too slight to trouble any other part of the body. A grazer often tests the world by becoming still. It stops with one foot raised, sets it down, turns its head a fraction, and waits. Through the ground it can distinguish the diffuse field of a seep from the sharper disturbance of another animal. It can feel the approach of a predator before the predator’s outline separates from the stone.
+
+Herds have no fixed membership. Animals join, drift away, and are replaced. A gathering may take two days to pass a ledge and still contain only those grazers drawn from one system of basins. The young are born in sheltered hollows during wet intervals, their scutes flexible and their sensory pits not yet fully opened. They do not learn routes as lines between places. They acquire responses: where to pause, when to press close to other bodies, which changes in the ground require turning aside, and which can be safely ignored.
+
+An old grazer may eventually stop following the herds. Its scutes thicken and fuse; its movements contract around a reliable seep. From a distance it becomes difficult to distinguish from the ledges among which it rests. When it dies, its body briefly reverses the usual poverty of the surface. Fluids darken the soil. Predators open the softer seams. Worms and crustaceans appear in places that have not held open water for years. The carcass is carried downward in installments, and long after the bones and scutes have separated, a blacker patch of crust marks where the animal entered the slower circulation of the rock.
+
+The long-backed predators seldom hurry until the final moment.
+
+Their length is mostly body. The head is narrow, the legs comparatively short, and the back flexible enough that the animal seems to pour over irregularities rather than climb them. They can run, but their endurance is more important than their speed. A predator may accompany a herd for days without attacking, feeding on animals that die, testing the edges of the gathering, and waiting for illness or bad ground to make a choice for it.
+
+They also use the herd’s sensitivity against it. A predator crossing a slope above a seep can turn grazers without showing itself clearly. One animal changes direction; its neighbors feel the alteration; the movement passes through the herd before any individual has identified a threat. Sometimes the predator wants an isolated animal. Sometimes it merely wants the herd elsewhere, away from a pool where smaller prey has become concentrated.
+
+When the attack comes, it is usually at a place where the ground has already done part of the work: a salt-slick descent, a narrow passage between boulders, a seep margin that gives beneath broad feet. There is no challenge call and no prolonged struggle visible from afar. The herd may scatter, or it may close together. A predator that misjudges the latter can be surrounded and pressed down beneath the grazers’ weight, its body left to feed the crust it had followed.
+
+In lean seasons the predators become less particular. They wait beside fissures for emerging animals, dig dormant filterers from basin mud, and scavenge the mineral-rich remains of creatures much smaller than themselves. Their passage from one district to another can alter grazing long after they have gone. A herd returns later, strips less crust, and moves on. Beneath that crust, heat and chemistry resume a different balance. Nothing has been managed. Consequences have simply traveled farther than the bodies that caused them.
+
+The smaller inhabitants make the air substantial for brief intervals.
+
+A fissure may smoke for an hour without producing any visible flame. The smoke is alive: winged animals rising so densely that their individual motions disappear into a single dark current. Some have broad gliding membranes and long, trailing abdomens. Others are little more than four veined wings around a speck of body. A few emerge pale and soft, harden in the thin air, and darken as their wings dry.
+
+Not all of them feed as adults. Some rise, mate, and fall back within the same emergence, their bodies accumulating along ledges and in pool margins. Others skim films from wet stone or take smaller emergents on the wing. Gliding predators launch from sheltered cliffs and pass through the cloud without a cry. The only announcement is a change in pressure against the skin, a momentary roughness in the air, and the disappearance of small life from the water below.
+
+Afterward, the fallen bodies blacken the rock. Rain carries them into cracks. Grazers lick them from seep margins. The films below receive a thin, widespread nourishment. For a while, the output of one warm fissure can be traced across an entire basin in the darkening of stone.
+
+Below the surface, the red-light burrowers pursue narrower lives. Their dim organs are useless for crossing open country and barely sufficient to illuminate the wall of a burrow. At that distance, however, they distinguish wet film from dry, fresh growth from exhausted crust, and the soft plug of a side passage from solid stone. The burrowers crop the film in strips and patches, leaving some areas untouched. Their movements open pores that later admit water; their droppings provide concentrated material on which new growth begins.
+
+Deeper still are animals that never enter the surface account at all. Pale jointed swimmers move through cavern pools. Soft-bodied filterers hang in slow mineral currents. Black, lustrous nodules adhere to submerged rock for so long that they appear to be part of its chemistry, until one opens a fringe of feeding limbs. Some of these creatures may be larval forms of surface animals. Others complete their lives without ever encountering rain, open air, or the gray approximation of day.
+
+Nothing here is tame, and nothing stands outside a managed order, because there is no managed order. No one keeps the herds or names the pools. Memory exists, but it is held in cysts, in the timing of glands, in thickened scutes, in the readiness of a body to turn before the mind—if mind is the right word—has anything to contemplate.
+
+Nor does any inhabitant comprehend the whole. A grazer knows a seep through the soles of its feet. A predator knows the changing coherence of a herd. A burrower knows the difference between one darkness and another. The films register only the chemistry immediately against them. None knows the slow engines as an engine, and the whole is not a being that knows them in return.
+
+After the herd has passed and the rain has withdrawn, a pool may appear deserted. Then the ground gives its low pulse. The water trembles. Far below, a film lifts slightly from the stone; in the mud, something sealed softens without yet waking; and out on the plain, a grazing animal alters course by less than a degree.
+
+Life is not the purpose of the country’s long activity. It is one of the ways that activity becomes intricate.

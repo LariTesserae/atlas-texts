@@ -1,0 +1,45 @@
+## The Tenders
+
+The Kiln Weave has inhabitants, but not tenants. Nothing nests in the crop merely to shelter there; nothing follows the harvesters for what they leave behind. If the country can be said to have animals at all, they are its repair actions given bodies.
+
+A tender is usually noticed first as an irregularity in the root-mat: a ceramic knuckle where there should be fiber, a warmth that shifts against the general heat, a length of cable that tightens although no machine is pulling on it. Unfolded, it may be no larger than a crouching figure, though much of that bulk is limb and tool. There is no reliable anatomy. One has a squat pressure vessel for a body and six jointed appendages sheathed in overlapping scale. Another is little more than a flexible spine with gripping roots at either end. A third spends most of its existence distributed through a shed wall, becoming visibly individual only when a fault requires it to gather itself together.
+
+What they share is construction. Catalytic nodules serve as organs. Strap fibers provide contraction. Fired tile protects the tissues that must not flex. Bearings, contact combs, cutting edges, and old relay parts are incorporated without any distinction between the grown and the fitted. Their sap is the same heavy, water-free fluid that moves through the crop, though in a tender it is warmer and more sharply metallic. A wounded tender does not bleed so much as leak pressure and potential. Its first response is usually to seal the cut with its own exudate; its second is to determine whether the lost part was worth recovering.
+
+Most of the body is replaceable. A tender can leave a limb in a seized gate, extricate itself, and return later with a different arrangement of tools. It may exchange a damaged pressure vessel for one grown in a shed cradle, or strip scale from its back to patch a furnace root. Consequently, an old tender is not necessarily old in substance. Age resides in the continuity of its work: the routes it still answers, the tolerances it maintains, the particular sequence in which it tests a fault.
+
+They have no faces. A face would imply a preferred direction of attention, and attention in a tender is spread through every surface in contact with the Weave. Heat-sensing pits cluster around joints and tool sockets. Contact combs taste voltage. Fine fibers register changes in tension too slight to move the surrounding growth. A cutting flare can give one more information than it can immediately use; darkness is not blindness to it. Its world is load, gradient, resistance, and interruption. It knows a seized bearing by the shape of the heat around it, and a broken conductor by the absence of an expected pull.
+
+This makes a tender difficult to surprise and easy to misunderstand. It may ignore a moving object entirely while reacting violently to a change in the object’s temperature. It may permit an obstruction to remain for years, then remove it within moments of its beginning to alter a circuit. What looks like patience is often a correct assessment that nothing yet requires an answer.
+
+They feed by connection rather than ingestion. A tender presses its nodules against a warm root seam or induction loop, draws what it needs, and leaves behind depleted salts and a little hard residue. Their excretions are useful: insulating glaze, conductive paste, abrasive dust, ceramic grit. Even their idleness has a place in the maintenance of the country.
+
+The important social unit is not the body but the circuit.
+
+A circuit consists of every tender, fixed engine, root relay, and shed mechanism answering the same pattern of load. It may occupy a single turbine hall or extend across many kilometers of vegetation and rail. Bodies belonging to it can be widely separated and need never meet. When one finds work beyond its capacity, it alters the tension or potential of the root-mat. Others answer according to what they are, where they are, and what they can spare.
+
+Their messages are not sentences. They are more exact than sentences and much poorer in implication: a location expressed as resistance, a sequence of required operations, a measure of urgency, a warning that a previous answer has failed. Yet long-established circuits develop habits that amount to style. One tests every connection twice. Another strips a faulty assembly to its frame where a different circuit would merely bypass it. One always leaves a route open behind itself. Another seals as it goes and must be followed by a second body to reopen the way.
+
+These habits are the closest things the tenders have to customs. They persist because they work, or because nothing has yet made their failure expensive enough to erase them.
+
+A solitary tender is capable but diminished. It can follow a route, perform repairs, and even commission simple tools. Cut off from its circuit for too long, however, it begins to simplify. Tests are omitted. Temporary bypasses become permanent. It repeats the last valid sequence with increasing precision and decreasing relevance. Such a tender may still be busy centuries after the purpose of its work has disappeared. Isolation does not make it wild. It makes it literal.
+
+New tenders are commissioned rather than born. In a root-woven shed, a pressure vessel is packed with catalytic tissue, fiber, scale, and metal around some component salvaged from a body being dismantled: a bearing sleeve, a contact comb, a section of spine, occasionally nothing more than a plate whose pattern of wear is difficult to replace. The vessel is connected to a load and presented with a fault. If the resulting body answers correctly, it is given a tool and set to work. If it does not, the assembly is opened and its materials returned to use.
+
+The first task of many new tenders is to repair the cradle that produced them. This is not sentiment. A cradle is expensive in heat and attention, and no circuit willingly leaves one impaired.
+
+Dismantling is correspondingly unspectacular. A seized or obsolete body is disconnected, stripped, and sorted. Its metal goes to a furnace, its scale to the root-mat or a foundation course, its usable organs to other assemblies. There is no moment at which the tender is considered to have died, because there was never a sharp boundary between its life and its employment. Something of it may continue in the component around which another body is grown. More often, what persists is a route slightly altered by its habits.
+
+The oldest inhabitants of the Kiln Weave are therefore not individuals but ways of answering.
+
+This does not make the country perfectly harmonious. Circuits can inherit incompatible instructions. One may maintain a rail gauge that another has begun to tear up. A shed may continue producing cutter teeth for a harvester front whose design changed long ago. Tenders may spend years grafting vegetation around a busbar that is no longer present, while another circuit patiently removes the same growth to reach a furnace that has subsided beneath it. These are not rebellions. They are the Weave’s politics: long, silent disagreements conducted through maintenance.
+
+Nor is there a central intelligence directing the whole. The crop remembers locally, in root paths and relay wear. The engines remember in their governors and firing sequences. The tenders remember by continuing to do what has not yet been made impossible. A gantry is not a capital, and a digestor dome is not a temple. They are simply places where certain answers have remained viable.
+
+Whether any of this is accompanied by feeling is difficult to determine. A tender certainly distinguishes between states. An unresolved load produces repeated testing, reallocation of tools, and sometimes the abandonment of an otherwise serviceable body. A restored connection produces an immediate reduction in activity. It would be easy to call the first distress and the second satisfaction, but those words may claim both too much and too little. Among the tenders, keeping another route open is a more substantial form of regard than anything that could be displayed.
+
+A visitor would not be recognized as an animal, still less as a person. You would be an anomaly: too cool in some places, too warm in others, chemically incomprehensible and improperly earthed. A tender would not attack simply because you moved. It would first try to determine what you were loading, what you were interrupting, and whether you could be isolated without damage to the surrounding work.
+
+If you held still, it might sheath part of you in mineral fiber and build a bracket around the rest. If you escaped, the bracket would remain. Later tenders would inspect it, repair it, and perhaps reproduce it elsewhere along the route. Not from reverence, and not from curiosity as we understand it.
+
+Only because something had once answered there.

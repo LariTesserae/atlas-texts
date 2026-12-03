@@ -1,0 +1,49 @@
+No people live in the basin now. There are no hearths, paths, stores, or graves, and nothing behaves as though it expects a master. Yet the place is not ownerless. Its ownership is divided among millions of small bodies, a few patient hunters, the plants that make shelter without making shade enough to darken the whole water, and five made things whose makers are absent.
+
+The true population is a weather of small animals.
+
+The reddish film on a still pool is their most visible nation. Seen closely, it separates into transparent, seed-shaped grazers, each one little more than a clear boundary around the work of feeding. They drift and turn in the surface water, taking whatever grows there, taking one another when opportunity offers, and sometimes simply clouding the water with their numbers. After rain, their multitudes can give a pool a flush like diluted rust. As the pool shrinks, the color thins. Some are eaten; some are stranded; some may persist in the clay as resting specks too small to find. The next water does not so much restore the old population as provide the occasion for another one.
+
+Beneath them, the clay is stitched with hair-fine worms. They are creatures of the surface skin, following moisture through it and retreating from dryness without leaving anything that could properly be called a burrow. Their tunnels soften and close. A patch of clay may be intensely worked for an hour and show, afterward, only a slightly finer texture. They do not build. Their inheritance to those who come after is a little loosened earth and a little less of whatever they were able to consume.
+
+Every submerged stem is another country. Its pale fuzz is made of larvae, each fastened to its small station and rasping patiently at the film that grows there. They are crowded without appearing to compete. One stem may carry hundreds, while the next, apparently identical, carries few. The reason may be the age of the stem, some difference in the water, or an event too slight for a larger observer to notice. Their whole lives are conducted along a vertical surface that can be crossed by a wader in a single step.
+
+In the warm lower air move the feather-limbed rowers. They have no wings, yet they are not confined to leaves. They row themselves across the short intervals with strokes too slow to make a sound, their limbs opening and closing like minute fans. A hand passed among them creates a corridor but not a panic. They turn aside, resume their courses, and close the space again. Nothing in their behavior suggests tameness. They are neither curious nor afraid. They simply have no use for an animal as large and brief as a visitor.
+
+The floating herb rafts are their drifting continents. Above, each raft is a smooth green disc; below, its root hairs form a dense, pale thicket filled with filterers, grazers, newly hatched larvae, and hunters small enough to hunt larvae. When a raft tears apart, it does not merely divide a mat of plants. It redistributes whole populations. Two fragments may drift into different kinds of water, and within days their inhabitants may no longer resemble one another in numbers or habits. The rafts rotate, join, separate, and carry their passengers without ever arriving anywhere that could be called elsewhere.
+
+The reeds offer a different sort of shelter: close, vertical, and full of surfaces. Their spongy stems soften the light, and their ribbon leaves bend under rain without breaking. A grove only a few paces across can contain more separate lives than the open water beyond it, yet almost all of that life remains hidden until the eye learns to stop looking for movement at its own scale.
+
+The seven broad-crowned trees are not a forest. Each stands apart, making its own small climate of shade, root-shelter, and falling leaves. The lower trees on their splayed roots do something similar at the water’s edge. Between them lie the bright courts of clay and water, which are not empty but exposed. To cross one is to leave the shelter of stems and roots and enter a place where every larger body is visible.
+
+Death is attended to before it can become scenery. A fallen stem softens, collapses, and vanishes. The soft white work of decay never has time to build a deep floor. This is not cleanliness in the sense of absence. It is the opposite: so many mouths and reducers are present that almost nothing is left unused. Even the stillness of the basin depends on this continual, invisible consumption.
+
+The larger hunters are rare enough to seem like events.
+
+The glass eel belongs to the darker channels. Most of the time it is only a slight difference in the water, a long transparency with a more definite core. It can hang beneath the surface without appearing to hold itself in place. When it hunts, the movement is brief: a curve tightens, the body goes straight, and the smaller life ahead of it divides. It does not need to pursue far. Its world is only a few channels deep, and its prey has nowhere to go that is not also water.
+
+The leaf-sized ray is a hunter of the shallows. It slides over clay floors where the water seems hardly sufficient to cover it, its edges barely disturbing the surface. Worms, larvae, and the slower film-grazers must make up much of its food, though it can also take larger prey when the shallows bring something within reach. Behind it, the clay looks unchanged. Only the temporary absence of small movement reveals that a hunter has passed.
+
+The pale wader is the basin’s most conspicuous individual. Its six jointed legs give its progress an unusual deliberation, each foot finding a place before the others commit themselves. It can cross a channel with so little disturbance that the floating rafts scarcely turn. It is not gentle. Gentleness would imply an intention toward the things beneath it. It is simply exact. Where it feeds, the multitude opens; where it stands motionless, the life around its legs gradually resumes.
+
+None of these hunters rules the basin. Each creates a vacancy, and the multitude closes it. Their scarcity is not a sign that they stand above the smaller life. It is a sign of how much smaller life is required to support one body that can be seen from the rim.
+
+The five made things are harder to place among the inhabitants.
+
+The dark slab on the western rim refuses both water and sediment. Its smoothness is not the smoothness of something newly made, but neither is it the smoothness of abandonment. Rain does not remain on it. Dust does not accumulate long enough to dull it. Whatever keeps it clear does so without a visible gesture.
+
+The three filaments are more active, though only at dawn. Moisture gathers on them, and the beads climb. They move against the wind when there is one, reach the tips, and disappear. At about the same time, clear water begins to well around the bases of the reeds. Nothing announces the connection. The filaments do not tremble, shine, or open. Their work appears somewhere else, as water where water is needed.
+
+The white ring on the eastern side is the only one of the five that resembles an enclosure. It was made open; its finished ends are not the ends of something broken. Rain enters it. Small plants grow within it. Roots approach and turn aside. Animals do not cross its interior, though they show no fear of it. Their paths bend as naturally as water turns around a stone. There is no alarm and no visible enforcement. The ring does not need to forbid anything twice.
+
+These objects do not make a settlement. They are too few, too widely separated, and too indifferent to shelter or display. They are easier to understand as the remaining organs of a system than as the furnishings of a household. If their makers still exist, they have left no footprints, refuse, or demands. If the makers are gone, their work has not followed them.
+
+There may be no keeper at all, only machinery continuing because nothing has stopped it. But the effect is difficult to distinguish from attention. Water is kept turning. Channels are allowed to change without being allowed to vanish. Nutrients are prevented from settling into one final arrangement. The system does not feed particular animals or favor particular groves. It preserves the slight differences on which all of them depend: wet and dry, open and sheltered, deep and shallow, hunted and briefly left alone.
+
+That is the basin’s closest approach to a single inhabitant. It has no body that can be approached and no voice that can be answered. It exists in the relation between clear water, rising beads, roots turning aside, and animals keeping an unexplained distance. Its memory is not stored in marks. It is expressed as continuation.
+
+Life within it is not peaceful. Almost everything is eating, being eaten, or making use of what another body has left. But nothing advertises itself. There are no territorial songs, no warning choruses, no triumphant calls. A hunter passes, and the silence closes behind it just as the water does.
+
+To live here is to leave almost nothing that can be inherited as an object. The multitudinous dead become food. The clay forgets its tunnels. The rafts divide and carry their passengers away. Even the larger hunters are only intervals in a population that immediately resumes its former density.
+
+What endures is not any one resident but the pattern of their replacement: red film returning after rain, larvae whitening a new stem, roots avoiding the ring, water clearing beside the reeds, and lanes opening and closing through a crowd too small to see. The basin is inhabited most completely by things that cannot keep a possession, and tended—if it is tended—by something that has never needed to leave a name.

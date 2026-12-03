@@ -1,0 +1,31 @@
+[RECEIVED — HIGH ALTITUDE, BOUNDED SHELL, NO NATURAL SUBSTRATE]
+
+First, the static is not absence. It is the pressure of outside—thin, impossible air—pressing against riveted steel, ceramic tile, poured metal, trying to enter where it is already excluded. You tune in, and the first thing that arrives is not a voice but a body: the continuous, overwhelming baseline roar of turbines and ventilation and resonant machinery embedded in the walls. It has been running for centuries. It does not fluctuate. It is weather. You feel it in the ribs before you hear it, a vibration that has replaced the silence of altitude, a minimal-flux drone so steady that change has become a myth inside this hollow shaft.
+
+Then: the temperature. You can feel it in the transmission, a wrong warmth bleeding through the signal. Tropical. Inside a shell that should be frozen. The engines have never stopped, maintaining a heat that allows life to accumulate where life should not be. The air carries damp—condensation forming where warm interior breath meets exterior chill, collecting in pockets of mist, dripping from overhead conduits like distant rain. The sound of water is intermittent, irregular, a break in the roar: drip, drip, pooling in hidden reservoirs within the slag-concrete drainage channels, finding temporary homes in machinery that no longer serves any visible purpose.
+
+The birds come first, but they do not arrive from outside—there is no outside for them. They are dark, iridescent, feathers holding oil-green and violet depths that drink the gray-green light filtering through industrial glass. They nest in warmed cavities of turbines, building homes of stolen fiber, moss, and rust-dust from ventilation shafts. They sing not in silence—silence does not exist here—but *through* the thunder, pitching their calls to cut across the drone, using the machinery’s roar as acoustic shelter. Their songs are structural, beams of sound in a hollow world, young growing slowly in long cycles, bones learning to treat vibration as the constant breathing weight of the place.
+
+Then the mammals, small, damp, moving not on the floor—the drainage channels are too wet, too full of hidden pools—but through the vast vertical emptiness. They climb ceramic-tile walls where engineered vines have woven nets of thick, moisture-heavy leaves, leaping between riveted beams with an ease that seems to mock the industrial mass. Their fur is always damp, matted with condensation, and they travel scattered, eating heavy fruits that hang like lanterns from creepers, drinking from vapor that has become liquid in hidden seams. They make the space feel crowded with absence, a hollow world made thick by their movement through air.
+
+Near the condensation pools, the insects swarm. They cluster where vapor falls, breeding in damp shadows of machinery that has outlived its function, their bodies metallic in gleam, catching the muted midday light that never brightens or darkens. They feed, they multiply, they become the quiet currency of this constructed jungle, their cycles patient, aligned with the erosion that has become balance, the softening of edges, the rust that is not decay but texture.
+
+The vegetation is a skin applied to the skeleton. Thick vines grow along structural beams—not upward in desperation, but outward, claiming every hollow, every rounded corner of poured metal. Moss carpets rusted flanges in emerald layers older than the machinery. Creepers hang from the ceiling like the interior of a jungle turned inside-out, leaves thick with moisture, heavy enough to bend steel. The light is normal: diffused, gray-green, illuminating rust and growth evenly, perpetual muted midday, neither sun nor darkness.
+
+Inside the walls, other inhabitants have made homes. Bats roost in warm exhaust currents. Colonies of small wasps line turbine housings, building paper architectures within the roar. The machinery runs continuously, maintaining equilibrium: the heat, the water, the sound, the light, all held constant so that life can continue in a form it has never had outside these walls.
+
+A voice tries to break through—fragmented, distant, human, struggling against the vibration:
+
+*“At extreme altitude—where the air should be—”*
+
+Then it dissolves. The transmission takes over. The words become the roar.
+
+What you receive now is not a report but the place itself, broadcasting its own equilibrium. The drip becomes rhythm. The bird calls become harmonic, pitched to the machinery’s frequency. The mammal leaps become percussive, striking ceramic and slag-concrete in a scattered dance. The insect swarm hums in high registers, a shimmer over the low thunder. The vines rustle with moisture. The rust breathes.
+
+The contradiction is the signal: a warm, damp, lush, deafening hollow exists at impossible elevation, its interior larger in feeling than its footprint permits, its walls curving in subtle wrongness. Time moves gradually here; the cycles are long, the processes patient. The machinery serves no visible purpose, yet it runs, maintaining an ecosystem that has outlived its origin. The erosion is complete, the balance perfect. The structure is in its own form so long that decay has become texture, the edges rounded, the machinery softened by accumulation.
+
+You are receiving the interior now, not from outside but from within, because the broadcast does not travel across distance—it emanates from the walls, from the warm air, from the hollow space between presence and absence. The static resolves into the sound of rust and growth, of water finding temporary homes, of birds singing through thunder, of mammals moving through vertical air, of insects swarming in damp shadows.
+
+The roar is the weather. The drip is the rain. The light is perpetual. The life is spread through vast empty air, making the enclosed area feel both crowded and empty, a cathedral turned inside-out, suspended at extreme height, built entirely of weathered human making, and perfectly at rest.
+
+[TRANSMISSION CONTINUES — NO END POINT — MAINTAINING EQUILIBRIUM]

@@ -1,0 +1,11 @@
+[signal engaged / frequency window 210–214 kHz / 19.1-hour metabolic loop detected]
+
+…soft click, then the long resin sigh as pressure equalizes across the cambium joint—listen, the sound travels slower than heart-blood, but it arrives… now. every few seconds the same sigh, repeating from different seams, never quite together. the drip-bulbs count underneath it: one, one, one—each release a wet micro-impact, recorded as a pale tick that layers until the mites take it up and fold the information into their own vapor. their ticking rides the top of the sigh like a fine comb of static; you can hear where two films meet because the rhythm doubles for half a breath before it smooths back into the general whisper.
+
+beneath everything there is the almost sub-audible surge of sap in the thicker veins—slow enough that a single pulse occupies most of a cycle. when a foot-step lands, the surface fibers compress, release, re-level; the acoustic signature is a brief velvet crunch followed by the slower settling creak of returning tension. after the foot is gone the vein memory lingers as a faint harmonic that drifts downward through the substrate until it meets the next capillary gutter and is absorbed.
+
+occasionally a deeper thump surfaces—once in many cycles—when the ironwood pistons roll forward a single micron. the thud moves outward in concentric pressure rings that the plant-body registers first as flavor, then as sound: a copper-colored bloom that fades into the constant green drone of chlorophyll-filtered daylight.
+
+if you stay very still you can hear one additional layer: the microscopic negotiation between root-hairs and human pores. each exchange registers as a distant, patient click, almost like a slow metronome, counting something that may once have been minutes and is now only seasons. when the count reaches an interior threshold the mouth opens—not in speech, but to let the last collected droplet fall free. the bulb that forms afterward adds its own drip-note to the city’s ledger; the previous host is no longer distinguishable from architecture.
+
+the transmission continues, a perpetual low green wash occasionally interrupted by the soft, deliberate punctuation of fluid returning to fluid. end of pass.

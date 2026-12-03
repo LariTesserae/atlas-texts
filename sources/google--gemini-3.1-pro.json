@@ -3,16 +3,17 @@
   "requested_endpoint": "google/gemini-3.1-pro",
   "endpoint_granularity": "verbatim-route",
   "date_first": "2026-04-28",
-  "date_last": "2026-09-24",
-  "texts": 802,
+  "date_last": "2026-12-03",
+  "texts": 876,
   "by_type": {
     "location": 248,
     "creature": 247,
     "advisory": 75,
     "regard": 4,
-    "placement": 228
+    "placement": 228,
+    "transmission": 74
   },
   "evidence_grades": {
-    "event-observed": 802
+    "event-observed": 876
   }
 }

@@ -3,16 +3,17 @@
   "requested_endpoint": "openai/gpt-5",
   "endpoint_granularity": "verbatim-route",
   "date_first": "2026-05-24",
-  "date_last": "2026-05-24",
-  "texts": 1062,
+  "date_last": "2026-12-03",
+  "texts": 1137,
   "by_type": {
     "location": 249,
     "creature": 248,
     "advisory": 74,
     "regard": 243,
-    "placement": 248
+    "placement": 248,
+    "transmission": 75
   },
   "evidence_grades": {
-    "event-observed": 1062
+    "event-observed": 1137
   }
 }

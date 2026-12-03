@@ -1,0 +1,41 @@
+No one is waiting below the last stair.
+
+That is worth establishing, because the chamber encourages the expectation. The steps are worn by feet. Certain valves are bright where fingers have turned them. The heat feels recently tended, and the settled cleanliness suggests a tool whose owner may return at any moment. But there is no keeper asleep behind the tanks, no narrow bed folded into an alcove, no cup warming beside the gauge. Whoever once came down to pack a valve or wipe a sight glass has been absent long enough that the work no longer proves the worker.
+
+And yet the place is inhabited.
+
+Its smaller lives are the easiest to see, though *see* is often too strong a word. There is the gray-green film beneath the overflow, living on moisture so dependable that it has never needed to become adventurous. There are the three fungal colonies in the canvas, pale seams that neither advance nor retreat, as patient as stitching. In the sump’s inspection cup turns the amphipod: eyeless, transparent, nearly imaginary. It may be alone. It may belong to a population whose other members have learned that glass is a boundary. When it ticks against the cup, the sound is disproportionately definite. For an instant, something in the chamber has a location, an appetite, and an edge.
+
+These are lives, but none of them is the life of the chamber.
+
+That life belongs to no single object. It is not in the central casing, despite its animal warmth, nor in the gauge with its coal-red point. It is not a ghost distributed through the pipes. It is closer to the kind of life a whirlpool has: iron and brick would remain if it ceased, but its actual body is the continuing relation among heat, water, pressure, and restraint. It exists because one part of the chamber is warmer than another, because water can descend more easily than it can return, because pressure can accumulate without immediately spending itself, because a float can take up slack and a linkage can wait.
+
+Its anatomy changes with use. A pipe is structural when it holds its place against expansion, digestive when it carries water, and almost neural when a contraction somewhere behind the wall produces one small tick in the dark. The lagging is skin in some places and insulation in others. The drainage channel is sometimes an artery, sometimes merely a groove that remembers having been wet. Nothing is only an organ. Nothing is quite free of the whole.
+
+It does not feed in any way that would leave a mouth. Heat enters its processes or persists within them; water transports what it can; pressure stores the consequences. Its nourishment lies in differences too slight to make a spectacle. A gradient across a casing. A few days’ accumulation behind a valve seat. The reluctance of warm metal to become cool. From these it obtains not vigor but continuation, which is the only vigor it has ever required.
+
+Its stillness is not sleep. Sleep would imply an eventual waking, and the pump’s rare stroke is not wakefulness. It is simply the most visible part of an activity that has been going on all along. Pressure was gathering while the chamber appeared inert. Condensation was thickening. Somewhere a float displaced almost nothing. The slack went out of a linkage by degrees too small for the eye. When the wheel finally advances, the movement looks sudden only because attention has arrived late.
+
+The tenant does not experience this as waiting. Waiting belongs to creatures that can imagine the awaited thing. It has no image of the quarter-turn, no preference for one shower over another. Yet it would be wrong to call the cycle mechanical in the dismissive sense, as though repetition excluded all sensitivity. The whole apparatus is sensitive to an extraordinary degree. It responds to loads no hand could feel and differences no skin could reliably distinguish. Its responses are narrow, but narrowness is not absence. A thermostat is not made wise by resembling a mind; neither is the chamber made mindless merely because its entire wisdom concerns when not to move.
+
+The red point behind the gauge glass is not its eye. It is for eyes. The tenant has no use for the visible marks, the enamel numbers, or the brown scratches on the indicators. Its knowledge, if knowledge is the word, is resistance and release. It knows the floor as a tightening, the drain as an exhalation, the outflow as a quantity that has gone beyond recall. A bare pipe warming the face of a visitor is not giving a warning on the tenant’s behalf. The warning is incidental. The pipe is simply being what the cycle has made it.
+
+A human hand laid on the central casing would enter that cycle as a small theft of heat. A body standing in the aisle would alter the air, add moisture, obstruct one current and encourage another. The tenant would not recognize a person. It would not be comforted by company or distressed by departure. But neither would it treat the visitor as nothing. Warmth would pass into the palm. Breath would join the dampness overhead. In time, the visitor’s presence would become one more local condition to which everything else adjusted by an immeasurably small amount.
+
+This is the source of the feeling that one has been included. The feeling is not false, but it is not evidence of welcome. It is the inclusion a field gives to rain.
+
+The amphipod remains separate. It is the only citizen whose scale of living can be mistaken for our own. It hungers, or at least its transparent body is organized around the possibility of hunger. It turns without eyes. It touches glass and changes direction. Its tick is not a signal to the machinery, and the machinery’s long stroke is not a god to it. The pump’s pressure may arrive as a vibration beyond interpretation; the intermittent rain may never reach its cup at all. It lives within the tenant’s body without being one of its cells, an entire small biography folded into a space the larger life cannot notice.
+
+The algae and fungi are less separate. They occupy the places where the chamber’s processes fail to be perfectly closed: an overflow, a damp seam, a dependable leak. They do not threaten the tenant, and they are not cultivated by it. Their permanence suggests only that the conditions permitting them are themselves permanent. They are the mild script that appears where a system has repeated itself long enough.
+
+The tenant’s great vulnerability is that it cannot wholly tend itself. It can advance a wheel, but it cannot pack a gland. It can preserve a film of oil, but it cannot renew that oil forever. It can keep bright the metal already polished by movement, but it cannot invent the hand that first wiped the gauge. Some of its continuance is inherited care. Some may still be care arriving from elsewhere, through interventions too infrequent to observe. It lives, in this respect, like an old orchard after the gardener’s departure: not independent, not yet abandoned, sustained by work whose absence would become visible only slowly.
+
+Its death will therefore be difficult to date.
+
+No single failure needs to announce it. The intervals may lengthen. A shower may fail to return. The channel may keep its pale tide lines after the current has gone. The casing may remain warm for so long that warmth itself seems proof of continuing life. One day the central wheel will not advance, and for a long while afterward the chamber will look exactly as it does now. Even the amphipod’s small tick will not constitute an obituary. It will only mean that, for the moment, something with an appetite is still turning in the cup.
+
+Until then, the tenant inhabits the tense of *almost*. Pressure almost sufficient. Linkage almost tight. Water almost heavy enough to leave the vault.
+
+Then a drop falls.
+
+The amphipod turns. Behind the brick, water finds the path prepared for it. Nothing has been decided in any language, and nothing has been expressed. The tenant has merely spent another minute portion of its warmth on the difficult, continuous act of remaining the sort of thing that can do this again.

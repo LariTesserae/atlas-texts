@@ -1,0 +1,25 @@
+At first, the only honest answer is a list, and even the list will not stay still.
+
+There are mosses, some so deep and uneven that their green surfaces conceal a brown history of older stems. There are liverworts pressed blackly over the wettest stone. Sedges and tough grasses stand in clumps with their dead leaves folded down among the living, making a thatch of their own casualties. Dwarf shrubs spread sideways in sheltered pockets, stitched through by ferns and creeping stems. On warmed ground the ferns overlap in layers, their roots hanging into mats that are themselves rooted through. In the pools, algae appear when conditions permit: a green skin, a cloudy bloom, a brief flush along a mineral edge, gone when the water drains or turns against it.
+
+But a list makes these lives sound separable. They are more intimate than neighbors. A shrub’s branches disappear into moss; the moss grows over fallen stems; roots bind the whole accumulation into a skin; and that skin may be spanning a hollow rather than resting on soil. What lives here is therefore not adequately described by naming its species. Its more conspicuous inhabitant is the mat itself—the temporary, intergrown body made by all of them.
+
+Call it the Tenant, not because it owns anything, but because it is continually being evicted.
+
+The Tenant has no permanent outline. A warm bench belongs to it until the bench collapses. A slope belongs to it until sulfurous gas strips the moss to black fibers. Then its boundary moves elsewhere: into a sheltered crack, across a newly watered rockfall, around the margin of a pool that did not exist the previous week. It can lose half its body without dying and gain ground without growing in any single direction. Its anatomy is local. Its continuity is not.
+
+Nothing in it is in command. There is no central root from which the rest takes instruction, no oldest stem on which the others depend. Yet its growth has a kind of consistency. It thickens where warmth and condensation coincide. It stays low where wind and instability punish height. It crosses bare stone by increments too small to look like advance: a green thread, a lobe, a cushion, a runner finding purchase behind a flake of basalt. Where a slope gives way, the Tenant does not hold its ground. It comes apart, and some of the pieces continue elsewhere.
+
+Its body is built as much from the dead as from the living.
+
+Fallen stems become the surfaces on which the next growth establishes itself. Old leaves protect new shoots from frost and hold condensation close to them. Peat accumulates below, not as a finished soil but as a slow, cold storage of everything that has not yet been broken down. The Tenant’s present green is only its outermost activity. Beneath it lies a compressed record of previous occupations, most of them ended by burial, heat, gas, drought, or collapse. The record is not memory. Nothing in the living mat consults it. But the dead determine where roots can run, where water is held, and how much weight a apparently solid slope can bear before it tears.
+
+Within that accumulation live the least visible inhabitants. Fungi thread through decaying tissue, working slowly in the cool air. Bacteria form films on wet mineral surfaces and gather where chemical gradients offer them a living. Some participate in the alteration of sulfur and iron; others work through the remains of plants. Their activity is quiet only because it has no visible gesture. Chemically, the crater is crowded with mouths, though there are no mouths.
+
+The algae belong to a more intermittent tenancy. A shallow basin may be clear and cold one week, milky the next, empty soon afterward. When water returns, it does not necessarily return with the same temperature or mineral load. Algae green the brief intervals when a pool is habitable. Their gardens can appear and vanish inside the larger garden, leaving almost nothing behind but a stain.
+
+Reproduction here has no theater. Nothing arrives to court or carry. Wind takes spores, pollen where pollen is used, and fragments light enough to move. Some plants set seed without requiring a visitor. Others barely rely on seed at all. A torn piece of moss roots where it lands. A buried stem sends up another stem. A shrub pressed flat beneath gravel emerges sideways, its old orientation no longer relevant. Even the ferns, with their elaborate-looking fronds, belong to this economy of division and dispersal: intricate form, but no need for an audience.
+
+This makes the Tenant difficult to kill in the ordinary sense. A landslide can destroy the whole visible body of a patch. If one fragment catches on wet rock beyond the scar, the patch has not survived as an individual, but something of its life has continued without interruption. There is no necessary moment at which parent and offspring must be distinguished. A mat can be ancestor, descendant, and remains at the same time.
+
+To call this resilience

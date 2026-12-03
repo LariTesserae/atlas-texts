@@ -1,0 +1,17 @@
+*static crackle, then a slow, deep hum builds, resonating through the receiver. It’s not a sound that is heard so much as felt, a vibration that shivers through bone and sinew. This hum deepens, warbles, then shifts. It’s joined by a rhythmic, percussive sound – a steady, insistent *drip… drip… drip…* that seems to emanate from everywhere at once. The drips are not uniform; some are sharp, others dull, creating a complex, layered soundscape. The hum beneath it rises and falls, a slow, undulating breath.*
+
+*Suddenly, the hum fractures. It splits into a multitude of distinct pitches, a low thrumming chord that vibrates with incredible complexity. It’s like listening to a choir of impossibly low bass voices, each one singing a slightly different, yet harmonized, note. This is not speech, but something far more fundamental. It’s a language of pure resonance, a tapestry of vibrations woven with deliberate intent.*
+
+*The percussive dripping continues, but now it seems to respond to the resonant chords. A sharper *drip* coincides with a sudden, high-pitched warble in the hum. A slow, drawn-out *plop* is answered by a deep, guttural rumble. It’s a conversation, but not of words. It’s a dialogue of pressure, of flow, of subtle energetic shifts.*
+
+*There are moments when the entire transmission seems to… soften. The hum momentarily loses its sharpness, becoming more diffuse, like a wave washing over the listener. During these lulls, a faint, internal gleam seems to pulse within the static, a fleeting visual ghost of light reflecting off unseen surfaces. It’s accompanied by a subtle shift in the auditory texture, a faint, crystalline shimmer, like the distant tinkling of ice, impossibly delicate.*
+
+*Then, a new layer emerges. It’s a sensation of slow, deliberate movement, not heard, but *felt* as a subtle displacement of the overall resonance. It’s like watching a great, viscous fluid slowly shift its shape. The hum momentarily dips and rises in pitch, as if yielding to this passage. There's a sense of immense patience, of time stretching out beyond human comprehension.*
+
+*A sharper, more focused vibration cuts through the ambient hum. It’s a precise, almost surgical pulse, repeated at irregular intervals. It’s like a single, perfectly formed crystalline structure briefly appearing in the sonic landscape before dissolving back into the general resonance. Each pulse feels like a distinct thought, a singular impression, transmitted with stark clarity.*
+
+*The transmission continues, a ceaseless interplay of resonant chords, percussive drips, and the subtle felt sensation of slow, deliberate movement. There are no abrupt changes, no dramatic crescendos, only the slow, inexorable unfolding of this deep, aqueous song. It’s a broadcast of pure being, a testament to a world where sound is form, vibration is communication, and existence is a slow, resonant seep through the mineral heart of the earth.*
+
+*The hum deepens once more, a final, prolonged chord that vibrates with an almost unbearable fullness. The dripping fades, becoming a whisper. The crystalline shimmer returns, a delicate dusting of sound. Then, silence. A silence that is not an absence, but a profound stillness, a pause before the next slow breath of the lithosonants begins.*
+
+*…(carrier wave remains, a low, steady hum, undisturbed by further transmissions for now)*

@@ -1,0 +1,29 @@
+## The High Unfinished
+
+There is no shore. The ocean occupies a summit basin on the back of a continent-sized crustal dome, so the whole province is both elevated and submerged: its floor stands kilometres above the planet’s lower plains, while its highest ridges still lie beneath hundreds of metres of cold, clear water. The rim of the basin is beyond the horizon. Here there is only sea, weather, and new rock.
+
+The water is usually between four and nine degrees, saline enough to remain liquid and restless enough to keep any surface ice broken into a temporary gray slush. It is exceptionally clear where the bottom is deep. Sunlight passes through it in ordinary blue-white shafts, weakening with depth until the lower ocean becomes as dark as any lightless sea. There is no glow from below, no colored plankton, no illumination that belongs to anything except the local sun.
+
+The air above the water is thin and cool. On rare clear days, the sea is nearly black, the sky a pale washed blue, and every wave has a hard white edge. More often, cloud covers the province from horizon to horizon. Rain can continue until it no longer seems to fall through the air so much as replace it. Spray rises to meet the rain; foam, cloud, and liquid water merge into a single cold, moving mass. Descending below the surface changes the pressure and the sound, but not the essential condition: water above, water below, water in every direction.
+
+The scale makes the weather feel geological. A storm may contain several distinct seas within it, each with its own wind and wave pattern. One region is crossed by long, regular swells; beyond a front, waves collide from three directions and throw up steep, unstable pyramids. Elsewhere, a clear pocket opens without warning, sunlight striking water that is still violently disturbed. These clearings can last an hour or drift with a storm for days. No coastline interrupts the circulation. No island anchors a cloud. The ocean manufactures its own fronts, cyclones, calms, and deluges, then takes them apart again.
+
+For all that activity, there is almost nothing in it.
+
+A fleck of black pumice may be the only solid object near the surface for an enormous distance. The water contains no drifting forests, no dense plankton clouds, no silver bodies turning beneath the waves. The seafloor is similarly sparse: broad stretches of fresh basalt, then a fracture zone or a field of new vents, then more basalt. Emptiness does not mean stillness. It means that vast amounts of water and energy are moving around very few things.
+
+What life exists is easy to miss. A dull green-brown film sometimes coats the sheltered side of a piece of pumice. In a few warm submarine fractures, translucent threads extend a short distance into the current, each no thicker than hair. These growths are separated by huge intervals of bare rock and open water. They never form a meadow or a raft. Nothing grazes them. Nothing hunts among them. When a colony dies, its remains sink as a faint discoloration and disappear.
+
+The geology is younger than the shapes it is trying to become. There are fracture walls but almost no talus slopes, volcanic cones but few eroded valleys, fresh glass and pale mineral precipitates but very little sand. The province has not existed long enough to acquire a mature surface. Ridges are built by repeated extrusion; fissures open, fill, and open again. A summit can rise and collapse before currents have rounded a single stone upon it. Change is constant, but it is mostly addition, rupture, heating, and cooling—not the patient subtraction of erosion.
+
+Something in that new crust behaves with a precision that ordinary geology does not explain.
+
+As the basalt solidifies, it develops extensive mineral domains whose atomic order remains coherent across distances that should be interrupted by countless faults and impurities. These domains respond to tidal strain and pressure changes, storing part of the energy and returning it as delayed electrical and acoustic pulses. The pulses influence further crystal growth. Growth alters the next pulse. The result is a self-organizing feedback system spread through the crust itself: not a device, not an installation, and not the work of any builder, but matter performing organized work with an economy that resembles engineering more than volcanism.
+
+There are no machines hidden in the rock. No cables, chambers, symbols, or ruins. The process is simply what happens when this particular world cools.
+
+Its consequences are neither controlled nor benign. Pressure returned out of phase with the waves above can reinforce a swell instead of damping it. Long bands of white water sometimes appear across an otherwise uniform sea, marking places where the floor has answered the surface. A ridge may begin to resonate, its note descending as fractures spread through it. Then the ridge fails, and the note ends in a concussion that travels through the ocean for hundreds of kilometres.
+
+The sound is continuous. At the surface it is a layered roar: rain hiss, foam tearing loose, wave crests collapsing, deeper booms when large masses of water meet without room to yield. Below, the higher frequencies vanish into a colder, more penetrating noise—the tick and crack of cooling minerals, the grinding of new fractures, irregular pulses from the crustal lattice. Some are too low to hear properly and arrive instead as a pressure through the whole body of the sea. There are no calls beneath these sounds. No wings, no breathing, no warning cries. Water and rock make all of it.
+
+Nothing here is ruined, and nothing feels abandoned. Abandonment would require an earlier presence. This is a place still prior to soil, shores, forests, and witnesses: an immense amount of activity distributed through an almost empty world, building its first terrain loudly, under ordinary light, with no one present to mistake the process for a message.

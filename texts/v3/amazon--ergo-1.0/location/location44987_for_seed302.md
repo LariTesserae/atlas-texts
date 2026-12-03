@@ -1,0 +1,25 @@
+The high basin is crowded from rim to rim.
+
+There is almost no level ground. Instead, the whole region is a continuous body of pale dolomite and chert, perforated and cupped by water: shallow basins nested inside larger ones, narrow stone walls shared between neighboring hollows, fluted columns fused at their bases and sometimes again at their lips. From a distance it resembles a corrugated plain, bright and strangely regular. From within, it is a maze without passages. Every hollow is occupied by another hollow; every apparent opening proves to be the mouth of a deeper chamber. A traveler would make little distinction between walking, climbing, and wading.
+
+The formation extends well beyond any single valley view. From the higher rims, the same dense texture continues through the middle distance and fades at last into a blue-white line of farther stone. There are no dominant peaks and no central river to organize the country. Its scale is regional, but its character is relentlessly local: another wet rim, another brimming cup, another porous wall weeping into the next.
+
+Water is everywhere, though seldom deep. It stands in the basins, threads along the bottoms of winding channels, and spreads in films over surfaces that look merely dark from a distance. The larger pools are cool and clear, with rounded mineral grains visible far below. There are no marshes in the usual sense—nothing soft, silted, or rooted—and no great lakes. Saturation is the condition of the rock itself. Even where no water can be seen, pressing a hand to the surface brings up moisture.
+
+Some of the drainage appears reversed. Silver threads creep over the lips of basins and down their outer sides although no higher channel feeds them. Water emerges near the tops of columns, gathers into drops, and falls into cups below. The stone is minutely porous, a vast mineral wick drawing upon the water held throughout the formation. Nothing here truly flows uphill for long, but the watershed’s logic is difficult to read. The land seems less to receive water than to exude it.
+
+All of this is brilliantly lit. The air is thin and clear, and the sun strikes the wet mineral with such force that rims and ripples return sharp flashes. A low mist occupies many of the deeper hollows without dimming the country; it glows from within, white and blue, and turns the more distant formations into layered silhouettes. Shadows inside the stone are cool and brief. There is no green anywhere, and almost no warm color except an occasional faint rust stain where iron has bled through the pale surface.
+
+The brightness gives little heat. The rock remains cool, the pools cooler, and the humid air carries a clean smell of wet stone with a slight metallic edge. Droplets condense on overhanging ledges as readily as they evaporate elsewhere. Nothing is icy, but nothing ever becomes comfortably warm. The mist does not gather into weather or depart before wind. It remains in the same bands and veils, continually renewed.
+
+The sound is total.
+
+Each basin contributes according to its shape: a hiss where water spreads over stone, a tick where drops strike a shallow pool, a hollow knock inside a covered cavity, a thin glassy ring beneath an overhanging rim. Larger chambers add a continuous rushing tone. Because the formations share walls, these sounds do not remain separate. They pass through the porous rock, combine in hidden spaces, and emerge elsewhere. The entire high country functions as one densely occupied resonating body.
+
+There is no single roar to face and no quiet side to a ridge. The noise has grain but no gaps. At close range it is deafening, felt through the feet and in the teeth as much as heard. A shout would vanish into it without leaving an echo distinguishable from the rest. Yet it contains no thunderclap, no crash of collapse, no sudden animal cry. Its violence is perfectly even. The sound does not rise or fall; it simply occupies everything.
+
+At first the country appears entirely abiotic. There is no soil, no leaf litter, no root prying at a joint, no stain of algae on the pools. Closer inspection reveals only the faintest mineral films in some submerged places—chemical blushes so thin that they might be mistaken for variations in the stone. Where living processes occur at all, they are nearly indistinguishable from seepage and precipitation.
+
+Animal life is rarer still. A few of the deepest, most sheltered sumps contain a colorless, flattened creature no longer than a finger joint. It has no eyes and almost no pigment, and it spends so long motionless against the pale bottom that it resembles a curled shaving of calcite. When it moves, it does so slowly, grazing the invisible film from the rock. There are no schools, burrows, tracks, shells, or drifting remains. Most of the region contains no animal presence whatsoever.
+
+Nothing looks newly broken, and nothing looks recently made. The rims are rounded but not crumbling; the channels are worn but

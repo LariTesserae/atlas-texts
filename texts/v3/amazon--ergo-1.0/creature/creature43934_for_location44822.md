@@ -1,0 +1,57 @@
+## Those Who Live in the Wet
+
+Almost nothing in the Old Wet lives alone, and very little lives simply on the surface.
+
+A body here is often a temporary concentration: a knot of appetite, a nursery, a way of moving water and nourishment from one tissue to another. A hand’s-breadth of saturated mat may contain grazers scraping fungal film from root hairs, the minute predators that hunt them, larvae destined to become attached filter-feeders, and the dormant young of an animal that will one day be large enough to alter the course of a pool. Most of this life is spent in the interstices, neither properly on land nor immersed in open water, but spread through wet films, capillary channels, folded leaves, and the soft interiors of stems.
+
+The smallest inhabitants are also the most various. Some are transparent because transparency costs less than pigmentation and reveals less to a predator. Some are little more than threads with a mouth at one end and a holdfast at the other. Others begin as swimmers, become attached, and spend the remainder of their lives turning slowly on their stalks to test the water. Attachment is not a failure of ambition. A well-placed animal may feed, reproduce, and sense the approach of weather without ever moving more than a few body lengths.
+
+A curled leaf can hold a complete ocean. It has a bright surface, a dim bottom, drifting food, grazers, predators, and a season determined by the leaf’s growth. When the leaf finally opens, that ocean may drain in a single morning. Its inhabitants are spilled onto the mat, carried away in a sheet of water, or left stranded in a film too thin to swim through. Some survive by entering the stem. Others leave dormant eggs. To an outside observer, nothing has happened except that a leaf has unfolded.
+
+Many animals pass through several such worlds before reaching their largest form. Development is often conditional. A creature may remain larval for decades if the water around it stays cool and poor, then transform within days after being swallowed by a larger herbivore and deposited in a warmer basin. Others reproduce before ever acquiring the shape their offspring will eventually wear. The same species may therefore appear to be several unrelated animals, occupying different layers of the mat and meeting only as predator, prey, passenger, or food.
+
+None of this amounts to a single harmonious organism. The commonwealth is full of theft, parasitism, abandoned nurseries, and associations that benefit one participant only until it can escape. A root may strangle the stem that shelters it. A protective parent may eat the young it has just finished guarding. Symbiosis is common because isolation is difficult, not because life has become gentle.
+
+The larger herbivores move through this crowded uncertainty with extraordinary care. Their feet are broad, soft, and capable of spreading until their weight is distributed over a wide area of living ground. A step is a negotiation: the foot descends, tests the mat, adjusts, and only then accepts the body. Their feeding is similarly restrained. They crop, sieve, and suck rather than tear, and their passage often leaves a region looking more vigorously green than it did before. Seeds, fungal cultures, eggs, and minute animals travel in their guts or in the folds of their skin. Their dung is not merely waste. It is a densely populated inoculum, sometimes the beginning of a hummock.
+
+The largest of them can be mistaken for terrain until they breathe.
+
+A mere-back resting beneath a skin of floating vegetation may remain in one basin for years. Plants root in the creases of its body. Fish-like grazers shelter beneath it. Its back develops pools, channels, and local communities that persist through several generations of smaller animals. When it finally moves, the first sign is often a long ridge subsiding or a row of breathing holes appearing where there had been only an unbroken green surface.
+
+These animals are neither benevolent islands nor unconscious destroyers. Their passengers feed on their shed skin, on one another, and on whatever the mere-back’s movement brings within reach. A dive may drown a whole aerial community. A season of stillness may allow growth to thicken until the animal can scarcely surface. Yet their slow movements mix stagnant water, open channels, distribute nutrients, and prevent any one basin from keeping the same character indefinitely. They do not migrate along fixed roads. They become more likely to be in one region than another, and over decades that likelihood acquires the force of a path.
+
+Pursuit is rare among the predators. The characteristic hunter is a patch of vegetation with a mouth.
+
+It may wait for weeks, acquiring the same surface films and rootlets as its surroundings. Some predators can remain so still that eggs are laid on them. Others station themselves beside nursery pools and take only what enters voluntarily. The most successful are often those whose presence changes the behaviour of prey least. A capture is a dimple, a gulp, a brief whitening of roots. Then the water closes. There is seldom an alarm, because an alarm would have to distinguish one patch of wet ground from another.
+
+The air supports fewer lives. Food is scarce above the mat, distances dissolve into grey-green, and there is little rising warmth on which to soar. The flyers are mostly small, soft-winged things that use flight to delay their return to the surface. Some travel only between neighbouring hummocks. Others ride the persistent drift of fog for enormous distances, feeding on the aerial plankton caught in films of moisture. Their calls are widely spaced: three notes to establish position, a rasp to warn of a change in the wind, a low vibration felt more through the feet than heard. A flyer may cross more country in a day than a wading animal crosses in a year and leave behind nothing but an egg in a leaf pool.
+
+There are also people here, though the word must be allowed to stretch.
+
+They are low, broad amphibians, with sensitive muzzles and several short, many-jointed limbs arranged around the mouth. These limbs can part root hairs, select a single fungal filament, or tighten around a stem without crushing it. Deep folds along their backs carry water, eggs, larvae, and passengers from a dozen other species. Some passengers are food. Some are useful. Some are parasites whose usefulness has not yet become apparent. A person’s body is therefore both a household and a argument about who belongs in it.
+
+They make tools, but almost never permanent ones. A spike of dense wood serves until it softens. A folded leaf becomes a vessel, then bedding, then food. A culture of fungi may be tended for generations and carried from basin to basin in a pouch of living tissue. Their most elaborate works are easily mistaken for scenery: a line of plants that clarifies water as it passes, a hummock whose root mass shelters young animals, a corridor of unpalatable growth that persuades migrating herbivores to feed elsewhere. Such a work may take longer than its maker’s life. Its success is measured by what continues to happen there after the maker has been forgotten.
+
+Their cultivation is difficult to separate from appetite. They eat one patch and spare another, spit out a seed at the edge of a hummock, carry a rootstock through their gut and deposit it somewhere else, open a channel with the same motion used to search for food. Over years, these preferences accumulate. Nothing seen from above resembles a field, yet almost every region bears the mark of repeated choice.
+
+They can be wasteful, mistaken, and cruel. A household may crop a nursery too closely. An attempt to guide water may leave another community stagnant. Individuals quarrel over access to productive growth, and some simply take more than they return. Conflict is usually limited by dispersal rather than by law: it is easier to leave than to remain and be continuously unpleasant to the same neighbours. But leaving means entering water whose tastes and obligations are unfamiliar. Exile is possible without any boundary being crossed.
+
+Their communication is correspondingly layered. Close speech is touch, pressure, and chemical change. At greater distances they use low pulses through the saturated mat, or brief calls whose meaning depends on season and location. For someone absent, they may alter the drift of floating seeds, bend stems into temporary relations, or leave a sequence of cropped patches along a likely route. Weather edits these messages. Animals eat them. Recipients are expected to interpret rather than merely receive.
+
+Their history is practical in the same way. They remember where water went, which plants followed, how a basin behaved during the last convergence of mere-backs, and which apparent shortcuts produced stagnant ground. The old have influence because they have been wrong for longer and have survived some of the consequences. This does not make them wise. It makes them difficult to surprise.
+
+When the larger animals gather to breed, the people gather too. From a distance, the event appears to be only water turning opaque with eggs and young. Within it, passengers are exchanged, fungal cultures divided, cuttings carried to new regions, disputes resumed, and news passed between bodies that may not meet again for years. It is the Old Wet’s closest approach to a city: crowded, fertile, temporary, and dispersed before it can acquire a wall or a centre.
+
+The stone structures belong to none of these arrangements.
+
+The people cannot work the black stone and do not claim to have made it. If their ancestors did, the knowledge has disappeared so completely that descent explains nothing. A wader resting a hand on a lintel feels a material that refuses every ordinary form of acquaintance. It does not soften, take up water, acquire a living skin, or answer pressure. Even a corpse participates in the commonwealth. The stone does not.
+
+They seldom strike it. When they do, the hard note travels farther than any living call, and activity nearby stops. The silence afterward is not peaceful. It is the silence of animals confronted with a sound that has an edge.
+
+For the people, the structures are less sacred than unintelligible. They suggest that the Old Wet has not always been the only possible condition of the world, or that something once entered it with purposes that never became local. No story makes them comfortably ancestral. They remain what they were when first noticed: a few decisions, immensely old, with no surviving context.
+
+Life continues around them with an indifference that is not contempt. A hummock presses against a pavement and stops at the seam. A transparent grazer crosses the dark water beside a sunken chamber. Spores settle on a roof and are washed away without having found a purchase.
+
+On a morning with no visible dawn, one of the people presses a softened cutting into the mat and moves on. Water enters the wound behind it. A thread-like swimmer finds the water; something attached turns toward the swimmer; a grazer begins to feed on the film already gathering around the stem. By the time the wader reaches the next hummock, the cutting has become a minor event in several lives.
+
+Far behind, a mere-back exhales. Its breathing holes close one by one beneath the vegetation. Beyond the grey-green distance, rain is beginning over another province. Nothing that has been set in motion requires an ending.

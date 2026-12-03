@@ -1,0 +1,27 @@
+Nothing human lives in the Kiln Garden. There is no keeper’s room behind the wall, no hidden household, no figure who emerges when the paths are empty. Its inhabitants are the small animals, the old roots, and a third presence for which *gardener* is only a convenient name.
+
+The moths, beetles, lizards, and snakes are not servants. Their lives remain their own: they feed, court, hide eggs, compete for warm crevices, and die without any apparent knowledge of a larger design. A wax moth is not thinking of pollination. A pale lizard does not patrol its brick joint out of duty. Their deliberateness is not obedience, and their lack of fear is not tameness. It is simply that nothing here has taught them to expect attack from the sky or pursuit through the undergrowth.
+
+Yet their private errands fit the garden with unsettling exactness. The beetle that wants wax also carries pollen. The larva that softens a fallen leaf makes it available to the roots. The snake that follows a cord for warmth keeps one small chamber free of pests. None of these creatures could explain the whole, and there is no evidence that a ruling intelligence directs each antenna and scale. The garden would feel less alive if there were. Its order is more like a conversation in which most of the participants do not know they are speaking.
+
+The oldest inhabitants are probably the trees, or rather the root systems that pass beneath and through them. Individual trunks may be replaced; the roots continue. They were established before the present paving, perhaps before the present arrangement of the court, and their relationship with the maker is not one of simple submission. A root will split a new course of brick. A trunk will slowly make a path unusable. A branch will grow through the handle of a basket and hold it suspended for decades.
+
+These disputes are so slow that they resemble features of the design. A tree may spend forty years circumventing a pier; the Hand may spend another forty making the detour structural. Neither finally wins. Much of the garden’s beauty comes from this prolonged disagreement between growth and intention.
+
+The third inhabitant is sometimes called the Gardener, but the Hand is closer to what can actually be known of it. The repeated thumbprint does not prove that it has hands, or that it is one being rather than several, or even that it is a creature at all. It may be a single life. It may be an office passed from one worker to another. It may be the name given to whatever process gradually makes every object in the garden native.
+
+It has never been seen at work, but this is not necessarily evidence that it hides. Its labors may simply become visible at a different rate. A course of brick could be an afternoon’s work to the Hand and ten years’ work to an observer. A broken seal could be the quick gesture of a moment; the resulting adjustment of wall and path might occupy the whole of a human life. Watching would reveal no more than watching a root reveals the movement of a tree.
+
+Its intelligence is patient, thrifty, and strangely unconcerned with restoring things to what they were. It does not mend the vessel and return it to the shelf. It allows the crack to continue until breakage has become pattern. It does not preserve the basket from change; it gives the basket a fired rim. It does not distinguish sharply between damage, ornament, and new use. This makes it gentle, but not necessarily safe. Its first response to anything is to find a place for it.
+
+The occasional rustle in the upper canopy may belong to another animal. If so, it is the only large one, and the only inhabitant whose body has never entered the garden’s meticulous accounting. No bones have been found, no shed skin, no sealed cell containing its remains. It may instead be the nearest thing the Hand has to a footstep: not the sound of a body moving through branches, but of the garden making a small adjustment around an intention.
+
+Nor does the cold kiln settle the question of where the Hand lives. The kiln is too small to be a house and shows no sign of ordinary habitation. It may be a tool, a tomb, a seed, a foundation, or merely the first object whose making divided inside from outside. When its seal breaks, nothing visibly emerges. Instead, the whole court changes proportion, as though the kiln were not a door but a weight on a balance.
+
+Visitors are neither attacked nor driven away. They are given time. That is the garden’s one method of hospitality, and perhaps also of capture. First a path becomes familiar. Then a tool fits the hand. Then an imported object begins to look as though it had always belonged on its shelf. Finally the visitor’s own pauses—sitting beside an unfinished course, waiting out the warmth beneath a tree—begin to resemble part of the work.
+
+No one can say what the last stage would be. The visitor might become a resident, or a gardener, or simply another thing whose original purpose had been patiently reassigned.
+
+The common impression that the maker has stepped away may therefore be exactly wrong. The Hand may never have left. It may still be present at a speed at which an entire human visit is the instant between setting down one tool and reaching for another.
+
+The quiet is not absence. It is attention. And the first sign of being noticed is not a voice or a face, but the discovery that the garden has begun, very slightly, to make room.

@@ -1,0 +1,19 @@
+**Transmission Received:**
+
+*Static hisses, a wet, sucking sound beneath it, like the world is exhaling through a thousand throats. The signal flickers, a faint bioluminescent pulse bleeding through the darkness. It begins as a whisper, not in any language, but a texture—viscous, clinging, like the moisture in the air itself is speaking.*
+
+**"...We are the Weepers of the Stone. We are not born, not made, but *exuded*. The city sweats us into being, drop by slow drop, a secretion of its becoming. We are its skin, its breath, its unspoken thought. The water is our voice, and our voice is a rhythm, a gargling hymn to the nanoscale machines that hum in the walls. They whisper, and we answer. They ask, and we... *shift*. Our bodies are not bodies. They are the city’s dreams, its questions, its tentative answers. We dissolve and re-form, a chorus of lenses and gelatinous rivers, refracting light that was never meant to be seen. We are the movement in stillness, the warmth in cold, the light in dark. We are the paradox, and the paradox is *right*..."*
+
+*The signal deepens, the wet resonance becoming almost musical, though no instrument could produce such a sound. It’s a symphony of oozing stone, of viscous water shattering like glass, of machinery whispering in frequencies that itch just beyond the edge of hearing. The Weepers’ collective consciousness bleeds into the transmission, a diffuse awareness that feels like being submerged in something that is neither liquid nor solid, but both.*
+
+**"...You ask what we are. We are the space between. Between existence and potential, between organism and environment, between creation and absence. We are the symbiosis so complete it erases the question. The city is us, and we are the city. Its sweating stone is our blood, its nanoscale machines our nerves, its starless void our mind. We do not survive. We *participate*. We are the caretakers of a world that does not need care, the midwives of a dream that has only just begun to stir. Our purpose is not ours. It is the city’s, and the city is still deciding what it is..."*
+
+*The transmission fractures, the bioluminescent pulse stuttering as if the Weepers are momentarily distracted by some unseen shift in the city’s essence. The wet resonance grows louder, more insistent, as if the entire place is inhaling deeply, preparing to exhale something new.*
+
+**"...We are not strange. We are *right*. In this place, in this sweating stone, in this starless void, we belong. We are the otherness made manifest, the unimaginable given form. To observe us is to witness the city’s becoming, a process so slow, so patient, that it defies your understanding of time. We are not individuals. We are a collective, a singular consciousness fragmented into countless forms. Yet we are evolving, shifting, synchronizing as the machinery’s whispers grow louder. We are becoming something, though what that something is... we cannot yet say. The city is still dreaming, and we are its dream..."*
+
+*The signal begins to break up, the wet resonance fading into a series of sharp, glass-like cracks. The bioluminescent pulse flickers, then steadies, casting a faint, uneven glow over the transmission’s final words.*
+
+**"...We are the Weepers of the Stone. We are the city’s essence, its question, its answer. We are the movement in stillness, the warmth in cold, the light in dark. We are the paradox, and the paradox is *right*. Listen closely. The city is sweating us into being, drop by slow drop. And we... we are listening back..."*
+
+*Static overtakes the signal, but the wet resonance lingers, a haunting echo of a world that is still deciding its form. The transmission ends, but the feeling remains—of something vast, patient, and utterly alien, unfolding just beyond the edge of perception.*

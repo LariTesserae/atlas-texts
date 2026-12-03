@@ -1,0 +1,47 @@
+No single species is the characteristic inhabitant. The country is too extensive, and its communities differ from one basin to another. Yet the same kinds of lives recur because the same opportunities recur: a wall that can be eaten, a cavity that can be inherited, a cup of water in which to breed, a root along which to hunt, a current of warm air carrying the scent of something dead.
+
+### The builders
+
+The termites live almost entirely inside the consequences of their own feeding. Deep within the walls, the workers are pale, soft, and blind, their bodies little more than digestive chambers carried on delicate legs. Nearer the surface they are darker and harder. Soldiers wait at narrow galleries with jaws or plug-shaped heads; some can no longer feed themselves and must be attended by the workers they defend. None of them perceives a dome. A worker responds to the last thing it encountered: a drying edge, a draft, a root hair, the chemical signature of a nestmate, the taste of material already partly digested. From such local responses come repairs that can look, from outside, like foresight.
+
+A single mound may contain several colonies, their territories meeting along boundaries invisible from the surface. In some chambers a greatly swollen reproductive lies surrounded by attendants, producing eggs but issuing no instructions. Other colonies have many smaller reproductives distributed through the structure. If subsidence tilts a chamber or roots split its floor, part of the colony may be carried away while the rest is abandoned. There is no mechanism for saving the whole.
+
+After heavy rain, winged reproductives emerge through temporary openings. For a few hours the air above the canopy is full of them, and the country’s predators converge: birds take them on the wing, frogs and lizards wait below, ants meet them as they land. Their shed wings collect in damp drifts and are eaten. Of the immense number that leave the walls, very few succeed in founding anything. The survivors disappear into crevices, usually beside a piece of rotting wood, and begin again with a space barely large enough to turn around in.
+
+### The inheritors
+
+Ants are the great makers of uncertainty. Some are minute thieves that live inside termite walls and steal eggs, food, or the fluids of injured workers. Others are long-legged surface hunters that can dismember a beetle several times their own size. Some occupy a single hollow stem; others spread through many chambers connected by galleries and root channels. A number keep scale insects or other sap-feeders in protected cavities, visiting them repeatedly for their sugary excretions and attacking anything that disturbs them.
+
+An ant’s territory is not a bounded estate but a changing field of scent, memory, and recruitment. Rain can erase a route in minutes. A rich carcass can draw hundreds of workers away from every other task. A breach in a termite wall can redirect a colony for days. The ants do not maintain the greater architecture, but their predation determines where termites can feed, where other insects can nest, and which surfaces are safe to cross.
+
+The lesser inhabitants are less conspicuous only because their lives are smaller. Beetle larvae lie curled in the carton like pale commas, chewing passages that later admit mites, springtails, and fungal threads. Adult beetles emerge during wet weather, often several species from the same wall, and spend their brief exposed lives feeding, mating, and searching for places to lay eggs. Centipedes follow prey into the galleries; millipedes follow decay. Snails graze the films on leaves and bark, their brown shells almost invisible against the substrate. In dry spells they seal themselves beneath leaves with mucus. When they die, their shells become small, concentrated sources of minerals.
+
+Even the termites’ digestion is inhabited. The wood they eat is made available to them by microorganisms within their bodies. A worker carrying food through a gallery is therefore also carrying an internal community, just as the gallery itself carries tenants its builders will never meet.
+
+### The small waters
+
+The plant-held reservoirs support some of the country’s most isolated lives. A frog may pass its entire development within the water caught by one large plant, emerging as an adult into foliage that is itself rooted in an old wall. Different pools hold different dangers: some contain predatory insect larvae, some are too shallow and warm reliably, some are fouled by fallen leaves. A female’s choice among them determines most of whether her offspring survive.
+
+The frogs are generally small, dark, and rough-skinned, difficult to distinguish from wet bark until they move. Many have reduced webbing and broad, adhesive toes. Their calls are clicks, creaks, and short buzzing notes rather than carrying melodies. At night the chorus seems to come from the mounds as much as from the vegetation, because the plants holding the singers are part of the mounds. During dry weather the calling retreats into a few deep axils and hollow stems. Its absence is more informative than its presence: it means the small waters are failing.
+
+The pools also breed midges, mosquitoes, and other insects whose larvae feed on trapped pollen, microbes, and one another. Adult insects rise from them into the hunting grounds of spiders, birds, and bats. A frog calling beside such a pool is thus advertising from the center of a food web, not from a private refuge.
+
+### Wings, scales, and larger bodies
+
+The dim interior favors short-winged, strong-footed birds that move by clambering as much as by flying. One widespread kind is round-bodied and nearly black, with a pale throat that appears only when it calls. It gleans beetles and larvae from bark, often hanging upside down to inspect the undersides of roots. Pairs nest in hollow stems, sometimes evicting nothing more formidable than a colony of ants, sometimes losing their brood to a snake. Larger, heavy-billed birds open softened wood in search of grubs; their abandoned holes become nest sites for smaller species, then shelters for frogs, then passages for roots.
+
+Lizards hunt along the buttresses, using stillness rather than speed. Their dark backs match the carton, while their paler bellies are visible only when they climb. Snakes follow them into the same cavities and also take frogs from the reservoirs. In the deeper overhangs, bats occupy roosts that may remain suitable for generations. Their guano accumulates below in a dark, nutrient-rich layer, fiercely worked by insects and fungi. Roots converge on it. When the bats leave because of parasites or changing humidity, that enriched patch remains.
+
+The larger mammals are heard more often than seen. A long-clawed termite-eater tears open walls at night, feeding hurriedly while soldiers and ants swarm over the breach. Its excavations look destructive, but they expose food for many other animals, and the termites usually seal the deeper chambers behind it. A low, heavy-browed browser uses the more continuous passages, taking seedlings, fallen fruit, and soft leaves. Its repeated passage keeps a route open even as construction narrows it. Its dung carries seeds and nutrients into places its body could never reach. Predators wait at constrictions in these routes, but no predator can patrol more than a minute fraction of them.
+
+### The green and fungal inhabitants
+
+The trees are not passengers on the structure. Their roots enter abandoned chambers, follow old galleries, and thicken until they become pillars or wedges. A root may support a roof for decades and then split it. A tree may be held upright by the same hollow dome its increasing weight is slowly crushing. Epiphytes spend their lives without any contact with the original ground, obtaining minerals from dust, intercepted litter, and the decomposition of the surfaces beneath them. Their dead leaves fall back into the walls; their living leaves shelter insects that feed birds.
+
+Fungi perform much of the country’s quiet digestion. Some soften wood before insects can use it. Others decompose carton, shed skin, dung, or the bodies of animals. Their visible fruiting bodies are often eaten before they fully expand. Mycorrhizal threads associate with roots, while different fungi compete within the same fragment of wall. Construction and decay are not opposing activities here. A fungus weakening one partition may release the nutrients that allow a root to thicken elsewhere.
+
+Nothing about this is harmonious in any simple sense. Parasites are abundant. Parents eat eggs that are not their own. Ants protect sap-feeders while attacking other insects. A cavity that is a nursery one season may be a feeding ground the next. The apparent stability of the great forms conceals continual local catastrophe.
+
+Nor does any inhabitant possess a map of the whole. A termite knows a wall through taste and touch; an ant knows a shifting field of scent; a frog knows a volume of water and the leaves around it; a bat knows a roost, a route, and the returning shapes of echoes; a browser knows a succession of smells and narrowings. These maps overlap without becoming common knowledge.
+
+The country persists because every vacancy attracts more than one claimant, and because almost every death leaves something another organism can use. Its inhabitants do not maintain it from outside, nor do they collectively intend its future. They are its active substance: for a while, the part of the ground that moves.

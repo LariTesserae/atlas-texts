@@ -3,12 +3,17 @@
   "requested_endpoint": "amazon/ergo-1.0",
   "endpoint_granularity": "verbatim-route",
   "date_first": "2026-12-02",
-  "date_last": "2026-12-02",
-  "texts": 157,
+  "date_last": "2026-12-03",
+  "texts": 1150,
   "by_type": {
-    "location": 157
+    "location": 250,
+    "creature": 250,
+    "advisory": 75,
+    "regard": 250,
+    "placement": 250,
+    "transmission": 75
   },
   "evidence_grades": {
-    "event-observed": 157
+    "event-observed": 1150
   }
 }

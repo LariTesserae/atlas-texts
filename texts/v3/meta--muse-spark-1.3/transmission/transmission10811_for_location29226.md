@@ -1,0 +1,106 @@
+[khhh — — — tuning — — — khhh]
+
+[ . . . signal found . . . 12:00 . . . holding . . . ]
+
+SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS
+SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS
+HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH
+HHHHHHHHHSSSSHHHHHHHHHSSSSHHHHH
+
+— — — can't — — — too loud — — —
+
+[low hammer]
+[low hammer]
+[low hammer]
+HISSSSSSSSSSSSSSSSSSSSSSSSSS
+
+...up... up... can you... [slap]
+
+SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS
+SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS
+
+...don't... [static] ...back...
+
+HHHHHHHHHHHHHHHHHHHH — white — HHHHHHHHHHHHHHHH
+
+— rain? no. not rain. [breath / mist / breath / mist]
+— drink the air — drink the air —
+
+[low hammer]
+[mid roar in teeth TT T T T T]
+
+...suck... ...suck... STEP UP... STEP UP...
+
+[water drawing down — rock gasping — kkkkkkkkrrrrrk]
+
+...see? ...see the walls? ...dark... slick...
+...hold... hold... hold...
+
+[SLAP]
+SSSSSSSSSSSSSSSSSSSSSHHHHHHHHHHHH
+
+...sorry... sorry that was loud... I... [laugh? cough? water]
+
+...you hear me after? ...no... hear me BEFORE...
+...put your... forehead... here...
+...here... feel? ...feel me coming... small... small vibration... not falls... me...
+
+...I touch both walls... without stretching... that's how... small...
+
+SSSSSSSSSSSSSSSSSSSSSSSS
+
+...re-cut... re-cut... re-cut...
+[chip... chip... chip... stone on stone]
+...grit on me... grit off me... numb... numb... precise...
+...top stone... don't... don't touch... I measure... thumb-high...
+...foam... when foam touches... bottom stone... step UP...
+
+HHHHHHHHHHHHHHHHHHHHHHHHHHHHH
+[rainbow tearing — ten times a minute — tearing]
+
+...dip— ...shhh... quiet... lull... lull...
+...green... look down... down... down... darker than... should be...
+...quick... hands in... now... NOW...
+
+[splash / wriggle / gulp]
+...cold... mineral... live...
+...mine... [bird shriek KREE KREE KREE] ...his... share... take it... take it...
+
+...seep... drink from... seep... east wall... mouth-hollow in moss... not pool... pool will grip... your stomach...
+
+...ring... ankle... grass... wet... always wet... looped... lean... don't fall... in gyre... keep hands OUT... of gyre... except... lull... except lull...
+
+SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS
+
+...you... soaked?... good... good... let roar... clean you... stop... trying to think... shout to hear... yourself... then stop...
+
+...moth... pulsing... don't eat... moth...
+
+...sleep... behind stones... knees... chin... smaller... hammering is... blanket...
+...what wakes is... quiet... the seconds... between... breaths...
+
+...you clap... I answer... before...
+...you call... I answer... before...
+[listening]
+
+[low hammer]
+[low hammer]
+[HISSSSSSSSSSSSSSSSSSSSSS]
+
+...cloud exhaling... whiteout... whiteout... hold my... [static] ...
+...breathe in... breathe out... in... out...
+
+...you going?... up... to thin... quiet... dry?... ears ringing?...
+
+...I stay... I re-balance... re-stack... slip back... down... down...
+...down and down... darker than... has any right...
+
+SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS
+SSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS
+HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH
+HHHHHHHHH — — — [signal thinning] — — — HHHH
+
+...come back... nine days... cloud... nine days... but noon... noon I...
+...forehead to wall... I'll hear you... an hour before...
+
+[khhh — — — losing — — — khhh]

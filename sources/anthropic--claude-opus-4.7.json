@@ -3,17 +3,18 @@
   "requested_endpoint": "anthropic/claude-opus-4.7",
   "endpoint_granularity": "house-tag",
   "date_first": "2026-04-28",
-  "date_last": "2026-06-03",
-  "texts": 1946,
+  "date_last": "2026-12-03",
+  "texts": 2018,
   "by_type": {
     "location": 270,
     "creature": 270,
     "advisory": 95,
     "regard": 1040,
-    "placement": 271
+    "placement": 271,
+    "transmission": 72
   },
   "evidence_grades": {
-    "event-observed": 1935,
+    "event-observed": 2007,
     "event-correlated": 11
   }
 }

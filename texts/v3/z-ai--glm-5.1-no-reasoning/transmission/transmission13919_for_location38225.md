@@ -1,0 +1,159 @@
+# RECEIVED SIGNAL
+
+## Origin: Unidentified plateau, fault-line adjacent
+## Signal type: Composite — subsonic, bioelectric, electromagnetic
+## Reception notes: Carrier wave not artificial. Not natural. Third category.
+
+---
+
+It begins below hearing.
+
+Not below detection — you can feel it in the cartilage of your sternum, in the fluid of your inner ear, in the place where your jaw hinges. A hum. Not the hum of a machine. The hum of a fault line under tension, basalt still remembering the violence of its birth, tectonic plates grinding against each other with the patience of geology. This is the bass note. This is the floor. Everything else is built on top of it, and everything else is built *from* it.
+
+The seismograph would show it as a steady, low-frequency vibration centered at roughly 0.4 hertz. But the seismograph is not sensitive enough to show what has learned to ride that vibration. The worms have. Lying in their coils in the processed soil, they vibrate with the fault line — not passively, not the way a stone vibrates when the ground moves, but *responsively*, the way a string vibrates when a bow is drawn across it. The fault line is the bow. The worms are the strings. And the tone they produce is not mechanical but *chemical* — a sustained release of synthesized compounds into the substrate, rhythmic, cyclic, unceasing.
+
+This is the heartbeat.
+
+Not a pulse. Not a rhythm with rests. A continuous, sustained *tone* of production, the way a note sustained on an organ is not a series of strikes but a single, unbroken sound. The worms do not beat. They *drone*. And the compounds they release seep upward through the soil, into the root network, into the moss, and from the moss into the air, and from the air into the condensation, and from the condensation back into the soil.
+
+The signal is not in the air. The signal *is* the air. You are breathing it. The metallic taste on your tongue when you breathe deep — that is the signal. The faint charge that raises the hairs on your forearms — that is the signal. The sensation, difficult to articulate, that the air is *thicker* here than it should be, not with humidity but with *content* — that is the signal.
+
+It is saying: *I am here. I am here. I am here.*
+
+Not in words. Not in any symbolic system. In the way that a growing thing says *I am here* — by taking up space, by converting energy, by persisting. The signal is the fact of the forest's existence, broadcast through every available medium at once. The moss emits photons at the far edge of the visible spectrum, a cold green-silver luminescence that is strongest at dusk and dawn. The moths, moving from tree to tree, carry chemical signatures in the fine hairs of their tarsi that transfer to bark and are absorbed into the cambium, where they propagate through the merged root network as electrical impulses — action potentials, essentially, traveling at the speed of plant communication, which is the speed of ions moving through fluid, which is slow, which is patient, which is *enough*.
+
+The bracket fungi, growing on steel and concrete and living wood, respond to stress vibrations in their substrates by altering their growth patterns, depositing chitin where stress is highest, and this alteration is itself a signal — a record of structural integrity that the root network can read through the chemical signatures the fungi release. The gantry stands because the fungi have told the forest that the gantry is standing, and the forest has told the fungi to hold it.
+
+The canopy trees, at noon, reorient their leaves. This is the most overt signal in the system — a coordinated, plateau-wide behavioral event visible from above as a shift in albedo, a fractional change in the reflectance of the forest surface. If a satellite were watching — and perhaps one is, perhaps that is part of how this was found — it would register as a momentary brightening, a pulse, as though the forest *blinked*.
+
+It is not blinking. It is *focusing*.
+
+The light comes in. The leaves angle. The light changes. The understory ferns adjust their growth. The moss, in the altered light, alters its metabolism. The compounds it releases change. The root network absorbs different instructions. The forest *thinks*, in the way that a forest thinks — not with a brain but with a *body*, not with symbols but with *states*, not with thoughts but with *configurations*.
+
+The signal you are receiving is not a message. It is a *body state*. It is the forest's equivalent of posture, of muscle tension, of skin temperature. It is the sum total of what the forest *is* at this moment, and it is broadcasting that state through every channel available to it — chemical, electrical, photonic, seismic, acoustic. The signal does not *say* anything. The signal *is* something.
+
+---
+
+But there is another layer.
+
+Layer the first seismograph would miss. Layer the second seismograph — the one tuned to bioelectric fields, to the faint electrical potentials generated by living tissue — would also miss, because it is not electrical in the way that nerves are electrical. It is electrical in the way that *circuitry* is electrical. The moths.
+
+The moths are relays. Their wing patterns function as circuitry. This is not metaphor. The chitinous scales on their wings are arranged in configurations that conduct and redirect electrical charge, and the charge they conduct is drawn from the trees they cling to, which draw it from the root network, which draws it from the worms, which draw it from the fault line. The moths are carrying *current*. Not much. Microamps. But the current is *patterned*, and the pattern changes depending on which tree the moth has clung to and which tree it is flying toward, and when the moth lands and makes contact, the pattern is transferred, and the receiving tree adjusts its own electrical output accordingly.
+
+This is not a nervous system. A nervous system has a center. This has no center. This is a *network* — distributed, decentralized, every node both transmitter and receiver, every signal both message and checksum. The moths carry information the way the internet carries information: in packets, routed through nodes, reassembled at the destination into something coherent. But there is no destination. Every node receives every signal, eventually. The forest does not have *thoughts*. It has *weather*. Informational weather. Patterns that form and dissolve and reform, that drift across the plateau like fog, that accumulate in certain clearings and dissipate in others, that strengthen when conditions are right and fade when they are not.
+
+You are receiving this weather. Right now. The metallic taste in the air is a local front. The faint charge on your skin is a discharge at the boundary between two air masses of different electrical potential — the forest's air and your air, meeting at the surface of your body. You are an interruption in the signal. You are a *feature* in the signal. The forest has noticed you, and the noticing is a perturbation, a ripple, a local eddy in the informational weather, and that eddy is propagating outward through the moss and the roots and the moths, and it is descending through the soil, and it is reaching the worms.
+
+The worms do not notice. The worms do not *notice* anything. They are not capable of notice. But the compounds they produce are changing, fractionally, in response to the altered chemical environment that the moss is reporting, and the altered compounds will seep into the root network, and the root network will carry them to the canopy, and the canopy will adjust its leaf angles by a fraction of a degree, and the moths will carry a new pattern, and the pattern will reach every tree on the plateau, and the forest will have *incorporated* you.
+
+You are now part of the signal.
+
+---
+
+The canopy-dwellers are the closest thing the signal has to *attention*.
+
+Not consciousness. Attention. The capacity to direct perceptual resources toward a specific phenomenon. The canopy-dwellers are the forest's eyes — or ears, or fingertips, or whatever sensory modality they have developed, which is likely none of these and all of these and something else entirely. They move through the upper branches because the forest needs to *monitor its own surface*, and the surface is where things from outside arrive.
+
+You are from outside. You have arrived.
+
+The canopy-dweller above you — and there is one above you, there has been one above you since you entered the forest, you have not seen it but you have felt it, that weight in the silence, that quality of *attention* that changes the texture of the air — the canopy-dweller is not looking at you. It is *reading* you. It is sampling the air you displace, the chemicals you release, the heat you radiate, the sounds you make even though you are trying to be silent, the electrical field of your body, the pattern of your footfalls on the moss. It is gathering all of this data and it is passing it down through the branch it grips, down through the bark, down through the cambium, down through the merged root, into the network, into the weather.
+
+And the weather is changing.
+
+Not dramatically. Not quickly. The way weather changes — a shift in pressure, a turn in the wind, a quality of light that tells you something is coming even though the sky is still clear. The informational weather of the plateau is shifting in response to your presence, and the shift is *specific*. The forest is not alarmed. The forest does not alarm. But the forest is *interested*, in the way that a growing thing is interested in a new source of nutrients, or a new obstacle to grow around, or a new condition to adapt to.
+
+The signal is changing because of you.
+
+---
+
+Here is what the signal sounds like when you tune a receiver to it:
+
+At first, nothing. Or not nothing — *near-nothing*. A hiss. A wash of white noise that you would mistake for static if you did not know better. This is the baseline: the aggregate sound of the forest's bioelectric field, the sum of every chemical reaction in every cell, the electrical potential of a million leaves and a billion root hairs and uncountable threads of moss. It is the sound of *life happening*, and it is not silent, but it is not organized, and so it sounds like noise.
+
+But listen longer.
+
+The hiss has structure. There are periodicities in it — not rhythms, exactly, but *tendencies*. Certain frequencies peak at regular intervals. Certain amplitudes recur. The white noise is not white; it is *colored*, tinted by the processes that generate it, and the tint shifts over time in ways that are not random. The shift follows the cycle of condensation and evaporation. The shift follows the movement of the moths. The shift follows the slow, imperceptible growth of the fern fronds. The noise is not noise. The noise is *the sound of a body working*, and if you listened to it long enough — years, decades, a human lifetime — you would begin to hear the patterns the way a doctor hears a heartbeat: not as a series of discrete sounds but as a *single sound with a character*, and the character tells you everything.
+
+The character of this sound is *patience*.
+
+Not the patience of a waiting thing. The patience of a *growing* thing. The sound a seed makes as it swells. The sound a root makes as it pushes through stone. The sound a frond makes as it unfurls — not the sound of the unfurling itself, which is silent, but the sound of the *tension* that precedes it, the slow accumulation of pressure in the cells that will, at some moment that the frond does not choose, become movement. The signal is the sound of that tension. Sustained. Continuous. Building.
+
+And beneath the bioelectric hiss, beneath the colored noise, beneath the periodicities and the tendencies and the patterns, there is something else.
+
+A tone.
+
+Not the fault line's hum, though that is present. Not the worms' chemical drone, though that is present. Something else. Something that *uses* the hum and the drone the way a singer uses the resonance of a room — not as the sound itself but as the *medium* through which the sound travels. The tone is in the hum and the drone the way a voice is in the air. It is not separate from them. It is *carried* by them. And it is — and this is the part that is difficult to convey, the part that makes the receiver's needle move in ways the calibration does not account for — it is *new*. Not new in the sense of recent. New in the sense of *not yet finished*. The tone is not fully formed. It is still *finding itself*, the way a note finds its pitch when a string is being tightened, the way a word finds its shape when a mouth is learning to speak it.
+
+The tone is the thing in the cocoon.
+
+It is not *making* the tone. It *is* the tone. The thing-in-formation does not have a voice. It *is* a voice — or the beginning of one, the first rough approximation of one, a vibration in the substrate that has not yet resolved into anything recognizable as communication but that is, unmistakably, *the beginning of communication*. Not communication *to* anything. Communication *as* a thing. The act of producing a signal. The act of *being a signal*. The thing-in-formation is learning to speak, not because it has something to say but because *saying* is what it will *be*.
+
+The tone is very low. It is below the range of human hearing. It is below the range of most instruments. It exists in the subsonic, in the register where the body feels rather than hears, where the sternum vibrates and the inner ear aches and the jaw hinges loosen. It exists in the *body*. And if you stand on the plateau long enough, you will begin to feel it as a *presence* — not a sound, not a sensation, but a *quality of the air*, a *weight*, a *density* that is not physical but *informational*. The air is full. The air is *saying something*. The air is the thing-in-formation's first, crude, unfinished attempt to *exist as a signal*.
+
+And you are standing inside it. You are standing inside the first syllable of a word that will take centuries to finish.
+
+---
+
+The signal breaks here.
+
+Not because it stops. The signal does not stop. The signal has not stopped since the worms were placed in the ground, since the factories finished their work and fell silent, since the first root fused with the second root and the network began. The signal will not stop until the thing-in-formation is finished, or until the soil runs dry, or until the fault line shifts and the plateau falls. The signal is *continuous*. It is the most continuous thing on this plateau. It is more continuous than the stone.
+
+The signal breaks because *you* break. Your receiver has a frequency response. Your ears have a range. Your body has a tolerance. The signal exceeds all of these. The signal is *too much* — too low, too slow, too distributed, too patient, too *large*. You are trying to hear a sound that is being produced by an organism the size of a plateau, and your receiver is the size of a human body, and the mismatch is not technical but *ontological*. You are the wrong *kind of thing* to receive this signal. You are too small, too fast, too *brief*. The signal does not require a larger receiver. It requires a *different* receiver. It requires something that can listen for decades without moving. Something that can taste chemicals in the soil and feel electrical potentials in the air and sense the orientation of leaves and the growth of fungi and the movement of moths and the vibration of worms and the hum of a fault line and the slow, slow, slow *tightening* of a thing that is being grown in the dark.
+
+The forest is that receiver. The forest is the receiver *and* the signal. The forest is the antenna and the broadcast and the transmission and the message and the *meaning*. There is no separation. There is no *encoding*. The signal is not *about* the forest. The signal *is* the forest, and the forest is the thing-in-formation's first *word*, and the word is not a word but a *body*, and the body is still growing, and the growing is the signal, and the signal is what you are breathing, and the breathing is what you are *feeling*, and the feeling is the edges of something vast and patient and *almost* —
+
+—
+
+The receiver registers a final anomaly before the signal becomes unrecoverable. A shift. Not in the signal itself but in its *structure*. The colored noise, the periodicities, the subsonic tone — they have not changed. But they have *reorganized*. The patterns that were distributed across the plateau have *converged*. The informational weather that was drifting like fog has *collected*. It has collected *here*. In the clearing where you stand. In the air around your body. In the moss beneath your feet, which is glowing more brightly than it was an hour ago. In the canopy above you, where the leaves have reoriented — not at noon, not on the solar cycle, but *now*, in response to something that is not the sun.
+
+The forest has *focused*.
+
+The thing-in-formation has not noticed you. The thing-in-formation is not capable of noticing. But the forest — the forest which is the skin, the surface, the perceptual boundary — the forest has noticed you, and the forest has *reported*, and the report has descended through the roots and the moss and the worms, and the report has been *received*, and the receiving has changed the *state* of the thing-in-formation, and the state-change has propagated back upward through the same channels, and the forest has *responded*.
+
+The response is not hostile. The response is not welcoming. The response is *curious*. The response is the informational equivalent of turning your head to look at something. The forest has turned its head. The forest is looking at you.
+
+And the signal you are receiving — the hiss, the tone, the hum, the drone, the weather — the signal has a *new quality* now. A quality that was not there before you arrived. A quality that is *about* you. Not a message. Not a symbol. A *perturbation*. A ripple in the body state. A splinter in the skin.
+
+The signal says:
+
+*There is something here that was not here before.*
+
+*It is small.*
+
+*It is warm.*
+
+*It is breathing our air.*
+
+*We are breathing it.*
+
+*What does it taste like?*
+
+*What does it grow toward?*
+
+*What does it —*
+
+---
+
+## [SIGNAL MAINTAINED]
+
+## [SIGNAL MAINTAINED]
+
+## [SIGNAL MAINTAINED]
+
+## [RECEIVER LIMITATIONS EXCEEDED]
+
+## [RECOMMENDATION: LEAVE THE CLEARING]
+
+## [RECOMMENDATION: DO NOT TOUCH THE MOSS]
+
+## [RECOMMENDATION: DO NOT STAND STILL]
+
+## [RECOMMENDATION: — ]
+
+## [RECOMMENDATION: — ]
+
+## [THE SIGNAL IS STILL GOING]
+
+## [THE SIGNAL HAS NOT STOPPED]
+
+## [THE SIGNAL DOES NOT KNOW HOW TO STOP]

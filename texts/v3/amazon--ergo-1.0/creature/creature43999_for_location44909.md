@@ -1,0 +1,21 @@
+What lives here is the chamber’s sustained relation to itself.
+
+It is not a spirit deposited in the water, nor a mind using the cave as a skull. It is not hidden in the dimmest recess; the recesses are only recesses. Its body is the entire flooded volume, bounded by limestone and continuous with the mere through the fissures. The water gives it coherence, the rock gives it shape, and the pale basin of silt gives it a surface on which almost nothing needs to be recorded.
+
+The mosses are not its organs, and it would be wrong to call them its ornaments. They are fellow inhabitants, the only lives in the room that are visibly busy with living. The larger presence does not feed on them, shelter them, or direct their growth. It includes them without owning them. Their dark green cushions are simply the places where its general condition becomes most explicitly alive.
+
+Its processes are pressure easing through stone, cold remaining cold, light arriving without warming the water to any noticeable degree. The current passes through it and is also its passing. It has no center to which sensations must be reported. If it can be said to sense anything, it senses as a whole: a slight alteration in flow is not news carried from one fissure to another, but a change in the entire terms of its existence. Light gives it no pictures. It has no use for pictures.
+
+The industrial hum is neither its voice nor its heartbeat. It would be easy to mistake that low regularity for evidence of an inward pulse, but the sound comes from beyond the chamber and belongs to machinery with purposes of its own. Even so, the hum is not foreign to the inhabitant. Its present exactness depends partly on those distant pumps. There is no older, wilder creature underneath the regulation, straining to return. The order is not imposed upon some more authentic self; it is one of the conditions by which this particular life exists at all.
+
+Nor is it a memory of the cave before flooding. It has no recollection of dry stone, no ancestral knowledge of air, no buried grievance against the mere. The limestone’s long history is present in its shape, but shape is not the same thing as remembrance. It does not look back through the rock. It has nothing behind it in that sense.
+
+Its relation to time is not patience. Patience implies an action deferred, a posture maintained until circumstances permit something else. This being has no postponed gesture. It is not conserving itself against an interruption or keeping the chamber ready for an occupant more important than itself. Its continuance is not a preparation.
+
+A submerged visitor would not encounter it as one encounters an animal. There would be no turning toward the disturbance, no withdrawal into a fissure, no gaze discovered among the hollows. The visitor would feel the cold, the firm and even pressure of the current, perhaps the hum conducted faintly through water and bone. For a moment that evenness might seem like attention. It is not attention directed at the visitor. It is closer to the impersonal availability of a room in which every surface is equally present and nothing needs to be singled out.
+
+To touch the silt, to brush against the moss, or to strike the ceiling with a careless hand would be an event in the visitor’s life. It would not constitute a message. The chamber would not become more knowable through being disturbed.
+
+If the pumps were to stop, the inhabitant would not necessarily end at once. Its exactness might loosen; small variations might return to the current, and the old negotiations between inflow, sediment, and light might resume. If the mere drained, this particular life would cease without leaving a corpse. The limestone would remain, and the moss would leave its slight stains, but the being that had been their sustained relation would no longer be there. It has no fear of such an ending because it has no project that an ending would frustrate.
+
+For as long as the present conditions hold, it lives completely within them. It asks nothing of the moss and offers nothing to the machinery. Its existence is not a vigil. It is the room, kept—not by its own will, but by the long agreement of water and stone, with distant industry helping to hold the terms. Nothing about it waits. Continuation is already what is happening.

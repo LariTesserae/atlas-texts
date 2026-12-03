@@ -1,0 +1,146 @@
+[ 0.000 — 0.007 kHz // INDUCTION LOOP OPEN // PEAK SENSITIVITY: GROUND COUPLING ]
+
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+
+*thrummmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm*
+*mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm*
+
+(seismic register: 7.02 Hz steady, zero drift, zero decay)
+
+*mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm*
+
+...hssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss...
+...sssssssssssssssss—*chck*—ssssssssssssssssssssssssssssssssssssssss...
+(saline shear over zero-gauge edge; fluid density: 1.18; continuous sheet)
+
+*thrummmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm*
+
+...*whufff*...
+
+...*whuuuufff*...
+
+...*ssssshhh-KLAT*...
+
+...*whufff*... (distant, multiplied by twelve thousand, unsynchronized, phasing)
+...*whuuu-oouufff*...
+...*whuuu-oouufff*...
+...*whuuu-oouufff*...
+
+[CARRIER MODULATION DETECTED: CAPACITIVE LOAD ACROSS SUB-CARRIER 440]
+[UNRESOLVED BIOMASS DAMPING ON EXPANSION SEAM 09 THROUGH 84]
+
+*thrum-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m*
+
+...*click*... *click*... *clatter*... *click*...
+(carborundum on fullerene; ten thousand points dragging; non-skid, non-catch, scrape-peel-roll)
+...*tock*... *tock*...
+...*shhhhh-glissss-sssshh*...
+(tallow displacement. four hundred kilograms of cold grease pressed through a twelve-centimeter bottleneck between tier-risers)
+
+...*whufff*...
+...*whuuu-oouufff*... (spiracle vent: left flank)
+...*phhh-TSSSsssss*... (spiracle vent: right flank, clearing brine-crust)
+
+...*TONG*...
+(structural pylon ringing; load-slip; an animal has settled; hide shearing against fresh 90-degree composite angle; tissue yields, pylon does not)
+
+*thrummmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm*
+*mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm*
+
+[ACOUSTIC SPILL: DRAINAGE TROUGH C-PRIME]
+*glog-glog-glog-glog-glog-glog-SHUUUUUURRRRRRRR*
+*SHUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU*
+*UUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUU*
+(eight thousand liters per second, laminar, uninterrupted, falling four tiers without break until null-boundary)
+
+...*vrrrrrrr-oom*...
+(null-field grab: water suspended; shear-frequency climbing from 60 Hz to 1.4 kHz; ribbon quivering; air thinning)
+...*vrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr*...
+...*SPLASH-COLLAPSE*...
+(mass impact: forty carcasses taking the drop-wash across the dorsal fat; hollow, drum-like impact: *thud-thud-thud-thud-thud-thud*)
+
+...*GROOOO-UHHH*...
+(sub-laryngeal register; fundamental at 18 Hz, third harmonic at 54 Hz rattling the receiver casing)
+...*GROOOO-UHHH*...
+...*GROOOO-UHHH*...
+(response from the third tier down; response from the gut-ducts; copper-thick blood sloshing in three-chambered pericardium; heavy, slow, systolic: *thump* ... ... ... ... *thump* ... ... ... ... *thump*)
+
+*thrummmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm*
+
+[HIGH-IMPEDANCE ARTIFACT // SUSPENDED FILAMENT HARMONICS]
+*zzzzzzzzzzzzzzzzz-ing*
+*zzzzzzzzzzzzzzzzz-ing*
+(vulcanized keratin anchors in contraction; monofilament lines strummed by 40-knot updraft from the trench below)
+*singgggg-ting-ting*
+(ammonia droplet caught; reel-in rate: four millimeters per minute; wet hitch; wet hitch)
+*zzzzzzzzzzzzzzzzz-ing*
+
+...*clack-clack-clack-clack-clack-clack*...
+...*clack-clack-clack-clack*...
+(blind mandibles tasting cold salt-wash; tasting the runoff of the one ahead; tasting the dead one being leveled into flagstone four paces north)
+
+...*crack*...
+(cartilage basket yielding under the crawl)
+...*shulllk*...
+(intestinal nitrogen whistling out through the rent hide; three atmospheres venting into the wet wool fog: *fffffffffffffffffffffffffft*)
+...*squelch*...
+...*click*... *click*... *click*...
+(the crawl continues; thousand-claw advance; step-rise; step-rise; five centimeters of lift per terrace; twenty-eight hours to crest tier two)
+
+*thrummmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm*
+*mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm*
+
+[LOW-FREQUENCY TRANSDUCER SATURATION // GUTTER BED]
+*grrrrr-rrrr-rrrr-rrrr-rrrr-ch-ch-ch-ch-ch*
+(scrapers in the zero-gauge channel; diamond-grit rings scouring the magnetic precipitate; iron-sand entering gizzards; metal teeth on extruded carbon floor)
+*grrrrr-rrrr-rrrr-rrrr-rrrr-ch-ch-ch-ch-ch*
+*ch-ch-ch-ch-ch-ch-ch-ch-ch-ch-ch-ch-ch-ch-ch-ch*
+
+...*tink*...
+...*clatter*...
+...*tock-tock-tock-tock-tock-tock-tock-tock*...
+...*tock-tock-tock-tock*...
+...*tock*...
+(egg pod released in the dead angle; barrel-sized leathery mass descending terrace stair C; forty-four impacts; hollow, wet bounce; wedging in the grate; submerged; cure-cycle one of three initiated)
+
+...*whufff*...
+...*whufff*...
+...*whufff*...
+...*whuuu-oouufff*...
+
+(respiration ceiling reached; humidity: 100%; suspended lipid density: 14 mg/m³; transmission medium thickening from vapor to slurry)
+
+*thrum-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m*
+*thrum-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m-m*
+
+...*shk-shk-shk*... (crawlers falling off the bull's hip; fifty carborundum coins dropping into the slick; washed down; legs finding the gutter lip; scuttle-scuttle-scuttle; upward again)
+
+*thrummmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm*
+
+...*GROOOO-UHHH*...
+...*GROOOO-UHHH*...
+...*GROOOO-UHHH*...
+...*GROOOO-UHHH*...
+...*GROOOO-UHHH*...
+
+(no echo; surfaces too wet to reflect; sound dies directly into the blubber of the next neighbor; flank to flank; infinite attenuation through tallow)
+
+*thrummmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm*
+
+...*click*...
+...*clack*...
+...*slide*...
+
+...*whufff*...
+
+...*thump*... ... ... ... *thump*... ... ... ... *thump*...
+
+*thrummmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm*
+*mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm*
+*mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm*
+*mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm*
+[SIGNAL PERSISTS WITHOUT DEVIATION]
+[CARRIER LOCKED]
+[7.02 Hz]
+*mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm*

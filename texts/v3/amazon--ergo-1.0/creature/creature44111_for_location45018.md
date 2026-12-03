@@ -1,0 +1,21 @@
+No separate guardian is needed. The Weeping Shelf is already occupied.
+
+What lives there is the continuity of the place: rain taken into the mountain, warmth held in the rock, water returning out of season, roots entering the spaces that water has opened, leaves falling into moss, moss becoming the dark ground from which more leaves arise. It has a body, though not a bounded one. At any moment, most of it is elsewhere—inside the cliffs, in last year’s rain, in the slow pressure of a root, in water moving through some passage too narrow to admit light.
+
+The pool is not its heart, exactly, but it is where its life gathers most visibly. The waterfall is not its voice, though that is where visitors would be most likely to imagine one. When wind draws a low note from the slot, it is not speaking. It is simply full of passages.
+
+Its movements are the movements of return. A storm crosses the shelf and vanishes; days or months later, the cliffs begin to shine. This delay is not reluctance, and the eventual seepage is not generosity. They are the rhythm by which the inhabitant lives, as breathing is for other creatures. It takes in suddenly and gives back gradually. What looks like weeping is only the small visible portion of an immense, hidden circulation.
+
+The separate trees are its longest gestures. Each begins where a fissure permits it and spends centuries dividing over stone, entering the mountain without ever leaving the shelf. Between them, the open sedge and wet gravel are as much a part of the life as the crowded islands of fern. Nothing is required to fill every space. The inhabitant does not prosper by increase alone; it prospers by giving each rooted thing room enough to become entirely itself.
+
+It is aware, if awareness is the right word, through differences: wet rock against dry, pressure easing behind a joint, the sudden coolness of a shadow, the minute loosening that precedes a tree’s fall. A bird crossing overhead means almost nothing to it. The pale salamander beneath the stone is not its messenger or its miniature. It is an independent life, with its own small hungers and alarms, made possible by a dampness that persists because the greater life is slow.
+
+Nor is the inhabitant a maker. The sharp flakes, the strong bark, the branch that fits a hand are not tools it has neglected to use. They belong to another order of possibility. A person might camp there for a night and leave almost no mark; a person might stay for years and discover how patiently the place resists permanence. A wall would not offend it. Given time, peat would soften beneath the stones, roots would thicken in the joints, and each piece would be returned to its own hollow. This would not be punishment. It would be the continuation of an older habit.
+
+Its rare violences are also slow. When a tree finally goes over, the sound may be startling, but the event itself has been prepared for longer than a human life. The roots lift one patch of moss. The trunk lies across a channel. Water finds a slightly different way around it. Ferns take the opened light. By the time the wood has softened, the space is no longer empty, and the fall has become another route by which the shelf feeds itself.
+
+It is not lonely. Loneliness would require it to imagine some other place where it might be more complete. It is not waiting, either, though visitors often feel that the basin must be waiting for weather, or evening, or them. Its attention, such as it is, remains occupied with what is already happening: a leaf filling, a seep narrowing, decay advancing almost imperceptibly through buried wood.
+
+It will not live forever. Someday the hidden routes may close, or the water may find a lower and easier path. Its death would not announce itself with a final roar. The fall would diminish. The tepid seeps would cool. Moss would cease darkening from the roots upward. For a while the trees would remain green above ground that was slowly becoming only ground, and then they too would stand as separate things.
+
+Until then, the shelf has no need of a spirit in addition to itself. Its inhabitant is a patience with roots, a memory with water moving through it. Its whole occupation is to receive what falls, keep it longer than seems possible, and return it changed.

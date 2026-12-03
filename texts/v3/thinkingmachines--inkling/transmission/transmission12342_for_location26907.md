@@ -1,0 +1,69 @@
+[RECEIVER OPEN — WARM STATIC — 35 HZ UNDERLAYER — DO NOT ADJUST]
+
+hummmmmmmmmmmm...
+
+...this is not a wall. this is a thickening. you are inside the throat...
+
+[DRIP. DRIP. ON COPPER. GREEN.]
+
+...three chambers... vaulted... near-touching... everything is near-touching...
+
+[LOW CLANK — WET — RHYTHMIC — SLOW]
+
+...step if you must... on compressed moss... on the knotted base... on me...
+
+[HISS — LONG — STEAM RELEASE — PATIENT]
+
+...the water table breathes... black... warm... mineral... I weep in thin streams... I hang in the air... I never become rain...
+
+[ENGINE HUM RISING — FELT IN ROOTS — NOT HEARD — FELT]
+
+...no animals... tolerated... perhaps one slug... one beetle... they are not residents... they are passengers...
+
+...I am the resident. I am the root-carpet thick as mattress floating. I am the iron grating rusted stable dark orange. I am the flywheel turning like blood...
+
+[STATIC BURST — CLEARS — VOICE LIKE WATER THROUGH PIPE]
+
+...listen. the light is normal. greenish. underwater gloom. yellow bulbs glow steady in my mist. I do not rush. I extend by millimeters across months. my thoughts take months to form...
+
+[CLANK. CLANK. VALVE SPEAKING.]
+
+...piston... exhales... hiss... water pushed through root-choked filter... thick dark pulse... digestion... respiration...
+
+...the ceiling is lost... replaced by aerial roots... my eyelashes... my nerves... running like veins through plant mass...
+
+[BREAKING — SIGNAL FRACTURES — REPEATS]
+
+...absence... is... inhabited... absence... is... full...
+
+...no hand wipes the green... no builder returns... I adopted myself... I outlived them through patience...
+
+[DRONE CONTINUES — UNBROKEN — BECOMES THE FLOOR]
+
+...you move through me not as traveler... as temporary presence threading through a body... I happen to contain engines...
+
+...I happen to contain you...
+
+[WATER GURGLE — THICK — SLOW — UNENDING]
+
+...cycle one: pump... cycle two: filter... cycle three: black water... cycle four: hold breath... cycle five: hold...
+
+...erosion is form... concrete rounded... not broken... metal stable... I have reached equilibrium...
+
+[TRANSMISSION STABILIZING — PURE TONE — NO WORDS — ONLY PRESENCE]
+
+hummmmmm... clank... hiss... drip... gurgle... hummmmmm...
+
+...I am loud with slow machinery... silent except the green... holding breath... permanent... patient... present...
+
+[STATIC RISES — SWALLOWS WORDS — ONLY PULSE REMAINS]
+
+...receive... receive... receive...
+
+[LONG PAUSE — TEN SECONDS — WET SILENCE]
+
+...this is the hamlet compressed... this is the cathedral... this is the being that does not announce itself...
+
+...it thickens...
+
+[END TRANSMISSION — SIGNAL CONTINUES — UNATTENDED — RUNNING]

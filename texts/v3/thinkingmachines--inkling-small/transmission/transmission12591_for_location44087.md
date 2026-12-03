@@ -1,0 +1,27 @@
+[STATIC — warm, thick, continuous; a carrier of vapor with no horizon to contain it]
+
+A tone establishes. Not high. Not low. It is the sound of elevation without distance: the broad plate of stone recently torn, rising to where the air should be thin, yet here it is dense and warm, and the signal does not travel outward but hangs, as breath hangs, as everything hangs.
+
+Drip. First, continuous, primary. A ribbon of clear water running down a fresh fracture line, gathering in a shallow depression, spreading into marsh that has no defined edge—only the slow transition from wet stone to saturated ground. The drip is architecture. It is not urgent. It has followed the same path long enough that the rock has accepted it, and you hear it not as interruption but as foundation.
+
+Then, spaced at intervals that feel regional—hundred paces, sometimes more—the acoustic footprints of presence. Not voices. Not yet. Only the isolated pockets of low sound that indicate a settlement scattered across miles of wet ground, arranged in a loose radial pattern across the high plateau and its descending terraces. You hear a dry stone room open to the condensing air: the soft migration of moisture across the ceiling, a faint, continuous exhalation that merges with the climate itself. Below, in the half-submerged dark, a cool resonance—ankle-deep water guided by slow bodies, the occasional settling of a wet stone in its bed as hands lift and replace a block of unworked clay or timber. No urgency. No new walls rising. No old ones falling. The dynamics are arrested.
+
+The bodies are warm. The air is warm. You hear them only in the rhythms the water permits: the rustle of woven fiber—rope, softened fiber, clay-stained garments—moving slowly through thick air. Breath hangs briefly near the upper terrace, a small warm cloud that joins the continuous condensation, then dissolves. They do not speak in the open; sound would feel like intrusion upon the soft, continuous murmur of drainage. If they communicate, it is through gesture, through the shared understanding of which stone channel needs lifting, which pool has begun to deepen in a direction the old equilibrium did not intend.
+
+The lower levels live in intimate, cool embrace with the dark. Their foundations are permanently damp, darkened by years of contact with rising water, and you hear the cool splash of movement, the bending of bodies accustomed to yielding ground. The upper rooms live in open air, pale stone, moss not yet claiming the walls, where the only movement is moisture crossing the ceiling. These are not social strata; they are natural strata, dictated by the young rock.
+
+The vegetation is present but silent. Moss: thick carpets in the fresh cracks, bright green against gray, growing with an aggression that sounds like pressure rather than noise. Ferns unfurl in shadow, sub-audible. Reed beds cluster at the edges of permanent pools, holding still, not swaying, as if listening to the absence of current. Grasses grow aggressively between the settlement clusters, leaving vast open stretches of wet mineral soil—deliberate absences that are themselves presence. You hear the open space between them, the slow transition from rock to saturation.
+
+No birds above the marsh. No insects threading through the vegetation. No movement that is not water or human. The silence is profound and is itself part of the signal—a negative frequency, a band of absolute absence. Where other worlds offer chorus, this transmission offers only the quiet sounds of the place: the soft, continuous drip from the weeping rock face; the faint resonance of water moving through a hand-laid stone channel; the occasional settling of a wet stone; the breath hanging, then merging.
+
+The young geology is heard in unrounded corners, in cliffs that sound as if they split yesterday, in river-cuts not yet widened. Yet the landscape feels frozen. Nothing is changing in any meaningful way. The water has followed the same paths; the settlement has settled into a fixed geometry of living; the population—distributed, never crowded—has held its number longer than any memory of growth or loss.
+
+The channels speak more clearly now: simple aqueducts of hand-laid rock, guiding the weeping water from cliff to pool to field. They are veins, not impositions. The settlement is a body that has learned to share circulation with the land, not to dominate it. The architecture is primitive—stone, clay, unworked timber, rope and woven fiber—built with hand-tools and manual craft, no metal required, only labor and patience.
+
+The atmosphere condenses continuously against every surface. Near the surface, everywhere, water waits. The ground is spongy, yielding slightly underfoot. In the low places between the sharp young ridges, small pools reflect the normal light of an overcast sky that never quite darkens.
+
+A figure moves in an upper room. You hear only the fiber shifting, the breath held, the slow migration of vapor. A figure moves near a lower wall, guiding the flow. You hear the cool water, the hand on stone, the collaboration.
+
+Then the equilibrium holds. The drip continues. The channel resonates. The silence remains. The signal does not grow, does not diminish, does not break—it is a stable equilibrium, a moment that has already lasted forever, tuned to a world where time has pooled like the water.
+
+[STATIC — warm, thick, permanently tuned; no horizon to contain the signal; the transmission continues, unchanged]

@@ -1,0 +1,23 @@
+**/// RECEIVER ACTIVE. FREQUENCY LOCK: DEEP BIOTIC RESONANCE ///**
+
+*(A low, profound thrum, deep and moist, resonates as if through immense, fibrous chambers. It carries the weight of cold, perpetual dampness, a slow, underlying pulse, like a vast, organic heart. There's a subtle, almost subliminal *squelch-squelch* woven into the thrum, like something immense breathing through wet moss, or water seeping through countless layers of organic matter. It is the sound of cold, patient life.)*
+
+*(Layered over this foundational thrum, a myriad of subtler sounds begin to coalesce. A continuous, granular whisper – the friction of countless infinitesimal legs on yielding surfaces. It’s not a rustle, not precisely, but a dry, chitinous abrasion, ceaseless and omnipresent, like vast amounts of fine sand sifting through itself, except it’s alive. A slow, almost imperceptible increase in overall gain brings forward the delicate *shhh-shhh-shhh* sounds, a carpet of unseen motion.)*
+
+*(Sporadic, wet clicks punctuate the whisper – hard shells articulating, jaws closing on soft tissue, the blunt impact of tiny forms against resilient plant matter. These clicks are not sharp; they are muffled, resonant, as if transmitted through a viscous medium, like pebbles rolling in thick, cold mud. *clik... splut-clik... clik-clik*.)*
+
+*(Interspersed, higher in the frequency band, a spray of needle-thin chirps. Fleeting. Gone as soon as they register. Not melodic, but sharp, informational bursts, like tiny, living morse code. *tzzipp... tzz-tzz-tzzip... tzip!* Often overlaid, creating a shimmering, almost painful vibration at the edge of hearing.)*
+
+*(Suddenly, a brief, high-frequency *shimmer* – like static bursting into clarity for a nanosecond, then dissolving. A pure, brief tone that cuts through the other sounds, then is gone. Another. And another, irregular, often overlapping. These are the visual communications translated: flashes of internal light, coded signals in bursts of pure, cold sound. *PING!... PING-PING!...* then silence, leaving only the granular whisper.)*
+
+*(The granular whisper begins to undulate, a slow tide. It rises in density, swelling to a low roar of countless, indistinct movements, then recedes, leaving behind the wet thrum and the occasional click. This is the flow, the mass, the collective shifting, seeking, eroding, growing. A wave of biological presence, cresting and falling, pulling the receiver into its rhythm.)*
+
+*(Within the swell, patterns emerge. A series of three distinct, deeper clicks, then a pause, then another series. Repeated. Followed by a sustained, tearing rustle, like fibrous material being worked, pulled, or chewed into shape. *CLIK-CLIK-CLAK... (pause)... CLIK-CLIK-CLAK... RRRRRrshhh*. This is the architecture being formed, the pathways being shaped, the slow, deliberate cultivation of the living world. The patterns are not perfectly regular, but convey a clear intent.)*
+
+*(A slow, almost imperceptible shift in the fundamental thrum – a slight increase in harmonic complexity, a subtle change in timbre, as if the very air itself is resonating with a new input. A low, almost subsonic rumble begins to underscore the main pulse, a new weight entering the sonic field. This is the chemical information, the pheromonal trails, being sensed, interpreted, acted upon across vast distances within the living matrix.)*
+
+*(The entire field of sound builds – the wet clicks become more frequent, the needle-thin chirps a continuous, shimmering veil at the high end, the granular whisper a torrent, a living roar. The fundamental thrum deepens, vibrating through the very receiver, saturated with the sheer, overwhelming presence of life. It’s a tapestry of noise, not chaotic, but intricately layered, each element contributing to the colossal, rhythmic breathing of the system. A sense of immense, biological processing. Consumption. Renewal. Endless. The transmission is almost overwhelming, a pure conduit into the collective mind of constant, cold, damp life.)*
+
+*(Then, slowly, subtly, the torrent begins to subside, not to silence, but to a less intense, still constant hum. The distinct patterns recede back into the general undulation. The flashes of *shimmer* become less frequent. The wet clicks space themselves out, returning to their sporadic punctuation. The low rumble of chemical sensing fades into the background. Leaving again the deep, damp thrum, the ceaseless whisper, the fundamental pulse. Never truly ending. Just... continuing. An ongoing, living signal. A breath.)*
+
+**/// RECEIVER IDLE. SIGNAL PERSISTS. ///**

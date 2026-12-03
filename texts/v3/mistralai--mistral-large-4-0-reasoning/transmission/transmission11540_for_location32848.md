@@ -1,0 +1,105 @@
+[receiver log // ch-7 // auto-record]
+[probe descending. no stairs. a slow, wet squeeze.]
+[depth −12m … −40m … −63m]
+[contact with shallow lake. knee-deep. fed from somewhere deeper that never dries]
+[water mineral-saturated. temp 0.6. humidity absolute]
+[copper and wet stone. noted for the record, though the receiver cannot taste]
+[listening—]
+
+[the weep comes first. not dripping — dripping would be dynamic, intermittent, alive. the receiver has catalogued dripping before. this is not that. this is continuous, featureless, patient. ten thousand years of seepage. the stone is worn glass-smooth. erosion settled. the walls as soft as they will ever be.]
+
+[carrier acquired]
+[freq 27.31 hz — sub-bass. below clear hearing. felt in sternum and teeth]
+[dynamic range 0.4 db. the instrument suspects its own sensor]
+[distortion: saturated. the note contains itself]
+[to a surface ear this would be a scream. here it is baseline. silence. the frequency at which their hearts beat]
+[encoding below — lowercase o = carrier. UPPERCASE O = amplitude event: a tap, a press. stone conducts. the entire cavern is the transmitter. the message is pressure.]
+
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooOooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+
+[one knock against limestone.]
+
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooOOOOOOOOOoooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+
+[sustained pressure. a palm flat against quartz.]
+
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+   iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii
+[the note rings at its own ceiling. so saturated it is pressure, not noise.]
+
+[imaging: figures on sagging walkways. pale, damp, translucent — the blue-grey glow of the lower walls showing through their shoulders. eyeless. palms pressed to limestone. tapping.]
+
+ooooooooooooooooooooooooooooooooooooooooooooOooOooOOoooooooooooooooooooooooooooooo
+[signature A. a self. they have no name for themselves — the pattern is the name.]
+
+ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooOooooOOoooooooo
+[signature B. presence confirmed. touch.]
+
+ooooooooooooooooooooooooooooooooooooooooooOooOooOOoooooooooooooooooooooooooooooooo
+[signature A again. the pattern repeats exactly. identity is the pattern.]
+
+ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooOooO
+[smaller amplitude. a child, learning to tap before learning to walk. a small damp hand against the wall.]
+
+ooooooooooooooooooooooooOOooooooooooOoooooooooOOOOooooooooooooooooooOooooooooOOoooooo
+[gloss: unknown. a story? a warning? a lullaby? the carrier never shifts, so meaning rides only in the pressure. the receiver can feel the rhythm but not the grammar.]
+
+[speech is impossible here]
+[no —]
+[absent. there are no words in this transmission. never were. a word would be a shift in frequency. nothing shifts.]
+[heartbeat detected at carrier frequency]
+[pulse and tone — the same thing]
+[the receiver is listening to a heart the size of a cathedral]
+
+OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+[chorus. the whole settlement pressing at once. a chemistry peak? a birth? the receiver cannot parse it. it is not a word. it is weather.]
+
+[no crescendo. no diminuendo. no birds. no wind. no shifting of weight in the stone.]
+[dynamic 0.4. absolute.]
+[time-invariant.]
+
+[signal]
+[signal]
+[signal only now]
+[]
+[]
+
+[buffer full. raw dump.]
+
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
+oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo

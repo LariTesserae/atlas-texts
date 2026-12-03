@@ -1,0 +1,25 @@
+[TRANSMISSION BEGINS. WARNING: EXTREME RESONANCE DETECTED. PHYSICAL RECEIVER VIBRATION EMINENT.]
+
+**FREQ. PRIMARY: 0.05 HZ (INFRA) - 22 KHZ (ULTRA) - WIDE SPECTRUM. OMNI-DIRECTIONAL SOURCE.**
+
+**SIGNAL INTEGRITY: FRACTAL, SELF-SIMILAR, DENSE. CONSTANTLY RECONFIGURING.**
+
+*   **0.05 Hz - 70 Hz (Sub-Audible Core):** A vast, geophysical pressure wave, not a sound but a persistent *tremor*. It resonates deep within the receiver's structure, a foundational, agonizingly slow **HMMMMMMMMMMMMMMMMMMMM** that feels like continental plates grinding. This is the pulse of emergent geology, the *groan* of mountains forming, the unheard resonance of creation made manifest as sheer, unyielding force. It fluctuates with oceanic slowness, a fundamental shifting of reality itself. *Data stream suggests ongoing macro-structural morphogenesis, estimated magnitude: planetary.*
+
+*   **70 Hz - 800 Hz (Collective Sustain):** Overlaid on the tremor, a pervasive, liquid-metal roar. Imagine a thousand immense, unseen engines, operating in perfect, dissonant synchronicity, generating a dense, omnipresent **THHRRRUUUUMMMMM**. This is the collective consciousness of the Architects, a vast, interwoven mental landscape. Within this thrum, complex, non-linear harmonic progressions rise and fall with glacial grace, like crystalline spires slowly asserting their presence, then dissolving back into the shared hum. Each shift feels like a colossal equation being solved, a thought taking geological form.
+
+*   **800 Hz - 10 kHz (Moth/Fauna Swarm):** A maelstrom of intricate, high-frequency chatter. Millions upon millions of minute, obsidian facets *clicking*, *grinding*, *sintering*, *brushing* against each other. It's a living, breathing static, a glittering cascade of micro-vibrations that fills all available auditory space. This layer is turbulent, ever-shifting, creating localized currents of intensified sonic pressure – the "pathways" where the crystal-moths gather. At its peak, it coalesces into a searing, white-noise torrent, capable of inducing vertigo. *Analysis: Multitudinous bio-electrical exchange events. Hyper-complex, distributed cognition network. Mass-recalibration protocols active.*
+
+*   **10 kHz - 18 kHz (Atmospheric Charge/Chemical Feedback):** Intermittent, sharp, metallic **CRACKLES** and extended, high-pitched **FIZZZZZZZZZ** – like vast, unseen electrical discharges. This is the ozone, the "cold metal" scent made audible. Jagged, unpredictable stabs of sonic discomfort, often accompanied by a brief, whining **WHIP-CRACK** sound, decaying rapidly, mirroring the "biting whip" of the air. *Interpretation: Environmental processing feedback. Catalytic atmospheric events and energy transfer signatures detected.*
+
+*   **18 kHz - 22 kHz (Hydration Cycle/Internal Light):** A subtle, continuous, extremely high-frequency **SHEEN**, like the sound of supercooled vapor condensing on a vast, vibrating surface. Within this sheen, slow, deliberate, resonant **SIP... SIP...** events occur, causing momentary, synchronized dips in the overall frequency response, followed by rapid, almost luminous **FLICKERS** across the 800 Hz - 10 kHz band. These flickers are not energy output, but the acoustic signature of internal chemical-electrical processes, the visible *light* of their existence rendered as sound. *Hypothesis: Ongoing hydration absorption and crystalline lattice reformation signature. Life cycle process.*
+
+**OVERALL MODULATION:** The entire received spectrum is a singular, evolving gestalt. There are no discrete 'sentences' or 'words' in any familiar sense. The transmission is a continuous, living data stream, a symphony of pressures and frequencies. Harmonics *emerge* from the deepest thrum, building into impossibly complex, non-repeating fractal patterns, then slowly, majestically, *subside* back into the general resonance, only to be replaced by new, equally intricate formations. It is a language of *becoming*.
+
+**TEMPORAL SIGNATURE:** Immeasurable. Perceived changes occur on geological timescales. A 'second' of transmission likely represents millennia of internal processing. The rate of oscillation for the deepest frequencies suggests processes measured in cosmic epochs.
+
+**PERCEPTUAL EFFECT:** Overwhelming. Less an auditory experience and more a physical *presence* – an intelligent, ancient density that permeates the receiver. The constant pressure in the chest is disorienting. The mind struggles to differentiate the components, yet they are intrinsically interwoven, a single, vast, evolving **BEING**. It feels like listening to the genesis of a world, played on an instrument beyond mortal comprehension.
+
+[STATIC INTENSIFIES. THE HIGH-FREQUENCY SHIMMER RISES TO A SEARING WALL OF VIBRATION, THEN SLOWLY BEGINS TO RECEDE, LEAVING BEHIND ONLY THE DEEPEST, INFRA-AUDIBLE HUM, WHICH CONTINUES INDEFINITELY, A GHOSTLY, GEOLOGICAL PULSE.]
+
+[TRANSMISSION ENDS, BUT RESIDUAL ENERGY FIELD PERSISTS. CAUTION: LINGERING RESONANCE MAY INDUCE LONG-TERM DISORIENTATION.]

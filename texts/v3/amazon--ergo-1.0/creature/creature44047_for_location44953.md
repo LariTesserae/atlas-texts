@@ -1,0 +1,15 @@
+The chamber’s permanent life is almost invisible: the faint slickness on one submerged crystal. It is not a green stain or a visible skin, only a slight change in the crystal’s reflection, a softness where water and mineral meet. The brilliant light passes through it unused. What sustains it is chemical difference—the dissolved load of the seep, the changing brine of the pool, the surface that alternately yields mineral and receives it.
+
+Its whole country is that one crystal face. The bare floor beyond the pool might as well be an ocean of distance. During a heat pulse, its world changes without it moving: the water rises, salt concentrates, and white evaporation-crust laces the surface. Parts of the film may be sealed away or left nearly dry. When the heat subsides and some of the crust dissolves, water reaches it again. Its active life is measured in swelling, dormancy, and the faintest clouding of a reflection. It does not colonize the chamber. It persists in the one place where persistence is chemically possible.
+
+The arthropod is less a resident than something the pool occasionally does.
+
+It appears near the coolest margin, pale and eyeless, no larger than a grain of rice: not white exactly, but the colour of something in which colour was never required. Its small legs test the wet crust before trusting it. The light reveals every joint and bristle, yet gives no clue where it came from. It has no use for the glowing seam. Its surroundings arrive through touch, vibration, moisture, and the taste of water—through differences too slight to make an image.
+
+For a few moments it crosses the open surface. The crust may hold beneath its negligible weight, or soften and let one foot through. It does not hurry. Then it reaches some place distinguishable only to itself and disappears beneath the crust, leaving no track that survives the next change in the pool.
+
+Whether it grazes on the film, searches for another of its kind, or passes through one brief stage of a life otherwise hidden below the surface cannot be told from its appearances. No mate follows it. No young gather at the margin. No remains accumulate on the floor. Its rarity makes every crossing seem both purposeful and accidental: an animal going about its business, and an event with no observable cause.
+
+Between these two forms of life, the chamber can look entirely uninhabited. One holds fast to a crystal and cannot travel; the other is known mostly by its departures. Neither makes the place fertile. Together they interrupt its mineral economy by almost nothing—a little chemistry delayed in living matter, a faint disturbance on a crust that will dissolve or be replaced.
+
+Life here is not an occupation of the chamber. It is a brief hesitation in the passage of water into air, and air into stone.

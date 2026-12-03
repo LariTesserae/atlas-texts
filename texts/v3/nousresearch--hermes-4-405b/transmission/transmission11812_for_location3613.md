@@ -1,0 +1,15 @@
+The broadcast crackles, a low hum underpinning the signal like the thrum of the earth itself. For a long moment, there is only this deep resonance, a sound felt more in the bones than heard by the ears. Then, it begins to resolve, layer by layer.
+
+A soft, pervasive murmur, like water flowing over ancient stones in a thousand hidden channels. It is a chorus of drips and gurgles, a ceaseless, gentle rush that fills the auditory space with a profound sense of peace. This watery symphony is punctuated by the occasional, resonant groan, a slow, deep note that seems to stretch for minutes, like ice shifting in a distant, unseen reservoir.
+
+Then, a voice. Not one, but many, yet indistinguishable from each other, a chorus of slow, low hums that seem to rise from the depths of the earth, or perhaps from the water itself. The hums are melodic, deeply resonant, vibrating with a crystalline clarity that harmonizes perfectly with the water's murmur. They are not words, not in any human sense. They are tones, pure and unhurried, each sustained for an impossibly long time before seamlessly blending into the next. It is a language of patience, of geological time, where a single phrase might take hours to complete.
+
+Sometimes, the hums are interrupted by a series of soft, melodic clicks, like smoothed river stones being gently tapped together deep within a subterranean cavern. These clicks form patterns, complex and slow, a rhythmic counterpoint to the pervasive hums and the water's song.
+
+There is no static, no interference in the traditional sense. Instead, there are moments when the signal seems to deepen, to become more *present*. It’s as if the very air transmitting the broadcast is thick with moisture, and the sound waves ripple through it, arriving richer, fuller. At other times, a high, clear tone, like a single, sustained note from a crystal glass, will pierce through the hums, lingering for a long while before fading back into the chorus. This tone seems to resonate from a great height, perhaps from the crystalline crowns of the beings themselves, echoing the slow turn of stars in a sky unseen.
+
+The broadcast is not empty, but it is profoundly quiet in its own way. There are no sudden noises, no crescendos or diminuendos beyond the natural ebb and flow of water and the slow shift of the earth’s breath. If you listen closely, you might imagine the soft rustle of moss under a bare foot, a sound so faint it’s almost lost in the ambient hum, or the almost inaudible *plink* of a single water droplet falling from a stone ledge into a basin.
+
+Underlying it all, if one could perceive such a thing, is a silence. A deep, resonant silence that is not an absence of sound, but rather the sound of an immense, timeless presence. It is the silence of stone, of water that has flowed for millennia, of beings whose thoughts are as slow and deep as the earth’s core.
+
+The transmission does not end. It simply *is*. It flows, it hums, it breathes, a perpetual broadcast from a city suspended in eternal, beautiful equilibrium. It is the sound of Aqualis, alive and still, forever.

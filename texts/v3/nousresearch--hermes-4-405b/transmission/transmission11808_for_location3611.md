@@ -1,0 +1,9 @@
+The transmission begins as a low, resonant hum, vibrating at the edge of hearing. Slowly, it resolves into overlapping layers of sound: the rhythmic skittering of countless chitinous legs, a pulsing, subsonic thrum that seems to emanate from the very bones of the world, and the haunting, melodic cries of airborne creatures, their calls echoing strangely off ever-shifting rock formations.
+
+As the transmission continues, the layers grow more distinct, weaving together into a complex, alien soundscape. The skittering intensifies, becoming a constant, churning undercurrent—the sound of lithovores sculpting the rock with their ceaseless industry. The subsonic thrum swells, vibrating deep in the bones, punctuated by the sudden, explosive hiss of steam as cooler air rushes into open fissures.
+
+The melodic cries of the aerofauna grow louder, their eerie calls seeming to refold and remake themselves in the air, as if the sound itself were being reshaped by the twisted geometries of the ancient artifacts scattered throughout the landscape. Underneath it all, a deep, resonant bass note emerges—the sonorous cries of the echo-bats, adding a mournful counterpoint to the clamor above.
+
+The transmission is punctuated by sudden, inexplicable bursts of static, as if the very air were alive with unseen energies. These bursts are followed by strange, shimmering distortions in the sound—a cascade of iridescent scales refracting the ever-shifting light, the delicate flutter of stained-glass wings, the skittering of tiny legs across porous rock.
+
+As the transmission reaches its peak, the layers of sound grow increasingly complex and interwoven, building to a crescendo that seems to encapsulate the raw, emergent forces of the landscape itself. Then, just as suddenly, the transmission fades, resolving once again into a low, resonant hum that vibrates at the edge of hearing, as if the world itself were holding its breath, waiting to dream itself anew.

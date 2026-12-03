@@ -1,0 +1,55 @@
+## Those Who Keep Watch
+
+Nothing in the basin merely resides. Residence is a running argument, conducted with roots, eggs, weight, and teeth. The tool-users are unusual only in knowing that they are arguing.
+
+They are upright and two-handed, but they do not stand like creatures who expect the ground to keep its promises. Their feet are broad and splayed, with several weight-bearing toes and a heel pad that can be spread or tightened at will. The soles are almost as sensitive as their palms. Through them, the people distinguish the quick, brittle ticking of new mineral from the slower contraction of root fiber, and both from the deep, intermittent pressure of an animal preparing to move. Their children learn this before they learn to sign. An infant is carried with one foot against the bearer’s body; later, it is set down on unfamiliar ground while an adult keeps both hands ready. The first lessons are not *safe* and *dangerous*, but *holding*, *opening*, *tightening*, and *about to decide*.
+
+Their ears are narrow, guarded openings, and their voices are thin in the roar. This does not make them silent. They click, whistle, groan, and laugh, often with great enjoyment. But sound is for nearness, alarm, and pleasure. Meaning at a distance belongs to the hands.
+
+Their signing is not speech merely transferred to the fingers. It is built for a country in which the thing named may change before the sentence ends. Many signs have two parts: what something is doing, and what it is doing it to. A slope is *lifting-the-stems*. A usable shelter is *holding-for-now*. A person gathering seed is not described in quite the same way as that person asleep, even if both signs begin with the same small hook of the fingers. To identify someone only by age, sex, or lineage would seem to them strangely incomplete, like identifying a tool by its color.
+
+At night, and in vegetation too dense for signing, touch takes over. A palm pressed flat between the shoulders means *stop asking questions and feel*. Two fingers drawn along the wrist mean *the way back has changed*. A particular rocking of the foot means *wake the others gently; there is still time*. Their most intimate conversations are often conducted without looking at one another, both parties facing different parts of the moving ground.
+
+Knotted cords supply what hands and feet cannot retain. They are maps, tallies, agreements, and warnings, but they are not archives. A cord is a set of instructions for checking something again. It may record that a press belongs to one company until its tripod splits, that a copper awl must be returned before the red seam opens, or that a certain great browser has risen three times after the flying colony on its back went silent. The last knot commonly means *verify this yourself*.
+
+A false knot is therefore worse than an honest absence of information. Companies have feuded for generations over a cord that directed them toward a grazing front, or away from a seam that subsequently opened. The people are not made gentle by their attentiveness. They can be possessive, vindictive, and ingenious in the use of other lives as weapons. But they understand that a bad map is a form of delayed violence.
+
+The people who share cords and sleep-watches form a company. Companies divide, merge, exchange members, and occasionally refuse to acknowledge one another. There are no permanent chiefs of territory. Authority belongs to whoever has most recently interpreted a situation well, and it contracts sharply when that person is wrong. An expert on mineral combs may lead for half a day and then become an ordinary pair of hands. A child who notices that a root floor has begun to tighten may interrupt an elder without apology.
+
+Sleep is their great social act.
+
+They sleep in short stretches, in woven slings, on swept mineral ledges, or in shelters whose floors have been cut free only moments before. Others watch. The watchers turn the sleeper, change the tension of the sling, brush away eggs, and cut the first fine roots before they can brace a limb or close over a tool. They also touch the sleeper at intervals: wrist, sole, spine, palm. These touches are partly reassurance and partly a continuing statement to the surrounding growth that this body is occupied.
+
+Even so, sleepers wake with rootlets stitching their hair, seed fibers packed beneath them, or a neat line of eggs along a seam. These are removed without disgust. The basin has made an error, not committed an insult.
+
+To sit beside someone through an entire sleep without touching them is a statement of abandonment. Their tenderness is practical and repetitive. So is their cruelty: the worst thing one company can do to another is not destroy its shelter, but cut its sleep-cords and leave the people alive, exhausted, and increasingly unsure whether the ground has moved or only their own bodies.
+
+Their tools are made with this life in mind. An adze is light enough to carry while climbing and heavy enough to cut root. Its stone can be rehafted until almost nothing remains; the old handle becomes a peg, the peg a brace, the brace a support for something that is no longer a tool. Drilled seed-shells serve as measures, oil cups, cord weights, and tokens of obligation. A drilling bow can be restrung as a small press, and its cord can be unwound to bind a splint.
+
+The rare copper awl is different. It is small, durable, and capable of outliving the company that made it. Carrying one is less a privilege than a long obligation. Its keeper is expected to know the chain of borrowers and sharpeners recorded on its cord, and to surrender it when the agreement requires. Hoarding it would be possible. Being trusted with the next one would not.
+
+Wealth, among them, is not what remains in one’s hands. It is the number of people willing to carry one’s tools when one is injured, and the number of shelters in which one’s cord will still be read.
+
+They do not farm, though they prune, divert, harvest, and return. Their fields are routes. A company may encourage a stand of hollow stems for seasons because its pith is sweet and its chambers discourage borers, then abandon it when a mineral seam turns the pith bitter. They know which leaves can be cut without killing the supporting architecture, which grazing fronts can be hurried along, and which should be allowed to pass over them while they shelter in the woody framework. Meals are often taken while walking. A stationary feast would attract too many other guests.
+
+Their shelters are built with an afterlife in mind. The frame may be strong enough to become a buttress, but the lashings are tied so that the worked stone and good cord can be recovered. They do not build ruins. When a company leaves, it may deliberately weaken one side so that the structure collapses into a useful series of arches, or cut the floor roots in a pattern that will make the site a poor nest for something they dislike. This is not planning in the grand sense. It is courtesy toward whoever may arrive next, and a practical interest in not leaving behind a nuisance.
+
+The great hill-backs are not their livestock, though some companies know individual animals and can recognize the colony traveling on a particular back. They watch the colony more closely than the beast. A certain division among the fliers, followed by a silence in the lower layer, often means that the legs are about to straighten. Then anyone sheltering on the hill must choose: ride, descend, or cut loose what cannot be carried.
+
+Some companies ride for days. They remove borers from the hill-back’s outer growth, harvest what the flying colony drops, and use the moving height to survey grazing fronts. Others consider this an elaborate form of madness. The hill-back may not know they are there at all. When it finally walks, paths, nests, rivalries, and several human intentions are abolished together, and the riders must begin negotiating with a landscape that has become an animal.
+
+Smaller arrangements are everywhere. Ribbon-bodied predators are permitted through shelters because they eat borers; no one mistakes their tolerance for affection. Certain leaf-grazers are left unharvested while mobile and cut only after they root, because their brief flying stage pollinates the stems on which the company depends. Flowering burrowers are treated with greater caution. Their hollow bodies make excellent dry chambers, but sweetness in the floor means that another phase has begun. A company that ignores the smell may find its shelter putting up shoots through the bedding.
+
+The people do not believe that all these lives are secretly one life. That idea would strike them as an excuse for not paying attention. A root, the animal imitating it, and the mineral comb lifting both require different treatment. Their observances are local: a pause before cutting, a knot retied, a sleeper turned, a tool given one more task before being left. The closest thing they have to a sacred command is to find out what is moving before naming it.
+
+Their stories of a finished country are usually told to children. In that country, a hill remains a hill, a path stays where it was put, and an adze set down at dusk is still only an adze at dawn. Nothing needs to be checked. No one needs to keep watch for anyone else. The children are meant to shudder, though they usually laugh before the story ends.
+
+When someone dies, the company does not try to preserve the body from the basin. That would be impossible and, to them, faintly dishonest. But neither do they simply abandon it to “everything.” Everything is too large to be responsible. They choose particular recipients: a stand of plants they have pruned, scavengers whose tunnels they know, a flowering burrower whose next phase they believe they have read correctly. The choice can be argued over fiercely. Tools are dispersed, cords retied, and the dead person’s habitual way of performing a task may be remembered long after their face has become difficult to describe.
+
+A stranger is judged by similarly practical signs. Where do they put their weight? What do they do with a tool after using it? Do they wake when the ground changes? Do they notice that someone else has stopped sleeping? Food may be offered early. A place in the sleep rotation comes later, and means more.
+
+The basin may still sheath the stranger’s knife, lift their camp, or hatch something in their footprints. The people will not apologize for it. They may show them how to cut the wooden scabbard free without killing the root, how to read the colony on a hill-back, and which knot means *not yet*.
+
+Their customary gesture of welcome is small enough to be missed in the roar. One hand is held flat, as if supporting something. The other touches it lightly, then moves away.
+
+Roughly: *you may rest; I will notice.*

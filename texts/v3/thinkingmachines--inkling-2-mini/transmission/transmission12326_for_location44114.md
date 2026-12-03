@@ -1,0 +1,37 @@
+**From the Bell**
+
+First, the carrier. It is never absent. The receiver settles into it the way the body settles into water, and the braid comes through: not one note but a braid of notes, swelling and thinning, deepening and fraying, over and over, and never once — not in any memory carried on the plate, not in any length of time the tallies can count — does it entirely stop.
+
+It is felt in the chest and the bones and the small cavities behind the ear. It crosses the air unchanged. That is the first fact of the signal: the plateau broadcasts itself, and the air does not do anything to it.
+
+The braid is the sound of the wind entering through the notches — the cliffs broken into huge teeth, like the comb of an enormous, ancient comb — the wind coming in and flattening over the plate and rearranging itself and coming again. There is no calm. The turbulence is the default state, like gravity. The storms pile in through the notches and slide and break and rise again; there is no storm that ends. The braid contains the weather.
+
+Dust streams down the rims in long dry banners, and the roar of that is mixed into the carrier. Small pebbles walk the surface — lifted, carried, dropped, the travelers of the place — and their sound is faint as a footstep on a roof. Slabs crack loose from the cliffs and fall into the deep without warning, and only the sound of the fall is heard: a thin shriek, gone, unanswered.
+
+Every so often the whole plate seems to breathe — a slow tremor, felt more than seen, that makes the birds change course and the dust rise in a wave. The receiver feels it. The braid does not.
+
+Then the birds. Wing-length of white, hollow head, gathered on the rim ledges in great patient crowds, clicking — near music, almost, not quite, never quite like the braid behind it. The clicking keeps the time of the rains. When the crowds gather, the rains are near. It deepens. It slows. It stops. Then the waiting begins, and the waiting is part of the drinking-time.
+
+Then the count. A voice that is not young comes through the carrier. It does not announce anything. There is nothing to announce; the braid never stops, there are no storms to announce. The count is for the names on the cells — a ledger of swells, kept against the families, one family in each cell, the old ones in the family, nobody who is not already there. The Watcher is tall, with sure knees and a clear view, and watches the notches darken and the valleys rise, and counts, slowly, and says the counts to people waiting by their grass roofs. The tower is open at the top. Its crown course is missing — the one part of the design the hands did not finish — and the sound rises through it and out, the way it always has.
+
+Then the mark. Stone hammer, one strike. A careful one, a slow one — the keeper of the Shelf crosses the middle of the plate with stones fitted at the ear, and when the measure of a storm is done, cuts one mark into the polished stone at the crown of the plate, at a depth that says the work was patient. The tally is not a record of survival, nor a list of what happened. It is a tuning. The bell is not possible without its sound; the sound is not separate from the counting. The strike is small and dry, and it lands like a struck glass note.
+
+The canal. A deep, clean-cut channel along the rim, primitive in its tools and monumental in its persistence, carrying the spill of storms down into the older bowls. The young ones walk it after meals, and it is how the people know where the older bowls sit. The water in it is a low, even sound, unhurried. The moss cups the stone in matted tongues. Vines curtain off the edge near the doors. The noon is unremarkable: white, warm, unbothered. Light is always light. The people do not live by it. They live by the braid.
+
+The pools. Clear, amber, dark — the sockets of an enormous geode. Always warm: warm as the skin of an open hand. The clear ones are drunk; the amber ones are tasted for occasions; the dark ones are left alone. Ferns crowd the rims in dense, green, almost tropical growth. Reeds rise where spill-water collects. Flowers open as the gusts pass rather than as the sun moves, and the blooms are the people's clock besides the birds. The smell is warm and wet and green; pollen like a cloud. The water is the plateau's one solid substance besides the stone, and it is touched the way people touch the skin of a promise — warmly, attentively, never in the middle of a shout.
+
+The cells lean at the rim rather than the crown. The wind crosses the middle without obstruction; the light there is not accompanied by anything the people can gather; the sound there is too much of it. At the rim it is louder and better. The children are never tucked in. They are put down inside the noise, and that is where a day begins. The ear-stones are rare gifts of horn and bone, fitted once at the ear, and the stone aches pleasantly in the ear — like rest. Those on the rim wear no stones. They hear the braid naked, the way a fish hears water.
+
+The noon passes and nothing in the signal changes. The receiver keeps time by the birds and the flowers and the braid.
+
+Then the rains. The storms pile in through the notches and flatten over the plate and break and rise again, and the bowls begin to rise visibly — the clear ones first, then the amber, then the dark. Spill runs in sheets. The crust darkens. The plate changes its temperature and its color in a single hour, and the braid shifts with it, goes denser, richer, the carrier crowding with layers, the receiver feeling it in the teeth and the ears and the cavities. Then the storm breaks or changes shape. The pools draw back. The ferns continue. The waiting begins again.
+
+In the fullest hour, something crosses the channel that is not quite the braid. A shape in the pools. Not the herd. A great hornless deer-shape, barely seen, and the few who remember it say it comes when the pools are at their fullest, before the herd, and stays in the water while it drinks, and when it leaves, the water is the same. The people do not talk about it much. The children ask anyway. The receiver logs it, and does not log it. It is not in the tally. Nothing of it is in the tally.
+
+Then the herd. Long-legged, low-slung, hornless, the color of wet stone. They appear when the pools are full and withdraw after a few days. Nobody kills them. Nobody chases them. The people stay on the rim and watch. Their sound, if there is one, is carried inside the braid and lost. The tally counts nothing of the herd. The herd is a sign of the pools, and the pools are the plateau's own response to the rains.
+
+The signal drops. Static. No — the signal does not drop. The receiver falls out of it, the way a body loses a stride on a moving floor, and then it comes back, whole, already happening again. The carrier does not fail. It is always already there.
+
+What comes through at the end is not a message. There is no message. The braid is the plateau — the whole plate, being the thing it is. The storms rise and break and rise; the pools hold and spill and hold; the herd comes and goes; the birds click and fly; the pebbles walk across the surface; the light passes. The sound persists beneath it all, as if the plateau had been poured from the same material as the sky, had been left there and never asked to leave.
+
+The receiver keeps it as long as it keeps. It does not end.

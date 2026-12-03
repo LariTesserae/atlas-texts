@@ -1,0 +1,35 @@
+## The Sift
+
+The country above is almost finished. It is a low salt-and-gypsum plain, so old and so thoroughly eroded that there are no hills, only faint swells, and no valleys, only pans a few centimeters deeper than their surroundings. The remaining stones have been rounded into the same dull profile. Wind crosses without obstruction, carrying a little white dust from one place to another and, over centuries, back again. There is no open water, no soil worth the name, and nothing green. The plain is not exactly lifeless, but its life is mostly hidden inside stone.
+
+At one point, the ground makes a noise.
+
+It is easy to walk past. A lip of gray gypsum conceals a narrow opening, and the opening leads down through a crooked slot barely wide enough for two people. The chamber below is a pocket, not a cavern: forty paces across, twenty deep, with an irregular opening to the sky at one end. A person could cross it in less than a minute. From the plain above, none of it is visible.
+
+The light inside is ordinary daylight, reflected from white walls and supplemented near the machinery by two caged electric bulbs. Nothing glows. Nothing is theatrically shadowed. At midday, a slab of direct sun lies across the floor for twenty minutes. The air is cool and very dry, with a chalky taste and, near the motors, smells of warm oil and dust. Steel surfaces are cold away from the bearings. There is no pool, no damp patch, no dark stain beneath a dripping joint. A drop of sweat would be an event here.
+
+Three small structures occupy the pocket. A roofless shift hut contains a table fused to the floor by salt. A corrugated motor house leans against one wall, its door opening and shutting slightly in the pressure changes. At the back stands a crooked headframe, two of its four legs replaced by stacked stone. A narrow rail emerges from beneath the dust, runs for twelve meters, and ends without explanation. Porcelain insulators, a rusted switch box, and a painted safety line are the other principal remains.
+
+The machinery is more substantial than the buildings. A jaw crusher feeds a bucket elevator; the elevator feeds two vibrating screens and an electrostatic separator. The equipment is industrial, heavy, and much repaired. Belts have been spliced with wire. One screen is newer than the others. An armored power cable disappears through a borehole, still live. The crusher draws fresh rock from a black seam exposed in the wall, while an arrangement of jammed gates returns part of the sorted output to the intake. Three cones of graded mineral stand beneath the discharge chutes. No one collects them. The oldest cone is slowly collapsing back into the works.
+
+Then the floor moves.
+
+What first appears to be a carpet of gray dust resolves into animals. They are packed so closely that individual bodies are difficult to follow: armored mites no larger than grains of sand; pale, flattened beetles; long silver larvae that swim through the crushed mineral rather than crawl over it; blind predators with forelegs folded like surgical instruments. Larger, many-legged hunters patrol the interfaces between stones. In the air are overlapping currents of small, mothlike insects, their wings almost transparent with dust. Every surface carries several communities at once. The animals on top are running over animals beneath them, which are feeding on cast skins, eggs, and the remains of those that fell from the wall.
+
+There is no large fauna. Nothing watches from a ledge; nothing nests in the headframe. The multitude itself is the megafauna.
+
+The pocket’s food begins with the crusher. Freshly broken from the black seam, the rock exposes sulfur- and iron-bearing surfaces. On these, chemosynthetic microbial films spread in stains too thin to be called a crust. Some are gray, some faintly violet, some visible only where they dull the shine of a fresh fracture. They draw energy from mineral reactions in the dry, oxygen-bearing air. It is slow chemistry, but the machinery is patient. The films are pasture.
+
+Grazers rasp them from the stone. Other animals consume the grazers, the eggs of grazers, the fungi that briefly occupy carcasses, and the oily felt of old machine filters. Nothing drinks. Water passes from body to body in tissue, egg, and excreta, conserved with an efficiency that makes the whole chamber seem like a single extended organism. A dead beetle disappears beneath a moving patch of floor within seconds. Its empty armor may remain for days, too dry and too thoroughly cleaned to be of further use.
+
+The animals do not avoid the machinery. They concentrate around it. Fresh output falls in a continuous shower, and each new fall produces a local convulsion of feeding. The warm fins of the motor house are layered with egg cases. The bucket elevator carries whole communities upward, raining stragglers onto the screens. Around the electrostatic separator, the air prickles; dust stands away from the drum in fine, trembling filaments, and the flying insects gather so densely that their wings make a second, softer static beneath the machine’s crackle.
+
+Sound never entirely stops. The crusher delivers a regular concussion that can be felt through the soles of the feet. The elevator clacks. The screens produce a harsh metallic hiss. When the separator cycles, blue-white sparks snap across its housing and the lights dim slightly. Beneath all this is the sound of the animals: a dry, continuous rasping, the tick of hard bodies striking one another, the papery disturbance of wings. During the crusher’s brief pauses, that smaller sound does not diminish. It expands to fill the pocket.
+
+There is weather, though no rain. During the day, air rises through the open shaft and draws dust outward across the plain. After sunset, cool air sinks into the chamber, bringing a fine grit that settles on every horizontal surface. The animals move with these changes. Flying adults gather near the shaft in the evening; grazers migrate onto the warm machinery before dawn; predators assemble wherever the two movements cross. In cold spells, thin sheets of gypsum exfoliate from the walls. Their fall exposes new mineral, buries a small section of the old floor, and starts the succession again.
+
+Above, almost nothing happens for a very long time. Below, every hour is an upheaval.
+
+To stand in the Sift is to become, briefly, the largest object in an intensely occupied world. Animals investigate the seams of boots and the cuffs of clothing, not with aggression but with the same thorough attention they give a fallen stone. Brush them away and others arrive. The noise presses close beneath the low roof. Dust gathers on the tongue. The crusher starts again, the floor shudders, and the whole dense population adjusts itself to the new supply of broken rock.
+
+Back on the plain, the opening vanishes within a few steps. There is only wind, flat mineral distance, and a faint vibration that might be imagined. All the change that erosion has nearly finished above has been concentrated into that hidden room: not an escape from the ancient landscape, but its last, busiest organ.

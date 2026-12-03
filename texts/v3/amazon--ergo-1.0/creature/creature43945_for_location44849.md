@@ -1,0 +1,19 @@
+The Green Seam’s inhabitant is the small silence in the engine’s rhythm.
+
+It is not a spirit imprisoned in the flywheel, nor an intelligence distributed through the roots. Those would only make it another mechanism, however subtle. It is the fixed absence inside each turning: a silence with an exact size, an exact recurrence, and no existence anywhere else. The engine does not manufacture it as a potter manufactures a bowl. Its turning simply makes room for it, again and again, without the again implying any difference.
+
+Everything else in the cleft belongs to its condition, though it owns nothing. The leaves are not its subjects, the pressure gauge is not its eye, and the brass governor is not its hand. It has no organs because it performs no functions. Root, piston, leaf, stone, and air continue in agreement, and their agreement has a shape. That shape is the tenant.
+
+If it is conscious, its consciousness is not watchfulness. It does not listen for a change in the engine or inspect the garden for damage. Nothing in it leans toward the future. If it knows anything, it knows only the perfect equivalence of one completion and the next—and even that is not knowledge as memory, for nothing recedes far enough to become past. It is not old. The engine is old, and the mountain older, but age is alteration accumulated, and nothing accumulates in the silence.
+
+The garden’s orientation is the nearest thing it has to a posture. All those leaves facing the machinery do not express worship, hunger, or affection. They make visible the closed relation within which the inhabitant exists: foliage turned toward the engine, oil passing into the roots, breath returned to the intake, and the little interval preventing the whole exchange from becoming a sequence of events. Nothing is being asked. Nothing is being answered. The silence is where the fit is exact.
+
+The empty hut is not its house. It has never crossed the mineral grit, so there are no tracks. The seven iron steps are not its stair; it has never been higher or lower. The chain hoist has never lifted it, and the colored granules are not its food. These things are simply the built portion of its surroundings, no more separate from its estate than the boulders. It is no more present in the engine than in the white gauge or the empty hook, but only in the engine can it be heard.
+
+A visitor would almost certainly mistake it for a fault.
+
+The ear catches that tiny hitch and waits for the rhythm to worsen. It never does. The silence remains the same size, and in that sameness lies the only personality the place possesses: not patience, not kindness, not vigilance, but an absolute refusal to become an omen. It does not warn that something is wearing out. It does not count down toward a revelation. It promises nothing and withholds nothing. It is not a gap in the music through which another world might be heard. It is simply part of the measure.
+
+Nor could it be taken outside. A recording might preserve the engine’s chord and the little absence within it, but not the fact that the absence has never varied. Removed from that recurrence, there would be nothing to carry. The overlapping slabs do not imprison it; they mark the difference between the state that continues and all the states that do not. Beyond them are distance, dryness, weather, and time—conditions in which the tenant has no shape.
+
+What lives in the Green Seam, then, is not the will to continue. A will could weaken, and continuance maintained by effort would eventually require rest. It is continuation itself, given an address precise enough to be audible: less than a skipped tooth in the rhythm, forever the same size, with the whole green room gathered around it.

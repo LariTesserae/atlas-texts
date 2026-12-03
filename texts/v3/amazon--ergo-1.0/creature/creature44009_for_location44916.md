@@ -1,0 +1,39 @@
+The New Shore is inhabited twice.
+
+The first inhabitation is plain to anyone willing to stand still long enough. Voles and lemmings occupy the warm darkness beneath the moss; stoats move through their runs like narrow, white weather. Ptarmigan hold the willow thickets. Ravens hold the ridges, or appear to, until the wind takes them. Caribou belong to distances. Char and sea trout belong, for part of their lives, to the rivers, and then to the sea, and then to the rivers again. None of these creatures treats the plain as a place in which to settle. Each treats it as a sequence of permissions: feed here, cross now, nest while the bank remains, leave before the ice closes.
+
+Their abundance is not a triumph over the conditions. It is one of the conditions. A caribou trail carries seeds and dung into sterile gravel. A lodged willow becomes a silt trap, then a thicket, then ground stable enough for other roots. Salmon-smolt, char, and trout carry the substance of the sea uphill. Even the midges are part of the transfer, their larvae feeding in the pools, their brief adult bodies feeding birds, their remains returning almost immediately to the water. Life here does not occupy a finished landscape. It is one of the tools by which the landscape is finished, and refinished, and never finished.
+
+The second inhabitation has no outline.
+
+Beneath certain banks, where the soil stays warm without any visible source, there are living arrangements for which “colony” is too small a word and “organism” too definite. Roots pass through them. Fungal threads pass through them. So do the black filaments exposed in eroded ground, though whether these are organs, tools, or the remains of some earlier body is not known. Mineral grains coated with catalytic films cling to the whole. Warmth moves through it. Water moves through it. Information, perhaps, moves through it as well.
+
+If a name is needed, call them the continuities.
+
+A continuity may occupy the sheltered side of one moraine, or three ponds and the gravel between them, or a narrow band of root-rich soil extending for kilometres along a river. Its boundaries are not skins. They are changes in consequence. Within one region, a flood is answered by warming here, accelerated growth there, a subtle alteration in the way silt is trapped somewhere else. Beyond that region, the same events belong to another continuity, or to none.
+
+They are not a single mind distributed beneath the plain. Separate continuities can overlap without agreeing. One may favour willow and deep moss; another may keep a patch of gravel open, warm enough for microbes but too unstable for shrubs. Where a flood cuts through a continuous body, one may become two. Where a new bar roots and joins two banks, two may merge for a season or a century. An individual, among them, is a region in which consequences continue to be shared.
+
+They are born by being divided. They die by losing the ability to answer.
+
+Their senses are almost entirely unlike those of the animals above them. Air-borne sound, which dominates a human experience of the New Shore, reaches them as a faint and mostly useless trembling. They know pressure, salinity, temperature, the chemical arrival of dung or blood or rotting stems, the particular vibration of cobbles beginning to move. To them, a caribou is a sequence of weight and a brief wealth of hair, breath, urine, and warmth. A storm is pain where the surface is stripped away, followed by an influx of debris. A human voice is nearly nothing. A human being walking the same line for several days is an event.
+
+Light is a thin seasonal sense. Summer brings a brief awareness of greenness through the responses of roots and microbial films. Winter is not blindness so much as a return to the more intimate senses: ice pressing down, groundwater shifting, the slow withdrawal of heat into the sea.
+
+Their thoughts, if thoughts is the right word, have shapes that would not be recognised as decisions. A bank is warmed by less than a degree. A mat of moss remains unfrozen for one additional night. A collapsing thicket, which might have been held, is allowed to fall because the fallen branches will catch silt farther downstream. Some flooded ground is protected; other ground is surrendered without resistance. These actions can look like foresight. They can also look like error. Continuities are not infallible. They warm banks that subsequently slump. They encourage growth where salt later intrudes. They preserve soil through one storm only to see it buried beneath sterile gravel in the next. Their persistence comes from repetition and redundancy, not mastery.
+
+Nor do they command the visible animals. They do not shepherd caribou or direct the stoats. Their agriculture, where they practise anything that deserves the name, is hospitality. They make one place slightly more favourable for roots, another slightly safer for vole runs, another cool and deep enough for resting fish. Animals discover these places or fail to discover them. The continuities profit from the traffic without ever possessing it.
+
+This is why the plain can appear both engineered and wild. A river is diverted, but only rarely, and never into obedience. A willow thicket is lost, but some of its branches lodge downstream and root again. Floodwater is allowed to take almost everything except a few fragments from which almost everything can begin again. The continuities do not preserve arrangements. They preserve the capacity for arrangements.
+
+The pylons and shelters may belong to them. They may also be older than the oldest continuity, or younger, or made by something else entirely. The self-closing casings and warm foundations suggest a system; the patient, uneven work in the root zone suggests inhabitants. It is possible that the structures are tools. It is possible that they are skeletons. It is possible that the distinction has ceased to matter.
+
+People who work on the New Shore sometimes leave offerings without meaning to: fish bones beside a shelter, a patch of urine-warmed moss, the steady heat of an instrument case. These are received, if they are received at all, as chemistry rather than communication. In return, a path may remain clear of ice for a single night, or moss may advance to the edge of a foundation and stop. It would be unwise to call this kindness. It would be equally unwise to assume there is no preference in it.
+
+No human community truly lives there. People arrive with the work, endure the noise, and leave with their hearing altered and their maps obsolete. Those who stay longest sometimes acquire the habit of explaining their movements to the ground. They apologise before cutting a turf square. They replace stones with the rime facing the same way. These gestures are not answered in any language, but they are not necessarily useless.
+
+At iron-coloured noon, with sleet crossing the plain and the rivers grinding in their beds, the New Shore can seem empty of anyone who might be called a native. There are only animals disappearing into weather, and installations too small to matter, and wet ground giving beneath the boot.
+
+Yet the ground is crowded. Brief bodies hurry through it, freeze above it, root in it, return to it. Beneath them, longer and more divisible bodies continue their uneven experiments in warmth and soil. Neither kind has security. Neither mistakes stillness for peace.
+
+The animals survive by moving, rooting, hiding, and returning. The continuities survive by being cut apart, buried, flooded, and mistaken for ground. Between them, they keep the New Shore from ever becoming merely new.

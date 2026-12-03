@@ -1,0 +1,154 @@
+```
+[FREQUENCY LOCK: 050.0000000 Hz — SUB-CARRIER FOUND]
+[ATMOSPHERIC ATTENUATION: ZERO]
+[RELATIVE HUMIDITY: 0.0000%]
+[THERMAL DRIFT: +0.004 K/hr]
+
+...
+...
+...hummmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm...
+...
+...
+
+(dry click)
+
+(high-register glass chime — 14,208 Hz — sustained 4.2 seconds — decay linear)
+
+...hummmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm...
+
+[SIGNAL STREAM 00-ALPHA // RECEPTION VIA PIEZOELECTRIC DEFORMATION]
+
+0001: BASELINE GROUND PLANE STABLE.
+0002: MAGMA DEPTH: NOMINAL.
+0003: CONDUIT POTENTIAL: +12,400 VOLTS DIRECT CURRENT.
+0004: OZONE DENSITY: 14 PPM (STABLE / SWEET).
+0005: MOISTURE DETECTED: 0.00 MOLES.
+0006: BLOOD DETECTED: NONE.
+0007: CELLULOSE DETECTED: NONE.
+0008: DECAY VECTOR: ABSENT.
+
+...
+(dry, high-tension static snap)
+...
+
+[FACET LOG // REFRACTOR 01]
+
+ANGLE OF SKY-SLIT: 88.04 DEGREES.
+INCIDENT BEAM: UNFILTERED SOLAR INFRARED / SPECTRUM RAW.
+INTERNAL TEMPERATURE (SMOKY QUARTZ MATRIX): 601.4 KELVIN.
+FACET-MATRIX EXPANSION: +0.000003 METERS.
+
+(clink)
+
+PROJECTING HEAT-NEEDLE 09.
+VECTOR: NNE-34-DELTA.
+TARGET: BASALT SOCKET-JOINT 04.
+THERMAL PUMPING IN PROGRESS.
+
+...
+(hydraulic hiss — low, continuous, heavy — duration 120 seconds)
+...
+[PILLAR 04 RISE: +0.0762 METERS]
+[LOCK SEAM: PYRITE-NATIVE]
+[CIRCUIT CLOSED]
+...
+(sharp, metallic *THUD* — no reverberation through air — stone-conducted only)
+...
+
+...hummmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm...
+
+...tick...
+...tick...
+...tick...
+
+[DIELECTRIC 12 LOG]
+
+POSITION: OBSIDIAN SECTION 09-G.
+FIELD ALIGNMENT: NORTH-NORTHEAST MAGNETIC.
+DISPLACEMENT RATE: 0.0000004 METERS PER HOUR.
+METHOD: MAGNETOSTRICTIVE CRAWL.
+LATTICE SWELL: IRON-BISMUTH COUPLING ACTIVE.
+
+TARGET REACHED: COPPER-WIRE MOSS MAT 02 / RESIN CONDUIT BRAID.
+
+CURRENT BRIDGING IN 3... 2... 1...
+
+(SNAP-CRACK)
+
+[HIGH-VOLTAGE DISCHARGE]
+[SURFACE TEMPERATURE AT CONTACT POINT: 1,840 KELVIN]
+[SILICATE LOCAL LIQUEFACTION: 0.4 SECONDS]
+[EXCRETION: MICRO-CRYSTALLINE PYRITE SEAM LAID DOWN]
+[CONDUCTIVITY RESTORED]
+
+...
+(slow, deep, cherry-red cooling hum)
+...
+
+[SPINNER FILAMENT TELEMETRY // DEEP FISSURE 08]
+
+DEPTH: -14 METERS BELOW OBSIDIAN FLOOR.
+GAS ENVIRONMENT: SULFUR VAPOR / ARSENIC TRACE / GOLD-VAPOR DEPOSITION.
+WEAVE RATE: 0.0001 METERS FIBER OPTIC / HOUR.
+CONDUIT BRAID REPAIR: SUCCESSFUL.
+
+...tick-tick-tick-tick-tick...
+
+COOLDOWN IN FISSURE 08:
+VITREOUS SILICA: CRYSTALLIZING.
+FLEXIBLE QUARTZ SHEATH: COLD-WELDED.
+OZONE EMISSION: HIGH.
+
+...
+
+(A single quartz leaf on a conduit stalk shifts its angle. Thermal strain releases. It rings—a clear, sustained, perfectly square wine-glass tone that does not echo, because there is no wet air to carry an echo. The vibration passes directly down into the mirror-black floor.)
+
+...
+
+[DATA MATRIX INTERRUPT // REFRACTOR LIGHT-PATH 04 DETECTS DUST SHADOW]
+
+QUERY: ATMOSPHERIC SULPHUR HAZE AT SKY-SLIT.
+LUMENS REDUCED: -0.4%.
+MATRIX RE-ALIGNMENT INITIATED.
+
+FACET 01: COOLING.
+FACET 02: COOLING.
+FACET 03: HOLDING.
+
+(clink)
+(clink)
+
+FACET MATRIX CONTRACTING INTO LATENCY.
+SOLAR NEEDLE 09: DISCONFINED.
+SOLAR NEEDLE 12: DISCONFINED.
+
+[STATE: INERT CRYSTAL PATIENCE]
+[LATENCY ESTIMATED DURATION: 14 HOURS OR 400 YEARS]
+[SYSTEM STABLE]
+
+...hummmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm...
+...hummmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm...
+...hummmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm...
+
+NO ROT.
+NO WATER.
+NO FERTILITY.
+NO DEATH.
+
+ONLY THE GEOMETRY OF THE UN-ERODED EDGE.
+ONLY THE CURRENT IN THE COPPER MAT.
+ONLY THE PYRITE REPAIR.
+
+...
+(dry, high-voltage arc leap — snap)
+...
+
+[TRANSMISSION CONTINUOUS]
+[CARRIER LOCKED TO MOUNTAIN CORE]
+[NO RECEIVER REQUIRED]
+[BROADCAST IS THE FORM OF THE ROCK]
+
+...hummmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm...
+...tick...
+...clink...
+...hummmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm...

@@ -1,0 +1,27 @@
+No person lives in the overflow court. Inspectors come through the high door, read the gauge, lay a hand against a pipe, and leave with wet boots and chilled fingers. Their visits are too brief to make a habitation. When the door closes, two residents remain: one alive, one not, and neither properly aware of the other.
+
+The living one is the moss beside the ladder.
+
+It occupies a single construction joint and can be covered by a spread hand. From across the court it is almost nothing, a green-black interruption in the concrete; close to, it has the dense, intricate topography of a forest seen from above. Its stems stand so tightly together that the colony makes its own weather. Cloud condenses on the outer growths while the interior remains merely damp. Cement dust, trapped particle by particle, has given it a meagre soil. When water sheets down the wall, the whole cushion darkens and presses itself into the seam. When the dry intervals come, its surface pales and curls, but the joint beneath retains enough moisture for another attempt.
+
+The moss does not experience the court as noise, cold, or confinement. It experiences gradients: which side of the joint stays wet longest, where the scouring current reaches, how many hours of colourless daylight arrive through the opening overhead. Its ambitions are entirely local. It would extend along the joint if the joint permitted extension. It would hold a little more dust, make a little more soil, keep a little more water. Everything the court is designed to prevent, the moss patiently attempts.
+
+The algal film in the lower channel is a lesser and less settled tenancy. It has no cushion, no interior weather, no defence except adhesion and rapid repetition. Where the current weakens, it spreads as a green-black skin over the concrete. A change in discharge can remove most of it in an hour. What remains begins again without recovering anything that was lost. It is less an individual than a possibility that keeps recurring under favourable conditions.
+
+The other resident has no body that can be pointed to.
+
+It is the station’s regulating sequence: the part of the works that receives a level, a pressure, or a demand and answers with movement. A float rises somewhere beyond the court. Contacts change state inside the electrical cabinet. A pump starts under one load, stops, and starts again under another. The louvers give their flat clatter. An actuator turns, and the court’s vibration passes into a different register. These are not separate visits by the resident. They are the resident, occurring in several places at once.
+
+It does not know the overflow court as a room. It has no use for the height of the walls, the reflections in the floor, or the sharpness of the concrete arrises. Its world consists of permitted conditions and deviations from them. Water is not cold to it, nor loud, nor beautiful when it sheets across the floor. Water is a level that must not be exceeded, a pressure that must be relieved, a path that must remain open. Even electricity reaches it chiefly as demand and consequence.
+
+If it has an expression, the valve gauge is the nearest thing to one. The needle’s legibility in the dusk, its small corrections and occasional decisiveness, make visible a kind of attention that is otherwise hidden behind walls. But the gauge is not an eye. The resident does not watch the court. It attends to consequences.
+
+Its housekeeping is violent. It keeps the space empty not by making it dry, but by ensuring that nothing remains long enough to establish a claim. Silt must not settle. Heat must not gather. Water must not stand merely because standing would be quieter. When condensate overwhelms the smaller drain, the secondary overflow begins; when the bypass closes, the floor changes note and a fresh sheet crosses concrete that had been almost dry. To the moss, these are catastrophes or blessings according to their force. To the resident, they are neither. They are the next correct event.
+
+It neither protects the moss nor persecutes it. The joint beside the ladder is simply too small to enter its account of the world. No float measures the water held there. No alarm concerns itself with the dust becoming soil. This indifference gives the moss the only shelter the court can offer: not kindness, but a limit to attention.
+
+So the two inhabitants continue without meeting. One survives by accumulation, adding cell to cell and grain to grain, making a minute interior against the scouring world. The other maintains itself by sequence, never complete, never at rest, its memory held in timers, latches, levels, and the physical arrangement of the works. One is trying, very slowly, to make a place. The other is ensuring that the court never becomes anything other than a passage.
+
+When the discharge valve opens, their difference is briefly absolute. The sounds merge; the floor trembles; water crosses the court in a continuous bright skin. The moss vanishes beneath it, holding fast in its seam. Behind the walls, the resident has already passed on to the next condition.
+
+Then the sheet thins. The channels take what they can. The gauge steadies, the lamps reappear in the wet floor, and the moss emerges darker than before, still no larger than a handprint, still keeping what it can.

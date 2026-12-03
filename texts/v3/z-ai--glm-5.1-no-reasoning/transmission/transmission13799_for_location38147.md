@@ -1,0 +1,1 @@
+A vast, ancient, high plateau where the ground itself is a warm, breathing, living sponge of layered plant matter. Water rises from below as mist, the dim sky is a permanent ceiling of cloud, and a slow ecosystem of silent grazers and patient gardener-creatures tends the endless green flatness in a world where competition has long since been replaced by mutualism

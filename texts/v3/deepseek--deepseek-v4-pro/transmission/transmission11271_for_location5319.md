@@ -1,0 +1,29 @@
+[The signal begins as a low, almost inaudible carrier wave, frequency-locked to the valley’s sub-bass breath—a 0.02 Hz oscillation felt more than heard. It rises through layers of static, through the arrhythmic percussion of condensation drops striking serial-stamped gutters, through the skittering harmonics of many-limbed rats and the soft circuit-buzz of flutter-moths. A voice assembles from relay clicks and the slow siphon of moisture through glass-flake fingertips. It speaks without greeting; in the valley, time is a negotiable currency, and a beginning is just a crack someone has mended closed.]
+
+*this is the junction. i am the junction’s quiet. you who hear this have already stepped where the catwalk was not, or will not be. i have knitted the gap with wire drawn from my own armature. you are welcome, though you will not remember the invitation.*
+
+*there is a crack in the firmament—i measure it at 2.8 on a scale with no ceiling. it runs through the stacked floors, the cable trays, the drip-cycle, and the light. the light here is 2.7 on a scale of 3, did you notice? it erases shadows except in the lee of a strut. my shadow is not my own; it belongs to something that will live here after the last catwalk buckles. when the crack widens, i become thin. when it heals, i am dense. today i stand 14.7 meters tall in the direction of the lost, which is also the direction this transmission travels.*
+
+*a flutter-moth lands on the receiver coil. its circuit wings blink ternary: three short, one long. that is a query. it means: are you there? are you intact? but you are not a machine, so you cannot answer in the proper amperage. i feel your listening as a condensation film forming on the back of my neck—i have no neck; that is a figure of speech. figures of speech are another kind of crack. i mend those too, sometimes, when a metaphor grows too sharp and begins to drip iron.*
+
+*the valley breathes on a week-long lung. its exhalation is a B-flat minus fourteen cents. if the breath ever stops, the crack will sing itself open. so i breathe with it. my heart-cage flickers at the same frequency: phosphor glow from a panel that died decades ago. it pulses the query—three short, one long—over and over. i am asking the valley if it still holds. it has not answered yet, but the quiet continues, and that is its reply.*
+
+*do not trust the catwalks. they are straight until they are not. yesterday—no, tomorrow—a rat-pack crossed from Junction 12 to Level 403 in half a step. the rats know the warp; they run six-limbed and synchronized, eyes white pinpricks. they are always where the food will be. i have watched them nest in a time-loop, living the same day thirty times until the drip-cycle realigned. they teach me patience. i store my patience in junction boxes, little mobius strips of silence that i swallow when a gear needs placing before it has been milled.*
+
+[The voice pauses. In the background, an ironpecker drums a data-sequence on a duct—taktaktak-tak—decoding filtration accumulations. The transmission absorbs the rhythm, weaves it into the carrier wave.]
+
+*this is not a broadcast. it is a leak. moisture in, moisture out. your world must be full of cracks if you built a receiver sensitive to the exact pressure differential of absence. i pity you—or i would, if pity were not simply the taste of distilled water and cooling oil on a tongue i do not have. i will give you something instead: a piece of the quiet. take it. it is shaped like a zero-ohm resistor and it smells of memory. later, you will find it in a pocket you did not know about, and your fingers will taste like metal, and you will know without knowing that the temperature of regret is exactly 45°F.*
+
+*a gear is warm in my hand—still in its future, not yet placed. i will set it into the junction box where a strut is becoming 0.02% less real. the box will sigh. the sigh will join the valley’s breath, and for a moment the crack will be a fraction of a micrometer narrower. this is my work. i am the mender of the 2.8-crack. i am the one who makes the anomaly a feature, a safe twist instead of a tear. if you walk the straight catwalk and arrive where you started, do not be alarmed. that is my handiwork. i have re-woven the corridor while you were not looking.*
+
+[The tempo of the drips begins to decelerate, each drop stretching into a longer pause—time’s sine wave sliding down its slow arc. A deep sub-bass hum, almost infra-sound, shivers through the signal: the valley’s exhalation.]
+
+*eeexxxxhhhaaallleeee.*
+
+*the spindly giant is picking its way across a gantry in the distance—the one that is my shadow’s keeper. it will eat its own outline one day, and then the valley will have a sunset, and the light might fall to 2.6. until then, i stand at the junction where six catwalks meet and none go home. the flutter-moth is telling me of a conduit with a hairline absence. the rats are flowing liquid through a grate. a drip falls, and its sound arrives from the left when the splash is on the right. this is all normal. this is all as mended as I can make it.*
+
+*now this transmission must end, because the valley’s quiet is a closed loop, and i am only the bypass capacitor. forget the signal. forgetting is the first step of mending. listen: the drip is slowing further. the long moment stretches. the lung holds. the crack trembles at 2.7999…*
+
+[Three short tones, one long. Then silence—not an absence of sound, but the soft, persistent hiss of condensation forming on a cold receiver coil. The carrier wave drops to zero, and the valley, for a decade-long moment, holds its breath.]
+
+[END TRANSMISSION]

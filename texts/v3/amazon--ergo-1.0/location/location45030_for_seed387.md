@@ -1,0 +1,35 @@
+### The Undertown
+
+The city is hidden inside a single flooded chamber, behind the wall of a borehole that descends through otherwise solid rock. The whole settlement would fit beneath a large railway station, though its central shaft drops farther than the lamps can follow. It is not a metropolis. Its urban character comes from specialization: pump houses, transformer vaults, machine shops, warehouses, a bathhouse, a clinic, rows of workers’ quarters, and a small roofed square where several pipe-streets meet. Nothing sprawls. The buildings occupy a few rock shelves around the shaft, widely separated by warm, black water.
+
+Water fills the chamber to the stone. There is no shoreline and no meaningful distinction between indoors and outdoors; doors open from one body of water into another. At roughly blood temperature, the water is faintly saline and so clear near the lamps that distance becomes difficult to judge. Beyond them, visibility ends in a soft brown absence. The chamber floor is scalloped limestone, crossed by old cable trenches and the rails of a narrow-gauge industrial line. Silt lies in the hollows, fine as ash.
+
+The first warning of the city is the noise.
+
+It arrives through the pressure lock as a vibration in the teeth and sternum: a layered, continuous thunder of turbines, cavitation, drive chains, slamming valves, and electrical transformers. Water hammer travels along the mains in irregular detonations. Somewhere a loose iron plate strikes its frame, fast as a riveter. The pumps do not merely hum; each has a distinct voice, and their voices beat against one another until the whole chamber seems to be grinding its teeth. At the height of a surge, sound loses direction. It is above, below, inside the diving suit, inside the rock. A spoken word would be less than a bubble.
+
+Then the lock opens, and the city appears in pieces.
+
+An amber lamp inside a wire cage. A glazed-brick wall turning slowly out of the dark. A rank of brass valve wheels, each polished at the rim by the current. A transformer vault standing on splayed concrete feet, its cables gathered into ceramic combs. The buildings are made for permanent immersion: cast-iron frames, pressure-resistant brick, thick glass, sealed motor housings, roofs weighted against uplift. Nothing depends on paint for protection. Enamel signs still identify departments and shifts, though the lettering has been softened by mineral growth.
+
+There are no plants. No algae cloud the lamps, no roots split the paving, no green film gathers in the sheltered corners. Rust blooms orange around iron fixings; white carbonate crusts the concrete; dark manganese stains follow the seep lines. In a few places the rock shines with a slick mineral skin, but it is chemistry rather than vegetation. Life has not colonized the city so much as failed to be entirely excluded from it.
+
+For all its activity, the place is almost empty. A single blind fish, colorless and no longer than a finger, sometimes hangs in the lee of the clinic wall. Once, a white crab may occupy the mouth of a side conduit, its claws folded against the current. These are events separated by hours or days. Nothing schools, nothing swarms, nothing visibly feeds. The warehouses contain machine parts rather than food. The barracks contain bunks, lockers, and a row of numbered boots fused to the floor by carbonate. There are no bodies and no signs of hurried abandonment. Objects were put away.
+
+The machines continue without a workforce.
+
+In the main shop, pressure-compensated lathes turn bearing shells beneath hoods of cloudy glass. A planer advances along its bed, stops, and reverses. An overhead crane carries a turbine casing from one empty bay to another. The automatic foundry produces pipe elbows, lamp cages, brackets, and replacement teeth for gears; finished pieces accumulate in gridded bins. One warehouse is full. A second has been started. The city’s principal product appears to be the means of its own repair, with pressure and electricity as by-products.
+
+Its turbulence is equally methodical. At irregular intervals, the pumps change pitch and the current reverses. Silt lifts from the floor until the streets become a brown storm. Hanging lamps swing on their chains. Gangways pivot against their stops. Pressure doors slam in sequence, each impact felt through the water a moment before it is heard. Loose panels rise from sacrificial mounts, spill the current, and crash back into place. A tool left on a bench can travel the length of a workshop; an entire ribbon of cable may stand out horizontally, trembling, as though the city were trying to tear itself loose.
+
+Then the note changes again. The suspended silt thins. A few heavy objects settle. The lamps resume their weak amber glow. This is not calm, exactly—only a lower and more familiar violence.
+
+Nothing about the city is new, and nothing is simply collapsing. Its equilibrium is visible in the repairs upon repairs: sleeves fitted over older sleeves, replacement bricks already worn round at the corners, valve handles substituted so many times that no two match. Channels have been cut where surges repeatedly threw debris. Doorways are left clear because doors are working machinery. Fragile things survive on springs; heavy things survive by being allowed to move. The turbulence has not defeated the settlement. It has become the condition around which the settlement is organized.
+
+Light remains scarce. Some streets have only a red indicator at either end. The control rooms use green-shaded lamps over panels of cracked glass, their needles trembling continuously. In the roofed square, four bulbs illuminate a plaque and the empty space beneath it, but the light penetrates only a little way before the water takes it. A lit window means a live circuit, not an occupant.
+
+There is one air bell, in the old gauge house: a hot, stale pocket beneath an iron hood. Even there, the machinery is loud enough to make the handrails buzz. Its single oddity is the rain. Occasionally a drop detaches from the pool and falls upward, striking the iron ceiling without a sound. Then another follows. The pumps neither cause it nor respond to it. While it happens, the water below remains perfectly ordinary.
+
+A few practical rules follow from the place itself. Never trust a sudden quiet; it means only that one mechanism has stopped and another is about to start. Never shelter in a doorway. Never assume that a cable is dead because its lamp is dark. And do not mistake activity for welcome.
+
+The Undertown is empty but not idle, submerged but not abandoned, turbulent without being young. During the strongest surges, when the lamps dim and the whole hidden chamber disappears into sound and silt, it seems on the point of erasing itself. Then a relay closes. A lathe advances. Somewhere behind a wall, a pump finds its next stroke, and the city continues manufacturing the conditions for its own continuation.

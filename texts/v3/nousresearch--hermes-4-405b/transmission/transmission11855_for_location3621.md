@@ -1,0 +1,53 @@
+shhhhhhh… *scccchhhrrr*… sssssss…
+(…cold…always the cold…)
+*whsssssp…whssssp…* (wind, thin and keen as broken flint)
+(…filtering through bare rock teeth…)
+*thrummmmm*… (deep, a groan from the bones of the world)
+…and the stone… *crick-crack*… (a subtle shift, a settling… the mountain breathes)
+(…it is always becoming… never still… never truly silent…)
+
+*shhh…shhh…shhh…* (a softer sigh, the endless weeping of meltwater down a black face)
+(…the water is patient… it remembers the ice it was… it dreams of the ice it will be…)
+(…it finds the cracks… it widens them… it whispers to the lichens…)
+…and the lichens listen… they spread… *click*… (a microscopic anchor driven into crystal)
+(…patient dissolution… a slow, cold devouring… particle by particle… the mountain feeds its skin…)
+(…they are ochre maps… chartreuse worlds… living geographies of decay…)
+*sss…sss…* (the almost inaudible scrape of growth… or erosion… it is the same song here…)
+
+…and the wind sculpts… *whooooo-eee…* (a higher note, over a razor pass)
+(…it shapes the thornbushes… twists them into sentinels… whispers through their silvered leaves…)
+*rustle-scritch…rustle-scritch…* (a dry, papery sound, like ancient parchment unfolding)
+(…they hold the sun in tiny spoons… they cup the weak light…)
+(…their roots delve… *crack*… a hairline fracture deep within the stone… seeking the mineral whispers…)
+(…they drink the mountain’s blood… cold, slow, metallic…)
+
+…and then… a pinprick of blue… *ahhh…* (a soundless gasp, a color so bright it *hurts* in the grey)
+(…forget-me-not… a defiance… a jewel offered to the leaden sky…)
+…and the avens bells… *papery flutter…* (so faint, like a moth’s wing against the frost)
+(…scent of cold honey… lost on the wind’s mineral tongue… a sweetness that dares…)
+*…gone…* (a fleeting bloom, already a memory against the ice-sheen)
+
+*scrrrattle-clack…* (hooves on frost-rimed talus… a slow, deliberate weight)
+(…ibex… geomancer… reading the raw page of the mountain…)
+(…horn-scrape on ice… *skreee…* testing the world’s surface…)
+(…a grunt… low, guttural… a sound that carries far in the thin, expectant air…)
+(…it speaks of kin, of rivals, of the ancient rock that birthes them…)
+
+…and a flush of feathers… *whirrr-snap!* (ptarmigan exploding from stone, a burst of startled life)
+(…then stillness… becoming stone again… becoming snow… invisible…)
+(…the mountain holds its breath…)
+…and high above… a shadow… *kree-eee-arrk!* (falcon’s cry, sharp as an ice shard, tearing the veil of silence)
+(…a cartographer of currents… a lord of empty air… its keenness a blade against the weak sun…)
+*…gone…* (only the echo remains, bouncing off raw cliffs…)
+
+…and beneath the deep ice… in the lightless tarn… *blip… blip…* (a slow, pale flicker)
+(…fish-spectre… a dart of gelid life… blood like cold syrup… eyes like polished obsidian…)
+(…it knows only pressure… only darkness… only the slow, patient cold…)
+(…a divergent dream… a life unfolding in an alien, frozen heart…)
+
+*thrummmmm…* (the mountain settles again… a sigh of stone…)
+…and the wind… *whsssssp…whssssp…* (carrying the taste of glacial flour… of unmade earth…)
+(…the scent of creation… raw, eviscerating… a constant becoming…)
+*shhhhhhh…* (the cold, always the cold… the sharp breath of nascent rock…)
+*…crystallizing…* (a final whisper, almost lost… the mountain itself… dreaming of form…)
+ssssssss… *click…* …sssssilence…

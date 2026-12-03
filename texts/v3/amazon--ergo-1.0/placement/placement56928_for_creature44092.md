@@ -1,0 +1,21 @@
+Not on the rim. The human figure the mind first places there would belong to an expedition: its food, fuel, shelter, even its relief from the sound carried in from elsewhere. However long it remained, it would be a visitation. The basin would not become its home merely by being endured.
+
+It is tempting instead to be the whole formation—to have water move through me by capillary patience, to let the regional chord pass for thought, to mistake extent for a self. But that would answer the question by disappearing into it. The stone does not hear its own resonance. The mist does not know that it glows.
+
+The film comes closer. To live as that would be to exist without a continuous body: a cell here, another far away across barren mineral, each held in the outermost stone or along a pore too fine to see. My country would be a few interfaces where one water met another, where a faint chemical difference could be used but never exhausted. I would not spread like a green thing. I would persist. Where I was grazed, persistence would mean repair so slow that for a long while death and life would leave the same appearance.
+
+Yet the film has no single *here*. Its life is dispersed almost beyond the possibility of an outline. If I am to find myself more narrowly, it is in the sump: the pale, flattened animal on its bottom, with a mouth turned toward the stone and a branching interior that shows only when I pass over something dark.
+
+My world would not include the high basin. It would include the drag of a film beneath one portion of my margin, the pressure of water through a constriction, the altered seepage where one pore opens into another. Either end of me could lead. To change direction would not require turning around, only a different part of the edge losing its hold. Sometimes that loosening would stop before the rest of me had followed. Motion would not be a journey interrupted; it would simply fail to continue.
+
+The violent light would happen without me. So would distance, the blue-white recession of the rims, the flashes traveling across wet stone. I would have no use for the country’s appearance. Nor would the sound be loud. Loudness belongs to something that can withdraw, compare, remember an interval. The chord would be in the water and the rock and the continual pressure of both against me. I would no more hear it than I would hear the condition of having a body.
+
+Stillness would not be patience. There would be no event for which I was keeping myself ready. Grains could settle on my back; the mist could pass; the same basin could go on brim­ming and weeping without my stillness becoming waiting. Nor would it be serenity. Nothing in me would have refused the noise of the world. There would simply be no elsewhere from which refusal could be made.
+
+Feeding would leave no path. I would take the film without visibly clearing it, and the stone above me would look unchanged. Only after a long interval might the difference appear: one place retaining its faint blush, another paling because I had been there. My appetite would become visible chiefly as a delay in repair.
+
+If I drew myself into two, there would be no parent bending over a child, no nest, no season turning. Each half would loosen from the other carrying part of the same branching interior. A sump that had held one stillness might hold two, at opposite ends, with nothing between them that needed to be called recognition. And if division never came, nothing would be missing.
+
+At death my margin would slacken. The transparent body would separate into pale suspended matter, and there would be no scavenger inconvenienced by my absence, no shell left to make a small monument of me. The stone would not reclaim me with any ceremony. It would merely cease to make an exception.
+
+You could look directly at me and see a curled shaving of calcite. For almost my whole life, you would be right. My claim to being someone would rest on the possibility that the shaving might move again—and on the faint, slowly repairing difference left behind after it had fed.

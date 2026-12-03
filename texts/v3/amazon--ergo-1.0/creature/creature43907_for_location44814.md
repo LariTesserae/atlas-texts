@@ -1,0 +1,33 @@
+## The Tenants
+
+Nothing in the New Sumps is native, unless the concrete is. There was no cavern fauna to retreat into deeper crevices, no seed bank sealed beneath the floor, no old river whose inhabitants might return when the pumps stopped. Everything living has arrived through a pipe, on a boot, in a consignment of aggregate, or under the terms of a maintenance contract.
+
+The last route accounts for the people. No one admits to living there. They are stationed, seconded, held over, waiting on transport. Meanwhile a camp bed appears behind a switchboard, then a kettle, then a cupboard with a hasp added to keep the damp out of biscuits. A good room has a dry wall, a tested drain, and machinery audible through the floor. Complete quiet is not considered restful. It means either that something has failed or that the room is too far from assistance.
+
+Their settlements are therefore scattered and provisional: a heated electrical room with three chairs; a compressor house where wet gloves can be dried without their freezing; a length of disused duct containing shelves of sample jars. Drying cabinets are more important than tables. Survey junctions are more reliable addresses than buildings, since buildings may be added, renumbered, or omitted from the next drawing.
+
+The people are practical rather than credulous, but their practicality has a wide border. They will condemn a bearing from a change in its note and distrust a gauge because its needle moves too cleanly. They do not say that a basin is empty without adding, sometimes only by a pause, *to the lamp*. A warm pipe is sat against, leaned on, and occasionally cooked beside, but never without someone first checking why it is warm. Their respect for machinery is genuine and unsentimental. So is their respect for moss.
+
+A tuft of moss in a warm expansion joint may be visited for years. Its outline is compared with old photographs; a surveyor’s mark nearby keeps it from being accidentally scraped away. It is not a pet, though it receives some of the attention a pet would receive and none of the food. When the joint is repaired, the leak stopped, and the warmth withdrawn, the moss may blacken and disappear. This is not entered as a death. There is no maintenance code for it.
+
+The pale algal films are regarded less tenderly. They are treated as surfaces until somebody slips, after which they briefly become organisms again. In the unlit sumps, the microbial skins are more difficult to dismiss. Their soft brown and violet deposits make fresh walls look stained with age. They are the only inhabitants that give the impression of having been present from the beginning, although this is probably an illusion produced by their talent for discolouration.
+
+Animal life remains an occurrence rather than a population. A white amphipod beneath a grating can stop work for several minutes, none of which appears on the time sheet. Someone fetches a sample dish; someone else insists that it be returned to the same water, not merely to water of the same appearance. A warm settling tank containing midge larvae and a few translucent worms is described as rich. Reports call them *associated fauna*, a phrase of considerable grandeur when applied to the contents of one bucket.
+
+There is little evidence of predation. There is a great deal of evidence of cleaning. A habitat may vanish because a tank is desludged, a filter replaced, or a fault corrected. The warmest and most hospitable places are usually defects. To make the works entirely sound would be to make large parts of them sterile.
+
+Fish occupy a separate category: not fauna, exactly, but testimony. Every account concerns a single movement at the limit of a lamp. There is never a shoal, seldom a second pass, and no body afterwards in the screens. The reports do not agree on size. A competent observer is not disbelieved; the observation is written down, dated, and left without a conclusion. Belief in fish is compatible with seniority. No one sensible has yet made a specialism of it.
+
+Beyond these are the tenants for which there is no specimen jar.
+
+In certain drained basins, the level gauge continues to indicate the former depth. A sounding pole remains dry. Work lights show the floor, the walls, and the open discharge gate. Nevertheless, an echo sounder may print a firm bottom and a full water column, neatly and repeatedly, with no more uncertainty than it would show anywhere else. Nothing moves in the basin. There are no voices, no figures at the edge of the light, no additional cold beyond the cold usual to the district. The New Sumps do not offer an apparition where a discrepancy will do.
+
+Surveyors annotate these readings **retained water**. The phrase is useful precisely because it explains nothing. It allows the next survey to begin without requiring the previous surveyor to withdraw a measurement. The location of the retention is left open: in the basin, in the instrument, in the water that is no longer there, or in the relation among them.
+
+If these readings imply inhabitants, they are inhabitants of an unusually austere kind. They have depth without a visible surface, volume without extent, persistence without activity. They do not approach or recede. Lamps do not disturb them. When the basin floods, the instruments become correct again; the visible water appears to have caught up. Whether something has departed, been joined, or merely ceased to be anomalous is not recorded. No one calls these things ghosts. A ghost would present a simpler maintenance problem.
+
+The largest possible inhabitant is easier to measure and harder to classify. The works take in electricity, aggregate, cement, and water at intakes whose quantities do not always agree. They put out pumped water, cured concrete, rust, foam, warm air, cutting edges, and further works. Their reflexes are sirens and automatic gates. Their memory consists of drawings that are continually being amended by the body they attempt to describe. When the great pumps stop, their sleep is full of trickling and small machines.
+
+It would be sentimental to call this consciousness. It would be incomplete to call it merely machinery. People who work there resist being described as its cells or servants; they have private reasons for staying, plans for leaving, and strong preferences among brands of boot. Yet their labour repairs its erosion, extends its channels, and preserves the warm defects in which its lesser life gathers.
+
+For the present, none of that life has become background. A moss tuft is still a landmark. An amphipod is still news. A fish is still testimony. A full water column in an empty basin is still, officially, a maintenance matter.

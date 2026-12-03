@@ -3,16 +3,17 @@
   "requested_endpoint": "qwen/qwen3.8-flash",
   "endpoint_granularity": "verbatim-route",
   "date_first": "2026-09-20",
-  "date_last": "2026-09-24",
-  "texts": 923,
+  "date_last": "2026-12-03",
+  "texts": 995,
   "by_type": {
     "location": 249,
     "creature": 243,
     "advisory": 3,
     "regard": 185,
-    "placement": 243
+    "placement": 243,
+    "transmission": 72
   },
   "evidence_grades": {
-    "event-observed": 923
+    "event-observed": 995
   }
 }
