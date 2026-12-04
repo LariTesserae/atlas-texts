@@ -4,14 +4,14 @@
   "endpoint_granularity": "verbatim-route",
   "date_first": "2026-10-08",
   "date_last": "2026-12-03",
-  "texts": 819,
+  "texts": 825,
   "by_type": {
     "location": 250,
     "creature": 250,
     "placement": 250,
-    "transmission": 69
+    "transmission": 75
   },
   "evidence_grades": {
-    "event-observed": 819
+    "event-observed": 825
   }
 }

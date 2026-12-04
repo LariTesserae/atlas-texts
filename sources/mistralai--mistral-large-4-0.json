@@ -3,16 +3,17 @@
   "requested_endpoint": "mistralai/mistral-large-4-0",
   "endpoint_granularity": "verbatim-route",
   "date_first": "2026-10-06",
-  "date_last": "2026-10-07",
-  "texts": 1198,
+  "date_last": "2026-12-03",
+  "texts": 1273,
   "by_type": {
     "location": 250,
     "creature": 123,
     "advisory": 75,
     "regard": 500,
-    "placement": 250
+    "placement": 250,
+    "transmission": 75
   },
   "evidence_grades": {
-    "event-observed": 1198
+    "event-observed": 1273
   }
 }

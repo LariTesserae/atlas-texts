@@ -2,7 +2,7 @@
 
 Every endpoint folder in this repository, grouped by model family for browsing. Grouping is a convenience; the folder name (the requested endpoint) is the authority. See `SCHEMA.md` for what an endpoint means and the evidence grades.
 
-- **196** source folders · **218,813** texts
+- **196** source folders · **219,148** texts
 
 ## aion-2.0  ·  1,147 texts
 
@@ -131,11 +131,11 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 |---|---:|---|---|---|---|
 | `anthropic--claude-opus-4.5` | 1,945 | 2026-04-28→2026-11-29 | advisory·95, creature·269, location·269, placement·272, regard·965, transmission·75 | house-tag | event-observed 1,941, route-reconstructed 4 |
 
-## claude-opus-4.6  ·  1,529 texts
+## claude-opus-4.6  ·  1,530 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `anthropic--claude-opus-4.6` | 1,529 | 2026-04-29→2026-12-03 | advisory·270, creature·270, location·270, placement·251, regard·394, transmission·74 | house-tag | event-observed 1,527, route-reconstructed 2 |
+| `anthropic--claude-opus-4.6` | 1,530 | 2026-04-29→2026-12-03 | advisory·270, creature·270, location·270, placement·251, regard·394, transmission·75 | house-tag | event-observed 1,528, route-reconstructed 2 |
 
 ## claude-opus-4.7  ·  2,018 texts
 
@@ -239,11 +239,11 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 |---|---:|---|---|---|---|
 | `deepseek--deepseek-chat` | 1,150 | 2026-04-29→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·75 | route | event-observed 1,150 |
 
-## deepseek-r1  ·  1,075 texts
+## deepseek-r1  ·  1,147 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `deepseek--deepseek-r1` | 1,075 | 2026-04-29→2026-09-24 | advisory·75, creature·250, location·250, placement·250, regard·250 | route | event-observed 1,075 |
+| `deepseek--deepseek-r1` | 1,147 | 2026-04-29→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·72 | route | event-observed 1,147 |
 
 ## deepseek-v3.1-nex-n1  ·  1,223 texts
 
@@ -293,17 +293,17 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 |---|---:|---|---|---|---|
 | `google--gemini-2.0-flash-lite-001` | 1,075 | 2026-05-22→2026-05-23 | advisory·75, creature·250, location·250, placement·250, regard·250 | route | event-observed 1,075 |
 
-## gemini-2.5-flash  ·  1,148 texts
+## gemini-2.5-flash  ·  1,150 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `google--gemini-2.5-flash` | 1,148 | 2026-05-22→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·73 | route | event-observed 1,148 |
+| `google--gemini-2.5-flash` | 1,150 | 2026-05-22→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·75 | route | event-observed 1,150 |
 
-## gemini-2.5-flash-lite  ·  2,224 texts
+## gemini-2.5-flash-lite  ·  2,225 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `google--gemini-2.5-flash-lite` | 1,149 | 2026-05-22→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·74 | route | event-observed 1,149 |
+| `google--gemini-2.5-flash-lite` | 1,150 | 2026-05-22→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·75 | route | event-observed 1,150 |
 | `google--gemini-2.5-flash-lite-preview-09-2025` | 1,075 | 2026-05-22→2026-05-23 | advisory·75, creature·250, location·250, placement·250, regard·250 | route | event-observed 1,075 |
 
 ## gemini-2.5-pro  ·  3,021 texts
@@ -314,12 +314,12 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 | `google--gemini-2.5-pro-preview` | 884 | 2026-05-22→2026-05-23 | advisory·57, creature·204, location·217, placement·202, regard·204 | route | event-observed 884 |
 | `google--gemini-2.5-pro-preview-05-06` | 1,003 | 2026-05-22→2026-05-23 | advisory·64, creature·232, location·243, placement·232, regard·232 | route | event-observed 1,003 |
 
-## gemini-3-flash  ·  1,399 texts
+## gemini-3-flash  ·  1,400 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
 | `google--gemini-3-flash` | 250 | 2026-09-07 | location·250 | route | event-observed 250 |
-| `google--gemini-3-flash-preview` | 1,149 | 2026-05-22→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·74 | route | event-observed 1,149 |
+| `google--gemini-3-flash-preview` | 1,150 | 2026-05-22→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·75 | route | event-observed 1,150 |
 
 ## gemini-3-flash-preview:reasoning  ·  824 texts
 
@@ -340,19 +340,19 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 | `google--gemini-3.1-flash-lite` | 1,150 | 2026-05-22→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·75 | route | event-observed 1,150 |
 | `google--gemini-3.1-flash-lite-preview` | 1,150 | 2026-05-22→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·75 | route | event-observed 1,150 |
 
-## gemini-3.1-pro  ·  1,531 texts
+## gemini-3.1-pro  ·  1,532 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `google--gemini-3.1-pro` | 876 | 2026-04-28→2026-12-03 | advisory·75, creature·247, location·248, placement·228, regard·4, transmission·74 | route | event-observed 876 |
+| `google--gemini-3.1-pro` | 877 | 2026-04-28→2026-12-03 | advisory·75, creature·247, location·248, placement·228, regard·4, transmission·75 | route | event-observed 877 |
 | `google--gemini-3.1-pro-preview` | 636 | 2026-05-13→2026-05-21 | regard·636 | route | event-observed 636 |
 | `google--gemini-3.1-pro-preview-20260219` | 19 | 2026-05-19 | placement·19 | route | event-correlated 19 |
 
-## gemini-3.5-flash  ·  1,148 texts
+## gemini-3.5-flash  ·  1,150 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `google--gemini-3.5-flash` | 1,148 | 2026-05-28→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·73 | route | event-observed 1,148 |
+| `google--gemini-3.5-flash` | 1,150 | 2026-05-28→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·75 | route | event-observed 1,150 |
 
 ## gemini-3.6-flash  ·  1,150 texts
 
@@ -360,17 +360,17 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 |---|---:|---|---|---|---|
 | `google--gemini-3.6-flash` | 1,150 | 2026-09-07→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·75 | route | event-observed 1,150 |
 
-## gemini-3.7-flash  ·  1,141 texts
+## gemini-3.7-flash  ·  1,150 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `google--gemini-3.7-flash` | 1,141 | 2026-09-07→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·66 | route | event-observed 1,141 |
+| `google--gemini-3.7-flash` | 1,150 | 2026-09-07→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·75 | route | event-observed 1,150 |
 
-## gemini-3.8-flash  ·  1,141 texts
+## gemini-3.8-flash  ·  1,148 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `google--gemini-3.8-flash` | 1,141 | 2026-09-07→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·66 | route | event-observed 1,141 |
+| `google--gemini-3.8-flash` | 1,148 | 2026-09-07→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·73 | route | event-observed 1,148 |
 
 ## gemini-4-argon  ·  1,150 texts
 
@@ -438,11 +438,11 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 |---|---:|---|---|---|---|
 | `z-ai--glm-5` | 1,150 | 2026-08-17→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·75 | route | event-observed 1,150 |
 
-## glm-5.1  ·  1,142 texts
+## glm-5.1  ·  1,144 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `z-ai--glm-5.1` | 1,142 | 2026-05-12→2026-12-03 | advisory·74, creature·250, location·250, placement·250, regard·245, transmission·73 | route | event-observed 1,142 |
+| `z-ai--glm-5.1` | 1,144 | 2026-05-12→2026-12-03 | advisory·74, creature·250, location·250, placement·250, regard·245, transmission·75 | route | event-observed 1,144 |
 
 ## glm-5.1:no-reasoning  ·  825 texts
 
@@ -450,17 +450,17 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 |---|---:|---|---|---|---|
 | `z-ai--glm-5.1-no-reasoning` | 825 | 2026-10-08→2026-12-03 | creature·250, location·250, placement·250, transmission·75 | route | event-observed 825 |
 
-## glm-5.2  ·  821 texts
+## glm-5.2  ·  825 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `z-ai--glm-5.2` | 821 | 2026-07-23→2026-12-03 | creature·250, location·250, placement·250, transmission·71 | route | event-observed 821 |
+| `z-ai--glm-5.2` | 825 | 2026-07-23→2026-12-03 | creature·250, location·250, placement·250, transmission·75 | route | event-observed 825 |
 
-## glm-5.2:no-reasoning  ·  819 texts
+## glm-5.2:no-reasoning  ·  825 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `z-ai--glm-5.2-no-reasoning` | 819 | 2026-10-08→2026-12-03 | creature·250, location·250, placement·250, transmission·69 | route | event-observed 819 |
+| `z-ai--glm-5.2-no-reasoning` | 825 | 2026-10-08→2026-12-03 | creature·250, location·250, placement·250, transmission·75 | route | event-observed 825 |
 
 ## glm-5.3  ·  439 texts
 
@@ -468,11 +468,11 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 |---|---:|---|---|---|---|
 | `z-ai--glm-5.3` | 439 | 2026-09-05→2026-12-03 | creature·120, location·173, placement·65, regard·53, transmission·28 | route | event-observed 439 |
 
-## glm-5.3-flash  ·  326 texts
+## glm-5.3-flash  ·  329 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `z-ai--glm-5.3-flash` | 326 | 2026-09-20→2026-12-03 | advisory·12, creature·75, location·195, placement·9, regard·13, transmission·22 | route | event-observed 326 |
+| `z-ai--glm-5.3-flash` | 329 | 2026-09-20→2026-12-03 | advisory·12, creature·75, location·195, placement·9, regard·13, transmission·25 | route | event-observed 329 |
 
 ## glm-5:no-reasoning  ·  825 texts
 
@@ -523,11 +523,11 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 |---|---:|---|---|---|---|
 | `openai--gpt-5.1` | 1,146 | 2026-05-24→2026-12-03 | advisory·75, creature·249, location·250, placement·249, regard·249, transmission·74 | route | event-observed 1,146 |
 
-## gpt-5.2  ·  1,149 texts
+## gpt-5.2  ·  1,150 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `openai--gpt-5.2` | 1,149 | 2026-05-10→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·74 | route | event-observed 1,149 |
+| `openai--gpt-5.2` | 1,150 | 2026-05-10→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·75 | route | event-observed 1,150 |
 
 ## gpt-5.3-codex  ·  1,150 texts
 
@@ -560,11 +560,11 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 |---|---:|---|---|---|---|
 | `openai--gpt-5.5-no-reasoning` | 825 | 2026-10-07→2026-12-03 | creature·250, location·250, placement·250, transmission·75 | route | event-observed 825 |
 
-## gpt-5.6-luna  ·  1,148 texts
+## gpt-5.6-luna  ·  1,150 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `openai--gpt-5.6-luna` | 1,148 | 2026-07-13→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·73 | route | event-observed 1,148 |
+| `openai--gpt-5.6-luna` | 1,150 | 2026-07-13→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·75 | route | event-observed 1,150 |
 
 ## gpt-5.6-sol  ·  1,150 texts
 
@@ -608,11 +608,11 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 |---|---:|---|---|---|---|
 | `openai--gpt-6-luna` | 900 | 2026-09-22→2026-12-03 | advisory·75, creature·250, location·250, placement·250, transmission·75 | house-tag | event-observed 900 |
 
-## gpt-6-sol  ·  898 texts
+## gpt-6-sol  ·  900 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `openai--gpt-6-sol` | 898 | 2026-09-22→2026-12-03 | advisory·75, creature·250, location·250, placement·250, transmission·73 | house-tag | event-observed 898 |
+| `openai--gpt-6-sol` | 900 | 2026-09-22→2026-12-03 | advisory·75, creature·250, location·250, placement·250, transmission·75 | house-tag | event-observed 900 |
 
 ## gpt-6.1-sol  ·  1,150 texts
 
@@ -620,11 +620,11 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 |---|---:|---|---|---|---|
 | `openai--gpt-6.1-sol` | 1,150 | 2026-09-29→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·75 | route | event-observed 1,150 |
 
-## gpt-6.1-terra  ·  1,146 texts
+## gpt-6.1-terra  ·  1,150 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `openai--gpt-6.1-terra` | 1,146 | 2026-10-29→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·71 | route | event-observed 1,146 |
+| `openai--gpt-6.1-terra` | 1,150 | 2026-10-29→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·75 | route | event-observed 1,150 |
 
 ## gpt-6.2-astra  ·  1,150 texts
 
@@ -764,11 +764,11 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 |---|---:|---|---|---|---|
 | `nousresearch--k3-hf-fp8` | 936 | 2026-05-06→2026-05-20 | advisory·71, creature·242, location·244, placement·80, regard·299 | route | event-observed 936 |
 
-## kimi-k2  ·  1,074 texts
+## kimi-k2  ·  1,149 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `moonshotai--kimi-k2` | 1,074 | 2026-04-29→2026-09-24 | advisory·75, creature·250, location·250, placement·249, regard·250 | route | event-observed 1,054, event-correlated 20 |
+| `moonshotai--kimi-k2` | 1,149 | 2026-04-29→2026-12-03 | advisory·75, creature·250, location·250, placement·249, regard·250, transmission·75 | route | event-observed 1,129, event-correlated 20 |
 
 ## kimi-k2.5  ·  1,148 texts
 
@@ -818,11 +818,11 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 |---|---:|---|---|---|---|
 | `sao10k--l3-euryale-70b` | 1,026 | 2026-06-02→2026-06-03 | advisory·74, creature·240, location·250, placement·229, regard·233 | route | event-observed 1,026 |
 
-## l3.3-euryale-70b  ·  1,068 texts
+## l3.3-euryale-70b  ·  1,133 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `sao10k--l3.3-euryale-70b` | 1,068 | 2026-04-29→2026-09-23 | advisory·75, creature·250, location·250, placement·243, regard·250 | route | event-observed 1,068 |
+| `sao10k--l3.3-euryale-70b` | 1,133 | 2026-04-29→2026-12-03 | advisory·75, creature·250, location·250, placement·243, regard·250, transmission·65 | route | event-observed 1,133 |
 
 ## laguna-m.1:free  ·  1,067 texts
 
@@ -926,11 +926,11 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 |---|---:|---|---|---|---|
 | `mistralai--mistral-large-2411` | 1,075 | 2026-04-29→2026-05-23 | advisory·75, creature·250, location·250, placement·250, regard·250 | route | event-observed 1,075 |
 
-## mistral-large-4-0  ·  1,198 texts
+## mistral-large-4-0  ·  1,273 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `mistralai--mistral-large-4-0` | 1,198 | 2026-10-06→2026-10-07 | advisory·75, creature·123, location·250, placement·250, regard·500 | route | event-observed 1,198 |
+| `mistralai--mistral-large-4-0` | 1,273 | 2026-10-06→2026-12-03 | advisory·75, creature·123, location·250, placement·250, regard·500, transmission·75 | route | event-observed 1,273 |
 
 ## mistral-large-4-0:reasoning  ·  523 texts
 
