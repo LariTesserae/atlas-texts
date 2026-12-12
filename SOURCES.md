@@ -2,7 +2,7 @@
 
 Every endpoint folder in this repository, grouped by model family for browsing. Grouping is a convenience; the folder name (the requested endpoint) is the authority. See `SCHEMA.md` for what an endpoint means and the evidence grades.
 
-- **196** source folders · **219,148** texts
+- **197** source folders · **220,204** texts
 
 ## aion-2.0  ·  1,147 texts
 
@@ -637,6 +637,12 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
 | `openai--gpt-6.2-sol` | 1,150 | 2026-11-17→2026-12-03 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·75 | route | event-observed 1,150 |
+
+## gpt-6.3-astra  ·  1,056 texts
+
+| endpoint (folder) | texts | dates | types | granularity | evidence |
+|---|---:|---|---|---|---|
+| `openai--gpt-6.3-astra` | 1,056 | 2026-12-11→2026-12-12 | advisory·56, creature·250, location·250, placement·250, regard·250 | route | event-observed 1,056 |
 
 ## grok-3  ·  1,000 texts
 

@@ -1,0 +1,45 @@
+For several miles inland the country rises so little that the sea wind goes right over it, carrying the smell of the banks of weed exposed at low tide. There’s a little salt in the wind, too. On the seaward edge of the woods the leaves are small and thick and stand nearly upright on their stems, and all the fine tips of the branches are dead on one side.
+
+Behind this first belt of trees it’s very hot, even now, in the small hours of the morning.
+
+The ground is a succession of long, low swells of white limestone, with brown earth in the hollows. The swells run roughly parallel to the coast. Once, from the look of the stone, there were shell banks here in a shallow sea. In places the little fluted cups of the shells come away whole under the thumb; elsewhere the stone has gone dense and gray and has a greasy shine where the bellies of animals have worn it smooth. There are holes in it everywhere. A few are big enough to admit the whole spreading base of a tree, buttresses and all, down below the general level of the ground.
+
+A great deal of the life of the woods goes on in those holes.
+
+It’s been nearly six weeks since a good rain. The upper leaves of the trees have a coat of pale dust, and down on the floor of the woods the fallen leaves have curled up so tight that in places they lie a foot deep, loose as shavings. Yet there’s hardly a break in the green overhead. The trees have their roots deep in the seams of the rock. Wherever a big limb has come down and let in some sun, a tremendous growth of soft, big-leaved creepers has gone up in its place, climbing on the dead limb, on one another, on the long stiff outer leaves of the wild pineapples. Their growth has begun to slow in the heat. The last few feet of each runner hang free in the dark, the little searching forks at the ends drawn in close together.
+
+There’s very little to see by. A scattering of stars shows through the roof of the woods, brightest where the leaves around them are absolutely black. Occasionally a leaf turns and shows a faint gray underside. Near the ground the best indication of the lie of the land is a curious pale graininess that follows the contours of the rocks and rises here and there in long twisting streaks up the trees.
+
+These are snails.
+
+There are whole slopes on which it would be hard to put a finger on bare stone between them. They’re small, the biggest about the size of the last joint of a finger, with a fine brown line going round and round a chalk-white shell. They’ve drawn themselves well in and stuck fast for the dry weather. On the smooth bark of the gum trees they gather along old injuries where a little sap has bled out and hardened. On the rougher trees they fill the deep furrows in the bark nearly flush to the surface. A few have settled on the backs of others.
+
+In the bottom of the hollows, where a little moisture comes up out of the earth at night, some of them are abroad. By morning there’ll be a fine mesh of silver trails over the black, leathery leaves of the ground orchids.
+
+The hollows are wonderfully rich places. All the loose stuff of the higher ground eventually works its way down here, down to the very fine red grit left over when the limestone dissolves. There’s a smell of hot fruit and a bitter medicinal smell from the bruised leaves of a low woody mint. Little figs lie thick in the leaf mold. Most have a neat round hole in the side and are quite hollow, full of ants coming and going through the hole. Underneath, in the loose black dirt, are beetle grubs, flat brown roaches with beautifully veined wings, millipedes as thick as the roots of the mint, and several kinds of little blind snake that live on the eggs and young of ants.
+
+Over all this, on legs that lift their bodies well clear of the litter, move the land crabs.
+
+They’re the biggest common animal on the ground here. There must be hundreds of thousands of them between the shore and the place well inland where the limestone gives out under the heavy river clays. In the dry months they keep mostly to the low runs of ground, each crab within easy reach of a deep, cool retreat. At present they’re out gathering leaves. One will spend a long time turning over a dry leaf, taking a little off the edge here and there, before getting a satisfactory grip on the midrib and drawing it away backward into the rocks.
+
+Much of the sound in the woods is the slight, intermittent dragging of these leaves. It carries a surprisingly long way. There’s a pause when the wide end of a leaf catches between two stones, a few small sharp ticks of a claw on stone, then the dragging resumes.
+
+The great noise of insects that comes on at sundown is over. A single kind of cricket still calls at long intervals, three low notes so nearly of a pitch with the singing in the ear that it takes a while to hear them out in the woods. Up in the crowns of the trees there’s a soft fuss of wings.
+
+Above the crowns the air is full of bats. They come out of the inland bluffs at dusk and spread out over the whole width of the plain, feeding on the little hard-winged beetles that rise off the trees in the evening heat. Even this late there’s a good traffic of them along the open lanes of air over the hollows. Some fly so low over the foliage that the tips of the tall flower spikes nod in their wake. Every so often a much bigger, heavier animal comes beating along just clear of the treetops, bound for one of the few big figs still in fruit. Below such a tree there’s a steady little fall of wet pulp.
+
+Far out to sea, beyond the shallows, ships lie at anchor waiting to go around the headland into port. From the bare outer ridge on a clear night you can see their deck lights in little level rows, some white, some the deep apricot color of the lights that burn all night over the loading yards. Tonight the air out there is thick. There’s just a dull patch on the underside of the haze where the headland ought to be.
+
+When the wind drops altogether, the low running sound of the big diesels reaches the shore. Two or three of them running at slightly different speeds make a slow swelling and subsiding in the air. It’s most distinct out on the bare stone, lying down with an ear close to the ground. By the time the wind gets up in the leaves again it’s gone.
+
+There’s a little fresh water quite close to the sea. Along the foot of the second ridge, for a distance of perhaps half a mile, the roofs of a series of underground cavities have fallen in. The oldest falls are broad shallow bowls full of trees. In the more recent ones the sides still go down sheer for ten or twelve feet, hung with great beards of fine brown roots. At the bottom, among the fallen blocks, are pools of beautifully clear water with a little white sediment in the creases of the stone. They rise and fall a few inches with the tide.
+
+It’s close and still down there. The walls are wet to a certain height even at the end of a long dry spell, and on the wet part grows a delicate fern with a black stem fine as a hair. Frogs about the color and size of green olives sit tucked into the angles of the fronds. In one of these pits there are enough frogs to weigh down nearly every frond around the water, all facing out, their forefeet folded over the edges of the leaflets. Once in a while one swallows and the skin comes up over its eyes.
+
+This is about as cool as it gets anywhere on the plain. Toward morning, as the warm sea air finds its way down into the pits, water gathers on the dangling roots. The drops swell very slowly, run down to the fine ends and hang there. Small moths come to drink from them.
+
+By the first paling of the sky there’s a little dampness higher up in the woods, too. It brings out the color of the bark, a whole range of reds from the pink of the inside of a shell to a dark oxblood brown. For an hour or so the woods smell strongly of the oils in the leaves. The crabs are mostly underground by then. At the mouths of their holes, neatly swept clear of litter by the passage of their bodies, sit little gray doves picking up grit.
+
+From above, in the early light, it becomes possible to see how far the woods extend. The tops of the trees make long rounded billows, higher and a much deeper green over the good soil in the hollows, low and silvery over the crests of the old shell banks. Here and there a flowering tree stands out in a great loose cloud of yellow. Miles away to the south a broad crooked belt of palms marks the last course the river took before it shifted west. Beyond that, more of the low, close-packed woods, fading into the blue of the heat already coming up off the land.
+
+The sun takes a good two hours to get down to the floor of the woods, and then only in small, intensely bright places. Where one of these falls across a colony of sleeping snails the shells let a little light through. Inside each one, well back in the second turn of the spiral, there's a small dark comma of flesh.

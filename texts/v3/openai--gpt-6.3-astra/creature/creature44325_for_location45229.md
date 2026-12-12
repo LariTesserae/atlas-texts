@@ -1,0 +1,59 @@
+There's a little bay on the north side of the pump house where, on account of a wall built out into the lake to carry the suction pipes, the water is generally very quiet. A pair of short-winged grebes fish in here. You can sit on the wall with your feet on the pipes and get a very good view of the birds going about their business on the bottom of the lake.
+
+One of the surprises about a grebe under water is the great breadth of him across the stern. He carries his feet well out on either side of him, at about the level of his back, and at the end of a good long stroke the two feet come pretty nearly together *above* the tail. There's a little sunny interval then in which you can see the beautiful open pattern of the dark bones of the toes in the amber of the foot. Then the whole business folds up very small and comes forward close alongside the bird.
+
+At an ordinary cruising speed he gives a good deal of time to looking about him. He'll turn over quite far on one side to look up under a ledge of the thatch, putting out one little silvery wing to steady himself, and sometimes he'll go along for a yard or two in this position, working very largely with one foot.
+
+The fish have a particular reason to be afraid of him when he's going along looking at something else. He has a very long neck, of which, even stretched out as he is under water, there's generally a considerable bend left close up against the breast. He can take a fish well off to one side of his course and go right on with his inspection of the thatch.
+
+In the early morning there are often three or four of these birds asleep on the lake side of the wall. They're about the size and color of good big loaves of brown bread, a little high at one end, where there's a tuft of loose black feathers that blows about in the least breath of air. As the sun comes up they begin to put out a foot to warm. They bring it up out of the water backwards, give it a little shake and spread it out over the feathers of the back. There's a great variation in the color of these feet. In some of the old birds they're quite a bright pumpkin yellow with a narrow black binding all the way round the scallops of the toes.
+
+Presently one of the loaves comes undone and there's a long slim white throat with a very handsome head on it, looking round over the others.
+
+The grown birds have gray cheeks, rather full and well brushed out backwards, and a little streak of white running up from the corner of the bill through the black of the cap. The eye, which comes just below this streak, is a fine clear claret red. They have a way of raising the feathers of the forehead in two little points when anything interests them very much. You can get these up by putting the end of a walking stick over the wall and going round and round with it in the water.
+
+They're great birds for coming to see what's going on. Out in the beds, where it's quite an undertaking to get a boat turned round, you'll sometimes find on getting her round that there are half a dozen grebes in the little stretch of open water you've just come through, all sitting up very tall. They go down almost to a bird at the first turn of the propeller. Quite often one comes up in the well between the stern of the boat and the rudder.
+
+For a long time I had a very poor idea of the length of the wings. The bird can get practically the whole of a wing away under the long feathers of the flank, and even when he's up on end in the water flapping the drops off his breast there's so much loose finery flying about that it's difficult to see where the wing leaves off. You get a very good idea of it in the spring when two cock birds meet along the little open frontage of a nesting place.
+
+They come swimming down on one another with their heads drawn back and their bills pointing pretty well straight down into the water. At a distance of about six feet both birds put out their wings to their full extent and hold them there for some time. They're very pretty little things, curved like a sickle, white along the hind edge, with a patch of quite brilliant chestnut where the wing joins the body. From tip to tip across the outspread bird is just about the distance from the point of his bill to the back of his head when he's got a good full crest on him.
+
+Occasionally one of the birds will reach over and take the other by the extreme tip of a wing. Then there's a very nasty business indeed under water.
+
+All through the early part of the spring there's a good deal of this standing on their dignity about pieces of property that in another six weeks will be well on their way to the other end of the lake. The grebes have a great liking for the loose outer beds of rushes. They particularly like a place where, in working in and out of a bed with the rise and fall of the water, a big stone has worn a hole right through it.
+
+When the bed goes away in the night there's a nice little round pond in it.
+
+The nest is built well back under the overhang of this pond, in a sort of stall just wide enough to admit the sitting bird. Both birds bring up great quantities of the fine curly weed off the pavement. It's very springy stuff and for the first day or two they have a good deal of trouble getting it to stay down where they put it. One bird gets up on the heap and treads, turning round and round with its head down, while the other, working from the water, pulls the loose ends in underneath. In the course of a week the bottom of the heap goes quite black and soft and the whole thing settles down till there's barely a finger's breadth of wet greenery between the eggs and the water.
+
+There are generally two eggs. They're a beautiful pale blue for about an hour.
+
+A sitting grebe has a good many visitors from below. There's a little brown freshwater shrimp here, very abundant wherever there's any decay going on, that comes up through the floor of the nest in such numbers that you can hear the bird picking them off the shells of the eggs from quite a way out in the pond. On a still day it's a very pleasant little domestic sound. Every so often there's a much louder *tock* as she gets one off the underside of her bill.
+
+The little grebes go about on the backs of the old ones for the better part of a month. They have a complicated pattern of black and white stripes running lengthwise over them, very neatly joined up at the back of the head in a succession of pointed arches, and in the middle of the forehead a little bare place about the size and color of a red currant. When they're very young you can tell pretty well how recently they've had anything to eat by the color of this spot. In a young bird fast asleep after a good feed it's difficult to find at all.
+
+They get aboard over the stern, getting a foot on the old bird's foot as it comes up to give them a lift. Once up they go in under the wings. In rough weather you can watch a bird for a considerable time carrying two big young ones and see only, now and then, a small pink bill sticking out of the feathers low down on either side of the breast. Both bills come out the instant the other parent comes up with a fish.
+
+There's a little difficulty here when the fish is a good one. The young bird has to get his head well up in the air to get it down, and in doing this he's very apt to come out from under the wing altogether and go over backwards into the lake. The parent with the fish generally hangs on to its end till the youngster gets his footing again.
+
+By the time they're half grown the two of them make a tremendous load. The old bird sinks right down till the water comes in over the small of the back, and the young ones, sitting up side by side in the wash, put out their own big feet and do a little paddling. They're very much interested at this age in anything that goes by on the water. One will get hold of a long piece of rush by the middle and carry it crosswise for half a morning, encountering a great deal of opposition from the standing rushes on the turns.
+
+It's on an afternoon of hail that you get some idea of the accommodation there is about the person of an old grebe. I've seen one take in two young birds well along toward getting their gray cheeks, settle the wings over them with a little hunch of the shoulders and then, by degrees, get her own head in too. For twenty minutes there was a low brown hummock in the shelter of the pipes with the hail hopping off it and a thin ledge of white getting wider and wider along the water line on the weather side.
+
+When the sun came out the first thing to appear was a long yellow foot, put up out of the middle of the hummock and spread to the sun. It was some little time before it was possible to make out whose it was.
+
+There are grebes on nearly all those little lakes to the north. On some of the higher ones, where there's very little cover and the water freezes well out from shore at night, there's just the one pair. They're up very early in the morning going round the edge of the ice, reaching in underneath it for little things that have come up in the night and got caught there. By the end of a dry winter there may be thirty or forty yards of very short white grass between the water and the old high-water mark, and a good half mile of much the same sort of going to the next piece of water down the hill.
+
+The keeper of the canal, who goes up there a good deal after stray alpacas, told me that in the spring, about the time the first thunder begins down in the warm country, he quite often met grebes walking up the hill. He said they went up in the wheel tracks of an old two-wheeled cart that had been taken in there years ago to get stone for the piers of the trough. I went up several times with him in the evening to see this. We saw plenty of grebes on the water and on one occasion a fox coming down the wheel track with a grebe in his mouth.
+
+It was quite by accident, getting out of the rain one afternoon under the iron trough, that I had a good look at one of these birds going across country.
+
+There'd been a very heavy fall of hail higher up and the water was coming down over the grass in a broad sheet just deep enough to lay the grass flat. The grebe came up the middle of it, making very good headway, with a little wall of clear water turned up in front of his breast. Every few feet he'd put his head down and give a tremendous shove with both feet together and come sliding up over the wet grass for a distance of about his own length. Then he'd sit up and have a good look ahead. He went through under the trough within six feet of my boots.
+
+Just above the trough there was a steep little bank of turf a good deal too high for him. He made two tries at it, getting up quite high the second time with the aid of his wings, and came sliding down on his breast. Then he went off along the foot of the bank till he came to the place where the wheels of the cart had cut down through it.
+
+There was barely room for the bird in the bottom of the rut. He got his feet up against the two sides of it and went up very fast indeed.
+
+From the top of one of the piers I could follow him for quite a distance up the long easy slope above the canal. There'd been a little sunshine up there for some time and the water was going off the land very rapidly. In places he had to get up on his legs and go forward in a series of short, exceedingly awkward bounds, with a great deal of help from the bill. He took a long rest in one of the little pools that collect behind a cake of old cow dung.
+
+While he was resting there another grebe came up out of the grass a little way ahead of him in the other wheel track.

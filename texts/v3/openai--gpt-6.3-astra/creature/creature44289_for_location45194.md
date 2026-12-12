@@ -1,0 +1,65 @@
+There are generally four of them come up at the turn of the tide, and sometimes as many as nine. For a good while this last winter there were only the two big ones and the little fellow with the bad hand.
+
+They come up through the clearance at the foot of the wall. They have a good deal of trouble getting up, particularly along toward the end of a spell of dry weather when the sand will keep running back into the place they've made for themselves.
+
+The first you see of it is a little ploughing up of the sand quite close against the rock. A good big ridge of it goes over on its face and lies there with the damp underside showing. Then out along the top of the ridge come the ends of the fingers, bending down over it, working well down into the dry sand on the other side. There'll be as much as a yard of fingers there sometimes before you see anything more of them.
+
+They're very pretty on the insides of the hands. The fingers are a pale clear amber color with a little more of the red in it at the tips, and across the palm, in the places where we have the three or four strong creases in the skin, they have a great many fine close lines of quite a bright red, as fine as the lines in the palm of a newborn child. The least bit of light will show through the whole thickness of the hand between these lines.
+
+Once they have a good purchase on the sand they bring up the elbows and lay them out wide apart along the wall. Then comes a long hard pull that brings practically the whole of the creature out at once, the head coming over forward between the arms and the great breadth of the back sliding up the smooth rock behind it.
+
+There's very little of them below the waist to give them any difficulty. At the very last, when you'd think they were well clear of the hole, they have to turn round and give a little smart tug with both hands to get the feet out.
+
+They lie on their faces a while. You can see on their backs the long straight marks of the grain of the rock down below, quite deep in the flesh in places, with little bits of bright stuff sticking in them. As the flesh comes up level again this stuff falls off on the sand. It's the same little silvery flake you get all over your hands breaking up the black stone for bottoms to the lobster pots.
+
+It takes them some time to come to their full figure. Even the heads when they first come through are quite flat on top, with a very considerable breadth of cheek lying out on the sand on either side of the mouth. The nose comes up first. It's a handsome long nose with a little dent across the bridge of it that stays there till practically everything else has come right. The eyes, which have been looking out pretty well due east and west all this time, come round to the front, and there's a little movement of the mouth as of a person getting a hair off his tongue.
+
+By this time the first ones up will be sitting with their backs against the wall helping the others through.
+
+At their ease, sitting down, the two big ones would come well up to the shoulder of a man sitting between them. Standing up they'd hardly get any higher. They have a lovely great length of arm, and a way of standing with the backs of the fingers resting lightly on the ground a little in advance of the feet. When they want to get anywhere in a hurry they go on the knuckles of the middle fingers, swinging the feet through between the arms, sometimes well out ahead of them. It's a very easy gait on the level sand. They can go the length of the room in three or four swings and pull up so nicely at the far end as just to stir the little skirts of the ferns with the tops of their heads.
+
+The feet look very small to be carrying so much. There's a good heel to them and a soft full ball, and round the outside from the little toe back to the heel a thick roll of very tough stuff the color of the rind of a cheese. The toes all turn up a little at the ends. In walking slow, which they do with a great deal of dignity, they hardly ever bring the toes down to the ground.
+
+They're much the color of the sand on the backs and the outsides of the arms and a good deal darker down the front, a warm brown going on to black in the old ones. There's a short fine growth quite thick on the breast, lying in two different directions from a parting a little to the left of the middle. It holds a wonderful lot of water. One of the first things they do on sitting up is to take a good handful of it on either side and squeeze it out.
+
+They like the fresh water at the door. They'll go to considerable pains to get it, too, lying out at full length on the slope when there's anybody moving about on the beach, reaching up under the hurdle with one long arm and bringing the water down a handful at a time to the mouth. They can shut up the hand so close that very little gets away even in passing it from one to another.
+
+The big one with the white lower lip will drink the trough down to the wool at a sitting. He takes the wool out then and washes it very thoroughly in what's left, rolling it up and down the rough bottom with the flat of his hand. He's a great one for attending to the water. In a frost I've seen him spend the best part of the time they're up here breathing on the ice, his nose quite purple with the cold, and all the while a good supply coming down the face of the rock a few feet away where the wind can't get at it.
+
+It's hard to say how old he is. He had the white lip when they were getting the stone out for the new landing. The men used to leave the end of a bar under the trough overnight in those days, on account of a trick he had of shifting it along under a better drip, sometimes getting it up on such a pitch of the bank that by morning the whole thing would have come down on the beach.
+
+He's lost the sight of one eye. Well back in the good one, in a strong light from the side, you can see a beautiful arrangement of little gold specks in circles, three or four circles one inside the other, all opening out together at the approach of anything to the eye. In the bad one they've come loose and lie in a little heap at the bottom.
+
+The other big one is a female. She's considerably the bigger of the two across the shoulders and has a great deal more use of her feet. She can sit up on her heels and work away at something with all ten toes, holding it steady between the balls of the feet, the hands meantime quite free to do something else. It's she that does what little weaving still goes on at the bottom of the hurdle. She gets the stuff for it out of the tide litter along the face of the shingle, going out after it on the dark of the moon. There's a good deal of the long root of the sea lyme grass in the last few inches of the work and a piece of the green cord they began using on the herring nets two summers ago.
+
+She has a little one this year. For the first month or so she brought it up in the hollow of her back, where there's a considerable depth of loose skin to come down over it from above. You could see the heels of its two feet sticking out, one on either side of her, as she came up through the sand.
+
+It's quite a business getting a good look at a very young one. There'll be four or five pairs of hands to it the minute it's out on the floor, all those long fingers going in under it and coming up round the sides, till there's very little to be seen inside but the bright red of the palms. They give it a good turning over this way for some minutes. Every now and again a hand comes away with a little dark ball of something between finger and thumb which the owner of the hand puts in his mouth.
+
+This one has got to going about the floor on its own account now. It's still very uncertain of its breadth. In getting up speed to come down the room it'll sometimes put out so much of itself on one side, generally the left, that the arm on that side gets well in underneath it and over it goes. It has a lovely soft thick pelt all over, even on the soles of the feet, of the pale yellow color of the flowers on the bent grass.
+
+The little fellow with the bad hand is very good to it. He's about half grown himself. Two of the long fingers of his right hand have grown together at the ends, with quite a big open space between them farther down, and he makes great play with this hand, letting the little one get its nose well into the hole and then taking it off at a great rate down the floor on its belly.
+
+You'd think from the way their mouths go that there must be a good deal of talk among them. Certainly they have very lively faces. They'll sit half a dozen together in a little patch of the light down by the door, all looking at the one face, and you'll see the same small alteration come over the whole half dozen faces at once. They have the use of the two halves of the upper lip separately, which gives them a great range of expression about the mouth.
+
+The only sound I've ever been sure of hearing from them is a long low piping on two notes, the lower one wonderfully sustained, that the female makes with her mouth against the little one's belly. You can hear it quite well out on the beach with your ear to the end of one of the black flags. In the hollow itself you have to be pretty close up to the pair of them to get any of it at all.
+
+They do a good deal of their visiting lying down. Two of them will lie breast to breast on the floor with the arms laid comfortably over one another and the chin of each tucked well in over the other's shoulder. In this position you'll see the play of the muscles going on all down the back of one of them for a long while, the other lying perfectly easy. Then the other will take it up. Sometimes a third one comes along and lies down close behind, fitting himself very exactly to the back of the one next him, right down to the bend in the legs.
+
+There's nearly always a pair of them lying like this up at the dark end while the others have the use of the floor.
+
+They get the rope down off the pegs for the little ones. It's a good long piece of rope, the loop hanging down very nearly to the sand doubled four times on itself. There's a very neat long splice in it with the ends of the heather worked back in a pattern like the ear of an oat. It's still quite springy inside under the old gray outside of it.
+
+One of the big ones sits at either end of the room with the rope round his back under the arms and the two lengths of it stretched fairly tight between them a little way off the floor. The young ones go over and under it in a great variety of ways. They're particularly fond of going headfirst under the near strand and coming up between the two, turning over backward in coming up so as to get the backs of the knees over the far strand. A little lift then on the part of the two at the ends will send them a good way up toward the roof.
+
+There's one very nice thing they do when there are enough of them up here. They get all the little ones hanging by the feet in a row along one length of the rope, the arms hanging down full length and the backs of the hands just clearing the sand. The big ones begin to sway a little from side to side. In a while there's a long easy wave going down the rope from one end of the room to the other, taking the little ones up in succession and letting them down again so gently that at the bottom of the swing there's just a little brushing of the sand with the backs of the fingers.
+
+They'll keep this up a long time after the last of the little ones has gone to sleep.
+
+When the first of the air begins to come up through the floor again there's a general move to get the sand back down into the clearance along the wall. They work it in with the heels, going along sideways very fast, shoulder to shoulder, holding on to one another by the elbows. They leave one place open pretty well in the middle of the curve where there's a little more room below to turn round in.
+
+Going down they go feet first. There's a place on the back of the head just above the neck where a good steady pressure with the thumbs seems to be a great help to them in getting the head down through the narrow part. The last one down has to do this for himself, reaching up from below and bringing the hands round behind the ears. It's generally the old fellow goes last. He takes a little time about it, looking round the room over the level of the sand, his long nose lying on it.
+
+Where they spend the low water is a question. A good way out along the gully, under the last of the bridges that's safe to get out on, there's a place where at the bottom of the ebb you can look down through six or eight feet of perfectly still water into what looks very like the upper branches of a good big winter thorn. There's the same short crooked growth to it and the same thickening of the wood at the joints. It's of a very pale color and goes down out of sight under the side of the rock.
+
+There'll be a hand laid up in the fork of it sometimes, quite easy, palm uppermost, the long fingers moving a little with the water.

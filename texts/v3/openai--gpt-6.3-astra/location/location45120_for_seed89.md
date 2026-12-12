@@ -1,0 +1,47 @@
+There is a place very high on the mountain where, for some distance along the lip of a precipice, the ground is warm underfoot. Little patches of snow survive the day in the lee of the larger stones, and from underneath them come threads of water that go a few feet over the warm ground and disappear. The air at this height is generally moving pretty fast. Even on a fine day there is a long white rag of cloud flying from the summit, which is only a little way up the slope.
+
+Just over the lip, accessible from above by way of a very deep notch in the rock, is a hollow full of birds.
+
+The mouth of the hollow faces down. To get a good look into it from outside you would have to be out in the air a considerable distance from the face of the mountain. There's a great smooth belly of rock projecting over it, streaked underneath with the yellow and white of mineral salts, and below, a steeply pitched apron of loose stone which goes out from under the shelter of the belly a little way and then falls off into space. At the upper end of this apron, in what looks from above like a black line of separation between two beds of rock, there's room for a large tree to stand upright.
+
+Inside, the floor levels off. The hollow goes well back into the warmth of the mountain, rising a little all the way, and ends in a confusion of narrow, round-ended passages, most of them too small to admit anything much bigger than a bird. Warm air comes out of several of these. In one, well down near the floor, you can hear water boiling.
+
+Very little of the daylight that comes up off the clouds outside gets past the first bend of the roof. What does get in is a lovely cool silver color. By it you can see the undersides of several hundred birds, in varying degrees of detail, right back to where all you can make out of a bird is a little double row of white spots on its tail.
+
+They're big, soft-looking, brown birds with enormous mouths. They sit very low on their feet, often with one long wing hanging down over the edge of the rock. There are so many good places to sit here that it's quite a while before the eye takes in how thoroughly they're occupied.
+
+The rock was once full of bubbles. Some were the size of peas and some big enough to stand in, and in the long business of the mountain coming apart along this face, a great many of them have been laid open, one inside another, sometimes as many as five or six deep. The partitions have worn down to thick rolled edges. Elsewhere whole reaches of the wall have the close, regular pleating of the roof of a mouth. A little water still comes down these pleats when the sun is on the snow above. Where the birds have been getting up and down for a very long time the high parts of the rock have a dark greasy polish.
+
+There are birds well back in the passages, too, in absolute darkness and considerable heat.
+
+The sound here is tremendous. There's a common low grumbling note that a bird makes with its mouth shut, which in the aggregate has much the quality of a heavy sea running over shingle. Over this, quite close at hand, there are all sorts of individual voices. A long tearing squeal, a little series of argumentative barks. Occasionally a bird wakes up in a fright and lets out a perfectly astonishing human yell. This sets off the birds in the adjoining pockets, and the disturbance travels quite slowly up the wall and across the ceiling, dying away for want of interest somewhere over on the other side.
+
+Every so often there's a quick hard *tak tak tak tak* moving about in the dark. One of the birds is on the wing, sounding out the distance to the rock ahead of it. You can hear the change in the pace of the clicks as it comes up against the intricacies of the far wall. There's a brief, very rapid rattle, a good deal of flapping and scrabbling, and then generally some complaint from a sitting bird.
+
+For all the noise, most of the colony is asleep for most of the day.
+
+The floor has a deep deposit of fruit stones.
+
+Down below the mountain, below even the great nearly permanent bank of cloud against which the precipice drops, there's warm, wet forest. The birds go down there at night to feed. They swallow quite large fruits whole, and bring up the hard parts later at their leisure. Here, a considerable walk above the last little ground-hugging woody plant on the mountain, there are the seeds of a dozen kinds of palm.
+
+Along the dry side of the hollow they lie loose and deep, clean as buttons, some beautifully figured with little pits and seams, others still wearing a few stiff hairs of a once very substantial coat of fiber. There are long banks of them sorted roughly by size by the shaking they get when a piece of the roof comes down. A big round stone dropped by a bird high on the wall will sometimes run with a succession of hollow knocks all the way down to the daylight.
+
+On the warm side, where there's a little seepage, the deposit has settled into a rich black earth. Here a curious thing happens. A great many of the seeds come up.
+
+There are stretches of floor quite thick with the pale crooked fingers of young palms, each with its big nut still firmly attached at the base. A few have gone so far as to unfold a long, finely corrugated leaf, almost transparent, the color of the flesh inside an apple. They grow at tremendous expense out of the store of food in the nut, reach a certain height, keel over and lie in soft tangles on the ground. In the still air some of the taller ones stand for a long time after they've died. You can tell where the very faint light from the mouth finally gives out by a change in the way these seedlings grow. Up to a point they all lean the same way. Beyond it they go every which way, following for a while the curve they had in the seed.
+
+There's a good deal of life down among them. Big chestnut-colored crickets with extravagantly long feelers eat the tender ends of the shoots. There are mites on the crickets, and little flat, quick-running beetles that attend very closely on a cricket in the difficult business of getting out of its old skin. Under almost any nut that still has a bit of sweet matter in the creases there's a congregation of minute white animals that spring apart like the splash of a drop of milk when the nut is turned over.
+
+And there are rats. Small, handsome, thick-furred mountain rats with white feet, equally at home outside in the bitter wind and in here among the hot stones. They have a trick of taking a hard nut up into one of the empty pockets low on the wall, wedging it into a pit in the rock and working at it there with their teeth, turning it a little at a time. A few particularly well-situated pits have a little sunburst of fine scratches round them. Below each is a fan of curled ivory shavings. In the quieter intervals you can hear the industrious rasping going on in several places at once.
+
+The most agreeable spot in the hollow is quite near the back, on a broad shelf a little above the level of the seed beds. A current of fresh cold air finds its way down here through some undiscoverable connection with the upper slope. It runs along the shelf, about knee-deep, and spills over the edge. Above it the air is warm enough to bring out a sweat on perfectly still skin. There's a smell of ripe pears here, very distinct at times in the general powerful smell of the colony.
+
+Overhead the rock is beaded with water. The beads gather very slowly, move a little way down the sloping stone, touch one another and go running together to the tip of a single blunt tooth of rock. Below the tooth, in a basin about the size of two cupped hands, is the only standing water in the hollow. The bottom is quite furry with the fine tawny feathers that come off the breasts of the birds. Every few minutes a drop falls with a plump, full sound wonderfully easy to pick out of the continuous uproar.
+
+Toward evening the share of the noise made by wings begins to increase.
+
+It takes a long time to empty the hollow of all the birds that are going out for the night. They go in small companies, often after a good deal of circling about inside, and there are long intervals when the birds nearest the mouth seem quite content to sit there looking out at the weather. From the shelf at the back you become aware by degrees of the great volume of open air in front of you. Sounds that all day long have been absorbed almost at their source by warm bodies and deep soft plumage begin to come back off the stone.
+
+Outside, the cloud has generally settled a little by this hour. There's a clear space of perhaps a thousand feet between the underside of the projecting rock and the smooth upper surface of the cloud. The birds come tumbling out of the mountain with their wings half shut, very dark and distinct for a few seconds against that expanse of white. They open their wings well down in the clear space, turn along the face of the precipice and slip one after another into the mist.
+
+Up in the hollow a great many young birds are left behind, fat almost to immobility, sitting back on their heels in the warm round pockets. For a little while after the last of the daylight goes they keep up a loud, rather sweet, two-syllable call. Then for several hours the prevailing sound on the mountain is the wind going by the mouth, and underneath it, quite near, the small dry noises of teeth at work on wood.

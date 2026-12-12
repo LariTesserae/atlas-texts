@@ -1,0 +1,57 @@
+The last of the hills are a long way inland. They show in the morning as a few blue humps, nearly transparent at the ends, and by the time the day gets hot enough for the air over the wet ground to begin to tremble, they disappear. From there to the sea the country has a fall of perhaps a man's height in every few miles.
+
+Much of it is bare rock.
+
+It's a beautiful old stone, grey with a little pink in it, with long, wavering black veins that occasionally double back on themselves in very tight folds. In the wet the grains of it show up wonderfully clear. There are places where a great many small white crystals have weathered out of the surrounding stone to give the ground the roughness and sparkle of the skin of a pear. Elsewhere the surface is as smooth as the inside of a shell. Over considerable distances it's possible to follow a single black vein along the ground, down into the amber water of a pool, out the other side, and away across a broad expanse of shining shallows until it's lost under the mud.
+
+The rock comes up in very low swells. The crowns of the swells are dry for several hours most days, quite hot under the sun, and a pale, dusty, almost lilac colour. Around their skirts there's a dark belt of wet stone, then a belt of slippery olive growth, then water. Seen from a little height, from the top of one of the few surviving great knobs of stone, the country has something of the appearance of a sea in which a long, low swell is running in several directions at once.
+
+It's difficult to say where the coast is.
+
+Out to the west there's a line of white water, visible in sections between the nearer rises, where the ocean breaks over the submerged outer edge of the rock. A great, even, airy roaring comes from there all day. Inside the breakers are miles of very shallow salt water with dry islands in it. Farther in, miles of wet land with salt lakes in it. The tide gets a good way up into the country through a system of broad, crooked creeks, some so shallow that at low water the backs of the bigger fish are out in the air as they go down them.
+
+Inland of these, fresh water comes creeping out from under the ground.
+
+It comes out particularly along the grain of the rock, where softer minerals have gone to clay and the clay itself has gradually washed away, leaving long narrow openings, seldom more than a finger wide. There's a green lip of moss on the upper edge of such an opening and a little trembling beadwork of water along the lower. Below it the whole face of the stone is wet. Even late in the dry season these faces are cool to the touch, and there are minute brown snails all over them.
+
+The rain that falls farther inland takes a long time getting here. The ground back there is deep in the red rotten remains of this same hard stone, very porous, full of water almost to the surface. After a season of especially heavy rains the springs down on the flats will run sweet and strong well into the following year. The sea, meanwhile, works a little salt water in underneath. In some of the deeper holes there's a layer of quite drinkable water lying on top of brine, with a wavering oily-looking boundary between the two.
+
+Things grow where they can get their roots into something and be reasonably sure of what they'll be drinking.
+
+There are stands of tall, rather coarse yellow-green sedge in the fresh hollows. They're very distinct from one another, each stand following the shape of its little deposit of black earth quite precisely, down to the last few outlying tufts. Sometimes a great tract of the plain is empty except for a single dense, nearly circular patch of sedge, shoulder high, with a flutter of small brown birds going on in the middle of it.
+
+Along a few of the tidal creeks there are mangroves. Low, broad trees with grey trunks and exceedingly glossy leaves, growing well apart, each with a considerable piece of country under its shade at noon. The older ones have accumulated islands of their own. There's a firm black mass of roots, leaves, little white claws of dead crabs, shells, fish bones, and fine silt, with the tree standing up out of it on great arched legs. At high water the little fish come in among the legs by the thousand. At low water there's a warm, rich smell of something very nearly ripe enough to eat.
+
+Beyond the shade the light is tremendous. White clouds build up over the interior in the course of the morning, and for several hours there's a second set of clouds down on the ground, broken up by strips of grey rock and by the fine parallel wrinkles the breeze puts on the water. A bird flying low across the flats has a dark companion that comes up to meet it at every pool.
+
+There are a great many birds, though at any given hour most of them seem to be somewhere else. A mile or two away there'll be a long white congregation of them in a receding arm of the tide. Closer by, perhaps one tall blue-grey bird walking very slowly, lifting each foot clear of the water with the toes folded together, looking down past its own breast. Little parties of sand-coloured waders pass through at intervals, making a good deal of sweet, urgent piping. They land on what looks like perfectly bare rock and find plenty there to keep them busy.
+
+Much of the animal life of the place is in the first few inches of water.
+
+In the sunlit pools are small clear shrimps, distinguishable mainly by their eyes and by the dull green contents of their stomachs. There are flat little fish the colour of the stone, even to the flecks of mica, which move a foot or so in a sudden dart and settle with a small puff of dust from under either side of the head. In every hollow that has held water long enough to gather a bottom of fine brown sediment there are innumerable holes. Sit still by one of these pools toward evening and presently the bottom acquires a delicate fur of waving pink and cream-coloured plumes. The shadow of a passing bird takes them all away at once.
+
+The crabs are out in the heat of the day. Small ones with violet joints and one big apricot-coloured claw live in colonies on the mud banks. From a distance the movement of their claws, all lifting and lowering together in little local bouts of excitement, looks like the play of sunlight on running water. Much larger, dark, hairy crabs live singly under the ledges of the rock. These come a long way out over the dry ground at night, and in the morning there are wet, neatly spaced sets of scratches across the pale bloom of salt.
+
+For such open country it's surprisingly noisy. Even well inland, where the sound of the breakers has dwindled to a low continuous rushing in the air, there are the insects. A few of the mangroves have great companies of cicadas in them. One tree will be going full out, a high, sawing, almost painfully penetrating sound, while the next tree a quarter of a mile off is quiet. Then for a little while they'll both be going. There are long stretches of hot afternoon when the sound seems to come equally from every part of the bright sky.
+
+Underneath it, down close to the water, is a great deal of small, distinct noise. A crackling like fat in a fire from the shrimp beds. The hollow *plock* of a fish taking something off the surface. A faint sucking and chuckling at the mouths of the little passages through the rock as the tide begins to draw. In the sedges the frogs call even by day, a deep, loose, rattling call, answered from so far across the flats that there's time to forget the first one.
+
+The tide is the chief event here, and it takes most of a day to appreciate how much has happened.
+
+At first there's only a change in the direction in which the long threads of green weed lie in the creeks. A little later the water, which has been clear enough to see the shadows of the floating leaves on the bottom, goes milky blue. The incoming sea is carrying an exceedingly fine pale mud. It fills the creeks to their rounded brims and stands there awhile, level with the surrounding country. Then, at a few dozen low places along each bank, it spills over.
+
+A sheet of water thinner than a leaf advances over the hot stone. It picks up little rafts of dry scum, floats the empty snail shells out of the dimples in the rock, comes up against a ridge no higher than a knuckle and travels a hundred yards along it to find a way around. Here and there two advancing edges meet and enclose a patch of dry ground. The last of the dry goes very dark all at once as the water soaks up through it from below.
+
+By late afternoon there may be a mile of uninterrupted water where in the morning there were a hundred separate pools. It's still only ankle deep. The tops of the higher swells are out of it, warm and dry, crowded now with resting birds, nearly all facing into the breeze.
+
+On many days a little rain comes down about this time. The big clouds inland have spread out at the top, and a soft grey fringe of rain trails from the underside of one of them, moving obliquely across the country. It's possible to watch it coming for the better part of an hour. The hills briefly reappear behind it, very dark blue now. The light on the flats turns the colour of old silver.
+
+The rain is warm. It makes a fine, loud, even hiss on all that shallow water, and for a while there's a smell of wet dust from the dry tops of the rocks, quite unexpected in so watery a place.
+
+Very little of the stone goes away in a rain. What's left here has been through a good many different climates. In places there are the stumps of much older hills, masses of particularly tough, close-grained rock standing twenty or thirty feet above the general level, their feet rounded off and deeply undercut on the seaward side. Halfway up some of these are rows of little cavities bored by shellfish when the sea stood higher. The cavities are dry now, full of solitary bees. Down at the present waterline another generation of shellfish is making very slow headway into the stone.
+
+The loose material that comes down from inland spends a long time on the flats. A little red silt arrives in a wet year, settles out among the sedges, gets worked over by worms, dries, blows a short distance, gets wet again. Some of it goes out to sea on the ebb and comes back in the pale suspension of the flood. In the sheltered hollows there are beds of mud many feet deep, soft all the way down, with the same few kinds of small, ribbed white shell scattered through them from top to bottom.
+
+Toward dark the breeze usually fails. The tide goes out very quietly in the cooler air. All over the plain the separate pools take shape again, each retaining a little of whatever swam in from the sea that afternoon.
+
+The western sky stays light for a long time, a clear warm yellow shading up through green. Against it the low backs of the rocks are black, and so are the mangroves, with daylight showing through underneath their crowns. Bats come out of the cracks in the high rocks and fly very fast and low, occasionally touching the water with their mouths. The frogs have the whole country ringing by now. Far out beyond them, beyond the last dark slivers of land, there's still that broad white line of surf, rising and falling a little in brightness as the long waves arrive from the open ocean.

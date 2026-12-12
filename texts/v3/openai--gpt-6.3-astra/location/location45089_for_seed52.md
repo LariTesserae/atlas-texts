@@ -1,0 +1,53 @@
+The city occupies the low ground between two arms of a bay. From the hills inland you can still make out the old shape of the shore, a fine white scalloping of shell beds that runs through the northern suburbs, passes under the freight exchange and comes out again eight miles to the south in a district of public gardens. Everything seaward of that line has come into existence in the last seventy years.
+
+It’s a handsome plain, very gently tilted toward the water, with long breaks in the level where you can stand on a lip of dark stone and look out over the roofs of several neighborhoods. The breaks are quite straight. In places the upper lip overhangs the lower by a good six feet, and underneath, in the dry shelter of the overhang, the stone has a beautiful fresh fracture like the inside of a block of bitter chocolate. There are little copper-colored trees growing upside down out of it.
+
+From a distance the city looks rather like an orchard in the late stages of being cleared. Great luxuriant stands of green, wide intervals of bare ground, here and there a single enormous building with its lower floors lost in leaves. The streets are much easier to see than the houses. They run everywhere in pale, slightly raised bands, forking and crossing one another, going up the breaks in the plain on long oblique ramps. Even out toward the end of the southern arm, where whole square miles are given over to growing a kind of fragrant roofing cane, there are streets at regular intervals, with drinking fountains and sheltered seats and little blue numbers set into the curbs.
+
+It’s warm enough to sleep outside most of the year. People do, especially on the upper terraces where there’s a little movement of air. From up there, lying on your back, you get a good view of what’s become of the sky.
+
+Over the bay hangs a very broad, very thin body of something the color of the underside of a mushroom. It extends well inland beyond the hills. Its near edge is visible from the southern gardens as a perfectly level cut across the sky, with a narrow strip of brilliant weather underneath. Sometimes, down in that strip, you can see the white tops of clouds going by at a tremendous rate.
+
+The body admits about as much light as comes through a good thickness of green glass. There's a slow variation in the light over the course of a day, a warmth to it in the west toward evening, but scarcely any shadows except very close under things. Faces look lovely here. You can see quite far into the foliage of a tree.
+
+At long intervals a pattern develops overhead, fine as the grain in a piece of ivory, and for an hour or so it’s possible to see which parts of the city are about to get wider.
+
+The municipal term for the process is *addition*.
+
+It usually takes place along one of the streets. The first thing you’d notice, if you happened to be sitting at a café on the street in question, would be a difficulty in hearing what was going on across the way. You'd see the woman at the fruit stall bring her cleaver down through a melon, see the two halves rock apart on the board, and some appreciable time later hear the knock. Then, quite quickly, there would be room in the middle of the street for a row of tables. By the time somebody came out to take the awnings in, there might be room for a football field.
+
+The new ground comes in bare, warm and a little tacky underfoot. It has the same slight tilt toward the sea as the rest of the plain. If the addition crosses a rise, the rise continues through it, sometimes with a little error in height that leaves a sharp step. Down at the water the sea has to come pouring in from both sides to fill the extra length of bay. There are good reasons for the harbor being so far up the north arm, in the old country.
+
+Nothing on either side gets stretched. A pipe that ran under the street yesterday will still be there today, in two neatly finished lengths, each with a rounded cap of its own material. The city has a whole buried order of machinery, very quick and dexterous, that comes up to deal with this. For a few hours the new ground is busy with silver elbows feeling about for one another. By morning there will be water pressure again, and usually a strip of paving down either side of the addition. The middle is left open for a while to see what it does.
+
+Often it grows a garden.
+
+There’s a great deal of life in the dark stone. Split a piece along the grain and on the two fresh faces you’ll find matching sprays of fine yellow hair. Exposed to air these go brown, curl up and come away on the wind in little wheels. They accumulate against the curbs in drifts a foot deep. The street crews used to collect them and take them inland to the furnaces until somebody discovered how much cooler a house was in summer with a deep bed of the stuff growing on the roof.
+
+With very little encouragement the hair puts up a fat red crook, the crook straightens, and out of its tip comes a succession of broad, exquisitely pleated leaves. A bed of these plants in its second year is well above head height. By its fifth it will have developed a high, continuous canopy on soft jointed trunks, with a delicious cool brown gloom underneath and a floor of fallen pleats that hold their shape for years. Children use them to make staircases up the trunks.
+
+Most of the older districts have two levels of pedestrian traffic, one at the foot of the buildings and one up among the crowns, where light bridges go from balcony to balcony and the shops keep their doors open late. Up there it smells of warm figs and occasionally of somebody ironing. Down below, the air has a mineral tang, strongest just before rain.
+
+Rain comes three or four afternoons a month, in big widely spaced drops that leave dark coins on the pavement. It seldom lasts long enough for the coins to join up. Most of the moisture comes down the trunks at night. The pleated leaves have a trick of getting very cold along the ribs, even on a close night when everything else in the city is warm to the touch. By dawn each trunk wears a trembling sleeve of water. In the public gardens there are brass collars to catch it and lead it away to little sunken courts where people go to wash their feet.
+
+One of these courts, in the old shell beds, is nearly an acre across. The floor is pale pink, worn satin smooth in a few places, still rough with the hinges of innumerable small shells everywhere else. Water stands in the hollows to the depth of a finger. There’s a colony of long-legged black animals here, about a dozen of them, that come out from under the steps in the dimmest part of the afternoon and walk very deliberately about the court, putting one foot down, waiting, then putting another foot down. Something in the shell beds comes up to meet the pressure of a foot. Occasionally an animal will bend its long neck right under its belly and pick the thing off its sole.
+
+People come quite a distance to watch them. You can go weeks in the outer districts without seeing so much as a fly.
+
+For a city of its extent it has remarkably little traffic. Much of what needs moving goes by way of the freight exchange, a low, immensely long building faced in green tile, with a public entrance at either end and several thousand service doors distributed throughout the city. You can look in through one of these doors, say in the back room of a bakery out on the southern arm, and see all the way down the tiled hall to the clock at the north entrance. The floor slopes alarmingly just inside the sill. Porters develop a characteristic way of leaning backward as they come through with a load.
+
+There have been proposals to open the hall to foot passengers. So far the city has voted to keep the long distances.
+
+And there’s a great pleasure in setting out on foot here, particularly in the hours after an addition, when everybody has business outdoors. You pass a school with all its little green chairs carried out onto the pavement and the pupils taking turns at a surveyor’s instrument. A man on a ladder is turning the individual letters of a hotel sign to face a more promising direction. Farther on, a pair of women have unrolled a bolt of yellow cloth across the new ground and are walking along its edges, pinning it down with stones. This is how you put in a claim for a ball court.
+
+Then the last of the apartment terraces falls behind and for a mile or two there’s only that great expanse of dark, faintly gleaming earth. A warm rubbery smell comes off it. Here and there a wheel of yellow hair goes bowling along on its edge. In the distance, very clear in the even light, are the high green banks of the next inhabited street, the white undersides of its bridges, a little spill of orange flowers coming down the face of a building eleven stories high.
+
+About halfway across you begin to hear the sea.
+
+It’s a low, intermittent running sound, like rice being tipped into a bin. All along this part of the coast the new stone breaks into small six-sided rods on first contact with salt water. The surf rolls them up and down the beach until the corners come off, which takes a surprisingly long time. There are miles of these rods, glossy black when wet, with a tiny yellow star at either end. On quiet evenings people come down with buckets to gather them for the paths between their houses.
+
+Beyond the beach stand the last few blocks of the city, out in the shallows now owing to a slight misjudgment of the slope some years ago. The ground floors are open to the tide. There are still lights in most of the upper windows, and a ferry goes out at supper time, a long shallow boat that draws itself along a submerged rail with a gentle hand-over-hand motion.
+
+From the seaward balconies of those houses you can look under the edge of the thing overhead into full daylight. The strip of bright sky is wide enough here to admit, for a few minutes in certain seasons, the whole disk of the setting sun.
+
+Those minutes bring out an extraordinary property of the city. Every fresh edge of stone takes the light deep into itself and carries it inland along the grain. The breaks in the plain light up one behind another, thin lines of a lustrous, almost liquid red, all the way back to the old white shore. You can see the foundations of houses through the earth. You can see where the streets went fifty years ago, and how short they were, and how close together the city once stood.

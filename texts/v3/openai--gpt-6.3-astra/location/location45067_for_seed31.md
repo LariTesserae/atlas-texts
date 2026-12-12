@@ -1,0 +1,25 @@
+The town occupies the top of a great step in the mountains. From the lower country you can see the whole length of its front wall, a pale, slightly irregular line drawn close to the lip of a green precipice. In several places water comes out from under the wall and falls a long way through the air before it touches anything.
+
+Up on the step there is very little sense of being near an edge. The land extends back a good six miles to the foot of the next rise, and away to either side in a succession of broad shallow basins, each with a little silver water lying in the bottom. The mountains beyond have flat tops at various heights. Some are so high that you can see the long blue shadows of clouds on their sides well above the level of the town.
+
+The rock here is a dark, fine-grained volcanic stone, quite new as rock goes. Along the higher streets it comes up through the paving in great low blisters, split across the crown, the two sides of the split still fitting one another down to the smallest tooth. There are whole acres out beyond the town where the stone has broken into long square-ended blocks and scarcely a block has shifted out of place. Deep in the narrow intervals between them stands perfectly clear water.
+
+It is warm enough to be comfortable in wet clothes. The sun has a good deal of strength at this height, though there is usually a thin white spread of cloud over much of the sky, and the light gets well into the shaded sides of things. Under the stone lintels of the houses you can see the individual strokes of a pecking tool.
+
+The town is built very generously for the number of houses in it. There are streets wide enough to accommodate a fair-sized field down the middle, and in fact this is quite often what has been done. Two walks of close-laid stone run along the house fronts, with steps going down at intervals into a long bed of wet black earth. Here grow broad-leaved plants with thick pink stalks, planted in ranks on little mounds. Their leaves overlap to make a nearly continuous roof about knee high. In the gaps where a plant has failed you can see the bright sky reflected in the furrows.
+
+Much of the rest of the ground within the walls is given over to the distribution of water.
+
+At the upper end of town, where a number of springs well up through a bed of red gravel, there are three large settling courts, paved on the bottom with pale slabs. From there the water goes out in open channels carried sometimes on the ground and sometimes on solid banks of masonry, according to the small inequalities of the land. There is barely enough fall to keep it moving. A little tongue of green weed lying all one way against the side of a channel is often the only indication of which way is downhill.
+
+At a street crossing the water passes under a single long slab. A round hole has been worked through the middle of each of these bridge stones, and around the hole there is a shallow hollow, smooth and rather lovely to the touch, where the bellies of innumerable clay jars have rested.
+
+The houses stand in groups of five or six about a common paved yard. They have thick walls of dark stone rubbed over with a cream-colored earth, low roofs of split timber covered in sod, and deep porches supported on peeled trunks. The trees these trunks came from grow in scattered groves along the back of the step. They are handsome trees with smooth cinnamon bark and several tiers of almost horizontal branches. Even quite a small grove makes a spacious green interior, open on all sides to the light coming off the water.
+
+There is very little loose about the town. The few things on the porches are heavy things—a stone basin, a great earthenware pot with a flat stone lid, a pair of grinding stones on a raised bed of clay. The wooden shutters are open, secured back against the walls with loops of dark fiber. Well inside one of the doorways a fine crop of little round ferns grows out of the joint between the floor and the wall.
+
+The quiet is particularly complete in these yards. Out on the walks there is the small, surprisingly distinct sound of water pulling away from the underside of a bridge stone. Here even that is lost. The leaves of the roof plants stand up on slender stems against the light. Nothing moves among them or passes overhead.
+
+Down toward the front wall the streets gradually come together into a single immense paved place. The stone is wet in patches, warm and dry in others, and along one side of the square a hundred or so short round pillars stand in rows, all of the same height, with shallow sockets cut in their tops. Whatever they once supported is gone. From a seat on one of the outermost pillars you can look over the low parapet into the lower country.
+
+It is a considerable pleasure after the close detail of all that stonework to let the eye go so far. There are green folds of land down there big enough to hold several towns apiece, and the glint of a river turning back on itself again and again in the haze. Near at hand, just beyond the parapet, the tops of the falls hang out in clear, ribbed sheets. The sound of their landing doesn't reach this high.

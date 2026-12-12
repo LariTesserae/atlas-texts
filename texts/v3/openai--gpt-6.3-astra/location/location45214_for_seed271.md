@@ -1,0 +1,39 @@
+At the foot of a long, low bluff there is a considerable hollow in the rock, open on one side, with a floor of fine brown earth very nearly level with the land outside. The hollow is about sixty paces long and perhaps twenty deep at its deepest point. A little way out from under the lip of it, the land rises again in a gentle swell, high enough to cut off the view of the country beyond. From the back of the hollow you see a long strip of pale, sparsely grassed earth with a little sky above it.
+
+The bluff faces away from the sun. There is a good deal of light on the underside of the rock nevertheless, a soft brownish light that comes up off the ground outside. It shows the relief of the ceiling very well.
+
+The rock is a warm grey limestone, laid down in beds of widely differing thickness. The upper beds are massive. One of them, a good six feet thick, projects almost the whole length of the hollow in a single piece, with a great blunt rolled edge like the edge of a worn stone step. Underneath it the beds are thinner, softer, full of little seams of yellow earth. They have wasted away to different depths, leaving a succession of shelves around the back of the hollow. In places the shelves are so close together, and so evenly rounded along their edges, that from a little distance the wall has the appearance of deeply furrowed bark.
+
+There is ample headroom. Even well back under the bluff you can stand upright on the lowest of these shelves and have room to spare above you. At the two ends the ceiling comes down in a long easy curve to meet the ground.
+
+It is warm in here. The earth under the surface is cool enough to be pleasant to the palm of the hand, but the air has much the warmth of the open country, with a faint close smell of damp chalk and old leaves. There is very little air movement. Fine loose flakes of the yellow earth lie all along the narrow tops of the shelves, some of them curled up at the edges.
+
+Water comes out of the rock in three or four places, all at much the same height above the floor.
+
+At the western end it amounts to little more than a darkening of the stone. Here the limestone is pitted all over with shallow depressions the size of thumbprints, and the bottoms of these are dark olive green. Farther in, near the middle of the long wall, there is a broad wet place where the individual beds have lost their distinct edges under a deposit of pale, faintly lustrous lime. The deposit has grown down over the shelves in short, thick folds. At the foot of it is a basin.
+
+This is quite a lovely thing, low to the ground, about the size and shape of a bed for a small child. Its outer rim is built up of the same material as the folds on the wall, a little browner here, the colour of the inside of an almond. The rim is broad enough in places to sit on. Along the inner edge runs a much finer beading of white stone, just at the surface of the water.
+
+The water is perfectly clear. There are several inches of it over a bottom of soft buff sediment, with a few flat chips of limestone lying half buried in it. Where the basin goes back under the lowest shelf it is difficult to tell how far the water extends. There is a little inverted image of the bright ground outside, very far down in the dark there.
+
+Almost all the water finds its way into the basin by adhering to the face of the rock. There is one place where a fold of lime hangs free of the wall, and from the tip of this, at long intervals, a drop falls. It makes a small round sound with a surprisingly low note to it, easily heard from the far end of the hollow.
+
+The ground for several feet out from the basin is firm, dark and quite bare. A shallow runnel leads away across it, loses definition in a patch of fine gravel, and can be made out again nearer the mouth of the hollow by a narrow, rather crooked growth of green rushes. There is scarcely enough open water anywhere along its length to wet the sole of a foot. The rushes are short and stiff, with a good deal of dry straw-coloured growth still standing among the green. They occupy a strip of ground no wider than a handspan for most of the way.
+
+Elsewhere the floor is dry. It has a fine, soft, powdery surface over hard-packed earth, with occasional smooth backs of buried stones showing through. There is a great expanse of this floor at the eastern end, quite empty, sheltered overhead by the highest part of the roof. A faint pattern of broad shallow scallops in the ceiling here is repeated in a much smaller, sharper form on the exposed backs of the stones.
+
+Near the front of this space are the remains of a wall.
+
+It runs in from the open ground at a slight angle, turns a square corner under the shelter of the bluff and ends after another few yards. Only the bottom two courses survive, and for much of its length only one. The stones are local, selected from the thinner beds, laid with their flat faces up and the intervals carefully filled with little wedges of the same stone. Earth has come up nearly to the top of the lower course on either side. One long slab at the corner has a shallow saddle worn in its upper face.
+
+Within the angle of the wall the ground is a slightly different colour, a dull brick red, particularly noticeable where the loose surface dust is thin. There are a few small fragments of unglazed earthenware here, red all the way through, with coarse white grains in the clay. The largest is a piece of the heavy rounded lip of a vessel. It lies up against the inside of the wall in a little accumulation of dry grass.
+
+From here there is a good view along the whole length of the shelter. A peculiarity of the floor, hardly noticeable walking about on it, is that it falls very gently from both ends towards the basin. The long lines of bedding in the rock behind it are level. Between the two, the dark space under the lowest shelf opens gradually from a hairline at either end to a gap a foot high in the middle.
+
+Outside, the ground is stony and rather poor. The swell of land opposite the bluff has a thin skin of reddish soil through which the underlying limestone breaks in low, nearly horizontal ledges. Small, widely separated tufts of a fine grey grass grow in the joints. There is one old shrub on the near slope, a low spreading thing with smooth cinnamon-coloured limbs and scant, thick, oval leaves. Enough of its own litter has collected under it to make a little level terrace on the slope, held up on the downhill side by the exposed crooks of its roots.
+
+Between the slope and the bluff is a broad dry bed of pale gravel. The stones in it are small and well rounded, much harder than the stone of the bluff, mostly a milky quartz with here and there a deep honey-coloured pebble. The bed bends out of sight quite sharply at either end of the hollow. Along its nearer margin, just within the shelter of the overhang, there is a distinct lip of earth with the grass roots showing in its face. The little line of rushes ends here.
+
+Very little sound comes in from beyond the bends. Even out on the gravel there is much the same quiet as there is under the rock. The air out here has a dry mineral smell, and the light, though easy enough on the eyes, is strong enough to take most of the colour out of the grass and stones. Looking back into the hollow, for a while you can see very little besides the long pale edge of the roof and the few low stones of the wall.
+
+Then the brown floor becomes visible, and the soft bands of shadow one above another on the back wall, and finally, well off to one side of the deepest shadow, the small steady gleam along the water's edge.

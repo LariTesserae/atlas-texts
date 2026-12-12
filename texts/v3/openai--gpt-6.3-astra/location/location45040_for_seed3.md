@@ -1,0 +1,73 @@
+At this height the clouds have a dirty underside and a very beautiful upper surface, fluted and faintly luminous like the flesh of a cut pear. From the outer wards of the city you can look down on several thousand square miles of this surface. Here and there a brown pinnacle comes through, with a little drift of brighter cloud caught on its windward side. On clear evenings, of which there are perhaps six in a year, you can see all the way down between the pinnacles to a country of immense, dun-colored fields.
+
+The city occupies the broad, nearly level crown of a mountain still in the process of opening.
+
+It opens along a number of seams, the principal one running through the wholesale district, under the south end of the livestock exchange, and out across the open ground to the northeast in a series of long shallow zigzags. Along this seam the two sides of the mountain draw very slowly apart. New country comes up between them.
+
+You can get quite close to where this happens. There's a public walk along the back of the exchange, an iron gallery with the old advertisements for feed cake and veterinary soap still legible on the brickwork above it. Lean over the rail and you look down into a depression about as deep as a man is tall, floored with a soft gray mineral substance in close-set parallel folds. Out of the folds project little clusters of crystals, some of them clear, others the color of weak tea. There is a smell of struck flints and occasionally a good strong whiff of the sea.
+
+For a long time, watching, you see very little. A drop of moisture fattens on the tip of a crystal. Tiny white flies walk about on the gray stuff, opening and shutting their wings. Then one of the folds begins to ease out flat, and you discover how much of the ground on either side of you is involved in this small movement. Far down the gallery the expansion joints go off one after another with a sound like somebody thoroughly shaking out a heavy sheet of tin.
+
+In a good year the mountain gains about eleven yards here.
+
+Elsewhere it can put on whole acres in a night, though it takes the better part of a century for the new land to acquire much in the way of relief. The older districts stand on low, full, muscular swells of dark rock. Between them lie great pale plazas of practically virgin geology, some paved and wired for electric traction, others still bearing the fine corrugations in which they came into the world. A stone lying loose on one of these expanses is rather a curiosity. There's been very little time for anything to break off anything else.
+
+The light is poor. High above the bright lower sea of cloud hangs another stratum, very high indeed, a continuous violet-gray pall through which the sun makes a leisurely passage each day as a round patch of somewhat thinner gray. The two or three hours around noon have the quality of daylight in a room with a deep porch. At other times the windows of the city shine a rich egg yellow, and the green signals along the railway can be seen for miles.
+
+Between the upper and lower clouds there's a great deal of room for weather to go about its business elsewhere. It seldom rains on the crown. Most of the water comes in on the backs of low, traveling banks of mist that climb the western precipices in the afternoon. These wet one side of every upright thing in their path. On the western approaches to town there are miles of tall wire combs, set in ranks up the gentle slope, with open gutters at their feet. Mist passing through them makes a soft, busy sizzling noise. By evening there's enough water going down the gutters to turn the little paddle wheels that drive the comb cleaners.
+
+A considerable portion of the city's water supply is lost to greenery on the way in.
+
+The gutters are choked with a succulent, dark green plant whose round leaves overlap like the scales on a fish. It can grow a leaf the size of a saucer on a stem as fine as sewing cotton, and where the gutters cross a hollow on trestles the foliage hangs down in splendid heavy curtains, perfectly still in the cool air. Small red flowers grow on the undersides of the leaves. To see them properly you have to go in under the trestle, where there's a dim red ceiling and a damp earthen floor covered with the tracks of birds.
+
+There are similar gardens all over town, wherever steam condenses or a pipe sweats or the prevailing drift of the mist encounters a sufficiently large area of masonry. The north wall of the municipal generating station supports a wood of small, crooked, silver-barked trees rooted in the mortar. Ferns grow in the trees, and in the ferns live colonies of exceedingly sociable little long-eared animals that come down the insulated cables headfirst at dusk to feed in the station yard. The electricians put up short lengths of scrap cable to carry the animals safely across the more dangerous parts of the installation. In the evening you can see these auxiliary lines sagging under the weight of traffic.
+
+Beyond the reach of the waterworks the vegetation is concentrated in deep green islands, often with quite abrupt edges. You can walk for half an hour across bare stone to a patch of turf and find, on going down on your knees, that the turf is a miniature forest, knee-deep in its own warm litter, full of berries and broad soft fronds and the bright, lacquered backs of beetles. A little way below the roots there will be a lens of fresh water sealed in the rock. The plants have a knack of finding these before the surveyors do.
+
+Some of the lenses are large enough to fish in. 
+
+The favorite place for this is out by the eastern tram depot, where an acre or so of the surface has gone transparent. Under about four feet of bottle-green stone you can see a deep body of water with big sluggish silver fish hanging at various levels in it. Their shadows move over a bottom of fine white sand. The depot maintains half a dozen boreholes fitted with brass collars and hinged lids, and on rest days whole families sit out there on folding chairs with their lunches and their lines. It's a peculiar pleasure to watch a fish take an interest in your bait from a distance of fifty yards, to see it turn, consider the matter, and begin the long, almost imperceptible business of coming over.
+
+Nobody has yet satisfactorily accounted for the fish. The youngest water in which they've been found was nine days old, and one of the fish weighed thirty pounds.
+
+There are difficulties of this kind throughout the new country.
+
+For instance, the two fine stone buildings that face one another across the great expanse of the Cloth Market were once the two halves of a single building. You can still see, high up on their facing walls, the corresponding ends of a handsome plaster ceiling with a design of fruit and musical instruments. The distance between the buildings is now a little over three quarters of a mile. In between are a freight loop, a district heating plant, a public garden, an extensive rookery, and six streets of good, inexpensive housing.
+
+Up on the fourth floor, however, a cat can step off the end of the old corridor in one building and come into the other with no appreciable interval in its stride.
+
+For a while after the separation people could do it too. There are very old residents of the neighborhood who remember coming and going between the offices in the ordinary course of a day's work, with a brief, disagreeable sensation in the pit of the stomach and a glimpse, out of the corner of the eye, of the whole busy district below. Gradually the crossing became more difficult. Toward the end it involved a great deal of scrambling about on hands and knees, feeling for the next bit of floor. The doors have long since been bricked up, except for a pair of small square openings at skirting-board level.
+
+The cats keep the passage in excellent order.
+
+Much of the animal life of the crown makes use of these old proximities. On the open ground in particular there are places where you can stand and watch a herd of shaggy mountain cattle going down into a slight dip in the rock for the better part of an hour without a single animal coming up the other side. They emerge on a piece of pasture well to the west of the city, sometimes a little before they went in. The herdsmen go around by rail. It's a steady job, for the departure and arrival grounds draw farther apart every year, and the cattle, left to themselves, are inclined to wander into the suburban allotments.
+
+Birds seem to prefer the full distance. There are prodigious numbers of them. Big black sail-winged birds come up out of the lower cloud in the morning and spend the day cruising the warm air above the factory roofs. Little rust-colored waders run delicately along the damp lips of the seams. The innumerable pale birds that nest in the bell housings of the electric trams have learned to give a remarkably good imitation of the double clang that tells the driver to proceed.
+
+In the darker hours, when the shift changes are over and the streets are nearly empty, you become aware of just how much else lives here. There's a constant pattering in the dry leaves under the plane trees, a clatter of small hard feet on the iron stairways. Long, low animals with white muzzles work their way methodically along the platforms of the produce station, nosing between the boards for spilled grain. Something very large comes up to rub itself against the warm outer casing of the district boilers. In the morning there are coarse blond hairs caught in the rivets as high up as a man can reach with a broom.
+
+The city itself has a loose, far-flung arrangement, with intervals of extraordinary emptiness between quite substantial pieces of town. From the roof of the exchange you can count fourteen separate concentrations of chimneys, water towers, steep slate roofs and lighted upper windows. Each has its own shopping streets, baths, schools, engine sheds, its own little skyline of cranes. Between two such places, both densely built up to their very edges, there may be a mile of naked gray floor occupied by a solitary bandstand.
+
+The bandstands were once in the centers of parks. The parks travel with the soil.
+
+Keeping the city in one piece takes most of the city's industry. The great sheds along the northern rim turn out telescoping water mains, accordion sections for the covered footways, miles of copper cable wound on drums big enough to have staircases inside them. There's a whole trade devoted to the manufacture of the little wheeled undercarriages on which the older brick houses sit. Once every few years a house is jacked up, its wheels greased and its brake shoes inspected, and a municipal traction engine comes in the small hours to ease it a few feet nearer its neighbors. The people upstairs generally sleep through this. Down at street level it's quite an occasion, with men in leather aprons carrying lamps and a lovely hot smell of oil and coal smoke in the cold.
+
+All along the main avenues the rails lie in several generations of track, the new bright pair in use, the old ones dwindling away to either side into the gloom, sometimes rising gently into the air where the land has grown out from under them at an angle. On foggy afternoons the overhead wires collect drops of water that swell until each contains a minute, inverted, very clear view of the street.
+
+Sound carries wonderfully well across the open intervals. The low pounding of the rolling mills is audible almost everywhere, even down in the sheltered gardens on the eastern slope. There are the long contralto notes of the steam whistles, the incessant ringing of hammers in the bridge yards, the rising electrical hum of a tram gathering speed for the run across some particularly wide stretch of nothing. At fairly regular intervals a profound hollow report comes up through the soles of your boots. A second or two later every bird in sight has something to say about it.
+
+The source of the reports is best heard out at the northeast end of the crown, miles past the last occupied street.
+
+Here the principal seam divides into a fan of fine white lines running out to the brink. The ground between them is still a little yielding. It takes a good sharp impression of a boot heel, which fills very slowly with a cold, clear fluid. There's a survey hut on six long screw legs, a rack of graduated poles, and a stout fence beyond which it used to be unsafe to go. A wide tract of new land now extends beyond the fence. In the dimness you can just make out the stakes of a second fence under construction a long way off.
+
+Out here you hear the preliminary sounds. A faint musical ticking, very deep down. A long intake of air through what sounds like a multitude of small wet mouths. Then the great boom, and for a moment the soft ground goes hard as iron underfoot.
+
+If there's a break in the lower clouds you can lie down at the new edge and look back under the mountain.
+
+For the first few hundred feet the cliff is a mass of exquisite detail, crystals in long drooping sprays, narrow flutes of blue and green mineral, whole chambers lined with little blunt white teeth. Lower down, in the half-light reflected off the clouds, you can see the great roots of the mountain descending into the air. They divide and divide again. Some go down out of sight toward the distant brown country. Others end quite freely, at various heights, in smooth, rounded, faintly pink tips.
+
+Enormous flocks of birds live down among them. From above, the turning of a flock looks like a handful of iron filings being drawn along the underside of the rock by a magnet. Every so often a few birds detach themselves and come spiraling up past your face, bringing with them a breath of much warmer air, smelling of grass and cattle and, very distinctly, ripe peaches.
+
+By the time you get back to the survey hut the lamps will be coming on across the crown. First the high white arc lights in the yards, then the long strings of amber streetlamps reaching out from each quarter of town toward the others. The surveyor on evening duty goes out with a hand lamp to read the poles. He moves slowly, stopping at each one to enter a figure in a big black book. Behind him in the hut the stove is going, and on the sill of the lighted window there's a row of jam jars full of cuttings taking root in water.
+
+As soon as there's enough good firm ground for it, they're going to put in a garden here.

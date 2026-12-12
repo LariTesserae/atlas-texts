@@ -1,0 +1,23 @@
+There is a hollow under the paving at the north end of the quay, about as deep as a man’s arm and considerably wider at the bottom than the little iron mouth through which it can be reached. It extends inland under three of the big flags. On the seaward side it comes up against the back of the granite facing, where the old masons left a course of rough stone with quite generous spaces between the blocks.
+
+The cold comes in here. Even in the six weeks or so that the harbor is open water, there’s a core of old ice in the joints of the masonry, clear enough in places to see the pink grains of the granite through it.
+
+Down on the floor of the hollow grows a wonderful thick bed of greens.
+
+Very little of the floor is level. It’s mostly the backs of stones tipped in as fill, with a fine grey silt packed up between them in long saddles. Over these the vegetation has grown in continuous turf, following every rise and dip, even curling a little way under the overhangs. In the deepest part the turf is a handspan thick. Several kinds of small cabbage grow here, one inside another almost, the outer leaves of the bigger plants making broad easy slopes on which the little ones take root in a dusting of their elders’ decay. There’s a good deal of a fine branching stuff like parsley, very brittle in the cold. A touch brings off a whole sprig at the ankle.
+
+All this is in the dark. To see it you’d have to bring a light down, and then one of the first things you’d notice would be the extraordinary finish on the leaves. They shine like the dark green enamel on a stove. Even the very young ones, still crimped up tight along the midrib, have this deep clear glaze.
+
+It keeps the salt out. Occasionally, when the wind is right and there’s a heavy sea running under the harbor ice, a little spindrift finds its way through the wall. It settles as a white powder over the seaward half of the bed. In time the grains work their way down the fluted leaves to collect in the hollows of the turf, where there are small bald places edged in rusty orange.
+
+The fresh water comes mostly from overhead. On mild days the underside of the paving sweats along a single diagonal seam. Below it is a row of shallow pits worn in the bed, each with a bottom of black leaf mold and a collar of tender, nearly transparent growth. For most of the year the pits have hard little floors of ice. The plants get by on what they’ve laid away in their big, soft underground stems. Cut one of these across at ten below freezing and a sweetish juice will well up on the cut.
+
+The bed was planted once. You can still find two of the nursery fittings, one well out of the ground now on account of frost heave. It’s a short ivory-colored peg with a skirt of hair-fine filaments spreading out from the foot. The filaments run everywhere through the soil. Where the silt has fallen away from a steep face you can see them going in at the tips of the roots, a dozen or more to a root, each in its own little dimple.
+
+Somewhere up in daylight, very likely quite a long way up the coast by now, is the other end of the fitting. The two pieces share a surface, a trick of manufacture that was cheap for a while when the northern settlements were going in. Sunshine falling on the collector comes out down here inside the green tissues of the plants. On a fine day a broken root will leak a minute bead of brilliant sunshine until the filaments draw back into their sheaths.
+
+There must be some considerable extent of collector left exposed. Every spring the cabbages put on a handsome flush of new leaves, and by late summer the tallest of them are flattened against the cold stone ceiling. They’ve long since gone wild and small. An old brass tally caught up in the turf gives the proper weight of a single head at cutting as a kilo and a half.
+
+There’s very little sound below the flags. At long intervals a deep grinding note comes through the granite as the harbor ice shifts against the quay. It sets the loose tally buzzing on its stalk for a second or two. In the fine weather there’s the drip from the seam, surprisingly loud at this close range, and sometimes a softer, double sound as a full leaf tips its load of water onto the one below.
+
+Toward the inland end, well out of reach of the salt, the bed is slowly climbing a little flight of iron steps set into the wall. The bottom two have disappeared altogether. On the third, in the shelter of the upright, a parcel of silt about the size and shape of a swallow’s nest has gathered round a knot of filaments. There are already four little heads growing in it, with room, as they stand now, for one more.

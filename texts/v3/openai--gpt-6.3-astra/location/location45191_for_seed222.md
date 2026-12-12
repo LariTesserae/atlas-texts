@@ -1,0 +1,51 @@
+By midmorning the shadows of the animals are going over the ground quite fast. They come up out of the gulf on the east side of the tableland, where the sun has been warming the miles of bare wall since dawn. At first there are just a few, very distinct, the long tails with the little flukes at the ends faithfully reproduced on the pink stone. Then for the better part of an hour the light has a flicker in it, even indoors.
+
+The tableland is about twelve miles across here. It has a slight sag in the middle, and a beautiful old drainage system laid out in the sag, all the way down to the fine branching at the tips, though very little water goes through it these days. From the high ground to the west you can see how several of the streams changed their minds about which way to go. There are stretches of bed across the low divides, full of white gravel, that take the afternoon sun like strips of luminous paint.
+
+Most of the country is the color of the inside of a seashell. The pink comes from minute dark red grains in a great thickness of cream-colored rock. Where the weather has got the grains out, the rock has a fine tooth to it, very pleasant to walk on barefoot until about ten in the morning. The loose grains collect in the lee of almost anything. Lift a sleeping animal off a windowsill and there's a little crescent of red sand up against its belly.
+
+There are seven houses on the tableland, two of them quite close together. You can see four from the roof of the freight station. The others are down in the cuts of the old streams, in places where a trickle still comes out along the bedding plane and the rock above it has worn back into a deep lip. These are lovely places to be in the heat of the day. The ceilings are low, the light reflected up into them off the gravel is a soft apricot, and there's nearly always a drop of water in the act of letting go somewhere along the width of the ceiling.
+
+Under one of these lips a garden has been growing for several hundred years. It extends perhaps a quarter of a mile along the bank and in places is only as wide as a hand. Little onions, a bitter salad, a succulent that makes a single substantial yellow fruit out of two leaves. Long sections of it have gone wild. The people who live there now go along on their knees with a bowl and a pair of scissors.
+
+Out in the open the commonest plant is a sort of low, widely spaced green rivet. It takes hold in a hole in the stone and puts out a round flat head, the older ones about the size of dinner plates. No two heads ever quite touch. After a good rain they raise themselves on short translucent necks and for a few days you can see under them. A great deal goes on under there.
+
+There are little white jointed things that live on the damp undersides of the heads and spend the dry months sealed to them by the rims of their mouths. There are runners with blunt pink noses that go from head to head prying these off. There is a small, wonderfully supple kind of hawk that hunts the runners on foot. You see it out on the bare stone in full sun, wings tucked high behind its back, peering down a hole with one great amber eye. Sometimes a whole family of them will work a patch of ground together, the young ones still inclined to give chase to anything that moves, including the shadows going over.
+
+The animals overhead are coming up to eat.
+
+Far down in the gulf, below a layer of almost permanent blue haze, there's a wet forest. On a warm morning the air rising off it is full of small buoyant life. Seeds with great extravagant arrangements of silk, bladders of living green jelly, insects so light and with so much wing surface that once they've taken flight it may be weeks before they can get down again. A fair proportion of all this comes up the face of the eastern wall in a belt a few hundred yards wide. At the rim the air spills over and spreads out and you can stand in it and feel the cool little impacts on your cheeks.
+
+The long-tailed animals tack back and forth across this belt with their mouths open. Seen from above, as you can see them from a few places on the rim, they're a rich oily brown with a pale seam down the spine. Most are about six feet across. They have a way of turning the leading edges of their wings inside out to come almost to a standstill in the air. Then you can see the fine red combs in their throats working the catch back.
+
+For all the business of feeding there is very little noise. A sound like somebody a good way off shaking out a bedsheet. Occasionally two come together and there's a dry clack of teeth.
+
+By noon, well fed and heavy, they begin to settle on the tableland. They like the long shallow hollows that the water has polished in the rock, and lie in them belly down with their wings loose and rumpled about them. A hollow the size of a village square might have thirty or forty in it, all asleep in the full glare, each with its tail laid out straight behind it down the slope. The little flukes turn up at the tips as they dry.
+
+This is when the freight comes through from the west.
+
+There's a line across the tableland along which downhill lies very nearly due east. It keeps this bearing over two ridges, through the sag, up the long easy rise to the rim and out a considerable distance into the sky. The line is about eighteen feet wide. On the ground its course is marked at intervals by pairs of squat blue posts, their tops rounded and dulled by the passage of windblown grit. Most of the posts are quite old. In several places the stone they were set into has wasted away to leave them standing on little pedestals.
+
+Between the posts the pull is gentle but quite unmistakable. Step in from the side and you have the curious pleasure of feeling a slope come up under the soles of your feet while the evidence of your eyes is that you're still standing on the level. A marble set down here will roll east, gathering speed, until the next pair of posts, where it will slow to a walking pace again. Nobody has ever been able to find out where the excess of speed goes. On a busy day the blue material gets a little cooler.
+
+The freight generally comes in on its own, in big shallow wicker trays with smooth black bottoms. There's a surprising amount of wickerwork still done in the western valleys. The trays come gliding up over the brow of the ridge, one by one, with generous intervals of empty landscape between them. Bales of a fine gray wool, machine parts packed in salt, huge soft-skinned jars of oil that quiver for a long time after the tray has come to rest.
+
+At the station a woman sits under a square of white cloth and watches for anything that wants taking off here. She has a short length of the blue stuff set into the palm of her hand. By laying her hand flat on the stone and turning it slowly she can bring a loaded tray in a wide curve right up under the awning. On very hot days there are usually several small animals asleep against the cool palm of her other hand, which she had done too, at her own expense.
+
+Beyond the station the line runs straight out over the gulf. For a little while the trays are visible from below, black rectangles dwindling in the brilliant air. They go on down to a city on the other side of the forest, a journey of two nights and a day. From the rim, even in the clearest weather, you can only see about halfway there.
+
+The line has had some effect on the drainage of the tableland. Where it crosses the old streambeds there's a curious little elbow in each one, and after a shower the water comes sliding out of the cuts in long flat tongues and goes uphill to the east. In the early days it used to run right off the edge. Now for the last mile or so there's a string of ponds along the south side of the line, each with a short blue post laid on its side at the inlet.
+
+The ponds are shallow, warm, floored with red sand. A few have a fringe of tall rushes bearing tufts of white wool well up out of reach of the grazers. All through the afternoon animals come in considerable numbers across the bare ground to drink. The big ones from the western slopes have very long legs and a remarkable spread of toes for walking on the loose rock down there. They have to kneel to get their lips to the water. Little copper-colored birds walk out along their necks as they lower them, picking industriously through the short hair, and fly back up to the shoulders just before the heads go under.
+
+Often the only sound at the ponds is the tiny popping of bubbles coming up through the sand. Even the rushes are quiet. They grow a soft nap on the sides where they rub together.
+
+Late in the day there's likely to be a little weather. A cloud clears the eastern rim very slowly, catching on each of the high points in turn, and comes apart over the hot stone. For ten minutes the air smells powerfully of wet leaves from the forest below. The drops that make it to the ground are big and far apart. Each raises a small pink crown of dust.
+
+This is enough to wake the sleepers in the hollows. For a while the country looks littered with brown tents in various stages of being struck. They get up on their wing joints, arch their backs, stretch the long wet membranes out one fold at a time. The young have some difficulty getting airborne from level ground, and there are favorite launching places, smooth ramps at the heads of the dry falls, where a dozen at a time will be queuing up in the last of the sun.
+
+They spend the night well out over the gulf, going round and round in a great slow wheel in the heat still rising off the wall.
+
+After dark the light comes on in the garden. It's a length of fine luminous thread the people there unspool as they go along the bank, looking for the yellow fruits that have split in the rain. From across the dry stream you can see the thread lying in loose coils on the gravel, going up over a knee, disappearing for a few yards behind a fall of rock. The wet ceiling doubles it in a thousand little points.
+
+Out beyond the houses there's still a considerable store of warmth in the ground. The small hawks are out again, hunting by touch now, trailing the tips of their long wing feathers over the stone. Every so often one of them stops and stands perfectly still, head bent, feeling something move in the dark a foot or two away.

@@ -1,0 +1,55 @@
+The water is about ankle deep over most of the plain. It's beautifully clear, a little thicker than fresh water, warm enough that after a while you have difficulty telling where it comes to on your leg. Underfoot are six-sided tiles of a pale biscuit color, very large, with a fine raised stipple for traction. The joints between them are full of little white arms.
+
+For a long way in every direction the plain is divided into lanes by low, immensely broad-backed walls. You can walk up the easy slope of a wall and stand on the crown in an inch of water and get some idea of the country. The lanes go off very straight into the bright, damp distance. There are thousands of them. Here and there a bank of machinery crosses them all at right angles, a blue line ruled across the field of vision, with a little white weather heaped up along the top of it.
+
+What look from up here like long banks of pinkish gravel down the middle of each lane are the backs of animals.
+
+They're packed in quite tight. The bigger ones are about the size of a saddle, and something like a saddle in shape, with a high rounded pommel at one end and a generous dip in the middle where a little water lies. Their skin has the grain and the slight bloom of a ripe plum. There are several shades of pink, a warm gray with freckles, and a particularly lovely deep yolk yellow that's quite scarce. They fit their flanks together so well that in places you have to look for the thin dark line of water welling up between two of them to see where one ends.
+
+On the outer edges of the banks, where there's room, you can see what an extravagant allowance of legs they have. The legs fold up under the body in sets like the blades of a pocketknife. Each ends in a broad transparent oval through which the stippling on the tile is magnified. A few of the legs are always free of the bottom, held out at a comfortable angle, with small silver animals attached by their mouths to the undersides of the feet.
+
+There's very little to startle here. If you put a hand in the dip of a back, the skin slowly tightens under your palm. The little pool gets shallower and spills over at the low end. In a minute or so, with your hand still there, the pool fills up again.
+
+The whole plain is supplied with water from below. Each of those raised dots on the tiles has a hole in its summit, too fine to admit the point of a needle. Water comes up through them under just enough pressure to keep a heavy animal's foot a hair's breadth off the floor. There's practically no wear on anything. Even down in the joints, where the white arms are busy passing minute parcels of gray stuff from hand to hand, the edges of the ceramic are sharp enough to take a shaving off a fingernail.
+
+Water leaves by way of the walls. Under the overhang of the crown on either side is a continuous dark slot, and the water goes uphill to it in a smooth sheet. It's quite a sight the first time you come across a loose object, a shed foot or a twist of packing tape, going steadily up the slope. There's a strong electric field in the walls. If you lie down on the crown you get a taste of pennies in your mouth, and every hair on the side of your head next to the tile stands up straight.
+
+Beyond the first few miles the little distinctions in the surface begin to mean a good deal. There are lanes where the backs are all turned one way. There are lanes where they're arranged in whorls about a yard across, each whorl with a long, soft, sky-blue beak sticking up out of the middle of it. There are stretches of apparently empty water where the tiles, on close inspection, are covered in a single layer of perfectly clear flat animals, each with a pair of little brass-colored weights in its head. The weights all hang plumb, even on the slopes.
+
+And there are the mouths.
+
+You find these mostly near the crossworks. From a distance they look like round openings in the floor with a nicely finished lip of brown rubber. Some are big enough to take a railway carriage end on. The water pours into them from all sides without a ripple. Looking down one, you can see ring after ring of fine ivory teeth receding into a rich yellow gloom, and usually several dozen long-bodied, rather solemn fish hanging head down in the throat, holding their places with the least possible movement of their fins.
+
+The mouths have serial numbers, in white, on the inside of the lip. So do the saddle animals, though you have to lift one of the folds at the back to find the number. It's a peculiar kind of lettering, the strokes made up of little round islands of skin without pores.
+
+The crossworks are much bigger than they look across the flats. The first blue line resolves itself into a row of enameled steel housings standing on short thick piers, each housing about the height of a ten-story building and nearly touching its neighbors. Between them, in the narrow intervals of brilliant light, you can see the rims of great wheels turning. They're turning quite fast. A continuous belt of water rides up each rim and comes off at the top in a fine horizontal spray.
+
+This is where the clouds come from. They have flat bottoms at the level of the wheel tops and very white, elaborately modeled upper surfaces. There's enough of a breeze coming through the works to lay the upper parts over a little, always in the same direction. Downwind there's a strip of warm fine rain about half a mile wide, with a rainbow in it for anyone coming up the appropriate lane.
+
+Under the housings it's surprisingly pleasant. The light reflected off the wet plain reaches a long way in, and everything overhead is painted a pale, glossy cream. There are galleries with double handrails, pendant lamps in heavy wire baskets, traveling cranes parked in recesses. On the underside of each gallery, occupying the full width between the girders, are several ranks of big furry gray animals hanging by all fours.
+
+They have the long, exquisitely clean fur of animals that spend a great deal of time grooming, though it's difficult to see how they'd get a paw free to do it. Their faces are tucked away in the fur of their neighbors. Along the bottom of each rank runs a line of small bare ears, pink inside, all inclined toward the wheels.
+
+For all the power being put through the works, the sound under here is about what you'd hear in a large empty room with a tap running somewhere at the far end. The wheel bearings ride on water, the housings have double skins with the air drawn out between them, and the galleries hang from bundles of soft black cord. You can hear the faint dry ticking of the ears as they touch one another. Once in a while there's a deep, agreeable *pock* from out on the flats as one of the big mouths lets go of a bubble.
+
+There are stairs down through the piers.
+
+A little way below the level of the tiles there's another plain, this one entirely under water, with a clearance of perhaps thirty feet between floor and ceiling. The stair goes down inside a square glass shaft. In the light from the shaft you can see the bottoms of the tile assemblies, the thousands of little copper feed lines descending from them in graceful curves to the mains, and, threaded in among the lines, a population of pale jointed creatures of quite extraordinary length. A single one may go in and out of the light a hundred times. Wherever two lengths cross, one has a little bridge of hard white material grown over it to keep the other from chafing.
+
+Below this is a dry story full of electric motors. Below the motors, a warm sea of milk-colored fluid in which vast numbers of dark red bells hang at precisely equal intervals, open end up. Below that, more motors.
+
+The stairs have landings numbered down into the high hundreds. On the wall at each landing is a small enamel map showing the extent of that particular floor, the locations of the nearest shafts, and the way to a first-aid station. The maps are on a continental scale. Even on the deepest of them the familiar parallel lines of the lanes are carried across in faint blue for reference. In places the lines fan out a little to accommodate the curvature of the world.
+
+There's no indication of what the piers ultimately stand on.
+
+Up on the surface the light is that of a fine morning a few hours after sunrise. Far out in the clear intervals between the cloud banks you can make out the joints in the sky, immense shallow arcs picked out in a slightly whiter blue. The sun is a round patch of such intense brilliance that it's quite impossible to see how it's fitted in. It stays well clear of the tops of the works. The shadows of the handrails have left long, straight, unfaded stripes in the blue enamel of the access doors.
+
+One of the pleasures of spending a long time here is getting to know how closely the place keeps to its arrangements. You can go several hundred miles along a wall, come back, and find a particular yellow back by the shape of the little bay the gray ones make around it. You can find the same three silver hangers-on under the same raised foot. Even the clouds, for all the furious business of the wheels, keep their small architectural details, a turret here, a little window of blue through a mass of white there. With a good glass you can watch the spray going up one side of a turret and falling as rain down the other.
+
+Very little of the industry of the lower floors seems to be devoted to making anything new. Down in the motor halls there are glass-fronted cabinets containing samples of the material being circulated through the mains. There are fats, salts, fine pearl-gray meal, a clear amber oil. There are trays of replacement teeth in a great many sizes. One cabinet contains a whole set of the little brass weights, laid out in pairs on blue velvet.
+
+The lifting cranes have a light coat of grease on their hooks, still showing the separate tracks of the bristles of the brush.
+
+Out in the rain belt the animals lie a little farther apart. Here you can get down among them and sit with your back against a warm flank, in water up to your waist where the floor dips to pass under the works. The rain makes a soft, close sound on the taut skins all around. Little six-legged things come sailing over the dips in the backs on fans of wet membrane, land on the water and sail back on the current. There must be millions of them in the air over a single lane. Looking along the light you see them all at once, each carrying a bright drop at the tip of its tail.
+
+From down at this height it's possible to see under the bank of bodies for quite a distance. There's a low, luminous space down there, full of folded legs and the slow play of reflected light, and in every available interval, sheltered from the pressure of the water coming up through the floor, are smaller and smaller versions of the animals overhead. The very smallest are scarcely bigger than the raised dots on the tiles. They have their feet out, their little pools full, their places kept for them to a fraction of an inch.

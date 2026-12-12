@@ -1,0 +1,29 @@
+The pass is still quite small. You can stand in the doorway of the weather house and throw a stone clear over the southern edge, though on most days there’s a good chance of it coming back up.
+
+On either side are the great old shoulders of the mountains, dark purple, furred with distance even quite close at hand owing to the amount of warm water in the air. Between them, in what was until recently a gap of some two hundred yards, a saddle of pale rock is growing. It has just reached the foot of the iron stairs down from the weather house. The bottom three steps are embedded to the axles of their little folding wheels.
+
+The newest rock is the color and in places the consistency of the white of a poached egg. Through it you can see the fine gold hairs of the armature, some drawn taut and straight across considerable distances, others curled up in little nests. Every few minutes a whole set of hairs will pull straight with a marvelous loud zipping sound, scattering drops of hot water. Then for a while you can see a faint blue running along them, particularly well in the dim afternoons when the cloud ceiling comes down practically to the roof of the house.
+
+Out toward the middle the going is good. The rock here has set hard, in big overlapping flakes with a pearly luster to their undersides. There’s been no traffic to speak of and nothing has yet had the corners knocked off it. Even the little round basins full of rain have a keen raised lip that will cut the ball of a bare foot.
+
+There are perhaps thirty of these basins, the biggest about the size of a double bed. They jiggle almost continually.
+
+Under the pass, facing one another across the gulf, are two squat iron buildings with their feet sunk deep in the old mountains. Each has a single round window through which, from inside the building, it’s possible to put a hand out into the other building. There’s some adjustment by which the two ends can be made to disagree about how much country there ought to be in between. At present the discrepancy is being made good at the rate of about a hand’s breadth an hour.
+
+A tremendous updraft comes with the making of the new ground. It brings up warm rain from a storm that’s been going on down in the valley for weeks, little bits of wood, wing cases, occasionally quite large fish from the silver loops of river visible a mile below on a clear morning. Most of this comes up around the southern edge in a great wet, glittering wheel that turns over just above head height and falls to the ground well short of the northern edge. The sound at that end of the pass is very like being in a busy kitchen where somebody’s got a hose going full blast in a deep metal sink.
+
+The fishing is excellent there.
+
+A colony of red-legged birds lives on the roof of the weather house, sufficiently numerous that the roof appears to be tiled in several shades of gray. They go out in relays to hang in the rising air with their long toes spread and their heads tucked well down between their shoulders. They’re very deft at taking a fish by the back of the neck and getting out of the wheel before the water turns over. In the hour before dark, when the little silver eels come up in hundreds, the birds get excited and go in any which way, and there’s a great deal of hoarse shouting and the occasional hard slap of a bird hitting the wet ground belly first.
+
+Quite a few eels get away into the basins. They can travel overland very fast on the slick new stone. By morning the water in some of the smaller pools is clear to the bottom and in others there’s a thick braid of silver going round and round the circumference, feeling for a way down.
+
+Already something has found a way to live inside the rock.
+
+If you lie on your stomach on one of the older flakes and shade a patch of it with both hands, you can just make out a population of little brown stars moving about a half inch below the surface. They walk on the gold hairs. Where two hairs cross there’ll often be a crowd of them, busy passing something small and dark from hand to hand. They seem to know a little in advance when the armature is due to tighten. They let go all at once and drift for a few seconds in the milky stuff, legs drawn up, while the wire sings past them.
+
+Aboveground very little has taken root. There’s a tuft of coarse valley grass growing out of the hinge of the bottom stair, still bearing a freight of tiny amber snails from wherever it came from. Along the sheltered north side somebody has set out six black pots of mountain mint at generous intervals. The idea is to see which way the runners go. So far all six plants have sent a single long pink runner up out of the soil and over the rim of the pot in the direction of the same perfectly unremarkable patch of empty air.
+
+It’s pleasant over on that side. The noise falls away enough that you can hear the snails rasping at the paint on the stairs. Warm beads of moisture gather in your eyebrows. Now and then a break opens in the low racing cloud and lets a broad shaft of daylight through onto the green country far below, and for a minute you can follow the course of a road, see the little white sparks of vehicles coming and going along it.
+
+There’s a road intended for the pass, too. A short length of it comes around the western shoulder of the mountain and ends at a red wooden barrier beside the weather house. On the other side of the gap, a little higher up than anybody had hoped, the eastern crew has put up its own red barrier. In the evening the two crews sit out on the ends of their respective roads in the warm fog, listening to the rock coming in, calling across to one another what they’ve got for supper.

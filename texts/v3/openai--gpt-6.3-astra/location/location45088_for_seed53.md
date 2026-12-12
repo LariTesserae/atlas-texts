@@ -1,0 +1,23 @@
+There’s a little stretch of level going just below the summit, on the side that gets the morning sun. From the lower end you can see most of it, a long oval of white ground crowded with upright slabs of stone. It takes about two hundred paces to get to the far end, allowing for the trouble of finding a way through the slabs. To the left the ground curls up quite steeply to the foot of the summit wall. To the right, in the gaps between the stones, you can see the brown backs of lesser mountains rising through a floor of cloud.
+
+The stone here splits almost perfectly up and down. In places you can still see how the slabs fitted together, a great knuckle on the face of one corresponding to a hollow in its neighbor, now a good arm’s length away. Elsewhere the faces have worn quite smooth and the edges have gone round. The tops, particularly, have weathered into soft, humped shapes. A few have a fine high polish where the wind gets a good run at them up the long western slope of the mountain, carrying grains of hard snow.
+
+Underfoot it’s mostly loose white flakes of the same stone. They make a pleasant crockery sound when you walk on them. It carries a little way ahead of you down the narrow passages.
+
+At this height the sun is hot on the backs of your hands even on a day when the water in a shallow dish will freeze over in the time it takes to get your breath back. There are several such dishes here, worked into the living rock at about hip height, wherever a thick bed of particularly fine-grained gray stone comes to the surface. The smallest would comfortably take two cupped hands. The biggest has a little flight of three steps cut into one side of it, down into the bowl.
+
+Much of the year they stand empty.
+
+The water comes up from below. Toward noon, on days when the cloud floor is breaking up, long shreds of it come sailing up the face of the drop and pour in among the stones. For perhaps half an hour at a stretch the whole place goes dazzling white. You can look straight up and see the small blue opening of the sky overhead. Then the air clears almost down to the valley bottoms and every west-facing edge has acquired a thick white fur of ice.
+
+It grows out horizontally into the wind, in little tiered fans, very delicate at the tips and surprisingly tough where it takes hold of the rock. On the most exposed stones you can put a finger down through several days’ growth and feel the hard dividing crusts between one day and the next.
+
+Some of this ice goes straight back into the air. Some gets warm enough against the sunlit stone to come loose in whole sheets. Around midday there’s an occasional soft, heavy fall somewhere in the maze, followed by a long trickle of little broken pieces finding their way down through the flakes on the ground. And for an hour or two, along the underside of every overhang, there’s a bright, trembling line of water.
+
+Whoever cut the dishes went to considerable pains to lead these small runs of water into them. There are grooves no wider than a thumb that go halfway round a slab, crossing faults on little bridges of hammered lead. One bridge has come loose at the upper end and hangs down like a dull gray tongue. Below it, on the ground, a lovely clear lump of ice has grown up over the years, full of white stone flakes suspended at all angles.
+
+The best place to sit is on the steps of the big bowl. It’s dry in there now, and down on the lowest step you’re out of the wind altogether. Close to your eyes on the opposite lip are the marks of a pointed tool, hundreds of little bites taken out of the gray stone in neat overlapping rows. The bottom has been rubbed smooth. A little pale blue dust has collected in the angle of each step.
+
+From here you can hear a sound that’s hard to pick out up in the open. At long intervals there’s a low knock, quite distinct, under the floor of the bowl. Sometimes you feel it through the seat of your trousers. It happens most often late in the afternoon as the shadow of the summit wall comes down across the stones and the wet seams begin to freeze shut.
+
+By then the light out over the drop has gone a deep, rich yellow. Even the undersides of the few clouds still going overhead are yellow with the light coming up off the snowfields. For a little while longer it finds its way in through the gaps and lays long narrow bars of warmth across the white ground. One by one they thin away to threads, and the last of them, striking low through a passage almost perfectly straight for fifty paces, lights up the inside of the bowl.

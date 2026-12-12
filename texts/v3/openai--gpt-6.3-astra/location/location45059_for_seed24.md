@@ -1,0 +1,29 @@
+There is a hollow under the floor of the plain, quite close to the surface. In one place the roof is so thin that the long, woody roots of a thorn tree growing on the plain have come through it. They hang down in the dark, a little off to one side of the hollow, with a good deal of bare ground beneath them.
+
+The way in is at the western end, through a parting of two great thicknesses of limestone. The upper one has settled a little crookedly on the lower. There is room to go in on hands and knees, in very fine warm dust, and after about twelve feet the floor begins to fall away much faster than the roof. Soon there is ample headroom. A little farther on it is possible to stand up on a considerable mound of fallen stone and still be well out of reach of the ceiling.
+
+Very little light gets past the mound. What does get past is the color of the ground outside, a dull yellowish white, and lies chiefly on the underside of a long swell in the ceiling. By this light, given time, it is possible to make out the extent of the place.
+
+It is about as big as a good-sized threshing ground, somewhat longer than it is broad. The floor is nearly level. Along the south side there is a low shelf, broad enough in places to lie down on, which goes in and out with all the little bays and promontories of the wall. At the far end the roof comes down by easy degrees to meet the floor. There are several yards back there where the space between the two is no deeper than the breadth of a hand.
+
+The air is warm all the way in. There is a faint smell to it, the smell that comes off a pale stone freshly broken open in the sun. The ground has much the same warmth as the air, even well down in the dust.
+
+Once there was a course of water through here. It came in at the low end, under what is now the plain, and went out somewhere beneath the mound. On the walls are great numbers of shallow, spoon-shaped hollows, all with the deep end of the spoon pointing the same way. In the harder gray beds of the limestone they are small enough that the ball of a thumb fits nicely into one. In the soft buff stone above, several together make up a hollow big enough to put a shoulder into. The intervening edges have worn down to very agreeable curves.
+
+Nearly everything loose on the floor is left over from the wasting away of the rock. There are little brown teeth of flint, some still wearing a collar of white limestone, and flat pieces of a rather beautiful stone made up almost entirely of minute shells. A few of these pieces have split along the bedding to expose whole congregations of the shells, laid one over another like the scales on a dry seed head. They are considerably easier to feel than to see.
+
+The dust is deepest in the middle. It has a very fine, short grain and packs firmly under pressure. Here and there its surface has gathered into little hard plates with turned-up edges. Underneath, for as far down as a finger will go, it is quite loose. There is no damp earth under it, nor any in the seams of the walls. Even the deepest recesses under the shelf are dry and furred with a short white growth of mineral salts.
+
+Near the entrance, on the upper faces of a few stones, there are spots of a flat, dark olive lichen. Most of it is dead in the middle, with a narrow, intricately lobed margin still adhering closely to the stone. It goes just about as far in as the last place from which a sliver of sky can be seen by getting one's head down near the ground.
+
+Then there is a long interval of bare stone before the roots.
+
+They have entered by several small holes along a single crack. The largest is about as thick as a wrist at the point where it comes through, and has grown for some distance pressed flat against the ceiling before turning down. There is a handsome twist in the grain where it makes the turn. Lower down it forks repeatedly into long stiff cords, reddish under a loose gray skin. A few reach nearly to the ground. The finest ends have long since dried up and fallen off, and part of the reason the ground beneath is so bare is that, against the pale dust, every little dark piece of root is individually distinct. There might be two handfuls of them altogether.
+
+Much of the tree's business goes on in the thickness of the roof. In the crack above the hanging roots there is a dense packing of much finer ones, mixed up with the red, gritty earth of the plain. A little of this earth has sifted down the face of the largest root and lodged in the twist. It is the strongest color in the hollow, a deep burnt red, quite lost in the prevailing darkness.
+
+There is scarcely any exchange of air with the outside. Even when the wind is going hard over the plain, what can be heard of it down here is a low, even sound in the vicinity of the entrance, much like the sound heard with an ear against the ground. Farther in, the most delicate shreds of loose skin on the roots hang perfectly still.
+
+The hollow has a curious way with small sounds. A grain of stone dislodged on the mound can be heard quite distinctly through several diminishing falls, right up to the little tick it makes on coming to rest against another stone. A louder sound gets very little return from the place. The low roof at the back, the deep dust and the innumerable small concavities in the walls take most of it up.
+
+Beyond the roots the darkness is complete. Here the shelf along the south wall widens for the last time and has in its upper surface three round basins, one opening into the next by way of a worn lip. They are quite smooth inside. The deepest has a little bed of coarse, clean sand at the bottom, and in the sand a single egg-shaped pebble of dark gray flint, too big to pass over the lip. There is a shallow groove all the way around the inside of the basin at its widest part, where the pebble used to go round and round.

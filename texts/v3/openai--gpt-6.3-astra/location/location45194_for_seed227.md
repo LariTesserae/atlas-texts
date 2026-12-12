@@ -1,0 +1,41 @@
+There is a hollow under the turf at the seaward end of the sheep common. You can find it by going down on the beach at low water and looking back at the bank. About halfway along, where the black flags of rock come out from under the shingle, there's a patch of green much brighter than the grass above it, and under the green a long low opening like the space under a door.
+
+The shingle comes up so high against it some years that you have to go in on your belly.
+
+Inside there's room to stand, even a little room overhead. The floor goes down considerably below the level of the beach outside. It's a very fine, very cold gray sand, packed hard enough to take only the broad disposition of a footprint, heel and ball and the outer edge of the foot. In the dark it feels to the soles remarkably like a floor of dressed stone.
+
+The hollow is about the size of the sail loft down at the landing. It has much the same long easy pitch to the roof. At the upper end the roof comes down in a great curve to meet the sand, and at the lower end, where you come in, it's broken away in a few places to show the undersides of the big flat stones on which the common rests. A little black earth has sifted down between them. There are pale grass roots hanging out of the joints.
+
+The noise in here is terrific.
+
+Even on a day when there's very little sea running, when you can sit outside on the bank and hear the sheep biting off the grass, there's enough noise in the hollow to make the loose stuff in your ears tickle. It comes up through the floor at the upper end. There's a deep rolling succession of blows, so close together that for much of the time they're one continuous sound, and over this a great harsh tearing noise that goes on for ten or fifteen seconds at a stretch. In the intervals you can hear the blows going on a long way down.
+
+A tongue of the black rock runs out under the beach and a good way into the sea. You can walk out on it on the lowest tides of the spring. It's split down the middle, quite a narrow split at first, easily stepped over, widening out toward the end into a deep gully where the swell comes in. The sides of the gully meet again overhead in several places. Under the beach the split goes on inland, under the hollow, and how far up under the common nobody knows.
+
+All along the foot of the curved wall there's a little clearance where the sand falls away into this crack. In a few places you could get your fingers in up to the second knuckle. A cold wind full of the smell of broken shell comes out of it when the long tearing sound is on. Then the wind goes back in again, drawing a fine nap up on the sand.
+
+Very little else moves here. 
+
+The sea itself must have had the use of the whole room once. There are round stones still in the sockets they ground out for themselves in the roof, one particularly beautiful one of a red close-grained rock, the size of a child's head, held up there by a little lip of black stone worn as thin at its edge as a mussel shell. Most of the sockets are empty. They overlap like the marks of a big gouge. Near the floor they've been worn into one another so thoroughly that you can run a hand along the wall for yards without meeting an edge.
+
+It's been a long time now since even the winter seas came over the high ridge of shingle in any quantity. An occasional wash comes down the slope inside and leaves a little fan of fresh sand, scraps of brown weed, a few white tubes of dead worm casts. The last such fan has a faint green fur on it already.
+
+Nearly all the daylight falls within a couple of yards of the entrance. It comes in off the pale stones of the beach and lights the roof from below. On a clear day there's a lovely wavering silver light here whenever somebody walks past outside in a white shirt.
+
+This is where the garden grows, in the thickness of the turf and down the broken face of the rock, turning under the lintel a little way into the room. There are great soft bolster shapes of moss, some of them a foot through, with the old growth down underneath quite brown and dry and warm to put a hand into. Ferns grow out of them in tiers. The little round leaves of the scurvy grass come up thick as scales over the wettest places, and there's a delicate flat liverwort that has taken possession of the undersides of the stones, right out to the last fine branching of the damp in the stone. Well back in the shade it grows in broad shining straps of a green so dark you need to bring a piece outside to see the color of it.
+
+Water comes to all this by way of a bed of yellow clay a few inches thick under the common. After a rain the clay carries the water out to the edge of the bank, where it stands in beads among the roots and is largely taken up there. Even in a wet week there are only two or three places where it actually drips through to the sand. Under one of these somebody has put a shallow stone trough.
+
+It's a piece of the local rock with a natural basin in it, deepened a little at one end by pecking. The little pits of the work are still quite distinct under the water. There's a plug of rolled-up wool in a nick in the rim to give it another finger's depth. Early in the winter a skin of ice forms over the trough and thickens from the sides in until there's a little dark eye of open water just where the drops fall.
+
+The rest of the hollow stays much the same temperature all year. In summer it takes the feeling out of your hands quite quickly if you've come in warm from working on the beach. In winter there's a softness to the air a little way in, a great relief after the wind outside, which will sometimes carry the small dry snow along the beach for days without letting any of it settle.
+
+There are the remains of a hurdle set across one end of the entrance to keep this wind off the trough. Three short stakes driven into a joint in the rock, a little gray willow weaving still quite sound at the bottom, and above it the loose ends sticking out every which way, stripped white and very finely pointed by the blowing sand. Farther in, on the dark side of the same wall, a pair of wooden pegs have been wedged into holes with slivers of horn. Between them hangs a single long loop of rope made of twisted heather. It's gone quite flat across the tops of the pegs.
+
+That leaves practically the whole floor clear. By the light of a little oil wick you get a sense of what a good big piece of level ground it is, here in a country where even the floors of houses commonly have a lump of the native rock coming up somewhere under the table. The light goes a long way over the sand before it finds anything to cast a shadow.
+
+Once in a while a wren comes in under the hurdle. There are small white spiders living in the old dry heart of the moss and the bird goes after them from below, hanging upside down by its feet, poking its bill a surprising distance up into the green. It keeps well to the bright end. In the back of the room the only sign of anything ever having lived there is a scatter of very old limpet shells, all much of a size, in a shallow scrape against the wall.
+
+It takes a stay of some hours to hear the change the tide makes in the sound. As the water rises over the outer bridges of the gully the individual blows get farther apart and heavier, with a long soft preliminary shudder that you feel through the seat of your breeches if you're sitting on the sand. The higher sounds go out of it one by one. At full water there's a wonderful deep even booming, almost gentle on the ears by comparison, though two people sitting shoulder to shoulder still have to put their mouths right up against each other's heads to make themselves understood.
+
+For a little while about the turn of the tide the air stops going in and out of the crack. The sand settles. In the trough by the door the water goes perfectly smooth, and in it, very small and bright and upside down, you can see a strip of the far shore of the bay, the snow lying in the folds of the hills all the way down to the sea.
