@@ -1,0 +1,15 @@
+I would find myself at the cut in the railbed a little past two bends, where the line runs between the upper sumps and the tailing pans. Not in Sill proper. Sill is a distribution, and I would be one of its farther points: a crust cutter, old crew, with a long bar and a flat spade and salt stiff in my cuffs.
+
+I would live high, in a room above a boiling house, in a house whose door jamb is notched like a growth ring. I would know which year the sinter reached the threshold and which year we raised the floor. My boots would be pale with sinter dust and my sleeves would glitter faintly with mica. A house cat would sleep on the warm sill as if the boom were a lullaby. I would not keep a dog.
+
+I would wake before the light, not by clock but by shin. The roar would have gone lower in the night—an octave sinking into the chest—and I would put my palm to the floor and feel the water moving underneath, a few beats behind me. Then I would wade out through the ground-level fog that leaks from the pipe joints, following the thin electric hum under the line like a thread.
+
+At the cut I would work the face clean. Sinter grows a few centimetres a year, everywhere, always; my job is to keep the swallow from closing. I would cut through travertine and uncover older pipes lying in sheaths of stone—three generations of iron stacked like strata—and I would not think of the built world as permanent. Maintenance would be my religion. Patience would be my weather.
+
+When the note of the crust softened under my bar, I would rock a flat hand: *wait*. We would pull the loaded wagon back from the ridge markers. I would not trust pale ground during the lift. I would have learned the palm test before I had words for rise and fall, and I would trust my shins over the engineers’ charts.
+
+I would speak close. At meals, shoulder to shoulder on a narrow bench, I would say a hard thing beside the person next to me and it would stay where it was said. Nothing carries. The Kettle keeps your voice; it just keeps it here. I would not be cold—only private in the way of people who know that a confidence passed from one arm’s length to the next is a confidence deliberately passed on.
+
+Once I cut a face and found the flat, patient thing with legs under the crust. I left it alone and cut around it. I would not be that creature, though I have met it; I would be the one who knows where it lives and keeps the bar from its back.
+
+In the late afternoon, when the sun got through and the low plumes caught gold and the terraces went the colour of the inside of a shell, I would not write it down. Nobody bothers. I would stand with my hand on the warm sinter, feeling the basin breathe, listening for the roar to go lower. I would be one of the arm’s-length people: a private proximity with a bar in my hands, keeping the crust from closing over the line.

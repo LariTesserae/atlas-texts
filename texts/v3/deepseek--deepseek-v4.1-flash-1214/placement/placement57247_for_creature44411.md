@@ -1,0 +1,13 @@
+I would not be in the center.
+
+At first I would try to be the visitor—the only moving animal—standing in the cupped basin with my shoulders brushing the shelves, my breath dry and unfogging, the chord pressing into skull and chest. But the pocket would not notice me. It is not waiting. A visitor is an event, and this place has no use for events. So I would let the scale collapse and become what lives there instead.
+
+I would find myself in the seam just inside the threshold, on the left-hand wall, a handspan above the mosaic floor, in the second crevice. Not standing. Rooted.
+
+I would be one of the glass-ferns: a sparse, brittle thing rooted in paper-stone, its fronds pale and frosty, made of thin glass and dried membrane. I would live on mineral dust and the ceiling’s cold white light. I would not visibly grow. I would hold my shape. The chord would not be a sound I heard but a vibration in the stone at my root, a continuous low pressure in the seam. The light would be shadowless; the walls would be packed with cells like a mosaic of pale teeth; the salt-glass lenses overhead would glow without flicker. I would occupy the smallest possible amount of space, as if I had agreed to take only that.
+
+But I would not be only that fern. The living fringe is thin and distributed. I would also be a thread of salt-hair lichen on a ceiling cell—salt-white, hair-fine, clinging in a small tuft—and one folded husk in a wall niche: hard, dry, closed, one of the many small tenants packed into the comb. I would be the living edge around the larger dormancy: the frond that holds its shape, the lichen that does not creep, the capsule that has forgotten how to open. I would not be waiting in hope or readiness. I would be settled. The builders are gone; no mat tends the room; no animal moves; no one plays the chord. The room hums its own note, and I would be part of the held arrangement that answers to it.
+
+So if you asked me to point to myself, I would point to the seam where a glass-fern root meets a cell packed with husks—the place where the thin living fringe touches the store of dormancy. I would be a small held transition there: a pale frond and a dry capsule side by side, lit by the same cold mineral glow, vibrating with the same standing resonance.
+
+Not the visitor. Not the room’s single resident, exactly, but part of what the room has instead of an inhabitant: a remnant, a fringe, a held arrangement. I would not be waiting for anything. Neither would the Choir-Cup.

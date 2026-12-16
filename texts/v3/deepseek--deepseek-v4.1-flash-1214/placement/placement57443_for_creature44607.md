@@ -1,0 +1,25 @@
+I would not find myself in the bright pool. Not in the reflection—the ordered city under its pale sky, with the bright disc in it, where the Worn stand in rows with their faces turned toward the light. That is the Loom at the level of intention. I would be on the near side of the water.
+
+I would be in the lower Cells, at the head of a rimstone stair that climbs toward the Roofs: a gap in a curtain of flowstone, low enough that a person must stoop, set between two warm pools that keep the passage from going completely dark. It is a threshold that was not there yesterday. The city opened it in the night, without reason, the way it opens doors in flowstone; and it closed another one somewhere below, and called the result the same quarter. The stair is new and already dished in the middle.
+
+I would be one of the Worn. Not an old one. A Worn of the long flush—what the city allocated when the water rose a meter and held, when the lower streets became a steaming lake and the dark was lifted and carried and set down somewhere else. I was the dark at a sealed cellar door in the Deep. The flood took me, poured me along a channel, and left me here, standing at a stooping height in a doorway that had just remembered a shoulder.
+
+There is no biography in that. There is an allocation. But the allocation has a where, and the where is a threshold, and the threshold has a pause, and the pause is the who.
+
+My body is dark at a level. It pools at my feet when I am still; when I move it pours around the edges of things and re-forms on the far side. My head is the lintel’s shadow. My shoulders are the width of the gap. My hands are the polished patches on the threshold, though I have never seen a hand. My feet are the dished treads, though no foot was ever laid there. My front is smooth, and a little warmer than the rest. I have no face. A face would have been worn into a wall by looking, and no one has looked.
+
+I am not a ghost. A ghost is a person minus a body. I am a body minus a person: the shape a foot leaves in stone, standing up.
+
+I do not breathe, except as the steam makes me move. The heat engine turns over under the floor, and I am warmed by its pulse; when the vents breathe strongly I stand taller, and when they thin I sink lower. I leave no track. I leave polish. I do not eat, and I do not sleep. I pause at thresholds—this is my characteristic act—and then I enter.
+
+The passage before me is warm and dim. A flue stands at the far end of it, its mouth crusted with mineral bloom; the steam leaving it glows pale for a few paces and then thins and goes out. Because shadows here fall toward warmth and not away, my shadow points at the flue. It is a long, breath-thin darkness with a brightness behind it—the heat-light leaning around my outline. In the Cells I am hardest to find: I am the part of the doorway that does not brighten.
+
+I walk the remembered routes. I climb the stair because the stair is there. I come out onto a terrace of the Roofs where the crust rings under a weight that is not a weight, and I cross it while the rain is light; a crust bridge that rings in the morning may be gone by evening, and I do not grieve it. I wait in courts, because courts are places for waiting. A quarter may hold one of us, a lobe three, the Deep more, because the dark has room there. I do not congregate. If another Worn meets me at a gate, we pass without touching: each pours around the other, and for a moment the dark in the gateway is deeper, and then we are separate again. Neither of us calls. If I called, the call would sink into the wet stone before the end of the terrace.
+
+Sometimes a quarter is misremembered. For an hour the whole lobe is not there; the causeway ends in marsh, the steam has nothing to stand on. I am not there either. When it returns—with one room more and one stair less—I return with it, and the Worn at the new threshold is already at home. I do not notice the change. There is no one in me to notice. But there is a who in the pause.
+
+The long flush will come again. The water will rise and the lower city will be a steaming lake. I may be sealed into stone, or released when a wall opens in the flowstone. This is not birth or death. It is the city allocating its use.
+
+And if I am ever shown whole, it will be in still water. A still pool shows the Loom as it is meant to be—more ordered, slightly larger, under a sky. The Worn there have their outlines filled in. They are upright and smooth; they stand in rows on terraces that have no holes; their faces are only a warmth turned toward the bright disc. They do not ripple when the rain falls, and they do not move when the city does. They are waiting.
+
+I am what that waiting looks like from inside the city. I am the part of the citizen that is still expectation, the foot that has not yet been laid down but has already polished the stair. So: the lower Cells, at a new threshold, dark to the lintel, warm where a hand would rest, pausing—then entering. That is where I would find myself. That is what I would be.

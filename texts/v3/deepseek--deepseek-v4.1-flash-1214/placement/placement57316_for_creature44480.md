@@ -1,0 +1,13 @@
+I would come in with the tide, not with the keepers. Not one of the eleven. I would be a tuner—one of the handful of repairers who are the Basin’s corrections, needed and not quite of the place.
+
+You would find me on the fourth terrace, kneeling in its beaded film at the seventh ring, with my ear close enough to a clay mouth to feel the jar’s breath. My kit would be reed and clay and boiled leather and pitch and bone; no metal anywhere inside the Bowl. A long reed in one hand. A wet finger. The note would have wandered—it always wanders—and I would be trying to find it under the noise the way you find a thread in wet rope. A keeper would stand behind me with her arms folded, and she would hear it settle before I did. That is the first thing you learn as a tuner: you are not the best ear in the Basin. You are only the hand that arrives.
+
+I would not be a keeper. The keepers have the Gasp in their bones; they know the daily drawing before it begins. I would know only the note that has drifted, and the dangerous fifth—the pair of rings that makes the Tenants rise. I would not mistake that interval for a fault. It is not a fault. It is a door. I would tune around it, and I would know when to leave the low court dark.
+
+When the Gasp came I would stop with the reed still in my mouth and stand absolutely still. The water would drop a hand’s breadth; the ring-cisterns would suck air; the whole made bowl would blow its choir of whistles and slurps and small screams. For the length of a slow breath the Basin would be the only one speaking. I would have no wet-name then—only ears, and the ringing attention the place leaves behind.
+
+At night I would lie in a dry cell behind the rim wall, or on a mat near the ladder-menders, and listen: the counters pulsing in sevens and then waiting, the bats unknotting in the Sieve, the blind fish knocking below, the drips going on without a rhythm I could count to. If the fifth sounded, I would not walk the low court without a lamp. I would not eat the Tenants; I would not count them. I would carry a wet-name across the Floor when I had to cross, and give it back at the rim and lose it.
+
+Then I would climb out over the low wattle rim, where the hollow does not declare itself until the cold comes up your legs, and I would leave. I would carry away only a corrected note, and the knowledge that it would wander again.
+
+So: where would I be? At the seventh mouth, ear to clay, reed in hand, in the thin bronze light; a visitor with wet hands and a borrowed name. Who would I be? A tuner. The small human correction in a wet machine older than any of us and only slightly broken.

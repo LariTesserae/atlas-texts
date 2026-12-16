@@ -1,0 +1,11 @@
+I would not stay on the rim. The rim is where a visitor stands, and the Sink is not a view. I would go down the western scarp—carefully, on the raw white tongue of the newest collapse—and then east, to the newest neighborhood, where the debris is still sharp and has no soil on it.
+
+There, in the seam where a seep spills over a slab and a moss has just taken hold, I would find myself in the first weaver colony. Not in a room—there are no rooms yet—but in a lattice strung between loose shingle, a moss root, and the thread of the next weaver. I would be one of the weavers: finger-length, pale, wet-looking, anchored in the current, spinning one undifferentiated thread.
+
+That is who I would be, and it is not a metaphor to say that I would be tension. I would not know I was making an arch. I would know the pull of water, the place where a thread holds, the next anchor within reach. Thousands of us would make the warp—ribs, hammocks, nets, a bridge no thicker than a wrist span—and the water would come through and the mat would begin to skin us. Where the flow was too fast for tufa, the fibre would stand alone and hold. Where the water slackened, the mat would lay stone over my thread grain by grain. I would not see the vault harden. I would die and be replaced, and my old core would stay in the wall, a rib in a room that would later be mistaken for architecture.
+
+So the precise place: the eastern frontier, in the first pool-lip above the newest rockfall, in the first season’s colony. The first film there is the mat; after the film comes moss; after moss comes something with legs or a thread. I would be the thread.
+
+Not the cutter—the cutter is weather with a mouth, too heavy and too interior for me. Not the grazer—its planning is done by hooves and teeth, and I would be too much one of a herd. Not the mat—the mat is too diffuse, too much a frontier and not enough a line. I would be the living warp: one animal in a colony, a body whose whole work is to hold a place open for water to turn into stone.
+
+And in the larger sense, I would be the Sink’s own habit: a wet life making tension, and time turning that tension into a wall. A wall is a river that has agreed to stay. I would be one of the threads by which it agrees.

@@ -1,0 +1,9 @@
+Not on the top terrace, where the raw quarry lip still sweats. Not at the pumps. I would be lower, in the seam behind the third drainage grate, where a copper flume was clamped last season and the mortar has not fully cured. That seam is new; the mist is still learning it. I would be the pale cistern-dweller, newly at home there—a hand-long comma of wet greenish white in the moss, beaded along the back, holding still as a pipe joint.
+
+At first I would know the place only by temperature: the boiler as a warm wall in the stone, the flume as a cold thread, the moss as a slow wet lung. I would wait where the blind grazers gather in the still corner of a settling tank. I would let the mist bead on my back and drink it, or take a grazer that came near, then go still again. When the moss-tenders came with their shears, I would become a knob of lime-colored masonry. When the engineers came with their clamps, I would become a joint that did not quite match. They would pass; I would remain.
+
+I would learn the hum. The pump’s chug is in the stone; the wheel’s whisper is in the water; the low note—mine—is the third. I would not need to sing. I would resonate when the moss was damp and my back was beaded, and the boiler would take the note and make it its own.
+
+I would not climb the raw faces. I would not drink from the flumes. I would not disturb the moss—I would live in it, and it would filter for me as I filtered for the loop. I would be as unfinished as the stone, a resident made by the new seam.
+
+If you came looking, you would not find me at the pumps. You’d find a pale, beaded shape in the wet half-light of a terrace corner, so still you’d call it stone. That would be me.

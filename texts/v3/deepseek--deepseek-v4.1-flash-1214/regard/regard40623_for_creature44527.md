@@ -1,0 +1,23 @@
+### The Power at the Rim
+
+The power stopped at the young crest and did not cross it.
+
+It had come expecting, as such powers often do, to find a wound or a petition: a work unfinished, a creature trapped in a bad loop, a builder missing, a town without water. Instead it found no center to address. It listened through one pulse of the vent and one answer of the frogs. It watched the blue sparks leave the reeds and the caddis cases turn in the gravel. It looked for a proprietor, a spokesperson, a patient, and found only a composite metabolism: root mat and bacteria and reed and frog and water and steam, all timed into one held moment. The abundance was in kinds, not masses. The silence between presences was part of the population.
+
+The first thing the power understood was the difference between *unfinished* and *unbuilt*. This place was not waiting for walls, tools, a road, a market, or a clock. It produced everything and kept nothing. That was not failure. Product was a category the power had brought with it, like the idea that work must leave a mark or a surplus. The Works left neither. It made clean water and metal crust and current and slurry, and then those were already the water and crust and current and slurry that made it. There was no edge to take hold of.
+
+The second thing it understood was that the Works could not refuse a gift. If the power carried in a tool, a medicine, a sensor, a shrine, a fence, or even a well-meant machine, the basin would not argue with it. It would wet it, root through it, crowd it, and take it into the process until no made edge remained. That was not consent. The absence of a *no* was not a *yes*. So the power did not enter, and it sent no instrument. It did not offer the Works a season, a future, an exit, or a name inside the basin. It saw no single resident who could want those things, and no evidence that the scattered inhabitants experienced the held moment as a prison rather than as the only now there was. To “free” them into change would have been to replace what they were with a story about what the power thought they ought to become.
+
+It considered helping by improving, and declined. It considered helping by studying with instruments, and declined that too, because an instrument is a made thing and would have been absorbed like any other. It considered giving the Works a history, and saw that history would be an artifact carried in through the rim. The Works was not asking to be completed. It was not asking at all.
+
+What the power did instead was outside the crest.
+
+In its own domain it treated the Unbuilt Works as a neighbor rather than a resource: a sovereign process with no one authorized to sell, open, develop, restore, sample, or explain it. It kept exact coordinates out of circulation. It let surveys find the mountain dull, and let the mountain’s ordinary weather and sharp rock make the approaches inconvenient. It forbade, in its own law and counsel, any approach carrying made matter for purposes of extraction, power, research, or rescue. It did not build a fence at the boundary; a fence would have been made, and might have become part of the process. It placed attention there instead. If travelers came, the power would meet them before the rim and turn them back—not by killing, but by persuasion, by making the way unprofitable, by letting the ordinary wind and talus do what they already do. It allowed the birds, the rain, and the weather to continue. It allowed no new made edge.
+
+It carried away only understanding, and no samples. From the Works it learned a thing it could tell elsewhere without giving away the place: that abundance need not accumulate; that industry need not be a machine outside the body; that a factory can be a metabolism, and a people can live at full volume without leaving a product behind. It kept this as a parable, not a destination. It did not make the Works famous.
+
+And it waited. If some future brought a genuine center to the basin—a voice that asked, a suffering that could be named, a contradiction in the held moment—the power would listen then. It would not preemptively answer a question that had not been asked. Wisdom, it judged, was not needed to improve the place. It was needed to keep other improvements away.
+
+Then it withdrew its reach but not its notice. The Works went on at full volume in the same cool wet moment, producing everything and keeping nothing. At the rim the wind resumed as ordinary weather. The power had done nothing within the crest.
+
+Outside, it had done the one thing necessary: it had kept the place from being answered before it asked.

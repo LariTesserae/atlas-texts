@@ -1,0 +1,9 @@
+I would find myself in the wall, not in the open water. Not in the collapsed gallery where the eels coil and the hunters pass, and not out among the drifting bells. I would be in the stacked niches along the chamber wall, in a seam where the green glow is steadiest—one small fixed mouth among many, a little above the floor, where the mortar has been eaten into a shallow cup.
+
+I would be a fan-worm. Or rather, a patch of fan-worms: one tube among a row of tubes, one greenish fan no wider than a thumbnail, glued to the old block face in the third tier of a tenement built from the shells of the last generation.
+
+I would have no eyes. The room would reach me as taste and pressure and nearness: the granular haze of larvae and swimming threads, the powdered shell-dust settling out of the water, the faint chemical signature of a limpet clamped below me, the rasp of a rasper somewhere on the plaster. The long pulse would be my weather. When it rose, I would close; when it fell, I would open again into the animal haze. I would not know distance. The chamber beyond my fan would be suggestion—a curve of wall, the mouth of a niche, a slow drift of bodies.
+
+My light would be weak and green. It would not illuminate the room; it would only reveal that other mouths were near. When I died, my tube would remain, crusting the stone, and another tube would root on it. I would become floor. That is the shape of the life I would have: not a ruler, not a maker, not a person. A filter-feeder in a closed dark world, as cautious as everything else, drinking the cistern’s fine dust and slowly becoming part of its sediment.
+
+So: in a niche above the worn ramps, beneath the sagged dome, in the green constellation along a seam. Who would I be? One small opening in the cistern’s circulation—a place where the dark water is taken in, held for a moment, and let go.

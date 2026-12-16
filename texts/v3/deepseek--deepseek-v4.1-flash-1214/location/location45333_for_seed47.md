@@ -1,0 +1,19 @@
+## The Sere Crown
+
+The Sere Crown is a table of rock the size of a continent, lifted far above the rest of the world and worn almost flat. It has no water—no lakes, no rivers, no melt, no remembered shoreline. The old drainage scars are dry as bone, fossil grooves in stone that once carried something else. The air is thin and cool, dry as chalk, and the daylight is ordinary and hard: a deep blue sky, sharp shadows, a sun that warms exposed skin while shade stays cold.
+
+The bedrock is ancient enough to have finished its arguing with gravity. Mountains have been worn down to knuckles and ribs; ridges are low, polished, and patinated like old tools handled for ages. There are shallow pans of pale grit, fields of wind-cut quartzite, rust-red ironstone, salt-white crusts, and long pavements of gray rock that ring faintly underfoot. The surface is not flat so much as settled—every slope has found its final angle, every edge has been rounded by a wind that has been blowing for longer than there have been names for it.
+
+Distance is the dominant fact. The horizon lies hundreds of kilometers away, and between you and it there is mostly nothing: a vast, empty high place where the eye travels a long way and finds only more distance. Landmarks are separated by days of walking. Between them, the plateau is a held breath. The scale is continental, but the density is almost nothing—a world made of intervals.
+
+And yet the weather is restless. The Sere Crown has a turbulence of its own: dry fronts that rise without warning, sheets of dust moving like pale cloth, thermal tides that roll across the rock, thin whirls that stand and vanish. The storms are silent. The air is too thin to roar; thunder never comes. You feel a change in pressure in your teeth, see the horizon turn saffron, hear a faint hiss of grit against grit, and then the wind has passed and rearranged the loose skin of the world. The bedrock stays. The dust never does. The plateau is ancient; its weather is young.
+
+Life is sparse and patient. Lichen crusts stain the north sides of stones; wiry gray grass grows in fissures; a low cushion plant smells of camphor when crushed. There are beetles like black seeds, a dust-colored skink, a long-legged hare-like runner known mostly by tracks. Birds do not cross here. The air is too thin and the distance too wide. Most of the ecology is microbial and slow, waiting in cracks for the rare chemistry of the rock and the faint humidity of the air.
+
+Scattered across the plateau are the Rings: low black ceramic hoops, knee-high, warm in the cold, humming just below hearing. They do not weather. Their interiors hold a lattice that current physics does not fully describe, and near a live one the dust combs itself into slow spirals, sometimes against the wind. Some are broken; some are dead; some still work. They are not roads or cities. They are remnants—small structures, occasional artifacts, left behind by something that had outlasted its own purpose. You may walk for days between them.
+
+Sound is almost absent. The loudest natural noises are the tick of cooling rock and the whisper of grit under a boot. On still days you can hear your own pulse. Near a Ring there is a hum you feel more than hear, a warmth in the cold.
+
+The rules are simple and severe. There is no shelter except the lee side of stone. Tracks fill in after the next stir. No route is permanent. The rings’ warmth is the only heat that is not the sun. Near the active ones, dust settles in spirals that point toward the ring even when the wind says otherwise.
+
+It is not a place that welcomes. It is a place that has finished. The bedrock is ancient and settled; the weather is turbulent and young; the emptiness is vast; the silence is nearly total. To stand there is to feel small under a hard bright sky, in a high, dry, quiet country where the land has reached its final form and only the dust is still deciding where to be.

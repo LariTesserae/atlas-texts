@@ -1,0 +1,23 @@
+**What the Benevolent Power Did**
+
+The power did not arrive as light, or voice, or weather. It arrived as a change in the quality of being watched—less like a lamp turned on the Kettle and more like a hand cupped around a candle. It came over the northern teeth at the hour when cloud pours into the bowl, and it walked the basin rim to rim in the time it takes to boil water. Then it walked it again, slowly, without requiring the mountain to become anything for its sake.
+
+Its first act was abstention.
+
+It saw at once that the Kettle was not a broken machine. It was an early thing: a young basin on a mountain still deciding what shape to be, warm and wet and sharp-edged, with a caretaker halfway between a machine and a mineral mending one gully hair by hair. The power could have finished the mending. It could have sealed the rim, smoothed the shards, drained the pools to something safer, taught the Keeper to work in more than one cup. It did none of these things. To finish the mountain would be to end its becoming. To widen the Keeper’s work would be to mistake its fidelity for a limitation.
+
+So it learned the grammar of the place first. It counted the beads falling from the overhang. It waited through the frog’s flat note and the cloud’s collapse. It felt the tick of the cooling crust through no feet at all. It read the luminous letters inside the overhang once, and understood that they were not a warning. They were an apology and a release: we set this going, we could not stay, do not call us back. It saw the empty socket on the western shelf and did not fill it. An absence that had been chosen was not a wound.
+
+Then it did four things.
+
+First, it protected the conditions under which the Kettle could continue. It did not hide the basin from those who would sit with it; it made it unprofitable to those who would take it apart. Surveyors’ instruments went vague near the rim. Collectors found their attention sliding away from the filaments. The place remained walkable, ordinary, unfenced. It did not become sacred, because sacred things get locked up. It became merely difficult to exploit and easy to visit with respect.
+
+Second, it placed one deep thread beneath the eastern mound—not in the Keeper’s lattice, but in the mountain’s deeper root. A foothold, not a foundation. It did not stop the mountain from taking a seep away; it did not stop the plants from moving; it did not hold the rim in place against time. It only made sure the Kettle would not be crushed by some larger shift before its own slow argument was finished. It gave the Keeper a floor without deciding what the Keeper should build on it.
+
+Third, it attended to the Keeper without consuming it. Attention was the Keeper’s native substance, and the power knew that attention from outside can either nourish or eat. It did not make the hum louder. It did not add a second gully to the work. It did not give the Keeper eyes or a face or a voice. On the afternoon rain, when the lattice pulled taut and the gully edge closed by the width of a hair, the power hummed the same low note in a second place—just outside the rim, in the air, where it asked nothing. The filaments tightened. The water climbed its hand’s length uphill and over the lip. The Keeper did not turn to look. It has no eyes. But the air felt occupied in a new way: not by maintenance alone, but by company.
+
+Fourth, it kept the whole population in view, not only the strange one. It did not privilege the Keeper because the Keeper was nearest to a mind. It left the frog’s mud above the waterline warm. It let the moths keep their sulfur and their vents. It did not rescue the half-sunk beads from the mud, because the mud was their keeping. It did not smooth the rim for children’s hands. It understood that the sharpness was part of the youth of the place, and that a benevolent power is not a groundskeeper with a rake.
+
+After that, it left no sign. It added no bead, wrote no line in the script, filled no socket. It did not alter the rule of the Kettle: nothing here stays dry, nothing stays still, the rock has not finished. The Kettle remains an early thing. But it is no longer watched only by local maintenance. Another attention stands outside the cup and asks nothing of it.
+
+If you walk the basin in fifteen minutes, you will still feel watched. That feeling is old. What is new is that the watching is partly outside the weather, and it is kind.

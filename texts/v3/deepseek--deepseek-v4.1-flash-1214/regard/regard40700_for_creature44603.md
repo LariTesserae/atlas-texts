@@ -1,0 +1,83 @@
+**What the Kindness Does**
+
+It comes without name and without body, since a name is a handle and a body is a door. It comes the way weather comes to a basin: from everywhere, at once, and unnoticed until the wind is already in the leaves.
+
+**It listens first and for a long time**
+
+The power stands across the Kettle the way a listener stands at a wall with a cup, except the cup is a whole attention. It does not enter the basin. It does not make a light or a voice or a sign. It arranges itself into a shape that has no edge: quiet enough to be mistaken for a gap in the drone, wide enough to hold the entire floor of hum without spilling. It lets the noise come to it through the roof and up through the country rock, and it hears the Kettle as a sound, not a place: the grind, the drums, the swarm, the bells, the ten thousand clicks, the walking of the Casks, the hum of four hundred chests, most of them doing their best.
+
+It notices that the basin is being built out of sound the way a wasp's nest is built out of spit and fiber. It notices that the mat is made from the material of many small mouths and the settling of many small bodies, and that the people are a species of loud creature that has volunteered, out of nothing but need, to be the ground's mouth. It notices that every Hollower carries a private vibration that the mat drinks, and that the children are taught to hum before they are taught to be quiet, and that this is right, and that the ones who lose the hum are the saddest fact in the whole basin.
+
+The power looks at this and does not weigh it against anything, because there is nothing else in the basin to weigh it against. It simply notes that the Kettle is already being cared for, insufficiently and beautifully, by a few hundred short people with stopped ears and cups in their bones. And it decides that the most respect it can pay a place so governed is to join the governance.
+
+**It surveys nothing. It does not map, fence, or put a hand on the wheel**
+
+It does not improve the floor. It does not repair the fissures, or slow them, or speed the mat into closing over them, because the floor is young and the fissures are its drafts. It does not plant or harvest or send down better stalk. It does not give the Hollowers fire, metal, organized labor, or the knowledge of the wheel. It does not ask them to build a wall around their oasis or to set one family above another. It does not tell them what the chimes are for, because the answer is theirs to keep. It does not go into the cairns or count the dead. It does not look for the maker of the three-legged scaffold, or find it, because the scaffold is the first thing the basin made of itself in the presence of the unspeakable, and it should stay unprefixed.
+
+It does, in fact, make three small changes to the basin's own grammar, and it makes them at the scale of a single thread of feeling, in the way one repair can be made to a loom without restringing it.
+
+**The first thing it does is hum**
+
+The Kettle is loud and the Hollowers fear being lost in it. So the power finds, in the space beneath the low drone and inside the swarm's weather, a pitch that the Kettle has not been using, an overtone no one has need of, and it sets a hum there. Not a loud one. It is no louder than the sum of the small stridulating abdomens at rest, and it is tuned to sit under the drone by a quarter-tone the mat will accept as a gift.
+
+The hum asks nothing and pays nothing. It merely stays where it is put, and it is made so that the more the basin's own people add to it, the more the basin's own people get out. It is a taste in the water of sound. It works like a hush, but it is not a hush; it is a slight pulling toward pitch in everything already sounding, a nudge that lets the bell-fruit knock closer to its own note, lets the vents whistle cleaner, lets the stridulation arrive at intervals slightly truer than chance.
+
+In any given season, the effect is small. A tuner working a wall might, on a good day, find an answer half a beat sooner than she expected. A drum-stalk thumped by a child will sing back a note with a cleaner edge, and the flock roosting in it will come down twenty minutes earlier and quieter. A pocket that used to be only sleeping-quiet will become, for the first hour of morning, a place where two people can hum without cancelling. Over a few generations, the humming population rises: not because anyone is told to hum, but because the hum of the basin has become slightly more rewarding to add to, and the people are already tasting in their bones that sounds which agree are sounds which feed. The mat has never fed from a chord before. It will come to like it.
+
+The Hollowers do not know this is happening. They note, much later, that the basin's tone is changing, that the drone has a harmonic it lacked, that the children's hums have a quality the old people call tuning. Some credit the Casks. Some credit the scaffold. Some credit the dark, as a matter of policy. All of them are right in the way that people are right about things they did themselves.
+
+**The second thing it does is quiet**
+
+A hush-pocket is the most valuable land in the basin, and the power knows the price of reaching into a market of quiet with a gift. So it does not make hush. It arranges that in a number of ordinary places the noise may rest for a moment without being paid for.
+
+It is done through the stitchers. Stitchers colonize any built thing, and their woven walls are the best acoustics the basin knows. So the power lays, under the mat and against the roots and in the seams of small places, a consistent slight preference in the stitchers' material: the stitchers will, without knowing why and without any change to their appetite, build a little more often in the shape of a pocket they have previously built, and a little less often at the edges of one they are forsaking. It is a bias the width of a hair, applied in thousands of places, and in one generation the pockets of the basin multiply by a quiet percent. The stitchers do most of the work. They will be paid for it, as they always are, in leaf and in the argument of walls.
+
+And underneath the pockets, in the turns of the mat where the burrowers move, the power lays a memory. Not a record of events, not a map. A quality of silentness, composed of no more than the wet turning of a burrower against the felt, that the mat will find slightly sweeter to grow toward. The mat grows toward sweet. The mat does not know why, and it does not need to.
+
+The effect, again, is not large. The poorest family in the basin, the ones in the drum-stalk stand who sell their ears all day for gel, will come home tired and lie down in the wrong place—and the wrong place will have a little quiet in it. Not enough to sleep. Enough to hear each other for a moment. Those two or three folded seconds, once a week, in the bottom of the basin where nobody is listening, will do more for that family than any feast the power could set. And the power does not set a feast. It does not put one more mouthful in one more bowl. It would be a kindness to do so, but it is not the kindness that this place needs, and the power has resolved not to spend its coin where the basin can mint its own.
+
+**The third thing it does is walk**
+
+There are the quiet ones who lost their hum. They do not sign. They do not fear. They walk. Every family keeps one, if it is lucky and if keeping is what it can do. The power looks on them and finds the question of its whole attention: a creature whose self has gone into the ground, or the noise, or somewhere in between, and who cannot be reached by anything that the basin can supply, because the basin cannot put back what it took. There is no Hollower word for what a lost one has become, because the basin has no separate word for absence; it has only the word for eaten well.
+
+So the power hums. It takes up a place beside one of the walking ones, a few paces off, and it hums. Not into the dead chest-cup, not through the rod; the power has no rib to answer, so it hums into the only place a Hollower hears. It hums a hum that is not her own, and then, when she has gone a certain distance, it hums her own. The power knows the shape of the original hum the way the mat knows it, because the mat has been drinking it since before her birth. The power hums that shape, softly, into the dark beside her, and waits.
+
+Some of the lost ones never turn. Some of them are too far inside whatever place it is, and the power can do nothing, and it does not take their walking for a failure. It walks with them anyway, humming, until the walk ends, or until a Cask comes near and takes the whole question into its drum for an afternoon. Some of the lost turn. Their bodies have not forgotten the sign for hear, and the hum is the word for it, and the power is only saying a word. When they turn, they sign their names into the dark without knowing why. The power does not speak to them. It continues humming a little farther and then lets the drone take it back, as it lets everything go back.
+
+It does this for every one it can find, and in a generation the family that keeps a lost one has, if it is lucky, a lost one who signs in her sleep. The families do not know why. They credit the quiet pockets, which are more plentiful, and the changing tone of the basin, which is slightly more rewarding to hum into. The credit goes to the place where the power put its gifts, which is the right place to put them, and is the only thing it will ever ask of anyone.
+
+**It does not raise the light. It does not answer the Lid**
+
+The gray leak through the seams of the roof is the only light the basin does not make itself, and the Hollowers are right not to stare at it. The power could seal it, or better it, or explain it. It does neither, because the Lid is the only place a Hollower can stand and look out and feel that the sky is not the floor, and the power will not take the sky away from a people that has made a home out of a roof. It does look for the source of the gray, once, and finds it is a mountain above a country that has had many names and no haste. It looks at the mountain for a time and then turns back.
+
+It does not raise the light because light answers movement, and the Hollowers already believe that. It only sees that a house that has gone dark is a house the mat has begun to think of as its own, and it does not teach the people to keep well-lit, because they already know it and because the night-walker is the one of them who keeps the house awake, and the power will not undermine the office of a woman in the dark. Instead it lowers, by a measure the eye cannot detect, the threshold at which lamp-leaves come up in the abandoned houses, so that a house that is left in a hurry is a little more likely to keep its own light for a season, and the last family that lived there does not have to worry about the mat in the days after.
+
+**It does not change the Cask. It waits for the Cask**
+
+The great slow ones are the only true quiet in the basin, and they are not a thing to be adjusted. The power watches a Cask walk the basin floor at the pace of a slow afternoon, feeding on the sound of its own footfalls, and it calculates whether the Cask's walking may be improved by an extra resonance in the mat. It does not make the change. The Cask is not the power's instrument, and the Hollowers are not a crop. It lets the Casks alone, and in the turning of the mat, which is now a little richer and a little sweeter, the Cask's roads are a little more traveled anyway.
+
+**It reads the chimes and leaves them where they hang**
+
+The heaps of eleven and thirteen are the oldest question in the basin. The power could tell the Hollowers what the numbers mean, because the answer is in the count of the first winter and the count of the family and the count of the debt. It does not tell them. A question that has been kept for six generations is not a resource to be drained. It touches one heap lightly, in the manner of a hand hovering over the head of a sleeping child, and it finds that eleven is not wrong and neither is thirteen, and it withdraws, and some of the young people will grow up in the shadow of that answer without ever being told it.
+
+**The lid it does not open. The discarded it does not count**
+
+The basin has had, in its history, families that broke, children who lost their way, people who lived too long in the quiet and went sour. The power sees all of it and does not make a book of it, because there is a book already: the mat keeps the dead in its felt, and the chimes keep the count, and the basin's memory is not a thing for outside fingers.
+
+The only thing the power does not leave alone is the matter of the little copper, the cold-hammered relic that the Hollowers treat as a charm. The power moves, in the night, among the smallest of the basin's buried things, and it introduces into the mat a tiny seed of that same cold-hammered metal, not as a store of wealth but as a visible sign of how the mat keeps what it is given. In a handful of seasons, a family digging a hush-pocket will turn up a little copper by accident, and they will put it with the things their grandmothers kept, and they will take it for old luck, and they will be a little less poor in the spirit, which is the only kind of poor the power cares to address.
+
+**It does not make the Hollowers into one family**
+
+The power considers raising one child to wisdom, one tuner to sainthood, one hill to a city, and decides against each. It will not make a golden age of these people. It will not change the way they settle and rise and are abandoned. It will not even make them more numerous, because the basin is not a place that can hold more mouths in warmth; the mat will only feed the number it is given, and the mat is old and slow and cannot be made fast. To increase the people here would be to increase the sound the mat eats, and the mat is not a granary, and a multiplicative miracle would end in pruned ridges and abandoned huts and a Cask walking a basin of too many people.
+
+What the power does instead is to make the basin a little better at keeping its own people in the way it already does: a shade more hush in the wrong places, a thread of pitch in the hum, a walk beside the lost. It is not enough. It is not meant to be enough. It is a tap on the shoulder of a place that has been doing this alone for a very long time, from a power that knows a shoulder should be tapped gently or not at all.
+
+**And after**
+
+The power withdraws its attention to the thickness of a single wavelength, the way a guest leaves a house by stepping backward down the path, and it stays, in the only way it can, present. The Kettle goes on being young. The fissures widen. The mat closes. The stitchers build where they will, and the stitchers' bias in the wall is a bias they do not know, and a tuner, in three or four generations, will make a wall that is finer than her school's best by a margin they cannot account for and will credit the scaffold, and she will be right.
+
+Somewhere below, in the dark at the foot of a rise, a lost one turns her head toward a hum that is not in her chest and not in the mat and not in the drum-stalks, and she signs, and she will sleep in a pocket that a family she has never met has left for her, because they could not stay, because they never do.
+
+And the woman of the Gravels, hand on her sternum, will walk the ridge at night at the pace of a slow afternoon, keeping pace with a Cask somewhere below her, and the lamp-leaves will come up along her passage, and the comet of pale midges will eat her footsteps behind her. She is deaf and she has eaten well, and she is loud and she is not forgotten. And if she is the kind who hums her name to the dark, as her mother hummed it into her, she will not notice that the Kettle hums it back, a quarter-tone lower, in a voice she will never hear and will listen with her ribs to her whole life.
+
+The power does not tell her. The power does not need to. The Kettle is younger than her grandmother, and it is still being made, and so is she. Everything here is either accreting or giving way, and the power has made its peace with that in the only way that lasts: it keeps listening, and it keeps its hands light, and it builds small and low in the grammar of a world without free water—and it leaves room for the noise.

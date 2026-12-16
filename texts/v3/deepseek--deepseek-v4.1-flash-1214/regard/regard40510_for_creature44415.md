@@ -1,0 +1,25 @@
+**The Outer Seam**
+
+A benevolent and wise power, arriving at the Standing, would first unlearn haste.
+
+It would come down onto the crust and discover that it could not run there. It would learn the slap-squelch gait or it would fall; it would learn to put its palm flat against a hull and wait until the wall had told it what it was doing. It would spend a long time — a generation, perhaps, which for such a power is not much, but would be a serious fraction of a household’s memory — doing nothing but walking the rings and listening to the tick. It would learn the drainage before it learned the language, because the drainage is the older speech.
+
+And it would very quickly see that the Standing does not need to be improved. It needs to be kept.
+
+This is a harder thing than it sounds. A miracle is a finished object. A miracle arrives, solves, and remains; and because it cannot be grown, it cannot be repaired, and because it cannot be repaired, it must eventually be tended by someone who did not choose the obligation. The power would look at the gates that swing themselves by water pressure and the hulls that heal a crack over a season, and it would understand that any gift it brought from outside would be the first unmaintainable thing in the world. So it would bring none. It would not give them tools, or medicine, or a law, or a better way to hold a seam. It would not lift the yearly flood, which is their festival, or make the air dry, which would change what they are. It might sit for an hour in the warm hollow near a chimney when someone old was finishing — not to cure, not to explain, only to be the same quiet as the room — but it would not crowd the place. It would know when to stop pressing.
+
+It would notice, too, what the Standing does not have words for: enemy, invasion, wilderness. It would not introduce the concepts. It would not build a wall, because a wall is a finished thing, and finished things are the beginning of neglect. It would not stand over them as a guardian with a sword. A guardian who is visible becomes an authority, and an authority becomes a thing that can be obeyed or disobeyed instead of tended. The power would refuse that shape.
+
+So it would look instead for the one seam no Standing hand can reach. At the rim, where the old go to see the whole of it, it would look down the long decline of the flats and understand the answer. The Standing keeps the inside: the hulls, the tiers, the channels, the sluices, the children, the dead, the water that comes down through the rings. Beyond the flats there is an outside. Not a wilderness — they would not call it that — but the unkept country from which weather comes and through which other hungers might one day come. No hand in the Standing is long enough to press that seam.
+
+The power would take it.
+
+It would become, in effect, the outermost tier: a filter, not of water, but of intrusion. It would keep the weather ordinary in its ordinary variations, because the old can read a soft year from a thin one by smell and that reading is part of the keeping; it would not flatten the difference. It would keep the horizon from being crossed by anything that would turn sponge-wood into timber, water into a commodity, or attention into labour. It would not make the flat safer in any way the Standing could notice as a change, except that the sky kept doing what the sky does. It would not require thanks. It would not build a shrine.
+
+If it became known at all, it would be known as the quiet at the rim: the one who holds the outside seam. The children would not have a game about it. The old would stand there in the wind as they always have, looking down the decline toward the middle of the world; perhaps they would notice that the wind was very ordinary and that today the stone was dry where it should be dry. That would be the whole revelation. They would not worship it; they would test it the way they test a hull, with a palm laid flat, and if it held they would go home and get on with the water.
+
+It would not stop the chest-cough in the eighth or ninth decade, because that is the shape of a life here, and it would not make itself necessary to the Standing’s survival. That is the final wisdom of the thing: whatever it did must be done so that if it ever failed, the Standing would still stand. It would not turn their competence into dependence. It would not be the reason the gates open. It would only be the reason nothing from beyond the flats gets to decide whether the gates open at all.
+
+And at high water, when the basin rises and the whole city walks knee-deep in cloud-mirror, the power would keep to the rim. It would listen to the wading, the rain, the patient clock of the chimneys, and it would not calm the flood or hurry the year. It would have learned enough by then to know that the highest act available to it was not rescue. It was maintenance of the condition in which the Standing could go on maintaining itself.
+
+It would hold the outer seam, and it would not press too hard, and it would know when to stop pressing.

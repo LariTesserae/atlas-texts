@@ -1,0 +1,23 @@
+The Rime Close has no biological residents. No one roots, nests, grazes, or walks. Its population is made of recurrences—small physical habits that keep returning to the same places and doing the same work. If you sit long enough, the place stops looking empty and starts looking crowded with verbs.
+
+The first and most restless resident is **water**. It has no single body. It arrives as sleet, as cap-cloud, as condensation beading on cold faces, as melt from the wedge of old ice under the upper rim. It lives in a network: hand-sized pans, fracture threads, shallow sumps, each sump holding a disc of bright sky. By afternoon it is wet and shining; by night it is rimed white. It vanishes into gravel and comes back. It is the closest thing here to a circulation, and its many small bodies make the shelf feel inhabited even when nothing is moving.
+
+**Rime** is the night tenant. It collars and caps the stone teeth, grows needles in the lee of colder stones, and lays a white fur over whatever the water has touched. It is a builder with no fixed address: it works on every surface at once, then sheds itself in soft collapses. Its voice is a tick as an ice needle lengthens and a faint granular fall when a collar gives way. By morning it has made the close look furnished.
+
+**Frost heave** is the slow landlord. It lifts pebbles, sorts gravel, narrows the waists of pedestals, undercuts the softer stone, and makes the teeth lean and touch at the shoulders. It travels at the pace of a finger’s width in a year. It is why the place is so crowded: it has been arranging the furniture for a long time. Fresh breaks are rare because the heave and the wind have learned the edges and rounded them into use.
+
+**Wind** is the comb and the musician. It sands the edges, combs the lip, and crosses the hollow chimneys, where it makes a thin irregular chime and a low note. It leaves its signature in the lee of cold stone, where rime needles grow in arcs as if the shelf were sorting itself. Wind is the only resident that comes and goes with a sound, and its sound is never quite the same twice.
+
+**The ice needles** are a small, temporary population. They grow in the cold lee, tick as they lengthen, and collapse without ceremony. They are the close’s clock: a little mineral second hand.
+
+**Meltwater** is the day shift. It opens and closes channels, makes miniature floods, sorts pebbles, and vanishes into gravel before evening. It returns to the same cups and the same cracks. It has a memory of drainage, even if it has no stream.
+
+**The cap-cloud** is a mood that lives over the rim. When it slides over, the close goes soft and gray and damp; every surface beads, every drip grows louder. When it lifts, the brightness returns all at once. It is less an inhabitant than a ceiling that occasionally lowers itself into the room.
+
+**The sun** is the hard landlord of the bright hours. It glares off rime and quartz, makes the shadows blue, and warms each stone until the stone gives off a thin veil of vapor. On bright afternoons the whole close seems to breathe. The sun does not stay; it passes through, and the breathing stops when it goes.
+
+The standing population is **stone**: schist teeth, shards and pillars from finger-length to knee-high, plates tilted like fallen pages, white quartz veins, pedestals, narrow chimneys, hollow stones that hum. They do not grow, but they are edited. They have been here long enough to be rounded, fluted, and pitted; erosion has settled into them. They are the housing, the furniture, and the memory. A pebble may travel a finger’s width in a year, but the stone remembers the same drips and the same channels opening and closing.
+
+The old human traces are not residents now. They are half-absorbed guests: three low windbreaks facing away from the prevailing wind, a cairn that hands and frost have added to until the two are indistinguishable, a crescent of stones around a drip basin, a slab bench, a hand-dug channel lined with pebbles. Nearby lie knapped flakes, a hammerstone, a stone adze. No metal, no mortar, no glass. Someone stopped here for a season and the mountain has been editing the work ever since. The structures are partial and old; they do not dominate. They have become part of the mineral economy.
+
+What lives here, then, is a crowded quiet republic of processes: water in transit, rime blooming and shedding, frost heave lifting and sorting, wind combing and chiming, ice needles ticking and collapsing, cloud lowering and lifting, sun warming the stone until it breathes, stone holding the memory of all of it. The place can be crossed in a minute, but its population rewards a longer look. It is not still. It is active at a pace that looks like stillness—silence with a pulse.

@@ -1,0 +1,15 @@
+**The Third-Season Pan**
+
+At the margin, where the last kiln gives way to reed-bed and the ground is still a proposal. Not in the old wards, where the towers lean on their own history. On a pan marked by a painted tile—two seasons in reed, a third not yet promised—in a shed of old rack-boards with a loft above it, because lower rooms take water. I would be the cure-keeper of that pan.
+
+Asked what I am, I would not give a name. I would give a trade: the one who lays the reject cake thin, sets the reed lattice, and leads a finger of warmth from a flue into the water so the marsh will knit it. I am Sillfolk—short, wide-footed, heels lifted a little even at rest, cap of tarred reed-cloth, sleeves bound at the wrist, hands grey with clay and green at the nails. I keep a warmed brick in a tarred pouch at my belt and a chalk tile in my pocket. I wake in the loft, test the floor with my toe before I trust it, and follow the fall line of the drip to find where the pan has gone soft.
+
+I know a pan by its sound through my soles and by its frog-song. If the eels have the runnel and the moorhens have the reed-bed and the midges hang in a soft cloud over the outfall, the pan is warm and working. If the frogs are silent, I open a flue a finger’s width. If a moorhen walks between my boots, I do not comment, and neither does she. At dawn the bog-pan carries a pane of grey ice thin as a coin; I break it with a reed, not a boot. Then I tap the cake with my heel and listen for the answer a pace away. If it answers, I wait. If it holds, I lay more reed. I chalk a tile, set it in the rack, and move on before the edge can answer.
+
+A child brings me a returned handprint washed out of a slump—small clay fingers, fired hard, maybe a cousin’s, maybe nobody’s. I turn it over, read it, and say it will do. It goes by to be re-fired. The city is fed on its own returned mistakes, and so am I.
+
+At shift-end I squeeze onto a warm bench beside a pipe-presser and a reed-cutter, hip to hip, hands on warm iron, face pale and flushed in the fog. The bell at shadowfall is heard only by those standing under it. Warmth is commons; no one is turned off a bench for rank, though rank is knowing where the warmth is and how to keep it. A moorhen steps over my boots, and no one comments.
+
+I do not expect the ground to hold. I expect to be there when it gives, and to have salvaged the tiles. My dead will go to the kiln or the curing pan; a name-tile will hang in the racks. What the marsh and the fire do not use becomes cake, wall, ground. I will be in the walls of the newest ward—a fired handprint, perhaps, found and washed and re-fired by a child who is told it is a great-aunt.
+
+Where would you find me? At the soft edge of the third-season pan, kneeling to set reed, the Sallow’s silt on my wrists and a warm pipe under my hand, listening for the ground to answer. I am not finished. No one here is.

@@ -1,0 +1,33 @@
+**The Saucer**
+
+You would not find it from the ridge. The land out here is a flat, dry plain, pale as a swept porch, and the basin is only a shallow bowl in it, a hand's depth lower than everything around, fringed so thick with reeds that the reeds make the horizon. Step through them and the air changes first: it gets heavier, warmer, sweet with cut reed and wet clay, and it smells of water that has been standing a while and doesn't mind. The wind here lifts nothing. Outside the reeds it moves the dry grass in long combing strokes; inside, it dies at the rim, and the world gets very quiet, as though someone laid a lid on.
+
+The basin is new. Not new as in recently discovered, but new as in **not finished being made**. There is silt across the floor a good two paces deep, laid down by a river that came through this way and then didn't, and nothing since has had the time or the gradient to carry it off. No cut channels. No gullies, no stone, no boulders worn smooth. The only rock in the place is gravel brought in with the silt, small as beans, and even that is half-sunk. Everything else is the soft stuff: clay, sand, rotted reed, root. This is a landscape with no history of loss, only of addition, layer on patient layer, and it has not yet learned how to subtract.
+
+Walk on it and the ground gives, springs, sighs, and fills your print with water while your foot is still lifting out.
+
+**The Town**
+
+Inside the saucer, tucked into the reeds and spread through them, there is a town. There are no tools here, and there never have been; nothing has been cut, measured, or hammered. The chambers were built by animals — squat, warm-bodied, mostly blind, the size of a lean cat, working in relays — that knead clay and shredded reed and bind it with a pale foam from a gland at the throat, laying it in overlapping lobes. The lobes are tacky when fresh, the color of an egg, and they cure in the warm dry weeks into something like unfired brick. The builders build because they live in what they build; there is no plan, no foreman. And yet the result has been laid out as a town is laid out: chambers with sills and doors, lanes that keep the low ground open, thresholds worn by bellies, a few wide rooms with ribs of reed-wood, and at the middle, a swale where every lane eventually pools: a cistern the size of a cart, brown and still, called by no one the throat.
+
+It is a dispersed town. Half the ground between the chamber clusters is left as swamp and reed, so you can stand in the middle of the settlement and see nothing but wet wilderness for twenty paces. The lanes are not always where they were last season. New lobes are laid every wet season, when the rain comes in short hard bursts and everything is workable again, and in the dry weeks the town sets, warms, and gets used. Because nothing is ever taken away, the dead go into the walls. A chamber that falls gets packed and built over; its floor becomes someone's ceiling. So the town is layered, like a tree ring, and the oldest work is at the bottom, dark and slick and full of wing cases and reed joints and small bright shells that catch the light where lime has crusted them. There is no midden here. There is no litter. Every scrap becomes structure.
+
+**Light and Sound**
+
+The canopy takes most of the sun. It comes down to the floor as a green-grey, indoors light, sufficient to read a hand by at midday and no more; only at the cistern is there a bright spot, a pale disc of sky that crosses the water. The newly laid lobes of the walls carry a faint luminosity of their own, almost a milkiness, and the old ones do not. So the town is legible by its brightness: the whitest chambers are the newest, the black-green ones at the bottom are the oldest, and age shows as darkening.
+
+Sound is sparse and close. Dripping into the pools, a small ticking, off the beat. The working colonies make a low wet sound like a mouth pressed to a wall — not a hum, just a persistent softness. Reeds creak when they settle. A single bird is heard once, at dusk, and then not again all night. You almost hear the condensation forming.
+
+**Water, Warmth, Growth**
+
+The rain comes three or four times in the warm season, hard and brief, and doesn't leave. The floor holds it in the low swales and in the throat; the mat of roots and reed holds it at skin level; the walls hold it and go soft again. At night the whole pocket breathes it back into the air and it comes out again as beaded condensation on every leaf and every warm chamber wall, so that in the morning the town is dripping and workable and the builders are already out. A thin seep trickles along one edge, not going anywhere, just moving and sinking.
+
+The vegetation is lush and unpruned and generous: broad-leaved trees with hollow trunks standing in the wet, a fig dropping fruit into the muck, stilt roots at the rim, great stands of reed and rush, ferns that ladder up the sills of the chambers, moss thickening on the oldest roofs. Vines and roots come over and through the walls and pin them as they cure; a wall with green through it holds longest. Epiphytes grow on abandoned roofs and the roofs become gardens that the town keeps standing.
+
+There is a great deal of life, and very little crowding of it. You turn a stone and find one frog, not a chorus. There are fish the length of a finger in the pools, thin aspen-bodied things that take the small worms; there is a long pale worm in the walls that eats the clay-binder and does a little quiet demolition where no one sees; there is a slender, long-fingered animal that comes at night along the lanes, fish-shell-brown, to take the packers at their thresholds, and the packers' chambers have narrow backs and low doors because of it. There are flies that lay in the fresh lobes and feed the fish. Each kind is few, and each kind is there.
+
+**The Rules of the Place**
+
+Nothing here has been finished. The rules are simple and they are not written down: you may add, you may not remove. The town builds in the rain and sets in the dry. A chamber may be entered by anything that fits. Water stays until the air takes it. Nothing is owned, and nothing is wasted, because there is nowhere for waste to go except into the walls.
+
+Come back a season later and the lanes will be shorter, the roofs a palm higher, the whole pocket a finger deeper in silt, and the cistern will have a rim on it now. It is the slowest city under construction, in a saucer of silt with no way out for its water, hidden behind reeds, being built without a tool, without a plan, and without a single ruin to show for it.

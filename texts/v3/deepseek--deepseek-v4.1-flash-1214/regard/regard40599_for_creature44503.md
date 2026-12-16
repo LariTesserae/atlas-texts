@@ -1,0 +1,29 @@
+**The Visitor**
+
+The power did not arrive. Arrival would have been an event, and this was a place without events. It turned its attention there instead—and attention, when it belongs to something wise, is not a light that warms or a hand that presses. It is only a perfect looking.
+
+First it looked for suffering. It looked for the small signatures by which a living thing says *I am being used up and cannot stop it*: depletion, crowding, fear, the cringe away from what must be borne. It found none. It found warmth in the stone and coolness in the blades; it found a refinery without a chimney, running at the exact rate of its own consumption; it found the dead still upright, not because they were trapped but because nothing here had ever learned to fall. It found no want that had not been answered by the shape of the wanting. The grove does not ask for rain. It has no word for rain. Its whole body is an answer to a question no one ever put to it.
+
+The power considered the ordinary mercies, and each one, examined closely, turned into an injury.
+
+Water would ring on the dust, carry salts, soften the leathery wax, and open the way for rot. Soil would round the edges of the shards. Weather would edit the sentence that the plateau is: *made, not weathered*. Animals would make tracks, waste, and sound on purpose; pollen might find a use; the groves would have to grow toward a future, and no one had asked them to. Seedlings would crowd the rings and force a meeting that the rings had been arranged, for however long forever is, never to have. Speech would be the first event. The grove has no ear for it and no mouth to answer. A voice would not be a conversation; it would be a bell rung beside a deaf thing and called company.
+
+Even the great gifts were already present or beside the point. Immortality? The place is in the condition of having just been made and will still be in that condition when the sun is cold. Abundance? Nothing accumulates and nothing is missing. Knowledge? The grove knows the chemistry of its own bedrock in the only way that matters to it: by eating it and holding it and laying the clean remainder back on the wind. To explain the plateau to its resident would be like explaining breathing to a lung.
+
+The power did not try to decide whether the resident was one being or many. It accepted the place’s own answer: the grove is a behaviour rather than a body, and the same person stands everywhere there is room to stand. It regarded one grove for a long time—one particular grove, not the type. It attended to the pleats in the gunmetal-olive skin, the place where one quilted blade rested against another and would knock, all unseen, in the next turn of the wind. It considered the ring of runners at the foot and understood that each prong was not a child. It was a footstep. The power did not count the groves as specimens. It regarded them as persons: things that cannot be substituted for without the loss of this exact place.
+
+Then it did the only thing it had left to do that was neither theft nor improvement. It witnessed them.
+
+It did not enter; it did not cast a shadow or leave a footprint in the flour-fine dust. It stood at the edge of its own attention and let the place be wholly itself in its sight. It did not demand that the grove turn toward it. It did not mistake the wind’s turning pages for an answer. It simply knew the plateau exactly—this shard, this halo of dust on a leaf, this thin sweet exhalation at the vent, this silver corpse still holding its posture—and it held the knowledge without using it. It remembered the place as a guest remembers a room in which nothing was taken and nothing was required.
+
+It also did what wise guests do about the road outside: it left no sign. It kept the plateau out of the ledgers of appetite. If there were others in the universe who searched for things to drill, drain, own, or improve, they would find the way forgetful. The power did not wall the place in, because a wall is a thing to be climbed and a secret is a thing to be hunted. It merely declined to make it available. The groves, of course, would never know this had been done. That was part of its fitness.
+
+And then—this was the power’s only harvest—it allowed itself to be taught. It learned that goodness need not go anywhere to be good. It learned that a thing can be complete without being finished, and that silence is not an absence of speech if speech was never the medium. It learned that fidelity can take the form of standing in one place with one’s arms folded while the wind turns the same page for a thousand years, and that this is not poverty. It carried this lesson away as a man might carry a tune: without owning it, and without needing to sing it aloud.
+
+So the power did nothing that the plateau could notice. It did not water it, seed it, civilise it, explain it, or save it from a condition no one there experienced as distress. It saw them perfectly and refused to put its hand on them. It gave them a witness and asked for no response; it guarded them and left no guard-post; it took from them only an understanding they could never have known they had given.
+
+The sun crossed. The shadows of the columns swung long and crisp across the shards. The blades shuffled their heavy paper. The crystals ticked. The vent breathed its thread of sweet metal into the warm air and was gone. If a grove could have been asked whether anyone had come, it would have answered—if answering were a thing it did—that no one had.
+
+And that was the proof that the visit had been a good one.
+
+The only mark the power left was in itself.

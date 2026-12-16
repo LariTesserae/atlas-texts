@@ -1,0 +1,11 @@
+What lives in the Sweat-Spire is not one thing. It is a wet coalition, and the closest thing it has to a proprietor is a finger-long frog.
+
+The frog lives in the compost heart, down where the packed fiber and manure breathe out heat. It is mud-brown and slick, small enough to sit in a cupped hand, and it keeps its throat pouch working in the steam. It calls once—a single rounded note, like a wet cork pulled from a bottle—and then stops. It does not seem to be calling for anything. It is simply marking the warm dark as its room. The water noise covers it; the steam hides it; the compost gives it a bed that is always turning over. It is the only vertebrate in the stack, and it lives there the way a coal lives in a banked fire.
+
+Around it are the snails: blind, thumbnail-sized, shells like flakes of dried clay. They graze the daub where it is still tacky, and they leave thin silver trails over handprints that are older than they are. They do not need the light. They live on the newest surfaces, the ones still soft enough to rasp, and they are so few that each one seems deliberate.
+
+But the real population is the vegetation. The ferns are tenants of the cracks, unrolling from daub like green questions. The taro-like leaves stand in the basins with their roots in the moving water. The creepers thread the cane lattice and drop rootlets into the gutters; the orchids and bladderworts live in compost pockets; the moss velvets every rung and step. Each ledge is a household, each channel a trellis. They inhabit by growing, and they are always in the act of arriving.
+
+Then there are the builders, who are never seen. They are the resident absence: a fresh handprint pressed over an older one, a rope that has tightened since yesterday, a bucket newly hung, a ladder extended by one more rung. They do not appear, but their hands are all over the place—wet, clay-smeared, working in strata of hours. They live there as maintenance lives in a body.
+
+And finally the Sweat-Spire itself lives there. Its pump is a heart, its compost a gut, its cane a rib cage, its water a circulation that sometimes runs backward up a rope or a clay lip. It is a vertical swamp still becoming, raw and loud, inhabited by frog and snail and plant and unseen hand, and inhabited most of all by its own construction.

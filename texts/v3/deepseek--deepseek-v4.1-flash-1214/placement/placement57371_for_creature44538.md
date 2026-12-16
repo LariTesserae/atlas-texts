@@ -1,0 +1,7 @@
+I would find myself at the lip of the hollow — not in the bowl, but on the outer face of the mudstone, in a crack just high enough that the seep never reaches it. The bowl is the tenant’s. The lip is where the tenant ends and the rest of the world begins.
+
+I would be a small dry animal there: something between a lizard and a wren, grey-buff as the outer wall, quick-eyed, dry-footed. I would live in that crack and come out in the bright part of the day to lie against the stone where the reflected light is warm. I would drink the fat drops of condensation before they let go, catching them at the overhang. I would eat whatever small dry thing blundered into the crack — a beetle, a seed-head, the husk of a leg-thing that had climbed too far. I would never go down.
+
+To the tenant I would be weather: a warmth at the rim, a quick shadow, a print on the mudstone. It would note me by drying the air around me and then forgetting me, but it could not smooth me into its floor, because I would never touch the silt. I would be the hollow’s outside — the one creature that comes to the edge, takes the moisture and the brightness, and leaves again.
+
+The shelled waiters are too much the tenant’s clocks. The burrowers are its fingers. The leg-things hurry and are mostly swallowed by mud. The stone is its face. I would be none of those. I would be the small dry parenthesis at the rim: a mark that lasts because it is pressed into the wrong material.

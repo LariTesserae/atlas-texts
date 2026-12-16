@@ -1,0 +1,15 @@
+**The Thrumming Table**
+
+The Thrumming Table is a high planation surface: a warm plateau lifted far above the lowlands but worn nearly flat by an age of erosion. Its horizon is a long, level stroke. The rock beneath is ancient, red-grey, chert and dust; low nubs of harder stone are the only relief. The plateau edge is far away, falling into cloud. The air is thin but warm, like breath held over a kiln. Light is ordinary and generous—bright, diffuse daylight, no perpetual dusk.
+
+Water is intermittent. Warm rain arrives in short hard curtains, then stops; condensation beads on every plant skin at dawn. Water stands in shallow rock pans, in hollow stems, in clay-lined cups; a chain of pools and wet seams runs along old dry channels. There is no permanent river. The place is damp without being wet.
+
+Vegetation is not scenery; it is architecture. The ground is a thin living root-felt over stone. From it rise the stackpipes: giant herbaceous culms, hollow and papery, ten to forty metres tall, some joined by wet membrane bridges and leaf-screens. They are not trees; they are vascular columns with chambers inside, warm to the touch, respiring. Their roots knit into mats; their stems hold water; their skins collect condensation. The air carries down, spores, fibres; plant fills every medium. Yet solid presences are widely spaced: you can walk an hour between root-pedestals, and the plateau is mostly volume—open air, hollow interiors, lanes of gravel between stands. It is empty in the way a cathedral is empty.
+
+Fauna is overwhelming, but in number and sound rather than bulk. The air is a suspension of tiny animals: midges, mites, transparent hoppers, flute-winged insects; worms in wet pulp; frogs in pools; skimmers that hunt the swarms. Large animals are rare; no herds, no great bodies. The plants are the loudspeakers: hollow culms act as organ pipes, membranes as drumheads. Dawn emergence becomes a wall of sound; the plateau roars, trills, hisses, and hums; a single swarm can make neighbouring stems answer. The roar is deafening, but it breathes with the swarms and the rain.
+
+One unusual rule holds the place together: the plant architecture is acoustically coupled. Loud choruses make the membranes sweat; water sheds into the cups and pools; sound is part of the water cycle. Strike a culm and a chain of low hums travels across the flats, though no wind moves. Animals time their emergences to these vibrations; plants bloom and leak in answer. Predator and prey move in pulses rather than steady populations.
+
+Human marks are scattered and primitive. A few ear-huts of woven reed, leaf-paper, and clay; condensation traps; stone cairns; stake walkways over wet seams; fire pits blackened by old heat. Tools are stone, plant fibre, clay, fire; no metal. Nothing is dense enough to be a village—just faint marks, half-swallowed by root-felt, suggesting passage rather than settlement.
+
+The place is active but old: rain pulses, condensation, swarming, predation, slow root growth, slow erosion. It feels settled into its final form—a warm, hollow, loud, open table where plant is the world’s body and animals are its weather.

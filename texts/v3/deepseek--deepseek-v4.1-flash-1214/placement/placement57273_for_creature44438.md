@@ -1,0 +1,27 @@
+I come in with a spanner on my belt and a lamp on my head, and inside a hundred steps neither means what it meant. The lamp has nothing to find that isn't already lit green. The spanner is for a bolt the moss has already voted on.
+
+First thing I do is look for the edge. It's what you do anywhere: walk the perimeter, find the wall, find the door, find where the condition stops. There isn't one. There's a place where the mat thins and the water under it shows through more than usual, but that's not an edge, it's a thinner page. I turn around and the hollow is behind me and also in front of me, and I've been walking a spiral without noticing, the way the roots do.
+
+Then the pump housing. Half-swallowed, the root buttress grown through the seam where the casing bolts shut. I put my hand on it and it's warm — warm the way the whole mat is warm, a temperature like a body's. I understand, standing there, that this isn't a machine lying in a swamp. It's an organ. I am the kind of thing that comes to fix organs. I follow the pipe: it surfaces, runs a few paces, dives. It comes up again at the grate where the water shoves up in a wheeze, and I feel the rhythm of it in my teeth. Further on, the engine on its concrete pad, the flywheel turning so slowly you could mistake it for still, the exhaust a warm wet column with leaves pressed all around it to drink. The only made thing here, and it's being kept.
+
+The light is ordinary. That's the strangest part. Ordinary daylight, through all of this, falling in patches that keep you unsure whether you're in a clearing or a room.
+
+I put the spanner away. Not because there's nothing to do — there's always plenty to do — but because I've been sent to do the wrong thing well, and the right thing badly. The engine doesn't want tuning. It wants a witness. It wants someone to notice it still turns.
+
+Then the pool. The oil moving in slow rainbow sheets, the cage wrapped into a knuckle. I kneel. I look for the cage's door and the root has made a door of it, a slot of dark between two wrapped bars, and I know — not think, *know*, the way you know a word in a language you never studied — that the plants don't care what the cage was. A trap, a lung, a lantern. They care what it's for now, which is to be a joint. The whole mat bends around that point.
+
+So. Where am I? At the knuckle. Not the heart, not the head. The seam where the mass flexes — where, if you pressed, you'd feel it press back.
+
+And what am I? Here's what I've worked out, and I'll say it plainly and then say it wrong, because it doesn't go into words cleanly.
+
+The mat has registered me as weather since I stepped in. Weather is what it calls anything that moves: a warm disturbance it absorbs and closes around. But I don't want to be weather. Weather passes. I want to be a mineral — something it keeps, something it uses and doesn't hurry. Ash, a warm spot at the exhaust, a pressure read aloud.
+
+Which is to say: I think I'm a knuckle being made. The second one, smaller, off to the side of the pool. A joint the resident is slowly agreeing to make out of a thing someone else made — a person with a spanner who came looking for an edge and is becoming a seam. The place where the dry world is let in and the wet world is let back out. That's the answer and I don't like it much and I'm staying anyway, because the warmth is the thing. It holds you the way a hand holds a stone it picked up for no reason, and after a while the stone is warm, and after a while the hand doesn't put it down.
+
+I am not the bird. The bird is the one thing here that's truly outside — the dry call in the gap — and I've heard it twice and both times it startled me the way a bell startles a sleeper. I'm not dry enough for that anymore. My cuffs are soaked, my skin has that pearly bloom, and the water has gotten into the buckle of my belt and made it a small green hinge.
+
+So here's what I do now, since that's the honest part of being a thing in a place. I keep the small dry things. I carry a pocket of ash from the old world and I sprinkle it on a patch of mat and watch the mat close over it; the ash is a mineral it likes, and I've become its salt lick, its slow dispenser. I pull the glass threads of water aside where the tendrils have recoiled and let them slide back with the wet rasp; I brush the pale stalks so they stiffen and I feel them relax, and that's a kind of conversation, and I'm the hand that makes the mat flinch and then let me be. I read the gauge on the pipe that surfaces. It still reads pressure. Nobody reads it but me, the reading does nothing, and I read it anyway, every morning, out loud, as if the number were a hymn.
+
+And if I stay long enough there will be a root across my boot. I know this. It won't be an attack. It'll be the same inclusion that took the cage and the pump housing and the engine's warmth. It'll be late, and I'll be half asleep, and I'll wake with a weight on my foot that isn't an ache but an arrival, and I'll lie there in the noise of the water and think: well. There it is. The crossing.
+
+The bird will call. Dry, from the gap. And I'll be the gap, or close enough, and the call will come through me, and I'll be the one thing here that remembers how to leave and knows how to hold still. I'll hold still a little longer.

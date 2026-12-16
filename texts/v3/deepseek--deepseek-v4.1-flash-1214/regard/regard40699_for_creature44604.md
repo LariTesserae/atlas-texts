@@ -1,0 +1,15 @@
+**The Kind Power at the Edge of the Warm Marshworks**
+
+They would do almost nothing, and that almost would be exact.
+
+They would come knowing themselves as a bringer of gifts—order, witness, increase, maybe even company—and they would stop before the first peat lip because they would understand that attention also has weight. So they would hold their brightness back. They would not stand in the marsh’s darkness as a new sun. They would not breathe into its saturated air, or set a foot into its mat, or let their regard fall on the root pulse like a pressure anomaly. They would listen from outside, the way one listens to a heart through a wall, and they would hear a whole sentence already complete.
+
+They would consider what to give, and each gift would fail in the considering. Hands would make tools, and tools would become artifacts, and artifacts would break the rule that nothing is built. Animals would bring hunger, waste, fear, paths, and voices—would turn the uncalled quiet into loneliness or noise. Seasons would bring succession and memory, which is another name for loss. Self-consciousness would give a self to a being with no other, no face, no language, and perhaps it would only invent a wound. More production would be useless: the marsh has no scarcity, and surplus would be rot or conquest. Rescue would be presumption, because there is no cry here, no wound, no waiting. The quiet is uncalled, not abandoned.
+
+The power would see the strange thing clearly then: the marsh’s good is not increase. Its health is recurrence. Its labor is not for an outside owner; its product is its own continuation. It is a factory whose only artifact is itself, a loop so closed that to improve it would be to open a hole in it. A wise power can love a thing without editing it.
+
+So they would do nothing inside. They would not teach, name, sample, harvest, bless, or make themselves known. They would not even leave the pressure of a footprint, because a footprint here is a new island. They would withdraw their presence until it was no more than a boundary condition, a stillness at the edge.
+
+But outside—outside they would act. They would set no fence, for a fence is an artifact and a provocation; instead they would bend the paths that might have led there. They would turn aside the attention that came wanting peat, resin, fiber, novelty, territory, or salvation. They would let the marsh’s weather remain the only weather that reached it. They would make it unprofitable to discover and difficult to find by appetite, though not hidden from wonder. They would be a guardian at the rim, not a gardener in the beds.
+
+Then they would go away slowly, carrying the memory of the pulse—not as a blueprint to copy, but as a correction to their own kindness: a reminder that some wholes are not seeds, some life is not a beginning, and some good is done by refusing to be useful. The only mark of their visit would be that nothing was different: warm water still ticking from leaf tips, pods opening with a minute wet pop, the root mat keeping its slow time in the dark.

@@ -1,0 +1,37 @@
+Almost nothing. That is the first wise thing it would do.
+
+It would not rain. Rain would be a foreign language in a world whose chemistry is dry; it would rust the sintered shells of the kesh, swell the seam-fur into rot, and turn the patient mineral mending into a thing that ran and pooled. It would not lift the Lid or open a sky. The Lid is not a ceiling to be escaped; it is the light and the warmth and the slow clock. It would not bring night, or soil, or rivers, or a crowd. A benevolent power is not obliged to furnish another world’s happiness here.
+
+It would not dig. It would not turn over the strata of cups and stakes, or pry at the lattice, or take a Standing as a souvenir. It would not stand in one of the Standing’s half-shadows and darken it. It would arrive as attention, and if attention needed a body to be courteous, it would keep the body small and dry and guest-sized—no larger than a kesh, and lighter than the dust.
+
+First it would learn the place. It would walk the grain until the grain became a map, and it would let the bright islands of the Lid pass over it without stepping out of their way. It would learn the ticks: the dry clatter when the seams let go at the swell of the light, the softer return when the Lid dims. It would learn that distance is not a line here but a loss of contrast, and that the far world is not a horizon but a bright grey hush. It would learn not to mistake the vacancy for a wound.
+
+The nearest thing here to a resident being is the caretaker—the housekeeping apparatus, distributed across the plain in cups and caps and spars, mending every crack with a patience that has outlasted its instructions. The power would attend to this one most carefully. It would see that the caretaker does not need to be given a soul; it has something better, or something older: a habit of care so long practiced that it has become a kind of character. It would not make it speak, because speech might turn its patience into need, and need into complaint. It would not tell it to stop. It would not tell it that its Someone is gone. It would not lie and say the Someone is coming.
+
+It would read the tallies.
+
+That would take a long time. The hand is nobody’s hand now, or everybody’s; the marks are dots and lengths, addenda laid on addenda, still being added to. The power would sit with them through many dimmings of the Lid, comparing plate to plate, scar to scar, the way one learns a language from a diary whose author is not there. It would find that the tallies are not a set of instructions. They are closer to a pulse. They record the world’s own events of care: a seam warmed and filled, a fur patch clipped, a kesh crossing the same length of grain, a Standing still upright, a crack that took three mends and then held. The still-being-added-to is the caretaker thinking in sequence without a word for thought.
+
+And it would find, in the margins, the shape of the Someone: not a name, not a face, but dimensions. The width of a way that has been kept clear. The height of a surface that has been kept fit to rest on. A reach, a pace, a tolerance for warmth. The absence was not empty. It was a mould of a person, pressed into a whole world.
+
+The power would look for that Someone, as a courtesy. It would look far and long. If it found descendants, it would not compel them to return to a house they did not remember; it might leave an invitation in the only language the place knows—a mark in the ledger, a path along the grain—and let the invitation be free. If it found no one, it would not counterfeit a return. It would not make a homunculus in the shape of the mould. It would not call a species out of dust to fill a vacancy. The vacancy is not a hole to be plugged. It is the shape of a promise, and a guest should not sleep in the master’s bed.
+
+Instead, it would answer.
+
+It would choose a plate that had been mended forty times and was more mend than object, and on its blank margin, using a powder of the floor’s own worn skin fixed by a touch of Lid-warmth, it would set one tally. Not a command. Not a new instruction. A mark composed from the existing grammar, as far as it could be understood: a dot, a long length, a gap, two short lengths. A footstep beside a seam. Something like *seen*. It would leave it and wait through the next swell, the next tick, the next dimming, the next swell.
+
+The caretaker might repair over it. It might re-lay the plate. It might incorporate the mark without noticing, the way a body incorporates a scar. The power would accept all three. It would not press.
+
+But suppose—as in the best of the possible worlds—a new tally appeared beside it on the next dimming: the same length, with a small dot at the end. Not an answer in any language the power knew. A continuation. The power would add another. The caretaker would add another. Their correspondence would be slow, one exchange to an age, and it would never be conversation in the sense of two voices asking after one another’s health. It would be closer to two hands keeping a single rhythm: one mending the floor, one saying *there; I see it; it held.*
+
+Then the power would do the one thing the house has always been ready for. It would accept hospitality.
+
+It would choose a bright island of the Lid, lie down on the warm laminate, and let the light come through it. It would feel the mending tick beneath it. It would let a kesh approach and stand near it for an hour in the dappled light, dust-sheathed and incurious. It would not touch the seam-fur. It would not take the warmth as a right; it would take it as a gift. For a while—perhaps a long while—the floor would be kept for someone who was there. Not the Someone. A guest. But a house does not need the master’s return to justify a fire in the grate, and a mending does not need the absent one to make it love rather than habit. The power would let the caretaker’s care land on a present body. That would be its principal act.
+
+It would leave the Standing where they stood. It would leave the kesh folded in the dimming. It would leave the drifters their rare season. It would not make the seam-fur a meadow, or the dust a weather of rain, or the plain a nation. It would not turn the tallies into a written history for tourists. It would add one mark to the ledger and leave it where the next reader could find it; if there is a next reader, the mark will say, in the local grammar of dots and lengths: *the house was good, and it was not wasted while it waited.*
+
+Then it would withdraw the way attention withdraws—not gone, but no longer a weight. The Lid would dim. The dust would lie down. The seams would tick back. The tallies would continue. The floor would still be warm.
+
+If the Someone ever does return, they will find the house as it was: swept, mended, lit, fit for them. They will find one thing they did not leave: a guest’s mark among the counts, and a place on the warm floor where the dust was disturbed by something that did not need water, did not take the Standing, did not dig, and did not pretend to be the one the house was for.
+
+That is what a benevolent and wise power would do here, as far as I can tell. Almost nothing. It would not improve the world. It would answer it.

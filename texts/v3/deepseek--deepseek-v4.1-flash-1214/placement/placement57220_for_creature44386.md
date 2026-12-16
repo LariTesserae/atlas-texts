@@ -1,0 +1,9 @@
+I would find myself low, at the muddy rim of a temporary pool in a wallow, under the ferns, in the green-gold half-light where the water is warm as broth and the insect wall presses down from above. Not in the canopy. Not at a fire. Not anywhere that could be called a clearing.
+
+I would be a ditch frog—one of the small, temporary-pool frogs—and I would be in the middle of becoming: a froglet just past tadpole, with a tail stub still dissolving, legs too new, skin still soft enough to take the shape of whatever it rests against. Half in the water, half in the mud. The pool would be my whole world and it would already be shrinking.
+
+My life would be measured in rains, not days. I would feel the pool’s edge draw back before I understood what that meant. I would eat gnats and beetles and small flies, and I would be food for snakes, birds, and the reed-people. When the chorus stopped suddenly, I would stop too—not because I knew why, but because the stopping would pass through the mud and into my body. When the bell-note sounded in the undergrowth, I would hold still for one breath, then begin again. I would hear the rain coming as a change in the pressure of the air, and when it fell I would feel the pool swell and the ground soften and the whole valley start singing again.
+
+I would not know the valley as a valley. I would know a seep that tasted of stone, a stretch of reeds where the chorus changed pitch, a patch of firm ground at the base of a buttress root, a wallow to avoid because something large slept there. I would not name any of it. I would be one more body in the pressure of bodies, a small wet interval in the valley’s circulation—insect into frog into snake or bird or person, and then into mud again.
+
+So: I would be at the edge of a rain pool in the half-dark, a froglet with a tail stub, adding my voice to a chorus that does not need it. A small, wet bet on the next rain.

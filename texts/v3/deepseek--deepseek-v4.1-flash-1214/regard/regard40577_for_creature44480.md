@@ -1,0 +1,21 @@
+**What the Kind Power Would Do**
+
+The first thing such a power would do is nothing it could be praised for. It would not come down into the Floor. It would not complete the Sieve, still the Gasp, restore the upper rings, or teach the note to stop wandering. It would listen long enough to be corrected, and then it would understand that the Basin is not a ruined instrument awaiting repair. It is an instrument being played—by water, weather, eleven households, a frog-clock, an uncounted lease of eels—and the wear is part of the score.
+
+It would learn the rules before presuming to help. It would leave its metal outside the rim. It would not cross the Floor wet; if it crossed, it would carry a wet-name in its mouth, give it back at the rim, and lose it. It would stop when the Gasp began and be as still as the keepers. It would not eat the Tenants, and it would not count them. If it already knew their number, it would keep the number unspoken, because a census is a kind of taking. It would know the fifth by ear before it knew anything else.
+
+And it would not mistake the keepers for the being. The being is the tenancy: the people and the frogs, the blind fish knocking below, the crabs in the seams, the bats threading the ribs, the midges that smother the lamps and feed the birds, the repairers who come on the tide and leave, and the Gasp that owns the empty middle. A power wise enough to be benevolent would know that a chord is one thing and many things at once, and would not try to save one voice by cutting the others loose.
+
+So it would put most of its attention outside.
+
+It would guard the conditions that let the Basin continue: the shallow fold’s water, the tide’s old habit of bringing tuners and plug-makers and ladder-menders, the right of the place to remain unremarkable to the wrong kind of attention. It would keep away the siphon, the road, the cure, the census, the monument, the pilgrimage that hardens wonder into an attraction. It would not make the Basin invulnerable, because a thing made invulnerable may cease to be a practice and become a specimen. It would only keep catastrophe from arriving faster than the Basin can answer it. It would let the Sieve slip a little more. It would let the upper rings sink another half inch. It would let the note wander, and let a tuner find it.
+
+Inside the rim, it would keep its hands off the craft. A wet finger and a long reed are how a wandering note is corrected; clay judged by thumb is how a plug is made before it rots. To do these things by miracle would be to take the work out of the hands that know it. If the Power wanted a body here, it would come on the tide as one more repairer—clay under the nails, a roll of pitch, boiled leather, no metal, no name worth remembering—and it would true one note, replace one washer, and leave before the cold. The keepers would say, *A good one. Gone before the cold.* That would be enough.
+
+Its one act inside would be attention.
+
+Twice each day the water would drop a hand’s breadth, the ring-cisterns would suck air, and the Basin would become the only one speaking. The Power would stand still. It would not explain the Gasp, not even to settle the old argument about the direction of the sky; an explanation would be a wall built around a mystery that is doing useful work. It would wait until the last whistle slurped back into the clay, the jars stopped groaning, and the counters resumed their sevens. Then it would return—not a sound, not a tenth note, but an answering silence, the kind that proves someone heard.
+
+Nothing would look different. The children would still hold the rail. The far light would still be tiny and bronze. The wet under a hand would still be the temperature of the hand. The Gasp would come rain or dry, and the keepers would stand absolutely still.
+
+But in the emptied air where the water should be, the sound would have one more listener than before. The Basin would not be improved. It would be guarded at the edge, left alone at the center, and heard. That is what a benevolent and wise power would do, if it did anything: it would not make the Nine-Noted Basin better. It would keep the world from interrupting it, learn its rules, and answer its voice without taking the voice away.

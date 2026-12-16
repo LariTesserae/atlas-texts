@@ -1,0 +1,9 @@
+At first I would put myself in the keeper’s boots—soft-soled, salt-rimed—on the narrow path between a basalt rib and a scalloped sinter rim, walking the drip lines before dawn with a copper cup and a sealed jar. That is the obvious human-shaped place. But the keeper is already there, and the bench is shouldered with lives more local than a human’s. I think I would find myself lower and wetter: in the shallows of the table-sized pool in the lee of the partial wall, where the concrete holds heat into the night.
+
+Who would I be? A cup frog. Dun-colored, small, throat pulsing, crowded into the warm edge with the others. I would know the pool as a map: warm lip, cool center, the safe seam under the wall’s shadow. I would know the keeper by footfall—soft soles, no crunch of broken crust—and by the way they come to the rim and read the water instead of taking from it.
+
+From the pool, the bench would be a wall of glare and ticking metal. At dawn I would feel the stone sweat and the roof begin to tick. The sinter moths would rise in their columns; skimmers would come down from the thermals. The keeper’s shadow would cross the scalloped rim, and I would sink a little deeper. At midday I would move to the cool center and watch the air shimmer over the basalt. At dusk, when steam lifted from the vents and the terraces seemed to exhale, I would call from the shallows while the rock otters worked the seep lines and the wire ants rasped in the conduits.
+
+When a warm squall came, I would stay low and let the pool’s edges shift around me. At night I would hear the metal cool, a distant engine thrum and stop, the keeper settling in the corner of the old wall with one ear on the roof and the other on us.
+
+So: a small wet tenant in a dry high place, one more careful animal in the seams. I would not be the keeper. I would be part of what the keeper listens for—the quiet that is not empty, but full.

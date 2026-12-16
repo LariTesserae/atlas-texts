@@ -1,0 +1,13 @@
+At first I would be only a temperature—the held heat of the bowl, dry as a kiln, pressing up from the floor and down from the low roof. Then a direction: toward the amber bead in the crack, toward the dull red-gray smear at the seam, toward the line of a fallen stair. Only then a body.
+
+I would not arrive as an animal. The Kettle has no room for one; no bird, no insect, no worm in the oil. To find myself there I would have to be one of its plants. Not a single neat plant, either, but a slow occupation—a knot in the crowded commune that has taken the Shelves as its trellis.
+
+So: the eastern terrace, in the third dry cistern, where the basin has gone amber at the bottom and a rope-vine has climbed the curve of the vault. I would be the graft-knot at the lip—the swollen joint where mat and vine meet and exchange oil and heat. Not a face. A habit of growth with a pulse. My name would be a coordinate: the knot at the cistern lip, the vine that took the fallen stair, the pod that rings under the slit.
+
+I would have no eyes. I would have the red-gray smear as a gradient and the oiled shine of leaves as a map. I would know the Kettle’s daily cycle as my own breathing: heat builds and I swell; the air roars through the flues and my hollow pods gape and knock; cooler air is drawn in, the vents sigh, oil beads in the cracks, and I drink and close. Thirst would not be rain; it would be a slow amber seep and the patience to wait for it. The low organ drone would pass through my stem, and I would answer with the dry knock of stems against clay.
+
+My roots would take sulfur crust, mortar, flakes of old plaster. The copper straps at the cistern lip would be a shape I grip, not a tool I remember. A hammer lying in an empty room would be a stone in my root’s path. I would grow in the geometry of the Shelves because geometry is the only inheritance: a fallen stair is a line, a vault is a curve, a flue is a throat. The makers’ absence would not be grief; it would be the open air I occupy.
+
+My flesh would be dry and glossy, crackling when tapped. If broken, I would bleed amber and burn low and blue. I would be fat-leaved and insolent, a tallow-candle kind of lush in a place with no water. I would not build. I would inherit, settle, root, and hold the line of the old walls.
+
+If you looked for me, you would not find a person in a room. You would find a knot of vine at the lip of a cistern, a mat breathing on a terrace, a hollow pod ringing under the slit. You would be looking at the Kettle’s only tenant: a dry-lush, oil-fed, heat-paced plant-being, one joint in the commune that keeps the cavern’s noise company.

@@ -1,0 +1,19 @@
+It would do almost nothing. The almost is this.
+
+It would not arrive as light. The Sill has no use for brightness; its eyes are wide for a dusk that never quite ends. It would not arrive as a voice, either, because a raised voice is a small debt and the Power has no wish to add to the ledger. It would arrive the way a still drips: at an interval the Sill could mistake for its own, for long enough that no one could name the first day it was there.
+
+First it would listen. It would learn the short rules by watching: add, do not remove; keep low; leave an untasked field each season; time the looms to the rain; mark the cold rings and pay the warmth; stop when the Tall come. It would see a child fidgeting in a ring of white shells, counting drips. It would see a mourner sitting still in another and letting the cold come into their hands. It would understand that these are not punishments. They are how the people keep their books with the world. A wise power does not tear up a people’s ledger because it can afford to.
+
+So it would refuse the large kindnesses. It would not dry the Marrow or brighten the sky. It would not make the Ledd retreat faster, or quiet the Tall, or finish the Sill. It would not tell them where the lines come from, or which clock is wrong. It would not pay their cold rings for them; that would steal the chore from the child and the grief from the mourner, and take the warmth out of the only repayment they know how to make. It would not remove the grist’s remainder or pretend the debt is not real. The debt is real. That is why the rings are marked.
+
+It would do four small things instead, all of them additions.
+
+It would take a place at the edge of the plain, not a ward. It would leave a field untasked and grow nothing in it. It would keep its voice below the drip of the stills. Where its attention fell too warmly on a household, it would sit in the nearest cold ring afterward and give the warmth back—not enough to cancel the loan, only enough to pay for its own looking. It would sit out the Tall as the Sill does, because they have standing, and because silence is not emptiness.
+
+It would go once to the somewhere-not-on-any-map where the grist pushes what it borrows against. It would not map it for them, or dam it, or turn it into a resource. It would simply stand there and be warm—a small, patient heat at the far end of the loan. The local rings would still be cold. The children would still count drips. But no remainder would be entirely unbefriended. It would not cancel the debt; it would keep the far side of it from being a place no one had ever stood.
+
+Then it would leave one line. Not a revelation, not a blueprint—a line with a gap in it. A line that, if a household chose to follow it, would grow into a small open-sided ward: a sill for what has been pushed aside, a place to set the unmapped remainder down without pretending it is nothing. The line would belong to no household. It would be found, or not. A child might trace it with a finger and think it was only a mistake. The Power would not check.
+
+And it would not ask for gratitude. Gratitude is a warmth, and a warmth freely given is still a thing that can be owed. It would rather be a patch of slack at the edge of the Sill, indistinguishable from the wild growth, than a creditor.
+
+Then it would stay or go—there is no difference in the Marrow, where nothing is finished and the sea is still leaving one hand’s width a year. The people would carry on: whispering, adding, leaving room, marking the cold, paying the warmth, stopping for the Tall. The Sill would remain a biography with a few more layers. The Power would have done what a wise and benevolent thing can do among a people already learning wisdom: it would not take the lesson from them. It would leave them unfinished, and it would make sure that what they push aside is not alone.

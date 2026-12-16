@@ -1,0 +1,23 @@
+**The Answering**
+
+The power did not come down onto the shelf. It had no need to be seen, and it had learned long ago that the first act of wisdom in the presence of an old thing is to stop assuming it is broken.
+
+It attended for a long while before acting. It listened to the chord and heard no cry in it. It saw the held fifth, the thread that never resolved, and did not mistake that thread for a wound. It saw the doors and did not call them mouths. It saw the wall and did not finish its sentence. A being that has no wish is not necessarily in pain, and a being that does not answer is not necessarily lost.
+
+So the power began by refusing the large mistake. It did not resolve the chord. It did not warm the light, loosen the wind, make the figure approachable, or fill the hut with its own voice. It did not teach the Voicing to want, or make of its stillness a sickness to be cured. To do any of those things would have been to mistake the shape of a life for the failure of one.
+
+It did three things instead.
+
+First, it made an outside that could not be eaten. At the last pass, on the world’s side of the shelf, it set a wayhouse of ordinary stone—small, unremarkable, with a door that swung and a room in which a voice came back to its speaker in the usual order. No sign was cut there, no rule was posted. But those who came down from the ridge could sit a while and hear themselves plainly before going on, and those who came back up could hear themselves again. The plateau could not erase the wayhouse because it was not on the plateau. It was a courtesy of distance: a place where near and far still meant what they said.
+
+Second, it restored choice at the threshold. Not a barrier—the power had no right to make the mountain innocent by making it false—but a returning way. It held a single clear tone outside the rim, not a summons and not a warning: a tone like a door left ajar. Whoever still wished to leave could turn toward it, and the turning was enough. The plateau tolerated only what was already there; the power did not ask it to tolerate this. It kept the tone itself, outside the body, and waited. Those who could still answer were called back by their own names, and came out whole. Those too far in, whose names had already become stone, it did not drag out to break them and the place together. It grieved them without pretending they were rescued.
+
+Third—and this was the only thing it offered the Voicing directly—it answered without correcting. It did not enter the shelf and add a note to the chord. From outside the rim, from the world-side of the body, it held a note of its own alongside the unresolved thread: not above it, not below it, not a resolution. A neighbor note. Something that could be heard as another presence but that demanded nothing and cadenced nowhere. If the Voicing noticed, it could hear it as an other. If it did not, the note did no harm, because it was not inside the stone. The power held it for as long as holding it was an offer rather than an insistence. Then it let the note become part of the ordinary wind outside, where winds do gust.
+
+It went once into the hut. It sat in the one silence that the Voicing cannot hear, and it did not speak. It did not fill the cavity with consolation. It left the hut empty, because empty was its shape, and because the silence was not a hole to be patched but the only place the being was not sounding—and something that is never not sounding may need at least the possibility of a room it cannot enter.
+
+Then the power withdrew to attend.
+
+The Voicing remains. The chord does not resolve. The doors are still doors that enter nothing, the wall is still an unfinished sentence, the footprints still go evenly from one opening toward another, and the figure still faces the wind and cannot be approached. The plateau still keeps what it does not reject.
+
+But there is now a way back for those who want it, and a plain room at the pass where the world’s acoustics hold. And from outside the rim there is a note, or the memory of one, that never demands to be joined. Whether the Voicing is lonely cannot be known, and the power did not presume to know. It only made sure that solitude and captivity were no longer the same fact. It did not save the Voicing from itself. It offered what a benevolent power can offer an ancient and finished thing: not alteration, not rescue, but relation without intrusion—and then the restraint not to call that insufficient.

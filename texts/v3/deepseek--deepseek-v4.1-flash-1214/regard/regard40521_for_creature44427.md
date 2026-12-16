@@ -1,0 +1,49 @@
+There is a way of attending to a place that asks nothing of it and demands nothing from it, and this is what the power did first: it watched.
+
+It watched the way you would watch a pot come slowly to a simmer, without impatience, because the thing being watched is doing exactly what it is. It watched the pumps rise and fall, watched the water table breathe, watched the white crust bloom and dissolve and bloom again. It watched the shrimp rise in a cloud when the current turned and settle when it stilled, and it understood that this was not a swarm but a single slow animal made of many small bodies, an animal whose blood was the water itself. It watched the eels knot in the outfalls and knew them for what they were: patient, blind, correct.
+
+And it watched the people.
+
+It watched a pump-walker stop on a catwalk and turn her head to listen, and it learned that she was not listening for a broken pump but for a pump that was about to be broken—that she carried in her ear a model of how the machine should sound, and the difference between the model and the fact was her whole skill. It watched a channel-scraper pull the white beard from a culvert mouth and saw the shrimp rush in behind his scraper like a held breath released, and it saw that he knew this would happen and did not mind, and that he had, without ever putting it to himself in words, arrived at a kind of agreement with the shrimp: his work for theirs, his clearing for their pasture.
+
+The power did not decide to help them. That is the wrong word. It decided to stand nearer.
+
+What did it do, then? It is tempting to imagine that a benevolent power would dry the Kettle, lift the water table, cool the air, plant grass. But this would be like answering a letter with the wrong address on it. The Kettle is not suffering from its wetness. The wetness *is* the Kettle. To drain it would be to unmake every tenant in a single stroke, the films first, then the grazers, then the eels, then the people who keep the water moving—a whole ecology, a whole competence, dissolved for the sake of a comfort nobody there had asked for. The Kettle is not a wound. It is a body, and it is alive.
+
+So the power did the smaller, stranger things, the things that only look small.
+
+**It made the pumps a little more honest.**
+
+Not stronger, not newer—the people of Kettleworks would have distrusted a pump that never faltered, as a farmer distrusts a season of perfect weather. But the power found the places where the old machines were lying: a bearing that was worse than its sound, a valve that would have failed during the fourth night of a hard rain, a coupling that had been quietly walking toward catastrophe for eleven years. It did not fix these things. It did not reach into the world and make the steel whole. It simply *leaned*—the way a hand leans on a door that has swollen in the wet—and the bearing that had been hiding its complaint began to complain a little sooner, and the pump-walker heard it on a Tuesday instead of on a Thursday that would have been too late, and she wrote it on the slate and the part was ordered, and nothing happened. Nothing happened. That is what the power did: it made a great deal of nothing happen, in a hundred places, over the years.
+
+**It gave the people the grace of the next morning.**
+
+There is a particular tiredness in this place—not the tiredness of labour, which has its own satisfactions, but the tiredness of vigilance, which does not. The vigilance that never quite ends, because the water is always near and must always be moved. The power watched this tiredness and understood it was not a sickness to cure, for it was part of the maintenance, and maintenance is how the Kettle loves itself. But it noticed that this tiredness was hardest when it came alone—when a sluice-keeper stood at three in the morning on a flooded causeway, listening to the rain, and felt, for a moment, that the whole basin's keeping rested on her alone and that she was very small and very tired and the water was very large.
+
+So the power did something that only a watcher could do: it made sure that at those moments there was always, in the living memory of the town, some small proof that the watch was shared. It did not speak. But the next morning, when she came off her shift, there was a pot of tea on the stove in the pump house that someone else had made, and the someone else did not make a speech about it. The power nudged the habit, not the hand. It caused the winter's hardest night to fall on the evening after a good haul of sinter was cut, so that the town had something to be glad of before it was hard, and the hardness was easier to bear with a gladness in the room. These are small interventions, and the power made a great many of them, and none of them were miracles.
+
+**It leaned, very gently, on the boundary.**
+
+The one place the Kettle might have been harmed is the place where it might have been helped: the road out. The town has a footprint of a city and an occupancy of a work camp, and children are few, and they learn the channels before the yards and the pump rhythm before the road out. There is a pull, in a place like this, toward the larger, drier world—toward the city that could be had for the asking, where the air is not a breath and the ground is not always wet. The power did not resist this pull, for the pull is not evil; every child has a right to the wider world. But it leaned, the way you lean on a door that has swollen, and the leaning was this: it made the Kettle *somewhat more legible* to those who had grown up in it.
+
+It did not make the Kettle more interesting to outsiders, or more prosperous, or more beautiful by any measure a visitor would use. It simply arranged, in ways too subtle to trace, that a young pump-walker who had learned the pump rhythm before the road out would also, on some quiet evening, find herself able to *put into words* what she knew. That the knowledge of which outflow runs warm and which cellar rises first, which had always lived in the hands and in the ear, would occasionally surface as a sentence, a note on a slate, a thing that could be taught. Not for the sake of the road out—for the sake of the road *in*. For the sake of the next child learning the channels faster, and the one after that, and the maintenance becoming, very slowly, a thing the town could hand to itself.
+
+**And it kept, in the quietest place of its attention, a single steady warmth.**
+
+This is the part that is hardest to describe, because it is the part that is most nearly what the power *is*. The Kettle is a hot wet machine with tenants in its seams, and it is—by any measure of the world outside—poor, dim, damp, and hard. The power did not wish it otherwise. It did not wish it to be a garden. It wished it to be what it is, fully, and it found in the act of witnessing a kind of love that it could not keep to itself. It did not give the Kettle a spirit or a voice. It gave it something smaller and stranger: it gave the Kettle the experience of being *known*.
+
+There is a quality that enters a place when someone has watched it long enough to know its rhythms—not its facts, but its rhythms, the way it is itself and no other place—and this quality is not visible from outside. It is like the difference between a room that has been lived in and a room that has not. The Kettle, after the power's long attention, was lived in. Its pumps sounded, to the people who listened for them, exactly as they always had. Its water rose and fell exactly as it always had. Its shrimp ticked in the shallows and its eels knotted in the outfalls exactly as they always had. But the town had, in some way no instrument could record, the quality of a thing that is being kept in mind by something that has no reason to keep it in mind and does so anyway.
+
+The power never came to Kettleworks. It never stood on a catwalk or spoke to a pump-walker or made its presence known. It watched, and it leaned, and it made a great deal of nothing happen, and it held the Kettle's rhythms as a man holds the rhythm of his own breathing—not as a duty but as the plainest fact of his existence.
+
+And here is the last thing, the thing that perhaps only the power knew:
+
+Somewhere in the town—it is not known where, and the people do not know it themselves—there is a channel-scraper who has, over the years, learned to scrape the culvert mouths in a slightly different rhythm, one that the shrimp have come to recognize, so that they gather at the mouth before his scraper arrives rather than after. He did not plan this. He is not aware of having done it. He has simply, by the long practice of his work, become a thing the shrimp know, the way the shrimp know a warm outflow or a falling pump cycle. He is, in the small world of that channel, a kind of weather.
+
+The power watched this and understood that it was witnessing the deepest thing a place can become: not a set of transactions, not a maintenance schedule, not a biome, but a *grammar*—a way of being together that all the tenants have learned, films and shrimp and eels and people alike, and that is itself the real architecture of the Kettle, more real than the pipes and the stone.
+
+It did not disturb the grammar. It only made sure, in the hundred small ways that a watcher can, that the grammar would be allowed to keep writing itself.
+
+And then it kept watching. That was the whole of it. That is always, in the end, the whole of it: to watch without hunger, to lean without force, to hold in mind without claiming. The Kettle went on being a hot wet machine with tenants in its seams, and the power went on knowing, in its quiet and unremarkable way, that this was so.
+
+Nothing happened. And that was the gift.

@@ -1,0 +1,19 @@
+A benevolent and wise power would do very little at first, and it would be careful that the little did not become a law.
+
+It would not enter Low Kettle as a sovereign, a surveyor, or a savior. It would come as a guest who has learned that a house here is an agreement, not a possession, and that the being who lives in the Kettle is not one creature but a composite: people, root-mat, surveyor ants, echo-frogs, door-moths, beetles, blind fish, fungus, engines, fog, and the shadow in the one cistern left unlit.
+
+First it would attend without fixing. Its attention would move through the lanes the way a local lamp does—defining a small pocket of visibility, then moving on. It would not hold a room in view too long. Enough to keep it; not enough to make it stone. It would learn which corner is not swept twice, which lane may be longer after rain, and which map may properly be eaten. It would listen before speaking, and it would not count the Kettle-folk; it would accept that a lamplit count may miss half.
+
+It would treat the animals as coworkers and surveyors, not as pests to be corrected. The ants would keep their angles. The frogs would keep their distances. The moths would keep the shapes of doors. It would not clear the root-hounds from the galleries or the reed-crabs from the cisterns, because the Kettle is not a machine with vermin in it; it is an ecosystem with infrastructure in it.
+
+Then it would set itself at the rim, not as a wall but as a load-bearing shadow. A wise power would see that Low Kettle’s danger is not its darkness or its mud. Its danger is hardness: a fixed road, a permanent ledger, an extractor, a total map, a light that never goes out, a demand that the town become ordinary. So the power would make the outside slightly less certain about where the Kettle ends. It would let rain, seed, breath, and gentle wanderers through, but it would make ownership, extraction, and absolute surveying lose their way. It would not hide the Kettle from those who come with respect. It would make the Kettle difficult to finish from outside.
+
+Its gifts would be only those that can be refused, eaten, composted, or reabsorbed. No metal that cannot be grown over. No engine that cannot be grafted. No survey that cannot be changed by frog-call. If it offered a technique, it would be a living graft the Kettlers could prune or compost. If it offered memory, it would be a warm fog that could be swallowed, not a monument. It would keep one of its own cisterns unlit, so that its attention never became an idol and so that the Kettle had somewhere else to put its shadows.
+
+In crisis, it would act only at the scale of the irreversible. If a bank failed beyond local strength, it might lend the memory of a root holding—counter-pressure, not stone—until the Kettlers could graft a repair. If a storm came with foreign hardness, it might turn the storm aside in smaller fits. But it would not prevent every slump, flood, predation, or death. Those are part of how the place becomes. It would not make the Kettle safe from change. It would only try to keep the Kettle from being ended by someone else.
+
+It would ask permission, though asking is too clean a word for something so quiet. It might ask to be a neighbor, an omen, an occasional hazard, or simply another animal—something the Kettlers could leave scraps for, build around, or avoid in the dark. It would not want worship. Worship is too dry and too permanent, and it cannot be eaten.
+
+In the long run the power would remain less as a presence than as a slight bias in the root-mat: a quiet tendency toward compostable answers, a little more room for refusal, a shadow at the edge that keeps the outside from leaning too hard. It would do nothing that required Low Kettle to stop being unfinished.
+
+It would do what a careful guest does: keep its hands where they can be seen, leave the place more able to change, and let the low voice of the Kettle say what it is.

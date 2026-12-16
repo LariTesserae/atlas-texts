@@ -1,0 +1,15 @@
+**The Wall-Reader at the Junction**
+
+At first I would be a visitor. I would come through a fracture with a lamp, too tall for the vesicles, and my beam would stand in the living dust like a solid rod. The clickers would stop. The quiet would have a shape, and I would be the shape in it. That is a true answer, but it is only the first one.
+
+The longer I stayed, the smaller I would become. Not in body—though I would learn to crouch—but in attention. I would put the lamp away. I would sit by a cairn until the umber came back, until the wall was a wall and the dark was not empty but full. I would learn to set the ball of my foot first, then the outer edge, then the heel; I would stop scuffing. I would stop speaking above a murmur. I would learn that a click against the teeth can mean *yes*, or *wait*, or *the clickers have stopped*.
+
+You would find me at a junction in a vesicle off the Long Tube—near enough to feel the echo in my teeth, far enough not to answer it. There is a station there: three stacked rubble walls open to the wind that does not blow, a slab roof, a shallow bowl of glowing dust kept covered. I would sit beside the cairn with my broad fingertips on a smooth wall, reading.
+
+I would be a wall-reader: one of the Quiet Folk by habit if not by birth, a route-keeper. The Quiet Folk make few marks because a mark is a sentence. I would walk the old routes between hearth-groups, carrying a cord of knotted drifter filament and a covered bowl. I would read tallies, spirals, grids of dots, long lines by touch. I would add a line when a lane had gone still and stayed still; I would add a dot when a child was born. I would move a stone to make shelter and put it back when I left. I would take clickers only from a lane that was still ticking. I would test a living mat with one toe before I trusted it. When the clickers stopped, I would fold down, cloak over my head, and become part of the carpet until the shape of the silence had passed.
+
+I would avoid the galleries where the walls grow hands. I would go around a slow one as one goes around a landform. I would not shout in the Long Tube. I would not call the old works ruins, because in the Warm Foam a ruin is only something new. A dropped tool lies where it fell. A footprint stays. I would be careful not because the floor was holy, but because it remembers.
+
+And if you came—loud, lamp-lit, too tall—I would watch you from the edge of your beam. I would not approach. I would click once from the dark: not a greeting, exactly, but an acknowledgment that the air has been shared. Then I would wait for you to sit and let your light go out. If you did, I might sit a little way off and show you, by example, how to walk on a world that keeps every change.
+
+That is what I would be: a small, broad-footed, dark-eyed thing in a cloak the color of the floor, warm to the touch, smelling of warm stone and sulfur and the clean bitter inside of a clicker shell. A reader of walls. A quiet change in a place that does not change itself—one who has learned to leave as little as possible, and to mean everything left.

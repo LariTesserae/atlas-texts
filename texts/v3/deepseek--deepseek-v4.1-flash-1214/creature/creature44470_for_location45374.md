@@ -1,0 +1,21 @@
+**Who lives there**
+
+Nothing here has the ordinary look of habitation. There are no nests, no dens, no paths worn by feet. The residents are few and widely spaced, and most are known by their effects rather than their faces. They live at different speeds, and only a few of them would notice if you came or went.
+
+The nearest thing to a landlord is **the bulk**. You do not see it so much as suffer its passing: once an hour, the light dims, the broad leaves lean away, the moss closes over the place where it has been, and then the amber-grey glow returns. It is the size of a hillside and has the manners of a weather system. You may glimpse an edge of it, never a face. It does not care about you. Its indifference is not hostility; it is scale. It lives in a tempo where a human life is a flicker in the corner of an eye, and it has been doing this—moving, dimming, passing—for longer than the little stone platforms have stood.
+
+The **silver intenders** are the quick ones, which here means they seem to be going somewhere. They are thin, forearm-long, silver, and they move along the seams of the current with a purposefulness that is almost rude in a place this patient. They follow the pollen, the drifting tissue, the warmer eddies. They do not dart; they *proceed*. If something is watching you before any eye is seen, the silver ones are likely its heralds, or perhaps its eyes. They will adjust their course around you and continue.
+
+The **moss eels** are the temper of the place. Thick as a wrist, wedged into the green wall, baleful and utterly uninterested. They do not attack. They decline. You feel their refusal as clearly as a shut door. They have lived in the moss so long that they have become part of its furniture and its opinion.
+
+The **pale colonies** live on the undersides of the broad leaves, small and soft and adhered, opening and closing like a slow breath. They are the closest thing here to a settlement: a leaf is a roof, a stem is a street, and the whole colony breathes when the current brings it something and closes when the bulk goes by. They are communal without being busy. They do not swim because the leaf swims for them.
+
+And then there is the **carpet itself**, which is the true tenant. The broad blade-plants, the tree-ferns, the ten greens of moss, the ropey vines that cross from stone to stone—they are not a garden so much as one interlocked organism, continuous and continuous, with no one in charge. It is the carpet that has learned to occupy every surface and to close behind you when you push through. It blooms all at once during the month-long stillness, without pollinators and without purpose, which is one of the calm broken places in the world’s logic. It breathes—very faintly—in the bark of things that have been growing for three thousand years.
+
+The **watcher** is not a single resident. It is a distributed habit: the sense of attention arriving before any eye, belonging to no one you can find. It is not malignant. It is simply the place noticing, the way an old room seems to notice.
+
+The **builders** are gone, but their posture remains. They made low walls and ringed platforms and thresholds with no walls beside them, and they cared obsessively about the dressing of stone. They wanted a view. They wanted height—a thing meaningless in a world of water, and yet they could feel it, and so can you when you stand on their circular platform with your ears ringing and the slope falling away below you. No one has made a new mark in a very long time. Their attention is maintained by nothing but stillness.
+
+And finally there is **the intruder**: one person, warm and finite and hurried, the only thing here with a before and an after. They move by half walking and half prayer, pushing through the soft resistance that closes behind them. They are not really a resident. They are the only one who can be a guest. Somewhere in all that green they press a hand flat against the bark of something ancient and feel it, very faintly, breathing.
+
+So the household is this: a hillside with a body, a few silver purposes, some irritable eels, pale breathing colonies, one distributed attention, a green host that is the true tenant, the vanished builders’ lingering desire for a view, and a single human intruder who has just laid a hand on the oldest bark and felt it answer.

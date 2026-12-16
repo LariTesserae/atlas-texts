@@ -1,0 +1,15 @@
+The power came to the rim of Almeth as attention rather than as light. They did not descend. They listened for a long time—long enough to learn that the clamor was not a cry for help.
+
+They heard the people’s brooms and the governors’ fixed positions, the vent valves clattering on their pressure cycles, the moths like static, the thrushes like faults in the machinery. They heard the whole basin ringing, and they understood the law: nothing is allowed to stop. They saw that the law was not a prison in any simple sense. It was the shape of the being’s breathing. To stop an engine would be to cut a nerve. To introduce a plant would be to invite a riot. To teach the people to want a future might be to teach them a hunger the basin could not feed.
+
+They considered revealing themselves. They rejected that. A voice from the rim would become a new fact, and Almeth is a place that has no room for new facts; it absorbs them like rain. The people would make a maintenance routine of it. They would sweep around it. They would check it with lamps. So the power kept their silence.
+
+Then they did one thing. They did not make a machine, and they did not stop one. At the lowest point of the basin, where the tremor gathered in the warm shale, they opened a small hollow—no larger than a seated person—and lined it with a stone that drank vibration the way the basin drinks rain. It did not silence the engines. It did not even silence the moths. It let the noise pass through and out, so that inside the hollow the bell was still ringing, but the ringing did not fill the whole ear. It required no upkeep. It made no rule. It did not tell anyone it was there.
+
+Some of the people found it, eventually. They sat in it for a while. They felt the tremor leave their teeth. They did not stop the engines. They did not change the law. They went back to work. The power did not know whether they would use it again, and they did not need to know. They had offered a rest that was not a stop.
+
+After that, the power did the other thing a wise guardian does: they marked Almeth as a place that should not be “improved” by anyone else. They set a boundary of attention around it—not a wall, not a shield, just a fact that other busy benevolences would find their intentions turning aside. They did not freeze the place. They did not promise it a future. They simply made sure that the bell would be allowed to ring as it rang.
+
+Then they withdrew to the rim and listened a little longer. They learned the sound. They did not mistake it for a fault. And when they left, they left nothing that stopped anything—only a small, optional quiet, and the knowledge, held by the power and not imposed on Almeth, that the place was already whole.
+
+Loud, finished, going nowhere: that was not a disease. It was a way of continuing. The power’s benevolence was to let it continue, and their wisdom was to know that this was enough.

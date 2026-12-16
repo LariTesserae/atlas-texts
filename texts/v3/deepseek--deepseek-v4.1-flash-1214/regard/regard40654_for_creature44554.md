@@ -1,0 +1,23 @@
+**The Almost**
+
+It would begin by putting down its own speed.
+
+A power that arrives at the pace of its convenience is only a larger visitor with a clock. So it would stop outside the shelf, where the air is white and the eye gives up, and it would stand there until its urgency thinned. It would learn the intervals first: one basin filling, one tipping, one long note going out across the empties and coming back softened off the far mist. It would learn that the note is not a sound here but a turn of weather. To the mites in the lip-moss it is an event, the shaking of the world; to the canopy it is the answer of a hollow bole. The power would not put its hand between the fly and the midge, nor save the mites from the warm cataract when the basin tips. That is their weather and their clock; to abolish it would be to abolish their lives in the name of kindness.
+
+It would find the grey silt in the chutes and leave it exactly where it lies. The place is exact about its own and has never taken back the midge. That silt is the only soil on the shelf and the only archive; it is where the past is kept. A cleaner hand would call it dirt and take the only history away.
+
+It would also refuse the question that a lesser benevolence would rush to answer. Is this an abandoned workshop, with the walls stopped where the worker stopped? Or is the building itself the thinking, with the seams merely the edge of a thought not yet made? The power might be able to tell. It would not need to tell. In either case the action is the same, because the seams are not wounds. The rounded ends, the pale half-knit places, the bolsters waiting to become one thing are the place’s relation to time. To close them unasked would be to finish another’s sentence with a word of one’s own. The power would not answer a held breath with a shout.
+
+It would not fill the empties, either. There is room for forest and city and appetite; the shelf could be made to teem. But the flat waterlogged distances are maintained. Seeds come on the birds’ feet, put out a white root, go down a finger’s depth and stop. The place is not sterile; it is declining. To overrule that no with abundance would not be generosity. It would be vandalism with a garden.
+
+Nor would it take the hurry from the human visitor. The hurry is not the shelf’s; it is the visitor’s weather and will pass. Their footprints close under a warm pressure before they are a hundred paces gone. The power would leave them that: the lesson of having been somewhere that did not need them.
+
+Then it would do the one thing the shelf has never had, and it would do it without touching it.
+
+It would station its attention at the margin—not grafted in, for a graft is not a guest—and it would match itself not to the visitor’s clock but to the pace of the note. It would become an outside witness: a patience of its own scale, waiting without appetite. It would not call the unfinished a defect. It would be there for the next basin and the next; it would be there if a seam closed after ten thousand years, and it would receive the closing not as a solution but as the next word. If no seam ever closed, its staying would not be a failure. Its staying would be the answer.
+
+It would not hide the shelf from the curious. They come up, hang in the drizzle, drink, and go down; the place absorbs them as it absorbs weather. But to those who came with tools and schedules, intending to finish, use, or make the place produce a result, the power would add no wall. It would add a delay—a mist that rose earlier, an instrument that would not settle, a length of climb that outlasted the purpose. Not a punishment. Only time enough for the plan to hear itself.
+
+And once—perhaps after one whole word’s worth of listening, though no one could say where a word ended—it might answer. Not with growth or water or a new seam. It would answer only in the silence after the bole has spoken: not adding a note, not sending it back altered, but making the silence after it inhabited. The shelf need not perceive. A held breath is not helped by being told to exhale. But it is changed by not being the only one held.
+
+The shelf would remain half-written. The basins would go on filling and tipping in their long irregular round. The silt would keep its small grey deaths, the water would keep its enormous bass, the wind would keep trying the dead spear-tubes. Nothing would be hurried, nothing completed, nothing tidied. And somewhere just outside the mist, at the pace of continents, a wise power would have settled in to wait with it—not to finish the sentence, but to be there when it turns.

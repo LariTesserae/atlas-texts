@@ -1,0 +1,23 @@
+## The people of the provisional
+
+Wendengrad is inhabited by attendants rather than residents. The people there are few, scattered in tenements and work-huts up the terraced slope, and their citizenship is maintenance. They do not so much live in the city as keep it from becoming something else overnight.
+
+The builders are the ones who climb. They work in electric haze, pinning ledges the length of streets, shoring up rock that has decided to be otherwise. They render concrete ribs and steel siderails into suggestion of houses in the Custody, and every year they climb higher. Behind them follow the reworking crews, because the youngrock has disagreed with what was built on it. The builders are followed by seasons; the reworkers are followed by the builders. Between them they make a kind of patience in shifts.
+
+Then there are the water-keepers. They tend the glazing-lattices slung between buildings, the fog-wells black against the drop, the corrugated roofs pitched into rows of drums. They walk the aqueducts and gutters, the settling tanks and cistern margins. They know which pipe has not been opened in decades and is still flowing. They are the people of condensation: they read weather in the beading on leaded glass, in the weight of a roof-pool, in the taste of the tap. Water is their industry and their religion, and they serve it in the slow wheel of pipework from high glazing down to settling tanks and up again.
+
+Below them, in the warm green galleries of the undercity, live the pump-hall people: valve-walkers, cistern-tenders, the crews who keep the dynamos and turbines and the frothing end-channels. They smell of iron and algae. They work in the only warmth the city sometimes has, beside the only clear water. They are more accustomed than most to hearing their own voices returned pitched a third down, or a rumble from hours ago arriving late. They do not follow such sounds. They know the mountain is unfinished there.
+
+The rest are keepers of lists and salvage. When a terrace falls—years apart, but it falls—the district below harvests the wreckage and builds something new from it. The people keep records of the places that fell: names, dates, what was recovered, what was not. They carry lanterns for light and warmth, and a second spare in the boot. They keep to the marked ways on the far edges, because the far edges are where the mountain is still deciding. They speak of the sun but rarely see it. They gather in the middle hours under blue lamps and trade news from the terraces below: a crack, a cable singing wrong, a wall weeping more than usual, a roof-pool holding water for two days. That is the extent of their bustle.
+
+Their homes are provisional and cared for: corrugated tin and salvaged plate, lamps burning blue-white behind wet glass, tools hung where they can be reached in fog. They do not throw things away. They do not expect things to be finished. Structure, for them, is faith against geology. They are practical and quietly superstitious: they will leave a stair if a step beside them is not theirs, and they will not explain why. They call such things “the mountain’s patience,” and they cohabit with it by ignoring it carefully. The stone keeps an archive that does not agree with their maps; they keep their own lists anyway.
+
+Children are few. On the rare days when flat roofs pool with rainwater, they skim stones across the standing lakes in the long pauses, reflected in a sky that is mostly fog.
+
+## The other residents
+
+The city’s edges are lush in a way that belongs to the in-between ecology: hand-span moss, ferns in gutters, thickets of glazing-trees trained along walls where water and light do meet. Black-winged birds rook in the high crevices and masonry nooks. Beetles and millipedes live in the cable-ways and the foam of the turbines. In the cisterns, small silver fish have never seen the sky. In the fog, cloud-flecks drift in loose constellations around warm exhausts, feeding on the wet—small motes of down and patience, neither quite animal nor weather.
+
+And there is the mountain’s patience itself: the echo that returns wrong, the delayed rumble, the shape that walks beside you for the length of a stair and is gone at the light. It is not exactly a ghost. It is the unfinished stone’s attention, and it lives there too, in the galleries and fissures, in the terrace walls that tear like cloth on quiet nights. The people of Wendengrad are the ones who wake, go out, look at the crack, and then decide how to pin it before morning.
+
+They are a people of provisional things: lanterns, lists, salvage, slow water, and the next terrace.

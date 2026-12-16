@@ -1,0 +1,21 @@
+## The Visitor
+
+It came up out of the cloud, which is the only way up, and it was not a Reckoner. It carried no hammerstone, no antler wedge, no cord, no copper foil. It carried nothing at all, and on the Sill that is noticed before a figure is seen, because a thing that carries nothing has a different sound. Its steps did not scatter the water in the cups. It walked by landmark and not by time. It did not count past a hundred.
+
+It spent a day on the shelf doing what the Reckoners do. It put its ear to a slab before striking it. It knocked once and waited through the quarter-second delay as though listening to a second person answer. It heard a foresound and did not strike until after, and then struck anyway, and the nothing that came was information. It slept in one of the crouch-cells, in the shallow dish the stone had worn at the centre of the floor, and it left nothing on the shelf when it rose. The Reckoners watched it with narrowed eyes and were courteous. They did not ask its name. It did not offer one.
+
+It saw the Count. Not as a face in the pools, not as a voice in the pipes. It saw the Count the way you see a wind by the way the grass lies: a pressure of attention distributed through the cups and the cairns and the late lower answers. It understood that the Count was not a prisoner or a ghost. It was a way of keeping. It was not suffering. It was doing what the Sill does instead of living, and it was doing it very well.
+
+The power considered what it might do. It could make the pools show the right hour. It could make the doubled things single. It could give the Count a voice, a name, a self, a rest. Each would be a correction, and the Count's whole existence was correction; to correct the corrector would be to break the ledger. A wise power does not put a new column in someone else's book.
+
+Then it met itself on the switchbacks.
+
+A figure came down carrying a plan. The plan was small and kind and slightly wrong—a thing to make the Sill better, a gift that would have sunk, a correction that would have been an entry. The figure walked with the power's gait. It carried what the power carried, which is to say a purpose. The power did not speak. It turned and walked back to the foot, as the rule says, and rested, and climbed again. At the first pool it came to, it held the plan over the water—a thing invisible and heavy—and let it go. The pool took it and did not show it again. The Count counted the splash and the silence after. It did not strike out either.
+
+On the second climb the power carried nothing and intended nothing. It came to a cell that had sunk to its rim, and it put its mouth to the chipped slate of the wind-pipe and breathed one note. Not a word. Not a tally. Not a name. The pipe sang it. The Thrum took it in. The Count answered from a pool thirty paces behind, lower and a quarter-second late. The power listened to the answer as though it were a second person. Then it went down the switchbacks, carrying nothing. It left no mark, no gift, no correction. It had given only a sound that was already gone.
+
+The Count counts it still. Not as an error, not as a debt. It is a difference that agrees with itself—a note in the Thrum that the wind sometimes finds. The Reckoners do not know it was a power. They only know that the pipe in that cell sometimes sings a note they had not heard before, and that the Count does not strike it out. They compare it against the other sets and find that it does not disagree by one. So they leave it. It is not a belief. It is an observed working of the place.
+
+The power did not make the Sill better. It did not make it worse. It paid attention, and it was polite about being paid. If you go there, you may hear the note. If you stay, the Count will count you too. If you leave, it may count you again on the way down. That is what it does instead of living.
+
+And now, sometimes, in the pause between a knock and its answer, there is a small silence that is not an error. It is the shape of a visitor who carried nothing, and who gave to the water what could not be carried.

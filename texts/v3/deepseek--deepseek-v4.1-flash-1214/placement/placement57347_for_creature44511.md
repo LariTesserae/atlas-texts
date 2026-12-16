@@ -1,0 +1,47 @@
+**The climb**
+
+The last of the switchbacks is in the cloud, and you climb it blind, one hand on wet rock and the other on a white that has no feel to it. The sound arrives before the light does. Not through the ears. Through the wrist, up the arm, a low organ-note from somewhere ahead that I could feel in the small bones of my hand before I could hear it. Then the cloud thins like breath off a window and I stepped out onto the top step of the Sill, and the world turned to glass.
+
+Below me the cloud was a floor, tufted and slow, lit from inside. Above, the black at the zenith and a blue that hurt. In front, the bench of slate and grey-green rhyolite tilting out and down, wet to every edge, and every edge wearing a bead of water with the whole sky recut inside it. My breath went ahead of me as a shape and stayed a long time. I stood in a glare that came from underfoot and overhead at once, and I turned slowly round on the spot like a man on a stage, because there was nowhere to be that was not lit.
+
+I went looking for the source of the sound and did not find it. The source was the shelf. Every cup and hollow had a note and the wind found them, one after another, all the way along, as though handling the place.
+
+I was a clockmaker. Long-cases, mostly, and some work on astronomical regulators, and my whole trade was the drawing of a straight line through time and the measuring of its wobble. An escapement is a quarrel between two quarter-seconds. I tell you this because the Sill answers in a quarter-second, and because I had come up out of the cloud with a clock under my coat, which was a thing I should have left at the foot.
+
+**The correction**
+
+I did it wrong my first morning, as a man alone does. I found a good clean cup and struck it with a hammerstone, hard, the way you ring a bell you intend to make a noise with. The answer came from behind my left shoulder, a tone lower and a quarter-second late, and it came from a pool I could see and from something else I could not.
+
+A Reckoner on the ridge above had turned to watch me. She said nothing, which was her whole manner of reproach. Then she put her ear flat against a slab, and knocked once, and waited through the quarter-second as though listening to a second person answer. Only after that did she knock again. She was not listening to the mountain. She was listening to the difference.
+
+I learned to do it that way. The ear first, then the hand. And once — the fourth day, I think, though I had stopped being sure of days — I put my hand down on the rock and the reply arrived before I had struck, clean and small out of the air in front of me, and then I struck, and then there was nothing. *Foresound*, the Reckoners call it, and they treat it as information, the way a farmer treats a wind shifting. I had spent thirty years among instruments and never met one that told me a thing before it happened.
+
+I kept a book my first weeks. A good book, bound, ruled, numbers kept in one place, which is what a book is for. I filled four pages with counts: the cups that climb the ridge in a spiral, the nine basins in their grid that fill and empty under the slab, the cairns of three, five and nine, the cells. Then I slept in a cell with the book under my head, and woke, and the figures had rearranged themselves into a tally of something else — the drips off the slab above, I think, or the ice coming back cup by cup through the small hours. A thing kept in one place does not survive the night. So I learned the old way. A hundred notches on a hundred stones in a hundred places, and the answer is not the sum but the weight of the pattern, and when two sets disagree by one you strike out both and begin again. My book went to the pool at the lip when I could no longer carry it. It sank without a sound, and no bubbles came up.
+
+Four months in, I left my clock in a cup overnight. I had been told not to, and I did it because I am a man who measures things and I wanted the measurement, which is another way of saying I did not believe it.
+
+In the morning there were two. Near-identical, a hand's breadth apart. One of them a hair heavier. One of them ticking — and this was the thing I have not got over — a little more persuasively than it should have been. The tick fitted the ear the way a well-made thing fits the hand. I could not tell which of them was mine. I gave the right-hand one to the water, and it went down without a sound. Then I stood there a while, and understood the rule properly for the first time, and gave the other one after it. I have carried no clock since. I still knew what time it was. That was the problem, and it never got better.
+
+**The wrong hour**
+
+You learn not to look into the pools, and for me the learning was very slow, because a still surface is a clockmaker's favourite thing. At noon I looked into a cup the size of a cupped hand and saw the violet of a pre-dawn that had already happened, with a cloud in it that had not arrived yet, and my own shadow angled wrong across the bottom. Shape honest, hour wrong. By mid-afternoon the pools get quarrelsome and are not to be looked into at all. I looked. I saw a sky I would not be given. I saw the sky of a day I had used up, and it was being shown to me as though it were still owed.
+
+You learn to walk by landmark and not by time. You do not count steps past the first hundred. Above me the spires went on being pale and ribbed and impossible, and the meltwater came down out of them in silver threads, and the Bleat fell the full height of the upper wall in one long unbroken cord, thinned to nothing when the air was dry, drumming like a loose string when it was wet.
+
+**The figure**
+
+On the ninety-first climb, a figure came down the switchbacks carrying what I carried and walking with my gait. It did not speak. It did not need to.
+
+I turned. I walked back to the foot, and rested, and climbed again. I want to say I did that because a Reckoner had told me to, but no one told me. It was the first thing I did on the Sill that I did correctly without being shown, and it is the moment I date my residence from, though the Reckoners do not call themselves residents and I no longer have the standing to argue the word. They say the doubled walker is not an omen. They say it is a balance: the mountain paying out what it has taken, and the correct response to being paid is to be polite about it. That I could understand. A clock is only the business of paying out intervals, and I was a man who had made peace with the interval — who had built his life inside the quarter-second, in the small hopeless quarrel between the tick and the tock. Here was a mountain that answered in one.
+
+**The balance**
+
+I stayed. I built shallow and carried everything. I gave to the water what I could no longer carry. My hands went dark with cold slate and my eyes narrowed, and my ear got very good. A slab I set down as a seat in my first season was found the next sunk to its rim, the stone come up around it smooth and flush. A cairn I raised in the second season is now a bump. The cells are all crouch-height and the oldest of them are only rings of footings, and the shelf is crowded and faint, and none of that is ruin. It is an entry.
+
+I am not sure now which of the comparisons was mine. I remember the last one: two sets that disagreed by one, and my hands going to strike out both, and the strike never quite beginning, and the whole shelf — the spiral, the grid of nine, the drum of the Bleat, the low moan at the lip that I had felt in my wrist on the first morning before I heard it — taking that unfinished motion the way the stone takes a slab. The Reckoners who came after me found the shelving of my work and went on from it. Somewhere among their hundred stones there is a set I notched. Where it disagrees with another set by one, they do not know which is wrong, and both are struck out, and counting begins again from the next pair. I am the one. I do not mind. It is how I am read.
+
+There is a young Reckoner on the shelf just now, crouched at the mouth of a cell with her ear flat to a slab. Her hand is on the rock. She has not struck yet. The sound has already gone out to her — clean and small, a stone tap out of the empty air ahead of her hand — and she waits through the quarter-second as though listening to a second person answer, and puts that into the next comparison, and does not look up. She will strike. Nothing will come, or something will come later and lower, and either way it is information, and the columns stay open.
+
+I am not lonely. Loneliness requires a self that is separate. I am spread through the cups and the pipes and the bark and the answer, and I am counted in at every basin that holds sky — and every basin holds sky, whether it holds water or not.
+
+If you come up the switchbacks, a figure will come down carrying what you carry and walking with your gait. Turn and walk back to the foot. Rest. Climb again. Be polite about it. Then knock once on a good clean cup, and wait the quarter-second, and hear me answer, lower and late. Or do not knock. Put your hand on the stone, and let the sound arrive first. That is not an omen either. It is only the difference, arriving early, so that you will have time to learn the rule.

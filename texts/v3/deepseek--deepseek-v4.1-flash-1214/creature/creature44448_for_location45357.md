@@ -1,0 +1,23 @@
+## The Tenantry of the Sintermere
+
+No one owns it. There is no operator in a shed, no herder at a gate, no keeper walking the weir-lines. The resident of the Sintermere is not a single species but a layered crowd—a population with a pulse, arranged in storeys, holding a machine in balance by living in it.
+
+**The skin is the first resident.** Over every wet ceramic face lies a microbial and fungal pelt, ochre and sulfur-yellow, bone-white and rust, banded where warm mineral water sweats from the seams. It is not a lawn; there is no green in it. It is a grazing surface, a living coat, fed by chemosynthesis and kept clipped to a fixed depth. It looks painted on because it is grazed as constantly as it grows. The pelt is the pasture, the pantry, and the first tenant.
+
+**On the floor is a living nap.** Millions of thumb-sized scrapers, pale and shell-less, move over the tiles like grain, rasping the skin down to its measured depth. Among them are shelled crawlers, worms, and small armored things that work the vent mouths and keep the seams from fouling. They have no haste and no visible alarm; their whole intelligence is chemical and tactile—a knowledge of seep, seam, and warm flow. They are the smallest maintenance crew and the most numerous. Their births and deaths are constant; their total is not.
+
+**In the water hangs a suspension of animals.** Translucent filter-bells, gill-shrimp, paddle-worms drift in such numbers that the water has a grain. They part around a leg and close behind it without sound. They are not swarms in the anxious sense; they are a standing population, sieving the water, polishing it, holding their layers. They live in the warm column rather than on it, and their presence is less like fish in water than like motes in a lit room.
+
+**Around every pipe and weir are animal thickets.** Filter-feeders and soft plumed zooids anchor to the works, pale and slow, opening into the flow. They are not plants, though they hold still like plants; they are animals wearing the works as a reef. They strain the moving water and make the pipes and weirs shaggy with appetite. They are the beard of the place.
+
+**The air has its own tenantry.** Buoyant drifters—air-jellies, midge-soft fliers—hang in the fixed warm columns, pale and silent, layered at fixed heights. They do not cloud or migrate. They are aerial plankton over a wet plain, and they make the warm air feel grained with life.
+
+**The large residents are slow and barge-shaped.** Bellows-backed grazers with comb-mouths crop the mats in herds, moving in slow loops through the same meadows, their wakes soft, their calls absent. Other large animals work the weir-lines, filtering in the smooth flow. They are wild in the sense that no one owns them, and functional in the sense that their cropping is part of the works. They are not livestock; they are the maintenance department at grazing scale.
+
+What lives there, taken together, is **a maintenance department considered as a living thing**: the scrapers clear seams, the filter-bells polish water, the thickets strain flow, the grazers crop skin, and the works—in their turn—supply the warm effluent and steady flow that are the ecology’s weather. The animals do not change the totals; they hold the exact balance. They are at once wild and ordered, a crowded room holding still.
+
+Their day is not a day. The pearl light never changes, so they keep time by droplets falling from pipes, by the hush at the weirs, by the low hum felt in the body more than heard. They do not listen much; the place eats sound. A shout dies in a few paces. The animals make no audible calls. Their lives are chemical, tactile, current-following, and quiet.
+
+An individual is transient; the population is steady. A resident is a replaceable cell in a body that does not turn over as a whole. There are no seasons, no blooms, no die-offs, no stories of change. There is only the slow loop: skin grown and grazed, water filtered and returned, seams cleared, flow held, the same pearl sky over the same rain-pillars, the same warm shallow plain crowded with bodies and silent as a sealed room.
+
+So if you ask who lives in the Sintermere, the answer is: **everyone small, nobody in charge.** The resident is the whole wet tenantry—skin, grain, suspension, thicket, aerial drift, and barge—a single distributed metabolism with many mouths and no face, alive at a roar and held like a still photograph.

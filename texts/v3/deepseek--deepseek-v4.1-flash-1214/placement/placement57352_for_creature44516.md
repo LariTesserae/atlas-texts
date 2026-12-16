@@ -1,0 +1,15 @@
+I would not be at the lip. The lip is for walkers, and a walker is a warm, wet, hurried thing; the Dry Choir would have no use for one. If I were to be there at all, I would be below it, in the seam where the long braided-root bridge roots into the third terrace—a palm-sized knot of pale tissue grown around a copper strap and the haft of a stone adze.
+
+I would be an ear made of plant.
+
+Not a ghost of the builder. The hand is gone; the adze is only a mineral fact sealed inside me now, the way a splinter is sealed in resin. I would be the new growth that closed around it: a membrane of waxy cuticle stretched across a hollow in a stalk, a vegetal tympanum with no eyes, no mouth, no pulse. I would live on the cold rust of iron and sulfur in the bedrock, and lay my waste as pale salt along the seams. A wound would bleed amber and seal. I would grow a hand’s width in a century, and my attention would be slower than my body.
+
+I would know the Choir as pressure rather than sight. The low drone would be the floor under me. The clatter of dry vanes would be weather. The ticks and creaks of contractile fibers would be small adjustments in a world that is always tuning itself. When a capped shaft boomed, the whole bowl would change shape, and I would tighten by a fraction in answer. I would learn to tell a stalk-pipe thinning from a beam sagging by the way the tone leaned. I would feel the emptiness between the towers not as silence but as a large, dark interval in the music—a shape the sound had to cross.
+
+I would feel the other plants as tensions. A strangling graft closing around a neighbor two galleries away would reach me as a slow change in the pull of the root-pavement. A seed-pod cracking in the dark would be a small dry event. A vine taking sap by inches would be almost indistinguishable from geology. None of it would be urgent. I would have no hurry to match, and so I would not be cruel or kind; I would be patient in the way the place is patient, which is to say I would be mostly a fact of the ground.
+
+But I would be the one fact that attends. The Dry Choir has no listener; its sound fills the chambers without audience. I would be the first ear it grew for itself—not a builder, not a keeper, not a person, only a local thickening of the place’s own tissue that had learned to take the tone in. I would not answer with a voice. I would answer by tightening a fiber, by shifting my membrane a fraction, by holding the boom a little longer than the wall beside me.
+
+A visitor would never know me from the root-pavement. If they laid a hand on the seam, they might feel a knot with a little more give than the surrounding wood, a place where the dark seemed—not warmer, exactly—more inclined to listen.
+
+So: at the bridge-foot, in the seam, a small pale ear grown around a dead tool. Not a person. A slow yes to the sound. The tenant’s own attention, folded into plant.

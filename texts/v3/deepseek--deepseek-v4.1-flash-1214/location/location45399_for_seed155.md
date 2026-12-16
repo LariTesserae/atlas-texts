@@ -1,0 +1,64 @@
+The place is a high plateau, and the plateau is a forest, and the forest has eaten the city, or perhaps the city was grown.
+
+---
+
+**Terrain**
+
+The plateau is old. That is the first thing: it is a table of stone worn so flat by ages of wind and water that the drainage has lost its shape, rivers having ground themselves into shallow brass-coloured channels that meander without strength, water always finding the same ancient grooves. There is no chasm here, no dramatic break — erosion has reached the end of its quarrel and settled. The escarpments are soft-shouldered, crumbling in warm little avalanches of grit, and above them the land goes on for a great distance, gently, as though the world has been sanded down to its final form and left lying there.
+
+Rising from this flattened age are the pillars. Some are stone — the last resistant cores of what were once hills, standing as blunt spires two hundred metres or more — and some are not stone at all, but the trunks of immense trees, which have grown so long and so slowly that they have the same patience as the rock. Trees and spires are difficult to tell apart at distance, because the trees are coated in the same pale lichen that coats the stone, and because the stone has been colonised so thoroughly by roots that it is no longer clear which of them is supporting which.
+
+Cool. The air is cool and moves constantly, drawing up over the plateau's edge and across it, and this moving air is what makes the moisture. There is not much rain — rain comes in long, thin, intermittent curtains, sometimes three days apart, sometimes three weeks — but the air is wet with the breath of the forest. Condensation is the true water here. Every morning the canopy sweats, and it sweats so heavily that the drips become a kind of rain of their own, falling from leaf to leaf to leaf, arriving at the ground minutes after it left the sky, arriving as a slow and ceaseless percussion. Everyone here knows the sound of it, and knows that it means water even when the sky is clear.
+
+---
+
+**The living mass**
+
+The vegetation is total. Above the plateau is a lid of leaf — not one canopy but several, stacked, each layer of trees reaching up through the shade of the ones below, so that the forest has a vertical depth equal to its horizontal extent. Pines and cypresses and gigantic ferns and things that are neither, with stem-plates like shields and holdfasts like the roots of mountains. There is no bare soil anywhere. What is underfoot is not earth but root-mat and leaf-litter and moss that is metres thick in places, so soft that footsteps do not sound, and the sound of the dripping comes up through your boots like something transmitted by rope.
+
+And the forest is architecture. This is the strangest thing and the thing that everyone in the city has stopped noticing: the forest does the work of walls. The great trees are hollowed and inhabited, their interiors warmed, their bark cut into window-slits and doorways and the apertures of chimneys. Between trunks, the lianas — some of them as thick as a man's thigh — have been trained and woven into bridges, and the bridges are in use, and they sag and shiver under weight, and they are alive, and they sometimes grow a leaf and tighten slightly, and the person crossing adjusts their pace.
+
+Much of the city is no longer distinguishable from growth. There are houses that have been swallowed — that were built of timber once, and then the timber rooted, and then the walls grew leaves, and now the house is a tree with a hearth in it and a family in it, and the family have made a rule that the tree must not be cut, only guided. There are streets that are the gaps between root buttresses. There are plazas that are clearings the trees have been persuaded to leave clear, where the persuasion took eleven generations and is re-argued every summer. The whole town — and it is a town, with districts and a market and a council and a long memory of grudges — is a settlement of about nine thousand people distributed over a valley-sized region of high ground, at a density so low that from any window you can see four hundred metres of unbroken forest before the next roof.
+
+---
+
+**The works**
+
+It is an industrial town, but the industry has grown into the trees as everything else has. The engines are in the hollows. There is a foundry that sits inside the base of an enormous trunk and vents its heat through a chimney that is a chimney and also a bough; its furnace runs on the forest's deadfall, dried in open-sided kiln-sheds that are merely clearings with a roof of leaf. There are mills whose wheels are turned not by rivers but by the drip — the condensation is gathered in vast funnel-shaped trees and led down through leather pipes to a fall of water, three metres, endlessly, and the wheels turn at a slow and patient speed. There is electricity: cables strung on liana-bridges, generating stations that hum, a grid of thin bright wire that flickers in the dripping. There are pumps and winches and elevators running up the trunks in cages of woven cane. There are lists, ledgers, tariffs, foremen with clipboards. It is not a rustic place. It has a weighing house and a pumping station and a municipal charter and a filth problem and a belief in progress.
+
+The scale of it is regional and open: the town's territory is the plateau, and the plateau is large enough that its districts do not know each other's weather. Messages go by runner or by wire. A cart of goods leaving the eastern mills at dawn may reach the western market by the following dusk, if the vines hold and no one has to clear a fallen bough. And everything is spread out, thinned — the emptiness between things is the town's most distinctive quality. There is no crowding. There is an enormous amount of space with people scattered across it in knots and islands, and everywhere between those knots, the forest, breathing, dripping, growing.
+
+---
+
+**The rules of this world**
+
+The forest is not merely present; it is a party to every arrangement. The rules are old and they are enforced by consequence:
+
+- **Nothing is cut clean.** A tree may be hollowed, tapped, trained, pruned for light — but not felled. There are exceptions, solemn and rare, granted by the Greenward Court, and the stump is a shrine afterwards and no one walks on it. Felling for its own sake is the one crime the town punishes with exile.
+- **Water belongs to the forest.** Every pipe between here and the ground is borrowed. Before any cistern is dug, the moss is petitioned and the root-fat is inspected; the town's engineers are also its gardeners, in the same body, and the two skills have made a single profession that is hard to explain to outsiders.
+- **The light is normal**, plainly, generously, even — and this is the strange part of it. There is a broad, ordinary daylight in the clearings and on the high roofs and on the water-collecting terraces, and people work in it, and it is enough. But in the narrow leagues below the canopy the light is green and dim and slow, and there are roads where a person has to carry a lamp at noon. The town's plan is a plan of light — where it falls, who gets it, who is in the dark.
+- **The sound is not quiet.** This is a loud place despite its emptiness. The dripping alone is continuous and multiple, a thousand small impacts; the forest carries it and amplifies it. The pumps thud. The bridges shiver. The hollow trunks are resonators, and when the wind moves them, notes come out — some of them low and enormous, occurring, the locals say, only in certain seasons, and some of them sharp and close, made by the branches knocking. The furnaces have a roar. And under it all there is a sound that is not mechanical and not water: the forest's own sound, which the town's acoustic surveyors recorded for nine years and were never able to identify, and which the common people call, without embarrassment, *the breathing.*
+
+---
+
+**The rare living things**
+
+Animals are scarce here — so scarce that people speak of a sighting in the way that other towns speak of fires. There are a few birds: swifts that live in the hollows of the great trunks, and some heavy, slow, grey things that stalk the upper canopy and are seen perhaps four times a year. There are insects, but even they are thinly distributed; the wet is too continuous for many, and the air's coolness. There are fish in the brass channels, small and hard to catch. There are no grazing herds, no predators of size. The people themselves are the main animal; that is the ecology. What fills the space where animals would be is the plant — and the plant is not passive. The root-mat responds to weight. The sap fattens in the trunks and flows visibly, dark and slow, up the north faces. There are trees that open their apertures at a certain hour and close them at another, and the town's clocks are partly set by this. There are fine, threadlike growths that reach out across the bridges in the nights of certain months and must be combed back. The forest has appetite. It is very slow, and it has been deciding things for a very long time, and now and then a building that has been in use for four generations wakes up and is no longer a building.
+
+---
+
+**The breakdown**
+
+And the strangeness. It is not a haunted forest, and it is not a fairytale. It is worse and more bureaucratic than that. The town keeps mapbooks, and the mapbooks are correct in the morning and wrong by evening, not because the surveyors are bad but because the ground has been persuaded to disagree with them. There are distances that do not repeat: walk a bridge four times and the fourth crossing is longer than the first three, and this is recorded, and the surveyor's office has a form for it. Carts in the tunnels under the mills arrive at destinations they were not heading for, and their drivers are not confused; they simply set off again. The sap in one particular trunk is warm to the touch on Tuesdays, and the foundry's furnace, which should be hottest in the afternoon, burns blue in the hour before dawn for reasons that the engineers have published eight theories about and no solution.
+
+More things than that. There are rooms that are larger inside. There is a well at the north-west of the plateau which, on overcast days, returns the sound of rain that fell centuries ago — the drip comes back wrong, older, thicker, and the townspeople seal the well on those days and stay indoors, not frightened exactly, but prudent. The forest's growth is not merely fast; it is *particular*. It favours some houses over others. It has favourites, and it has dislikes, and no one can say why. A woman's house will sprout an unwanted lintel of new wood in a single night while the house next to it stays bare for thirty years. Workers in the high mills know which trunks listen and which do not.
+
+The town responds to all this with an apparatus of documentation: forms, careful records, a standing Committee on Irregular Growth, a Registry of Unreliable Distances. People are calm about it, the way people are calm about weather. They plant hedges against the impossible. They expect the impossible daily and they keep their accounts straight anyway.
+
+---
+
+**The atmosphere, the final form**
+
+Go up to one of the water-collecting terraces at dawn, and the light is grey-gold and even and ordinary, and the air is cool, and the whole plateau is sweating under you — every leaf beaded, every trunk glistening, a hundred thousand small drops letting go at once, so that the sound is like a distant crowd of something very small and very busy. Below you the town lies scattered in its clearings with its chimneys and its wires and its pumps, and beyond the town the forest goes on, undifferentiated, ancient, faintly moving, right out to the soft shoulders of the plateau and over them, a living lid over a stone that has been ground to its final smoothness. Down there the plazas are empty and wide, the streets are root-gaps, the bridges sway. The foundries breathe warm mist. A cart is crossing a bridge a long way off and the bridge is creaking and the cart is not being heard by anyone.
+
+And then you notice that the trees nearest you have begun, very slowly, over the last hour, to lean their tips toward the terrace edge. Nothing dramatic. A few degrees of inclination, a thing you would not see unless you had been standing here for an hour, which you have. There is a form in the surveyor's office for that too, and the terrace is on the list of places to keep an eye on. You go down. The dripping is loud. The wind is up. The forest is patient, and it is bigger than the town, and it has been here before the town and it will be here when the town's forms are pulp, and it is, slowly, deciding.

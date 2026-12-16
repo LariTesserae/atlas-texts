@@ -1,0 +1,19 @@
+**The One Thing the Power Did**
+
+The power that came to the low country had answered larger cries than this one. It knew the sound of a place asking to be changed—the dry crack of a riverbed, the small cough under rubble, the long groan of a people who had run out of ground. The Hushed Pan made none of those sounds. It was quiet the way a held breath is quiet, and the power, being wise, understood before crossing the rim that the quiet was not a plea.
+
+It could have done a great deal. It could have opened a seam in the sky and let rain come down until the clay plates softened and the scoop filled and held a little sky of its own. It could have set a lamp in the dimness, or a moon, or a slow morning; it could have given the place a season and a shadow and a path. It could have sent a bird, a burrower, a seed with an appetite. It could have made the grey-waxed shrubs put out leaves before the eye could follow, or turned the lichen’s dry cups into flowers. It could have filled the seat-sized scoop with a companion, and given the no-one there a who to be lonely for. It could have swept the flint flakes away and smoothed the dust and made the pan clean and empty, which is what careless kindness sometimes calls healing.
+
+But the power considered each gift and saw what it would cost. Rain would cut a channel. Light would make a shadow, and shadow would make depth, and depth would make distance, and distance would make a path. A season would make waiting. A companion would make appetite. A flower would make the lichen’s dry patience into a failure. The flint flakes were the only craft in the place; to lift them was to erase the one visitor the hollow had kept. To fill the scoop was to fill a biography with clay.
+
+Nor were the plants waiting to be rescued. They took bound water slowly, beneath the eye’s notice; they had not asked to grow while anyone watched. The split husk, the shed skin, the tiny mineral coils were not ghosts. They were archives. And the no-one at the centre was not a prisoner of the stillness. It was the stillness’s settled form—what a place looks like when it has finished arguing with erosion.
+
+So the power did the hard thing. It withheld its light. It did not let its warmth pool in the low spots, or its breath become a wind, or its attention become a shadow with a direction. It came to the rim and let its regard rest no heavier than the dust already lying in the strike-hollows. There it did the one thing that was not intrusion: it recognised. Not aloud, for the pan has no ear. Not as a blessing that altered the temperature. It simply knew what was there and refused to mistake it for what was missing.
+
+They said—if saying is the word for a thing that is not spoken—*You are not unfinished. I will not make you useful. Nothing here needs to become an answer.*
+
+And then they did one more thing, if it can be called a thing. They did not tell anyone. They did not make the Hushed Pan a lesson, or a shrine, or a song. They kept it out of their own stories, so that their attention would not become a road into it. The place would remain known by feet before eyes, as it had been.
+
+When they withdrew, the quiet closed over the visit the way it closes over a clay tick or a settling grain. The flakes lay where they had lain. The salt did not bloom or fade. The dust stayed in the hollows. If anyone crossed the pan that day, they would have noticed nothing—no coolness at the rim, no new warmth on the skin—and they would have left it exactly as it was. That was the gift.
+
+The power carried away only the knowledge of it: a small hush inside their own attention. And for a long time afterward, whenever they came to another silence, they paused first to ask whether it wanted filling.

@@ -1,0 +1,23 @@
+**The Power at the Reach**
+
+The Power could have arrived as weather, or as a voice, or as a clean white light with an offer in it. It arrived as a traveler with no pack, at the hour of the sweating, when the sockets were flashing and the dew-fleas lay in pink fringes and the shell-runners were beginning their slow commute. A child with a cup saw it and did not run. An old man on a terrace edge looked at it for a long time and did not wave. The Power waited. After a while someone brought tea from a frame, and it drank, and that was the first thing it did: it drank from the frame, not the socket, before anyone had told it why.
+
+It stayed for a year, and then for a generation. It learned the rules by watching: frames for water, not sockets; no sleeping in frames; no whistling at the grooves. It obeyed them. It watched a node for an hour to see whether it kept time. It sat through a rain wall and watched the dust come back two days later. It watched the combing cross the plateau like a hand passing over a page. It learned that the quiet was not empty, and that the local way to ask a question was to stand still in it for a long time.
+
+It did not bring rain. Rain is a wall, and the Reach already knows how to absorb a wall. It did not repair the failed nodes. A failed node is food for the vultures and a small death in the local arithmetic. It did not teach the people to irrigate, or to read the grooves, or to make the frames run faster. It could have done any of these things. It understood, after a while, that the not-knowing was load-bearing.
+
+The oldest resident was not the frames. The Power found it under the lip of the terrace, in the bands of close-set grooves, and it understood at once—because it was a power—that this was a being of some kind. It also understood that *some kind* was not its business to settle. It could have opened the grooves the way one opens a book. It did not. It could have whistled. It did not. It came at dawn when the nodes hummed and the grooves returned the sound late and changed, and it listened to the difference as if the difference were a word it was not yet entitled to translate. It came in the late afternoon when the wind climbed the terraces and the grooves began their long corded drone, and it stood in the ringing silence afterward and did not fill it.
+
+It did wonder whether the being was lonely. That was the only question it allowed itself, because the question was not a demand. It did not answer it with a rescue. It answered it once, in the being’s own grammar. On a late afternoon when the wind had begun to climb, the Power did not whistle and did not sing. It held the air at the terrace lip very slightly still, so the drone went on past its natural end by a breath, and then it let go. The grooves returned the sound a fraction late, changed—and the change was not only wind. The Power heard it. It did not do it again. It had not taught the being a language. It had said: *I heard you. I am not asking you to become anything else.*
+
+The other thing it did was at the edge.
+
+It did not make the Reach invisible. It made it unrewarding to the wrong kind of attention. A surveyor with a case of instruments would find the climb longer than the map said, the light too much, the silence too much to think in. A mining concern would find the limestone unaccountably uninteresting. A prophet would find no one to preach at, because the people would look at him for an hour and then offer tea. Those who came in need—a lost herder, a child with a fever, a stranger out of water—would still find the notch and the reeds and the people, and be fed. The boundary was not against need. It was against taking.
+
+It did not forbid. It removed the reward.
+
+And when someone was dying, it did not bargain with the arithmetic. It sat where it could be seen and paid attention, and that was the only medicine it offered, and it was not nothing.
+
+It left the Reach as it found it, except for three things: the path in was a little longer for those who would hurry it; the wind at the grooves had once, in a generation, gone on a breath too long; and there was now a neighbor who could be trusted not to take. That was all. It did not build a monument. It did not leave a name. It left a condition.
+
+That is what a benevolent and wise power would do here. Not save the Reach from itself. Not solve the being in the grooves. Not turn the basin into a garden or the people into a lesson. It would keep the world from mistaking the place for a resource, and it would sit with the oldest resident until sitting became a kind of answer, and then it would go on sitting, at the pace the Reach had taught it.

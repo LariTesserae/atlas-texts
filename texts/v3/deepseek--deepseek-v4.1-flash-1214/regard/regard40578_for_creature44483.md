@@ -1,0 +1,17 @@
+**The Care of the Unfinished**
+
+When the power turned its attention to the Kettle, it did not come down through the storm like a hand. It came as listening. It found a place already at work: a natural foundry roaring in a drowned volcanic throat, a crowd of provisional bodies, a factory with no owner and no hands. It saw that the Kettle was not a wound to be healed, nor a machine to be optimized, nor a shrine to be built. It was a young world with raw edges, and the raw edges were the point.
+
+Its first act was refusal.
+
+It did not pour in sunlight; there was enough. It did not seed the water with green plants; the Kettle’s primary production was chemical and strange and sufficient. It did not smooth the obsidian or round the pumice; those edges were the calendar of a place that had not decided what it would be. It did not give the animals one body plan; their disagreement was their wealth. It did not stop the eels from discharging or the fish from eating eggs; those were not sins here but the grammar of a crowded, young world. It did not become owner, gardener, or god. It understood that benevolence is not the same as comfort, and wisdom is not the same as arrangement.
+
+Then it did what care can do without possession. It set a ward at the lip of the Kettle—not a lid, not a wall, not a change in water or weather. It made the place difficult to claim. Maps would pass over the summit and find only storm; a surveyor’s instrument would slide; a hand with a drill would feel an unaccountable reluctance and turn aside. The ward was not a cage. Weather and time and guests could pass. What could not pass, while the Kettle was this young, was a claim: no pipe, no cable, no cut stone, no industry that came to take the foundry as a resource before the Kettle had room to become irrevocably itself.
+
+It kept a watch, but not surveillance. It learned the vent rhythm as the clams knew it and the worms gauged it. It learned to tell a stutter from a collapse. It resolved to act only against ruin that came from outside, or ruin that would end the whole young system before it had a chance to soften: a choked vent, a cracked bowl, a draining fissure. And if it acted, it would act at the rim with the smallest force that would do, and then withdraw. It would not tune the Kettle to its own taste. It would not hasten the leaning of the chimneys or the first softness of the pumice. Those were the Kettle’s own time.
+
+It did not teach the creatures to pray. It did not answer a need they did not have. It kept its attention from becoming a mirror, so that the basin would not begin to perform for its watcher.
+
+Once—after long enough for a chimney to add a hair’s breadth in a year—it did one thing more. It matched the vent rhythm with a pulse so faint that it was indistinguishable from the rock’s own breathing. The worms tightened; the clams closed and opened; the water brightened and dimmed once. It was not a command. It was the smallest possible way of saying: *I am here, and I require nothing.* Then it withdrew its influence to the rim and kept only attention.
+
+The Kettle continued. The storm walked its lid; the vent field roared; the fish grunted; the eels kept time; the clams gaped; the mats spread in their circuit-like lines. The power did not make it a garden. It made sure it remained a Kettle—young, sharp, crowded, provisional—and it waited for the place to become its own answer. If it did anything, it did this: it protected the unfinished from being finished by someone else.

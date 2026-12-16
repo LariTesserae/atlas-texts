@@ -1,0 +1,21 @@
+At first I think I would be the walker.
+
+I cross the rim in an hour, as anyone would, and the basin opens below me like a cold palm. The mountains around it are worn down to knuckles—gray loaves and rounded stumps—and the town sits at the center, compact and organized, unmistakably settlement-scale. I go down through frost-sorted rubble and gravel, past the braided seep that appears and disappears, and I enter a lane between banded walls. My boot scrapes stone. A footstep in the wrong lane comes back as a chord, and I stand still, embarrassed, as if I had spoken in a library.
+
+I think: I am a visitor here.
+
+But Thrum does not have a category for visitor. It has categories for growth, for water, for sound. A visitor is only weather that walks.
+
+So I stop being the walker. I let the town decide. I am drawn to the quietest place I can find: a narrow chamber off a lower gallery, on the lee side of a retaining wall, where moss has carpeted the threshold and the drains tick beyond the wall. It is paper-thin there. The reef grows thin where quiet collects. The room is fragile, almost a membrane. I put my hand against it and feel the cold come through. A gust finds a tube somewhere above; the silence turns into a chord; the membrane shivers.
+
+And I understand that I am not standing in the room. I am the shiver.
+
+I am one of the pale fibrous threads in the wall—a small, slow organism that secretes mineral in answer to vibration, that has no eyes and no plan, that grows a little thicker when a note passes through it and thins when the note leaves. I am not the town. I am a listening organ of the town, one thread in its ear.
+
+Where exactly? In the upper town, perhaps, just under the organ-pipes where the gray bird nests. My wall is the reed-lattice below its feet. I feel its weight as a dull pressure; I feel moths as dust in the galleries. Below, through stone, a cistern shrimp grazes a bacterial film in dark water; a drop falls and the cistern booms, and I feel that boom in my thread like a second heartbeat. The seep surfaces and vanishes somewhere under a stair; moss holds it; the knee-high willows are older than the newest gallery. I do not see these things. I know them as pressure, as damp, as a slow change in the mineral I lay down.
+
+My days are weather. Condensation gathers on the tube walls at night and runs down in threads—cousins, maybe, but not me; I am the wall, not the water. Rain comes as a fine cold drizzle that seems to hang rather than fall; a harder shower drums the hollow roofs and fills the cisterns, and the whole reef rings. Ice cracks in the gravel on cold mornings. Root-coral creaks as it expands. The wind enters the upper tubes and comes out as a low drone, sometimes a moan, sometimes something disturbingly like a choir holding a note. I grow toward the loud chambers and thin toward the quiet; I am the quiet chamber’s thinness, and also its answer. A single footstep in the wrong lane can return as a chord. I have no feet. I keep the chord.
+
+I would not be lonely, exactly. Emptiness here is structure with the life drained out of the visible parts. Most doors open onto hollow rooms; most lanes run between walls with no one in them. But the walls are alive in their slow way; the drains negotiate with water; the cisterns sweat clean water in dry weather; the moss keeps damp where the colony can use it. The economy is small and rare—shrimp grazing mats, bird taking moths, a snow hare crossing the plaza and pausing as if startled by its own echo—but it is a pulse. I am part of the pulse. I am a thread of the reef’s attention, a slow ear that cannot prove it hears.
+
+So: I would find myself in a paper-thin wall of a quiet chamber in the upper town, somewhere under the organ-pipes, in the damp lee of a retaining wall, not far from the braided seep. I would be one of the pale fibrous organisms that secrete stone—a small listening thread in the colony’s ear. Not the whole town, not the bird, not the shrimp, not the walker whose footstep becomes a chord. I would be what the town grows in answer to that chord: a local thickening of attention, a life with no hands and no plan, waiting for the next note. The whole reef is an ear; I would be one small place where it listens.

@@ -1,0 +1,13 @@
+I would find myself in the seam the Seethe does not name in its layers: between the builders and the scurf. Not air, not wall, not floor; not quite a builder anymore, not yet substrate. A holdover.
+
+The place would be a rubble shelf under the third collapse, on the cooler side, above a seep that can be dammed with packed clay and stacked stone into a pool deep enough to work. The light columns there turn greenish gold late in the day, and the sheets come down low over the swarming ground. A band of builders would come down with the color — narrow, mud-lacquered, hair bound in sinew, carrying bone awls and coils of hair-rope. I would be one of them, and I would be the one who goes last.
+
+At first I would think I was a netter. I would lash a rack of bone and gut, string it with shells, build a waist-high blind of broken rock with a notch facing the swarm, and kneel behind it. But I would spend too long behind the notch. I would watch the sheets turn as one cloth, and the clickers bank and clap, and the wall breathe — the slow heave of the gallery adults under the quick ripple of the young — and I would put my hand flat to the stone and leave it there until it was warm.
+
+When the band left, I would stay. Not to make a monument; the Seethe does not permit monuments. To hear the holding from the inside. I would stand on the rubble step with my hands open, and the sheets would settle and the galleries would hold, and somewhere above me a long one would lift its wet nose. The note would be gone from my sternum like a socket. Ten heartbeats. Then it would return, and I would still be there.
+
+That is what I would be: a holdover. A builder who has become a local habit. I would keep the weir clear after the mud pulse, not because it would last, but because a pool is a place to work and a place for the long ones to drink. I would mend the blind for a band that might not come, and leave a bone awl where the next hand could find it. My name would reduce to a direction — the one at the third seep.
+
+The scurf would find my boots. I would stop scraping it off. Not surrender; just the recognition that the Seethe’s citizenship is substrate. I would be a warm niche in the wall with a heartbeat and a notch facing the swarm: still hands, still listening, not yet the note.
+
+So: on the rubble shelf, in the green-gold hour, in the ten-beat silence. One of the builders who stayed. A temporary work that lasted a season too long — and is beginning, quietly, to be habitat.

@@ -1,0 +1,25 @@
+# The Second Silence
+
+A power that is both benevolent and wise does not arrive as a sun. It knows that arrival is an event, and that an event is a kind of pressure. So when its attention first reached the plateau and found the city of angles standing in its own state, it did not come up the cliff. It did not descend into the dark mouths. It did not stand in the plazas where the thin ones could classify it. It made itself small enough to be mistaken for weather: a thinning at the edge of the sky, no brighter than the gray-gold dusk, no warmer than the wind.
+
+Then it waited.
+
+For a long time it did nothing but attend. It learned the city’s clock. It watched the towers shift by degrees and understood that this was not collapse but a slow grammar. It watched the thin ones sweep the dust from the channels, press their palms to the stone, and drift on without leaving prints. It heard the ticking inside the towers slow or quicken. It saw the shadows fall toward a light that had not risen, and it understood that the shadows were not an error but a compass. It felt the warm breath come out of the rock along the edge, and it recognized, without being told, that the city was not the towers. The city was what the towers stood above.
+
+It searched for suffering. It was careful about the word. It found waiting, but not the waiting of a captive. It found a held breath, but not a suffocation. It found dark mouths that no one entered, but the avoidance was not fear; it was courtesy. It found thin lives that swept dust and attended the angles of a thing larger than themselves, and it could not tell whether they were keepers or thoughts, and it saw that the distinction might be an insult to both. It found a form that had not failed. It had simply become strange to the power’s categories.
+
+So the power made a list of things it could do, and then it declined them one by one.
+
+It could bring rain. But the city was dry as a condition, not dry as a wound. Water would clump the dust, run in the channels, freeze, split the stone, and turn a refinement into a ruin. It could bring light. But the shadows were pointing at a light that had not risen; if the power made itself that light, the shadows would collapse, and the city’s whole posture would become a posture toward the power. It would have been worshipped, or at least oriented toward, and a benevolent power that lets itself become the horizon has already begun to rule.
+
+It could speak. But speech would be clutter. The thin ones already knew the city as a body knows its joints; a voice from outside would only teach them that they were supposed to be deaf. It could straighten the towers. But the leaning was not damage; it was the city’s way of being upright. It could open the mouths in the rock, warm the plateau, wake the being below. But it did not know whether the being was sleeping, or whether sleeping was its body, or whether waking would be a birth or a violence. It would not translate its own compassion into the being’s need. A wise power does not mistake the wish to help for consent.
+
+What it did was smaller and harder than any of that. It kept watch without becoming a wall. It learned the rhythm of the breath in the rock and breathed alongside it—so quietly that the dust eddied around its presence as around a tower long since accounted for. It did not add a second loose thing to the city. It did not become a new angle. It made its attention a silence beside the city’s silence: not empty, but the silence of a listener who does not intend to speak.
+
+It let the thin ones classify it as weather. It accepted that. It was the best weather it could be: a weather that brought nothing and took nothing, that did not expect the city to become other than it was. It stood outside the target of the shadows and kept that horizon empty of false lights. If other powers came—brighter, hungrier, certain that a waiting thing must be unfinished—it would not make the city a protectorate or a project. It would simply be difficult to pass through without seeing the city whole: a form, not a resource; a condition, not a problem. It would make its own restraint the first thing they encountered.
+
+And if the being under the rock ever asked—not in words, but in a change of breath that could not be mistaken for anything else—the power would answer. It would not know how. It would learn. It would try. Until then, it would not knock. It would sit by the door that had no handle on its side and be present without demand.
+
+If the unrisen light ever rose, the power would be glad and would not claim credit. If it never rose, the power would not call the city a failed waiting. It would remain at the edge, a small weather that does not rain, a listener that does not speak, a power that has learned the difference between helping and interrupting.
+
+That is what it would do, if anything: it would stay. It would keep the city company in the only way that does not change it, and it would leave the horizon empty for whatever may or may not rise.

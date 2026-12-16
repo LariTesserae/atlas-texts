@@ -1,0 +1,13 @@
+I would find myself on the far wall, on the stair—specifically at the top, the seventh step, where the moss has eaten the tread and the basalt goes blank.
+
+My first thought is the pool, because water is the place’s first language. But the pool already has its blind pale fish, rising for the drip. The canopy has its spiders and doves; the tin chest has its crustaceans; the machine is the household’s old heart and does not need a second. A human visitor would be too large and too dry—the ravine does not make exceptions. The stair is the one built thing with no tenant, no door, no purpose. That is where I would be.
+
+I would be the stair-tenant: a small, long-limbed thing the color of wet slate, with a palm that never quite dries and eyes that are only good for green-gold dusk. I would sleep in a cup of root and leaf-mould at the head of the stair, where the moss is thick enough to hold me. I would eat thumb-sized beetles and the fallen yolk-colored fruit; I would drink condensation from the fig leaves and, when I was brave, a thread of water from the wall. I would not be a predator. The brown snake has the only narrow appetite here, and I would leave it its eggs.
+
+The machine would give me my hours. The rasp is my cue to climb. The tick is my cue to lay my palm against the blank basalt. The thud is my cue to breathe out. I would do this not because the wall answers—it does not—but because the wall is warm, and the warmth is the mountain’s body, and the machine’s rhythm has room for one more small clock.
+
+The frogs would call into the gap between the rasp and the tick, and I would listen. The doves would come for the fruit, and I would keep still. The parrot-things would scream in the fig canopy, and then be silent for hours, and I would be silent with them.
+
+The blank face is not a door; I would know that. But it is warm. Sometimes, with my palm pressed to it, I would think I felt the spending—the water going out over the lip, the accounting error, the receiving place the mist will not name. I would not test it with a rag on a string. That is for people who need an answer. I would just listen to the wall and keep time.
+
+So: top of the stair, palm on the blank basalt, in the green-gold dusk under the fig, in the gap between the rasp and the tick. I would be the household’s unanswered question given a body—a small, wet, patient pause in its pulse, while the wheel turns and the water goes out over the lip and is received somewhere the mist will not say.

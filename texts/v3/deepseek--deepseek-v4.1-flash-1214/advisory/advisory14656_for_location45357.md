@@ -1,0 +1,43 @@
+The Sintermere is not a marsh to camp in. It is an active, world-sized life-support works with a chemosynthetic ecology living on and in it. For an ordinary human body, the main enemies are **heat and humidity, wetness without drying, hidden infrastructure, biological exposure, loss of orientation, and the absence of sound/time cues**—not predators. Prepare as if for a warm, saturated, silent industrial plant that is also an aquarium, and do not go in unless you can bring a dry, cooled refuge and all your own supplies. If your multiverse access allows it, stage outside and make short excursions rather than camping inside.
+
+## Before you go
+
+**Screen the body.** Do not go if you have significant heat intolerance, cardiovascular or respiratory disease, uncontrolled skin disease, immune suppression, pregnancy, or a history of severe allergy to fungal/microbial aerosols or marine-like animals. Get a medical check for heat work; ensure tetanus is current; carry an allergy plan and epinephrine if indicated. Avoid contact lenses. Treat any open wound as a reason to postpone.
+
+**Train for the right failure modes.** You are not learning wilderness survival—there is no soil, no plants, no wood, no forage, no safe water, no high ground, no caves, no dry shade. You are learning: wet-bulb heat management, gas monitoring, wading/probing, radio discipline in a sound-deadening environment, lost-person procedure, biosecurity, and “do not touch the machinery.”
+
+**Scout remotely first.** Send a probe or sensor package before you step through. Measure oxygen, CO2, H2S, combustibles/VOCs, temperature, humidity/wet-bulb, and pressure. “Breath-warm” describes temperature, not breathability. The air may be fine, but do not take the first breath on faith; the ecology is chemosynthetic and the works include catalytic stacks, vents, and transformer yards. If atmosphere is uncertain, first entry is in a sealed suit with supplied air—short, with cooling.
+
+**Plan around fixed weather.** The rain-curtains are permanent, kilometers wide, and visible as grey pillars; dry lanes are misty. Map them and use the dry lanes. There is no forecast and no useful “wait for it to clear.” No thunder is stated, but do not assume lightning safety; avoid electrical yards anyway.
+
+## Kit that matters
+
+**Cooling and drying are the core of the expedition.** Saturated warm air stops evaporative cooling; sweat only drips. Bath-warm water adds heat if you are immersed. Bring a battery-powered cooled, dehumidified shelter or refuge with an airlock, HEPA filtration, dry clothes, and a cool sleeping area. Bring active cooling for work—chilled-water vest, phase-change packs in an insulated box, spare batteries—and schedule work in short cool-out/work cycles. If wet-bulb is near human skin temperature, or the water is at or above skin temperature, heavy exertion is a medical emergency waiting to happen; no acclimatization fixes that.
+
+**Clothing:** synthetic, quick-drying, nonabsorbent; no cotton. Thin waterproof overboots or knee boots with good but non-damaging tread; cut-resistant gloves; a light waterproof shell for rain curtains; high-visibility elements. Avoid insulated neoprene drysuits unless you have active cooling—they will cook you. A sealed barrier suit is for short contaminated tasks, not all-day walking. Bring spare dry liners and socks; nothing dries in the open.
+
+**Skin/eyes/air:** cover skin where possible; no exposed cuts. Wrap-around anti-fog goggles; no contact lenses. Head net for midge-soft fliers and air-jellies; HEPA/P100 respirator if drifters or fungal aerosols are dense, but expect a mask to add heat burden. Carry clean water and saline for eye/skin irrigation; do not rinse with local water.
+
+**Navigation/comms:** no hills, no sun disc, no shadows, constant pearl light, flat horizon. Bring polarized glare glasses, rangefinder, clock/day counter, compass plus inertial backup—verify the compass works—and waterproof maps/tablets. The world-grid and fixed rain pillars are landmarks, but the works are dense and repetitive. Use mesh radio with headsets, personal locator beacon, strobes, and high-vis markers. Sound dies within paces; shouting and whistles are nearly useless. Use radio, hand signals, buddy spacing, and visual beacons. If lost: stop, deploy beacon, stay on radio; do not wander across identical wet grid.
+
+**Shelter/supplies:** raised, nonpenetrating platform or sealed inflatable cabin; no stakes, no digging, no anchoring to pipes/weirs/grating. Avoid vents, inspection plates, filter pans, seeps, weir lips, pump halls, transformer yards. Keep footprint tiny and do not block flow. Bring all water, food, electrolytes, toilet/waste bags; no local water, no local animals/mats. No open flame, smoking, or sparking. Do not rely on local power or outlets; assume live electrical, hot pipes, pressure, and unknown voltages behind glazed walls. Use nonconductive probe/staff, IR thermometer, sealed cases, desiccant, anti-fog, hydrophobic coatings. Paper dies here.
+
+**Biosecurity both ways:** sterilize boots, suits, tools, drones, and gear before entry; no outside seeds, soil, pets, food crumbs. Cover skin, contain waste, no spitting/urination/defecation outside, no soap/detergent/sunscreen/insect repellent into the water. If sampling, use sterile tools and triple containment; do not eat or drink local. On exit, bag and decontaminate gear, collect wash water, quarantine, and get medical monitoring. The ecology is in exact balance; you are the disturbance.
+
+## On arrival
+
+Establish the refuge first, in a misty lane or other low-disturbance spot, elevated and nonpenetrating. Do not camp in a rain curtain, on a weir, near a catalytic plume, transformer yard, pump hall, or vent seep. Mark the route temporarily and retrieve markers. Test radios. Record the bearing and distance to fixed rain pillars and major weir-lines. Set a work/rest schedule with a clock; the light will not tell you when it is evening.
+
+Probe every step. The water is shin-deep in pans but there are ribs, gratings, louvered vents, inspection plates, busways, conduits, and sunk pump halls. The ceramic is wet, warm, and sharp at seams; nothing is rounded. Do not climb weirs or pipes; do not step on grating or plates you have not verified; do not walk on the pale backs of animals. Use a blunt fiberglass staff; avoid metal near electrical works. Cross weir-lines only where necessary, with a buddy, and avoid the smooth lip where large filter-feeders work.
+
+Treat the animals as infrastructure. Cover skin; do not grab sessile thickets, filter-bells, or plumed zooids; do not feed; do not ride or crowd the barge-shaped grazers; do not get between a herd and a weir. Avoid dense warm columns where air-jellies and fliers hang. If you fall in, keep mouth and eyes closed as much as possible, get out, and decontaminate in the refuge—do not swim.
+
+Do not touch the machine. No valves, sluice engines, pump jackets, transformer yards, catalytic stacks, heat-exchange galleries, or glazed busways. Assume they are live and essential. There is no operator, no local rescue, and likely no emergency shutoff you should touch. The ecology is the maintenance department; your job is to be a temporary, sealed, low-impact visitor.
+
+## Living there
+
+Sleep in the cooled dry refuge, not in the open. Remove wet gear, dry skin, check feet and folds for maceration and fungal irritation, change into dry clothes. Hydrate with electrolytes; monitor urine and body weight. Eat sealed food only inside; pack out all waste. Use blackout and artificial light to impose a day/night rhythm; otherwise the permanent pearl daylight will wreck sleep. Expect the quiet to make your own breathing loud, and expect a crowded, still, watchful feeling from the animal suspension. It is not empty and not watching you; it is a crowded room holding still. Do not try to “wake,” “fix,” or change it. Maintain schedule, buddy contact, and short exposures.
+
+## Exit
+
+Decontaminate, bag, quarantine gear, and get checked for fever, skin lesions, eye/respiratory irritation. Do not bring back local organisms, water, mats, or animals except in proper containment. If you cannot bring a dry cooled refuge, radio/beacon, all water and food, and a reliable exit, do not go beyond a short instrumented probe. The Sintermere will not kill you with a monster; it will do it with wet heat, a hidden vent, a sharp seam, a lost bearing, and the fact that no one can hear you shout.

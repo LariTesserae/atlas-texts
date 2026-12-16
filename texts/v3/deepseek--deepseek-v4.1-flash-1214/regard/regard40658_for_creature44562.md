@@ -1,0 +1,59 @@
+# What the Quiet Hand Would Do
+
+It would come not as a voice from the lightwells, nor as a burning sign in the arc-lamps. It would come as a gradual, patient surety—the way a survey stake set true is a promise, the way a clean filter is a courtesy. It would come the way good drink-oil comes: warm at the flask's neck, familiar, and arriving exactly when it is needed.
+
+The benevolent and wise power would first learn the place. It would sit in the long galleries for a season of sap-pulses, watching the freight wages scale and slough, listening to the tick of rootwood against brackets, letting the slow air-tides carry its attention down rail spurs and through lamp orchards. It would understand before it acted, because the Underwoven is a place where a mistake grows over, and a wise power does not plant mistakes.
+
+It would see them as they are: dusty, oiled, bright-lit, and *unfinished*—and it would not mistake their beauty for a flaw. So many powers, looking on people who water themselves from flasks and are poisoned by rain, would try to *fix* them, to change them into something more like themselves. That is the great curse of the powerful when they are not wise. This power would not do that. It would see that the Underwoven is not a broken version of a surface city. It is a whole thing, whole and strange and young—a people who have learned to live without water the way a kite has learned to live without a rudder. The wisdom of the power would be, first, to *wonder*.
+
+Then it would mark the places where the young city could be *guided* rather than changed, and it would work slowly, in the way of the basin's own rhythms.
+
+## The Gift of the Unfinished Stone
+
+The power would attend to the geology that has not yet settled into its final shape. It would see that the raw stone faces are still settling, that the ceiling pans can shear, that the shelves of cut rock are leaning toward their true collapse. It would not shore them up with platinum or with magic that glares. It would teach the surveyors a handful of *true things*—a set of soundings, a kind of story they could tell the stone that would bind it—and the surveyors would set their stakes differently, and the scaffolds would be rebuilt stronger, and the ceiling would not fall where once it would have fallen. Nobody would know the power had done it. It would be remembered only as a particularly good year for the survey crews, and an old rigger would say, wiping his filter, "The ground's in a kind mood this season."
+
+That is how it would begin.
+
+## The Preservation of What Is Already Good
+
+The power would see that the Underwoven's people are suspicious of anything that runs wet, and reverent about sealed lines. It would honor that. It would understand that their care for the filters, their habit of flask-forward hospitality, their signal lamps and hand signs, their assumption that a scaffold is never permanent—all of it is *right*. It would not need to tell them these things. It would protect them from the disruptions that would erode them: it would make the sap-pressure pulse run true for a decade; it would keep the spore-fall regular; it would see that the lamp orchards' green-gold harvest stayed strong enough to feed the mills. Unwatched futures would have bent those habits, and bent people with them. The power would hold the pulse steady, and the people would grow more surely into themselves.
+
+## The Emptiness Made Sacred
+
+It would see the deliberate emptiness between districts—the long stretches where only the plant grows and the rails run on resin ties—and it would understand that this emptiness is not waste. It is *breath*. The plant needs volume; the air needs circulation. The power would bless that emptiness. It would see to it that the empty galleries are never accident, never squandered, never sold off to fill—it would plant a small resistance in the minds of the planners, a stubborn sense that *this stretch of plant must be left to the plant*. And in years to come, when the young city would be tempted to squeeze more into the empty spaces, it would always find that the emptiness held some particular quality that got under the skin of whoever looked at the survey maps, so that even the hungriest mill-foreman would say, "Leave it. The plant needs the room."
+
+## The Safety of the Long-Legged Things
+
+It would attend to the pale, long-legged things that run the rail spurs at night, and the hookflies that harry the pipe crews, and the grazers that crop the mat in slow herds. It would see that the Underwoven's people are right to treat them as weather, pest, neighbor, and hazard all at once—and it would make sure the neighbors did not become enemies. It would see to it that the grazers' bald patches always filled in with new growth before they starved the mat; that the hookflies' harrying never grew into a swarm that broke a crew; that the long-legged things kept their distance and never grew hungry in a way the night crews could not outrun. It would not *tame* the wild. It would *hold the balance* the young city has not yet learned to hold for itself.
+
+## The Gift of the Dormant Network
+
+And the power would give the city a gift it would not even understand at first—something that would look to the people of the Underwoven like a strange thing the plant had done.
+
+In the deeper stone, in the galleries no one has cut yet, the power would plant *seeds of a different kind of construction*: a set of living connections between the districts, a slow-growing root-thread that would eventually reach between the refinery and the lamp orchards, between the fiber mills and the rail junctions, in the empty stretches where now only the plant grows. In fifty generations it would be a way the Underwoven moves its goods and its news and its people—a root-lined route that breathes, that is safe to travel, that carries its own light and its own ventilation. But because it would grow over many lifetimes, the people would never receive it as a gift from outside. They would find it as they find all their gifts: by surveying it, by cutting it, by arguing about it, by adding their own scaffolds and their own small improvements, until it was theirs—the way the whole city is theirs. The power would make a hundred steady, patient, slow investments of this kind, so that the Underwoven could continue to *make itself* without being broken by its own unfinishedness.
+
+## The Gift of One Root
+
+One thing the power would give not to all the people but to the people as a *whole*, as a shared thing: it would select a single, small, unremarkable root—one of the humblest root-arch supports in one of the smaller side-cuts—and it would change it, gently, into something *more*. It would make the root *hold* better than any root has ever held; it would make it *tick* against its bracket in a way that sounds, to the crews who work near it, like the healthiest root-wood in the entire basin. The people would come to call it *the saint's root*. They would touch it for luck on the way into a dangerous cut. And the power would smile to see this, because a people who can hallow a root—who can see the sacred in the ordinary work of the world—are a people who can be trusted with any gift. The saint's root would be the power's *seal*, its quiet signature, and it would not matter that no one knew whose signature it was.
+
+## The Gift of the Long View
+
+It would give the whole people one thing—a thing that would make no sense for a long time, because it is not a thing that rewards a young city's patience. It would give them, gently, in the way of the sap-pressure pulse, a *tinge* of patience. The young people of the Underwoven are first builders, not inheritors—they remember fresh cut marks and tailings still in dry fans. They think in terms of this season's survey, this pulse's output. And that is *right* for now. But the power knows that in three hundred years the city will have edges that are *finished*, and the people will need to know how to be inheritors as well as builders. So it would give them, not the knowledge, but the *capacity* to receive it. In generations to come, the survey crews would find themselves sketching plans for fifty years out; the mill crews would begin building looms meant to last a century; the families in rootwood-framed rooms would begin to plant their own small root-ties against the walls, so that their grandchildren's grandchildren would be held by *their* work as well as by the basin's. And to each person, quietly, the power would give the sense that their particular stake or filter or flask is a small piece of a long story. It would not change them. It would let them *become*.
+
+## What It Would Not Do
+
+Here is the hardest part, and the most wise: the power would *not* do many things.
+
+It would not put a sky above the Underwoven. The lightwells are the people's sky, and they gather their daylight the way they gather their sap—by craft, by patience, by the trust of the lens. To give them a true sky would be to *unmake* them.
+
+It would not give them water. The water is a poison to their tissue, and they have built a whole civilization on the wisdom of living without it. It would not even give them *news* of water in a way that might tempt them. The flask of drink-oil is their comfort and their identity, and the power would honor that comfort as the people do: flask-forward, warm at the neck, arriving exactly when needed.
+
+It would not make their city safe in the way that a walled thing is safe. A city in a living substrate is never safe—the ground grows, the air moves like weather, and the plant is landlord and material and neighbor all at once. The power would give them *resilience* rather than safety: strong survey stakes, held pulses, blessed emptiness, the saint's root, the long view. And it would let them keep the hazard, because the hazard is *theirs*, and because the people who live with it have become a people who are *not mistaken* about what kind of place the Underwoven is.
+
+## What It Would Leave
+
+The power would leave no trace that could be named. It would not leave a temple, because the Underwoven has no temples; it would not leave a prophecy, because the Underwoven has no prophets; it would not leave a law, because a survey stake set true is already a law, and a clean filter is already a courtesy. It would leave only the *effects*, and the effects would be indistinguishable from the world's own goodness. A season of strong survey stakes. A decade of true sap-pulses. A root that holds a little better than it should. A planner who cannot bring himself to fill the empty galleries. A family that plants root-ties against a wall. A generation that begins, without knowing why, to *plan*.
+
+And one last thing, which is the mark of the power's wisdom: it would leave the Underwoven *making itself*. It would not finish the city. It would not even finish the plant. It would see that the unfinished stone and the raw cut marks and the tailings still lying in fan-shaped drifts are not flaws to be repaired, but the very *life* of the place. The Underwoven is a city still being made, a people still becoming. And the benevolent and wise power, looking on all of that, would do what it does best: it would see the young city *growing* and it would *get out of the way*. It would hold the soil. It would steady the pulses. It would bless the emptiness. It would make one small root hold truer than any root should. And then it would leave, in the way of all true powers, so that the people themselves could be the ones to say, in their quiet, practical, dry-humored way:
+
+"The ground's in a kind mood this season. Set your stakes well. The plant needs the room."

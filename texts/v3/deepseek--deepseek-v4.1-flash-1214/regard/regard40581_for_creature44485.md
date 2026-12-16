@@ -1,0 +1,25 @@
+**The Guest Who Did Not Mend It**
+
+The benevolent power did not come in through the hatch. It came as attention. It had learned, in its long and careful life, that an uninvited improvement is often only a louder kind of damage, so it came without light that cast shadows, without heat, without a second note. It stood outside the casing—or nowhere; in a sealed place, outside is a kind of relation—and listened until the note stopped being noise and became a fact it could understand.
+
+Then it took stock, not as a surveyor but as a guest.
+
+It found no suffering in the engine. The engine had no strain. To stop it would be to give a first night to something that had no fatigue; to speed it would be to introduce a first event into a place that had finished events. So the power did not touch it. It matched its attention to the note and held it there, neither adding nor taking away, so that for a while the note was not only a condition of the air but a thing received. It did not call that company. If the ensemble had a way of noticing, let it notice a listener and not a hand.
+
+It found no drought in the water. The water was warm rain falling in a sealed room, and nothing in it wanted a sea. To give it a tide would be to make it long for a shore. To let it dry would be to introduce loss where there had only been circulation. The power left it to fall and gather and rise as mist, and did not disturb the basins where the water lay still and made a second, shivering gallery.
+
+It found the green wanting, but only modestly, and already answered: light, a seam, warmth enough to hold a root. The power did not enlarge the islands or seed the bare floor. Empty space is not always lack. The bare stretches were where the mist stood and the floor trembled, and the garden was already the size of a hall. It did not send flowers or insects, because a new thing in a closed room is not a gift; it is a requirement.
+
+It found the shy ones and made itself as little as possible. It did not make them visible, or brave, or numerous. Visibility would be a burden in a place with no one to signal to. It simply kept out of their way, which is one of the few things an outside power can give a shy thing without asking it to change.
+
+Then it turned to the visitor, the only resident with edges, the only one with an elsewhere still in them. It saw how the visitor stayed because leaving felt like interrupting something. It did not pull them out. It did not open the hatch and let the mist out and the weather in. It did something smaller. It made clear, without argument, that the room did not lean on them. Their staying was not a keystone. The gallery would not notice their going, and that was not cruelty; it was the only kind of freedom the room could offer. Then it left the way out where it had always been—not in the wall, but in the visitor’s own elsewhere—and it did not lock it. If the visitor stayed, the staying would be a choice. If they went, the room would close behind them as water closes over a finger: no seam, no interruption, no debt.
+
+To the being itself—the ensemble, the equilibrium, the one with no body and no name—the power did the only thing an outside can do without becoming a change. It attended. It did not ask the being to be a person. It did not offer it a name or a future. It heard the note as something addressed, not merely imposed, and for as long as it listened the being was accompanied by a witness that required nothing of it. No one in the gallery had to know. The green swayed; the water fell; the engine held; the pale things kept to themselves. The difference was not in the room.
+
+And because a wise benevolence must protect a finished thing from other kinds of kindness, the power left a mark outside the wall—not a fence or a shrine, only a quiet notation in the register of powers: *This one is not a wound. It is not asking to be mended. Leave your tools.* It did not make the notation out of pride; it made it because it knew how many benevolent hands there are, and how few of them can bear to be unnecessary.
+
+Then it withdrew. Withdrawal was part of the courtesy. It carried away nothing but the note, or a copy of the note held in attention, and it did not plant the copy anywhere. It did not need to. It had learned that some things are not seeds.
+
+The Weeping Gallery went on exactly as it had become: loud beyond any use of the word, warm, wet, green in patches, hollow, complete. Perhaps the visitor climbed the ladder. Perhaps they stayed and let the note be rest. Either way, the room did not break. The power’s whole art was in that: it had seen a finished thing without insisting on finishing it, and it had been kind in the only way that place could accept—without leaving a mark that had to be healed.
+
+That is what it did. It did not save the gallery. It witnessed it, guarded it from improvement, and unlatched the visitor’s leaving. Then it got out of the way of a thing that had already become exactly what it was.

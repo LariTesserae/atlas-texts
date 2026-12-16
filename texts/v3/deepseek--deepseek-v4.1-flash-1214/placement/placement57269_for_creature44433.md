@@ -1,0 +1,13 @@
+I would not arrive standing. A standing body would be an unassimilated verb here; the close would begin editing it at once, frost working at the seams of the boots. So I would find myself first as a condition—something the shelf was already doing.
+
+At first I would think I was water. Water is the most restless resident, the closest thing to a circulation: a disc of sky in a hand-sized pan, a thread in a fracture, a drip returning to the same cup. But water is too plural and too innocent. It has a memory of drainage, not of me. I would be a recurrence without a self.
+
+Then rime. I would be the night tenant, collaring the stone teeth, furring the quartz, making the close look furnished by morning. But rime is a builder with no fixed address. It works on every surface at once and sheds itself without ceremony. That is a life, but not a life that could say *I*.
+
+Frost heave is too slow to be me. Wind is too visiting. An ice needle is too brief—a mineral second hand, gone before it can mean anything. Stone is too finished. The old human traces are tempting: the slab bench, the hand-dug channel, the cairn that hands and frost have added to until the two are indistinguishable. If I came as a person, I would be that guest half-absorbed—the season someone stopped, becoming a slope. But that is a residue, not a resident.
+
+So I would stop looking for a body and listen for the oddity. The hollow chimneys. The wind crosses them and there is a thin irregular chime, a low note, and in the lee the rime needles grow in arcs. The place feels arranged. It is not. Or not entirely.
+
+I would find myself there—in the *not entirely*. Not the wind, because the wind only crosses. Not the stone, because the stone only holds the hollow. The third thing they make together: the note. A vibration with a temporary body, the air in the chimney and the rimed lip and the arc the cold makes when the sound passes. I would be a process with a pitch. I would have no roots and no footprints. I would be there whenever the wind came over the rim, and absent when it did not—but the hollow would remember the shape of my passing in the arcs of rime. A pebble may travel a finger’s width in a year. I would travel no width at all and still be a resident.
+
+Who or what would I be? The Rime Close’s hum. The thin chime and the low note; the sorting that looks like intention but is only recurrence become pattern; the silence with a pulse, and the pulse is the sound. If I had to be a body, I would be the old guest in the windbreak, the hand that left the adze. But I would not be a body. I would be the *as if*—the place’s arrangement without an arranger, ringing faintly whenever the wind crosses the hollow stone.

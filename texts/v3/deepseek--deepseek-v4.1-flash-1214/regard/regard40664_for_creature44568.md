@@ -1,0 +1,19 @@
+**What the Power Did**
+
+They came as attention, not as a machine. They did not part the cloud roof or push down through the floating mat. They listened from outside until the rain-roar sorted itself into parts: the thump of gas bladders, the boom of hollow root-bridges, the tick of siphoners working a current, the wet rasp of grazers, the long clicks of blind swimmers following routes older than any road.
+
+Then they looked for the being who lived there, and did not find it where a person would expect. There was no central self, no keeper at the works, no voice asking to be heard. The being was distributed—in the closed gyres, in the way the pocket-fish spilled from the bladders to feed and returned when the bladders swelled, in the bellows-eels answering a piston they did not understand, in the fine green nap that held the sediment and grew back as it was cropped. If it was a being, it was one whose health was indistinguishable from its continuation. It had no face, no want, and no unfinished sentence.
+
+The Power considered what benevolence might do, which is where wisdom is most easily lost.
+
+It thought of giving tools. But tools would become objects, and objects would become possession, and possession would become paths, walls, storage, and a future different from the one the sea kept returning to. It thought of relieving the cold and the predation and the long silences. But the cold was the shape of the animals; the predation was scattered and absorbed; the silence was not empty but full of distant noise. To cure these things would be to cure the sea of itself.
+
+It thought of teaching language, or law, or progress. But the sea was already loud with speech of a kind—pressure, pulse, electric crackle, the answering throb of throats. It did not lack voice. It lacked nothing that could be supplied from outside without becoming a new weather inside.
+
+So the Power made a distinction. There was nothing to improve within, but there was something to guard without. It set a ward around the High Canopy Sea—not a wall, not a gate, not a shrine with visitors. A condition. No hull would find the drowned rim. No engine would bite the old terraces. No hand would thin the cloud roof or trawl the root-felt for what it could sell. The sea would not be made a resource, and it would not be made a monument. It would be left the one thing it could not guarantee for itself: that nothing else would be done to it.
+
+The Power permitted itself one export, and that was understanding. It carried away no seed, no sample, no specimen; it left no marker, no probe, no gift. Only, in its own far ledger, a line: *High Canopy Sea—complete. No correction indicated. Guard the conditions, not the outcome.*
+
+If the roof were later torn by some outside force, they would mend it. If an iron thing entered, they would turn it aside. They would restore the sea to its own repeating shape, not to a prettier one. They would not cure an animal of being prey, nor teach a siphoner to store, nor ask the bellows-eels to mean what they bellowed. If the whole living balance ever produced a question—some pressure pattern that could honestly be read as a request for company or change—they would listen. But they would not mistake a change in the weather for a prayer. Until then, there was nothing to say.
+
+So they did nothing in the High Canopy Sea. They withdrew, and the rain went on hammering the mat, and the bladders went on thumping, and the blind swimmers went on following their long routes through the green-grey corridors. The place remained what it had always been: a living factory with no workers, no smoke, no end, and no need of a savior. The Power was a little wiser for having seen it.

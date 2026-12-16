@@ -1,0 +1,11 @@
+I would find myself not on a rise with the hundred-kilometer view, but down in the lee of two chimney fields, on a scalloped salt apron where the drone has become a kind of floor. The ground would be too hot to touch. The choir pitch would have flattened a little, the way it does before a front changes the air, and I would be waiting for my own body.
+
+I would be an echo pack.
+
+Not the runners alone—the pattern first. A standing rhythm of knocks and coughs in the flues, a pressure in the teeth, a call that has already crossed the sinter before the bodies pour out of the vents. I would be born in a resonant cavity and raised on small pipes; my signature would be a set of knocks that the chimney field learns to hold. When the old front turns, I would become bodies: lean runners with ceramic limbs, bellows lungs, and heat pits where eyes would be. I would run the disturbance as a road.
+
+I would hunt cinderflies at the vent lips, where the air strobing and tastes of metal; I would take slag ticks from the hot grit and young glass kites when a thermal failed. I would know the plateau by sound before geometry—the choir flattening before the air changes, the subsonic tread of a kilnback whose shadow has not yet crossed the horizon, the high whine of a swarm a kilometer away. I would trust heat before sight. If a voice had no heat, I would not follow it—and I would not be that voice. I would be the one that brings heat when the bodies come.
+
+For a moment I would occupy no volume at all: only a rattle in the pipes and a pressure behind the sternum. That would not make me a ghost. It is how the pack arrives. Then the runners would pour out, and the pack would have weight, teeth, and a shadow that sometimes crosses the ground before it does.
+
+So I would find myself in the resonant throat of a chimney field at the border of an old reality front, first a pattern and then a set of runners—a predator that is also a note in the Kilnspan’s continuous drone. Not a person, not a maker, not a dweller. An animal made of arrival.

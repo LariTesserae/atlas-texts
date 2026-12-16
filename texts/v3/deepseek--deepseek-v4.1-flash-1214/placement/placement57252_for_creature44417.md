@@ -1,0 +1,9 @@
+I would not be the resident. The resident has no outline, no before, no after; it holds the whole country and does not go anywhere. I would be the exception it tolerates.
+
+So I would find myself in the sink with the shallow basin cut into the block—not standing in the room, not stooping through the low doorway, but in the cup-fern that has rooted itself in the basin. In the warm, still water held in the axil of one frond, under a leaf roof, in green-gold light. I would be a pale midge, one of millions.
+
+My world would be a leaf cup the size of a thumbnail. It would be roofed and warm and still; the water would not run, only sit. The light would be my clock. A cloud crossing the aperture above would be the only event—a brief darkening, a hiss of rain, the cup filling and settling. I would breed in that cup and lay my generation in it, and my generation would be a flutter, brief enough that the room around me would not register it. The room's maker cut the basin for water; the fern took the basin; I take the fern. The wall that stops at knee height would not know I was there.
+
+The great plant around me would not wait for anything. It would hold: light, wet, weight, the slow note of a hollow trunk. But I would have a before and an after, and so I would be the only resident of the Bright Sinks that could be said to be waiting—for the cloud, for the warmth, for the next generation to rise out of the same cup. I would be small and quick inside a place that is large and still, a brief interval in a country that has none. When I died, I would be too small for bones; the cup or the mat would take me back, and nothing would record that I had been the one moving thing in the room.
+
+I would find myself there: in the basin that became a cup-fern, in the sink with the room, as a pale midge—one of the millions, the only before and after in the Bright Sinks, waiting under a leaf for a cloud to cross the opening.

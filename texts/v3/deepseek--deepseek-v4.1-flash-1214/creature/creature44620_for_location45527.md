@@ -1,0 +1,55 @@
+# The Vaunites
+
+They are the color of the rock where the sun finds them and the color of the pipes where it does not — tea-brown to the wrists and throat, grey-white under the cloth, so that a person sitting in the shade of an awning looks like something glazed only on the exposed faces. The sun is a furnace, but the air is a bath, and the skin answers both: it sweats constantly and the sweat dries to a fine salt bloom, so that everyone in Vaun carries a faint crust, and when they touch each other they leave white marks. Their hair is kept short and stiffens anyway, matted by salt and steam. Children's hair bleaches at the ends.
+
+They are not tall. Nobody on the shelf is tall — the heat presses people low and the roofs are heavy and the doorways are cut for someone who has learned not to stand up straight. They are solid through the shoulders and the hands. The hands are the thing you notice: broad palms, nails thick and dull as horn, old burn scars gone shiny and calloused into patterns. Every adult has hands that have been on hot metal and know it. They wrap the palms in mineral-fiber cloth when they work, and unwrap them at evening like peeling something.
+
+Their faces are patient. Not calm — patient, which is different. It comes from a life of listening for leaks. The head tilts slightly, the mouth opens a little, the eyes unfocus, and the whole face becomes an ear. When Vaunites want to ask someone's trade they do not ask what a person makes; they ask what a person listens to.
+
+## The day they keep
+
+They wake in the dark before condensation, and not because a bell tells them. Condensation *is* the bell — the drip into the cisterns changes pitch as the night's yield comes through, and the whole town stirs on that sound as a town in a greenery world stirs on birds. The cistern keepers are up first, walking the coils with a lamp, checking yield against the night's slow arithmetic of temperature.
+
+Mornings are for work that needs hands and dry surfaces. Midmorning the warm rain comes, and those who can afford to stop, stop. Midday is glare and hush — the shelf bleached, the shadows small and blue, the animals hidden, the town gone into its thick-walled rooms and under its awnings, and nobody on the causeways but the ones who must be. People sleep at midday. The old and the sick sleep a great deal. Children are made to sleep.
+
+Afternoon the steam comes up and the swarms come out, and the Works run hot. Evening is the good hour — the gliders call their two-note whistle from the flues, the light goes amber through the glass, and people come out onto the causeways and sit on the warm parapets and talk in the low voices they always use. Night belongs to the pumps and to the eels and to whoever has drawn the watch.
+
+The night watch is the oldest job in Vaun and the most respected. A watcher walks the pipe lines with a metal rod, touching it to joints and putting their ear to the rod, and everything that is wrong in Vaun announces itself first as a sound. Watchers are said to know the town's body by its murmurs. You can tell a Vaunite's household by whether they sleep easily.
+
+## What they eat, and what they can't
+
+There is no green. Everyone in Vaun knows this in their stomach. Their food is the food of the shelving bottom: things that eat the dark, and things that eat the things that eat the dark.
+
+The base is the film — the pale, wet-paper crust that grows in the coolest flumes. It is scraped from channel walls with wooden blades (metal scars the stone and slows the growth) and dried into sheets that taste of nothing much and are eaten out of duty, often soaked or pulped with lye-cured pastes to make it digestible. It is the reason a Vaunite can go a long time without thinking of vegetables and still not die, though its absence shows in teeth and gum and in the bowels, and there are remedies for that which are passed down and mocked by the young.
+
+Everything above the film is meat. Clinker crabs, taken from the settling tanks and boiled in brine; the tank-crab is a managed animal, half stock and half pet, and households keep favorites they don't eat and set apart from the ones they do. Basin eels, long and pale, run through the hot drain channels and are caught in woven traps; eel is the staple flesh, cooked fast and eaten with salt crust and a bitter paste made from boiled midge-mass. Steam moths are netted at the condenser mouths in their white rising clouds at dusk and ground into a meal that is used to thicken and to fry. Flue swifts are not eaten by anyone respectable — they are the town's ears — and kicked nests are a serious offense. Snails are eaten by children, roasted in their translucent shells, and the shells go back into the sinter heaps where they become, eventually, part of the paving.
+
+They drink condensate and only condensate. Fresh water is the one thing the shelf does not give freely; it is caught, coiled, dripped, and counted, and the taste of water is a matter of local pride and local snobbery. Cisterns from two different terraces have different flavors and everyone has opinions. To offer someone a cup of cold condensate is the strongest gesture of welcome Vaun has, and to pour it out is close to obscenity. Brine is for the Works and the pools; a Vaunite child learns the difference in the first year, by the way the cup is held.
+
+## How they speak
+
+Low, always low. The rules of the place are the rules of the throat. Voices are pitched to sit beneath the noise floor of the wet air, and the whole language has flattened into something soft and sibilant with a great deal of breath — consonants that would carry are considered rude in a way nobody has to explain. Where their own tongue fails them they use their hands, because a person can be seen across a wide bare terrace even when they cannot be heard across it, and the causeway gestures of Vaun are understood by traders from the lower settlements and passed along the roads. A raised palm means stop, listen. Two fingers tapped against the wrist means the pressure is wrong. A flat hand drawn sideways across the chest means it is quiet, it's all right, nothing's leaking.
+
+They whistle to the swifts and the swifts whistle back, and both are doing the same job. Maintenance crews go along a manifold listening to the birds, and the crews learned the two-note call as children, in a game, imitating it badly until they got it right. Old watchers claim the birds still go quiet for them and not for the young, and the young say the old watchers went quiet first.
+
+## What they build, and how they live inside it
+
+A Vaunite household is one or two low rooms with walls a half-arm thick, a drip groove cut into the floor, a stone-weighted roof, and a cistern coil beside the door. Furniture is stone and fired clay because nothing else survives the damp; cloth is mineral fiber and there is not much of it. The one soft thing in most houses is a sleeping mat of woven fiber and a hammock for the hot months, slung low where the floor's evaporation cools the air beneath it.
+
+Families are small and close and often out in the open — children are raised along the causeways more than indoors, because indoors in Vaun is where the water collects and where the heat pools, and everyone knows the room that is best in the morning is the worst at night. The oldest lane in town is a raised ridge now, lifted by centuries of mineral, and the oldest houses sit in it up to their windowsills, so that the doors are short and the floors are higher than the streets and the whole quarter looks like it is sinking into the shelf, which, in the mineral sense, it is.
+
+The dead are given to moving water. A body laid in a mineral channel petrifies quickly — the shelf is good at this, it does it to crabs and pipes and abandoned cisterns alike — and after a season what is left is stone in the shape of a person, which is set into a wall or a causeway parapet or the lip of a terrace. Vaunites do not find this grim. They find it correct. Their dead become part of the town's slow building, the way their houses do, and the oldest walls in the center contain a great many people, and the vent steam moves over them and the rain falls on them and occasionally someone touches a hand that was a hand.
+
+## What they are like
+
+They are quiet in a way that is not shyness but discipline, and they are not unfriendly — the quietness makes their company easy, and evening on a causeway with a Vaunite is a long comfortable sitting during which very little is said and much is understood. They are suspicious of hurry. A person in a rush has either heard something wrong or is making a mistake, and either way you watch them.
+
+They are practical to the point of superstition and their superstitions are all the same superstition — do not let water sit still. Still water seals itself and builds and bursts and kills. So they are generous with pipes, generous with information about their pipes, and hoarders of nothing except condensate and the small cool hours. A greedy Vaunite is a Vaunite with a full cistern and a dry neighbor, and everyone knows who they are.
+
+They are also, in a way that surprises visitors, mildly and contentedly bored. Nothing here is dramatic. The landscape has settled into itself, the works hum, the rain comes and stops, the pools breathe, the crabs click in the tank, and the loudest thing that happens in a month may be a dropped wrench. A Vaunite's idea of an event is a stranger from the lower settlements with news and three days to spare. They will feed that stranger eel and cold water and sit with them on the parapet at evening and listen, very carefully, to everything.
+
+## The others
+
+The shelf is not only theirs. They share it with the swifts, who are the ears of the town and who raise their membranous young in the warm manifolds, and who have learned to nest where the crews can hear them. They share it with the tank crabs, who have colonized the settling tanks and become, from the crabs' side, a domestic arrangement; from the Vaunites' side, a larder with opinions. The steam moths breed in the condenser coils in numbers that would be a plague anywhere with plants to ruin, and are netted and eaten and left to breed, and the coils are cleaned on the same schedule as the moth season, which is to say the town's calendar has a moth-month in it.
+
+Salt midges hang silent over the marsh in thin clouds, and nobody hunts them and everybody breathes them. Pipe lizards live in the brick and eat beetles and are tolerated, sometimes welcomed, and the old women of the town feed them and name them and are mocked for it. Glass snails graze the films in the shallows and are, in the plainest sense, the crop. Basin eels slide through the hot drains and are the meat. And in the quiet, under all of it, there is the moving water in the ground, and the Vaunites listen to it as a people listens to a much older relative: without expecting it to say anything new, and with complete attention.

@@ -1,0 +1,17 @@
+I would not arrive. I would knock. Twice, flat-palmed, hard, on the first hollow thing I could reach—and then stand there feeling foolish while the sound went out over the frog chorus and did not come back.
+
+The first self I can imagine here is the lowlander: the dry-shod fool with a bundle of platform planks under one arm, standing on the quaking mat with his arms out while three children lie in the reeds and scream. I would be laughed at, and I would deserve it, and I would hand the planks over at the door as a gift and be told about it for years.
+
+But keep writing and the visitor thins out. The self underneath is shorter than I am, folded a little forward, wet in the hollows of the wrists and ankles, with one ear gone bad and the other doing the work of two. The hands are the size they would need to be: broad in the heel, callused at the thumb-crook, the fingertips worn smooth from reading walls. I would be in the eastern knot, third level, in a low room that has been cut and re-cut out of a fused arm—a room that drowns a hand’s depth in a wet summer, which is why my sleeping platform is lashed high and my chest hangs from a peg. I would be a graft-hand and channel-walker: one of the people who knows the town’s hydrology in the fingers and not in the head.
+
+I would carry the pole for the sedge crews, tapping ahead, reading the answer that comes back through the mat. I would taste the bleed from a fresh cut and know whether the column was healthy that year. I would be called to grafts with the knife shown, and I would score the cut on the forearm of the person who made it—shallow, public, one line in the ledger. My own arm would be a ledger. I would have opinions about whose turn it was with the door-knife, and I would be right, and it would not matter.
+
+I would keep my door-knife on the inner side of the wall and my mouth shut during the boil, wet hemp over my face, eyes on shoulders. I would talk with my hands across the well between columns, and sign the things that have never been shouted. I would be loud in the ordinary way and quiet in the way that means somebody is hunting, or dying, or the frogs have noticed something first. I would sleep in the noise and wake if it stopped.
+
+And because my room would be nearest the low gate, I would be the one who woke when the floor went cold—the one who opened the gate in the dark and then went up and down the ladders carrying other people’s mothers’ chests. That is the sentence I would want said of me: she would come for your mother’s chest in the night, without being called, and get it up the ladder alone.
+
+I would fear fire first, and stillness second, and the dry year most of all—the year the heave does not come, the moss cracks, the channels run thin, and the midges arrive without the frogs behind them. I would not fear the heave. I would teach my children to be glad of the root that comes through the floor, because a root that must be trained, diverted, grafted, and given back is a sign the vessel is still growing.
+
+When I died they would lay me in a quiet arm and graft the mouth of it over, and the cut would be shown and scored, and for one season there would be a rounded place in a wall that gave somebody a memory-ache when they brushed it in the dark. After a decade I would be the thickness of that column, and some child would sleep against me and argue about whose turn it was with the door-knife.
+
+I would be a hand. That is their word for both a person and the thing a person is for. The reed has hands. I would be one of them.

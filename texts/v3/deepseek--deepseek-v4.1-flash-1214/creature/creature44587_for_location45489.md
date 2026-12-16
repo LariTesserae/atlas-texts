@@ -1,0 +1,61 @@
+## The Bodies
+
+They smell of warm metal and wet earth and the vinegar-brine of the quiet, and under that, faintly, of the same sweet-sour green that the walls give off — because the walls are in them. They breathe the vault's breath and eat what the vault grows and drink what its ceiling sweats, and the exchange has gone on long enough that the line between resident and residence is mostly a matter of opinion.
+
+A person of the warren is short and dense and slightly hunched, the spine curved to the shape of two hundred years of low ceilings. Their eyes are large and slow to shut, and the pupils dilate on a delay, so that they blink at their own lamps like animals startled by a bright moon. They have a greenish cast in the hollow of the throat and along the inner arm where the light hits them last — a commensal lichen that grows on the young and is scrubbed away, with the quiet, or with the wash, as the years go by; the old people are nearly unmarked and look peeled, like something the vault has finished preparing. Their hair is thin and held back in oiled cloths. Their nails are wrecked. Their teeth are brown at the root and gray at the crown, and no one remarks on it.
+
+Everyone coughs. There is a particular cough the vault gives — a wet, spacing cough that comes up from years of breathing the world's spores and going back down a decade later, when something in the chest decides to fruit. The people call it the green wages. It is not a death sentence and it is not a cold; it is a subscription, and they pay it in the end.
+
+They hear the engines the way mainlanders hear their own pulse. A person can tell you, without looking up from the loom, that the vent-air will surge in about a quarter of a breath, that the number-two turbine is running rough, that the deep is hotter this season than last. There are old people who are never wrong about the wash and are consulted like weather. And they have ears for the inside of the sound, too — for the beetle-chorus shifting in a room three hollows away, for the door that closes in the far dark and is not necessarily a door. They do not go quiet when they hear that. They simply all continue what they are doing, with a little more attention in it.
+
+## The Work
+
+Nobody here has a trade that isn't two trades. The crafts-master is also a gardener; the gardener is also a mechanic; the filter-kind who fit the face-cloths also read the air and decide who goes indoors and who does not.
+
+The path-cutters are the closest thing to a priesthood, though they would laugh at the word and spit their brine and say they only sweep. They walk the lanes with a brush and a jug and a curved blade, dressed in wraps soaked in the quiet, so that their hands are always the color of old rope. They cut the growth back from the walking-lanes and paint the edges with brine and mark the line with their own feet. It is filthy work, low work, and the warren cannot survive an hour without it. Cutters carry the smell of the quiet into a room and the room relaxes.
+
+The quiet-brewers work below, in the engine-warmth, in a hall of clay jars that steams and ticks and has a permanent yellow haze in it. The formula is held close, passed person to person, never written. Brewers drink a little, at the end of a shift, to scour themselves; they go sharp and lucid and hard-eyed, and they do not age so much as they thin.
+
+The wire-kind grow their cloth instead of weaving it — a fibrous root laid across frames in the damp halls, harvested in sheets, washed in the wash, and set out to dry in the vent-air. The lamp-chargers walk the copper runs with coil-packs on their backs and return with something like a glow in their teeth for a day. The scrapers clear the vine from the blade-housings, red-eyed from the steam. The tray-kind grow the meat that is not meat in warm shallow trays — a mushroom of a mindless cousin, certified safe, and the tray-kind are fat and healthy and a scandal. The shift-singers set the beetles' rhythm at change-over, throat-first, song against chorus, each one the master of one hour. And at the crossroads, in the low orange of a hung lamp, the sellers call out what they have: cloth, jars, lamps, the quiet, the meat-not-meat, a rumor about the gutter, a daughter who can predict the surge.
+
+## The Argument
+
+They argue about the plants the way a village argues about the river.
+
+The cutters say: growth is the enemy, growth is a flood, growth is a thing that will climb down our throats if we blink. They want ledgers, cuts, brine poured like water, the deep scrubbed bare. The listeners say: the growth is the body, and you do not amputate a body; you feed it, prune it, learn its season, ask it what it wants. The listeners are a guild of low rank and immense weight. They sit in the ceiling-hollows with the fruiting bodies pulsing softly against their cheekbones, and they come away with pronouncements — useful sometimes, meaningless sometimes, occasion­ally so true that the cutters go quiet for a week. They have a phrase for what they do: *reading the breath*.
+
+And then there are the few, mostly old, mostly quiet, who say the third thing: the plants are already thinking, and they are thinking *about us*, and we should find out what they intend and be careful what we promise them.
+
+The third party is not a party; it is a suspicion. It lives in a wall-pattern up near the platform — a slow strobing in a lichen-crust that everyone agrees is not random and not clearly alive — and there is one woman, half-blind, who claims to have transcribed it as a sentence and refuses to translate it. She keeps it in her head. People visit her to ask and she tells them the same thing every time: *not yet, not yet*. The warren has learned to live with a word in a woman's head.
+
+## The Sound They Make with Themselves
+
+They sing constantly, because the beetle-chorus must be answered or it eats the mind. Walking-songs for the wet stone, set to the length of a clear lane. Work-songs that are really timetables. A lullaby that is nothing but prohibitions, chanted to children: *don't take the cap, don't sleep in the hollow, don't walk past the lamp in the dark.* A counting-song that remembers how many turns the engines have taken, because nobody writes it down and the singers' hips keep the number.
+
+Their proverb is one line: *the quiet is a promise, not a cleanliness.* Nothing here is clean and nobody is trying; what they want is clarity — the cut edge, the open lane, the unclouded eye, the air without a lie in it.
+
+And they have the wash for a festival, and the wash for a quarantine, which are the same thing. When the vents surge, the corridors empty and the shutters come down over the hollows and the lamps bank to embers and everyone breathes through their filters. The filter-kind walk the halls with a clay bell, and the bell sound means *the air is still bad*. Then the surge passes and the bell falls silent and the shutters lift, and for one hour the air is clear of spores and the whole warren breathes without its filter-cloth for the first time in a cycle and coughs and laughs and weeps a little, and that hour is the closest thing to a sacrament they have. Then the children are sent out with the jugs and the adults with the brushes, and the paths are cut again in a long, sweaty, singing line, and the warren becomes walkable for another season.
+
+## The Young and the Dead
+
+A newborn is held up to the vent-air, and the midwife watches. If the child does not cough, the child is watched. Some of them grow up with their heads tilted at the ceiling-hollows, listening, and it is known that those children either become listeners or are found sprouting, and no one says which is more likely. They play in the condensate-gutter, which runs loud and fast with beetles and the overflow of the upper halls, and the adults tell them about the leeches. There are no eels, as the saying goes, but there are things that might as well be. The children's game is *clear path*: one child stands with arms out and the other has to cross the floor without stepping on the mat. They are very good at it. They are better at it than the adults, and it is a little unsettling.
+
+The dead are not buried, because buried things sprout. Most are *given*: wrapped in cloth soaked in the quiet, carried down toward the edge of the deep, and set into the root-lattice, where the growth takes them slowly and deliberately, weeks instead of hours, and the family comes and sits with the body and watches it become substrate. The vault vouches for them that way.
+
+But the ones who die in the hollows with spores in the chest cannot be given. The vent-tenders take those down to the hot places, and they are called *the found*, and the children are told that the deep keeps them. It is a lie told gently. Everyone knows the deep keeps what it is given.
+
+## The Gate, and the Unnamed
+
+At the top, the shaft-mouth, the lift-line gone to root and rusted rail and swallowed cable, there is a guild that has its own knives and its own opinions about who gets to leave. What comes down the shaft is metal, salt, filaments, seeds, paper. What goes up is cloth, quiet, lamps, hives. People go up rarely, and they do not come back, and they are *un-sung*: no one sings of them afterward, because the songs are for the ones who stay, and singing an up-goer might hold them at the mouth where their faces would be known.
+
+The rest of the inhabitants are not counted. There are the moths that feed on the glowing spores and glow themselves, their wings tearing the air like dry paper. There are beetles that live in the vent-air and are carried end to end like seed. There are the biting flies that breed in the beads of condensation and swarm in the lamp-glow. And there are the soft slow things in the walls with too many limbs and no taxonomy at all, because the warren has decided not to give them a name — naming is a kind of claim, and they have had enough claims made on them. They are called *the others*, or *the neighbors*, and their sounds are catalogued by feel: the wet clicking, the low moan, the door closing in a far room.
+
+## What the Vault Is Doing with Them
+
+Here is what the listeners say when they are being honest, which is not often and never loudly.
+
+The warren is a body. The engines are its heart. The vents are its breath. The wash is its pulse. The condensate-gutter is its one long vein, running the whole length of it, loud and fast, and it is venous, and it goes downward, toward the heart. The path-cutters are the body's ability to walk its own hallways; the quiet-brewers are its ability to sneeze; the singers keep its heartbeat counted; the filter-kind are the throat that does not swallow; the tray-kind are the second stomach; the given are how it digests its dead. And the listeners, sitting in the hollows with their cheeks against the pulsing caps, are the part of it that is trying to think.
+
+The people do not like this and have not stopped knowing it. It is why they argue about the plants the way a village argues about the river — because the river is not a neighbor and not an enemy and there is no word in their language for what it is. It is why the paths are kept clear without anyone being able to finish the sentence of who the paths are for. It is why the name of the place, *Second Bloom*, is spoken carefully and mostly by listeners, and never by children.
+
+The vault is warm and damp and loud and patient, and it has been alive a long time, and it has opinions about what it wants to be. The growth thins and brightens as it climbs toward the shaft-mouth; it presses upward, delicately, at the edges of the guild's knives. The bloom is coming the way a season is coming, slowly, not as an attack. The few hundred souls in the hollows are not a population. They are a thought — the vault's opinion about itself, held in a few hundred warm, coughing, brine-handed bodies, most of whom are only trying to get the paths cut before the next surge and the beetles and the door in the far dark that is not necessarily a door.

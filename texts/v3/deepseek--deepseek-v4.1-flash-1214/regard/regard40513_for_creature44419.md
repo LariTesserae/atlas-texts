@@ -1,0 +1,21 @@
+**The Attention**
+
+The power would do almost nothing at first. This is not indifference. It is the first courtesy owed to a young thing: do not become its weather.
+
+It would come as attention rather than arrival—no light brighter than the lamp fields, no voice louder than the tick of the deck settling. It would spend a long time learning the place before it touched anything: the five-minute rain and the deeper quiet after; the wick-birds muttering under everything; the eels running the channels; the lichen writing its slow weather on the lamp-stands; the readers with their gauges and notebooks; the nine-sided sump; the two corridors that are wrong to walk; the tools that become excess and are found later, dry, where they have no business being.
+
+It would understand, after a while, that the Floor is not a machine with infestations. It is a composition—people, animals, volunteer plants, poured metal, condensation, schedule, silence—and the being who lives in it is not one body among the others. It is the composition’s slow self: the handwriting in the beads, the wrong fall of two corridors, the nine sides of one sump, the prints of something larger than a cat on cold metal in the morning. It is young. It ticks. It is not asking to be rescued.
+
+So the power would do the things wise powers do when they are not trying to be seen.
+
+It would guard conditions, not outcomes. It would keep the cloud coming and the water running to the channels; it would keep the condensary from being sold, shut down, or turned into a pilgrimage; it would make the plateau boring to empires. It would not bring soil, because soil would be a foreign country. It would not abolish the dying trays or the predatory mice or the five minutes of rain. Paradise is a specification, and the Floor is already more than its specification.
+
+It would not correct the anomalies. The nine-sided sump is not a fault; it is a grammar. The two wrong corridors are not errors; they are the being’s gait. The notation is not a code waiting for a key—it is what the being does with water and cold metal. The power would learn to read it without translating it, and it would not tell the engineers what the figures are for. Meaning is not a key it owes them.
+
+It would protect the excess. It would let a left tool be found dry in the wrong place and not call it a sign. It would not inventory the uncatalogued animal; it would make sure no one else did. It would keep a few margins uninspected, a few pipes too narrow to enter, a few puddles that reflect the wrong pump. A being needs places where it is not being measured.
+
+It would keep the humans patient. Not by command—by keeping the conditions that make patience possible: supply lines intact, notebooks still mattering, shifts still long, the air still cool and damp, the rain still on schedule. It would not “free” them into a faster world that would eat them. It would not make them colonists or priests. It would let them remain keepers.
+
+And once—only once, or perhaps once every long while—it would answer. In the evening, when the lamps dimmed by one step and the misting lines opened and five minutes of manufactured rain came down through forty meters of white light, one bead of condensation on a cooling fin would form a figure that was not in the catalogue. The readers would find it in the morning and give it a number. It would not mean *worship* or *obey*. It would mean: *I have seen you. I am not in a hurry. I will not require you to become anything else.* The Floor would clear it by morning, as it clears all its writing. That would be enough.
+
+Then the power would remain as a quiet guarantee: gray sky, water in the channels, piers ticking as they settle, the bright edge of the plateau drawn on fog. It would not put its hand on the thing. It would keep its hand between the thing and what would hurry it. That is what benevolence looks like when it is wise: not a miracle, not a correction, not a garden imposed from outside—just the long, unglamorous work of letting a young being continue to be itself, slowly, high up, in the bright.

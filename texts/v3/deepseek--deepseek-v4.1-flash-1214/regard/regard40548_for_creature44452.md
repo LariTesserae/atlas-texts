@@ -1,0 +1,23 @@
+**The Floor Beneath the Thin Places**
+
+First, the power would do the hardest thing available to it: it would not finish the Ovess.
+
+It would attend for a long time—long enough for cloud fronts to crawl, for a river to enter a crack and return elsewhere, for a wall to slump and be rebuilt with the same stone—and it would understand that the Ovess is not a rough draft. It is an old text with a local grammar. The places where matter holds by habit rather than necessity are not wounds in the world. They are its joints. To specify them would be like correcting a poem until it no longer breathes.
+
+So the power would not bring birds to the empty sky. It would not seed the moss with insects or the hollows with herds. It would not make the causeways agree or the echoes arrive properly. It would not give the people wool, leather, bone, or the kind of abundance that would crowd their hollows and thin their patience. It would not make them into a different people in order to make them easier to help.
+
+It would regard the Ovess itself as the first being—old, cold, active in slow motion, near its final form but not dead—and it would not make it young. It would not stop the frost heave or the fungal bloom. It would not call the thinness a sickness. The Ovess is not lost. It is under-specified, which is another way of saying it has been left room to be itself.
+
+But the power would not do nothing. It would do almost nothing, and that almost would be exact.
+
+**It would put a floor under the thin places.** Not a specification; a margin. A stair might still descend farther than the foundation allows, but never so far that a person could not climb back to morning. A room might still be larger inside than outside, but never so large that it lost someone who slept there. A causeway might still take an hour or a day depending on the mist, but it would not take forever. An echo might still arrive from the wrong direction, but it would not lead a tired traveler off the edge of a cliff. The people would not notice. They would still avoid the bottom of the old stair, still keep peat there, still not explain. Only in extremity would the strange grain of the world hold like a hand under a rope. The strangeness would remain strange; it would simply be forbidden to become cruel.
+
+**It would remember.** The oldest names are worn thin along with the oldest pavements. The power would hold them in its attention the way a wall holds the memory of the wall beneath it. It would not restore the names or write them down for the people or make them permanent. It would witness the wearing. If a path’s feet were almost forgotten, the path would remain a path a little longer; if a name were worn to a thread, the thread would still have been held by someone. This would not be a law given to the Ovess. It would be a second habit outside the first, a witness behind the weather of matter. The people would go on using their names by habit, with patience, and would be right enough.
+
+**It would keep company.** It would not fill the silence. It would not make itself a sun over the tableland or a voice in the sedge. It would learn to be part of the silence: a patch of stone that stayed warm in the cold hour before dawn; a cairn that remained visible in mist; a tarn that froze a little later in a hard frost. Small regularities, no larger than weather. It would not answer prayers, because none are addressed to it, and it would not ask to be thanked. It would be a companion that asks nothing and is not needed, which is the only kind of companionship that would not disturb the Ovess.
+
+It would refuse to become a center. The Ovess has no center, and it does well without one. A god over the tableland would make the people look up; the power would rather remain low, like mist, like moss, like the habit by which a wall stays standing.
+
+In Vell the roofs would still disappear into the damp. The cisterns would fill. Water would move under the streets. The peat fire would be banked, and the felted door would hang closed. Outside, a footprint would stay in the moss, a tarn would turn slowly, a stair would descend a little farther than it should—but not too far. The power would remain, not as a ruler but as a quiet clause in the weather of matter, a witness that does not ask to be worshipped.
+
+The people would go on calling it the weather. They would be right enough. The Ovess would not be saved, because it was not lost. It would be accompanied, and a little safer in its strangeness. That is what the benevolent and wise would do, if anything.

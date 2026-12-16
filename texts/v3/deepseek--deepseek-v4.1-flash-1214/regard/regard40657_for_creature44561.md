@@ -1,0 +1,19 @@
+## What the Kind Power Did
+
+They did not descend. Descent would have been a kind of weather, and they had learned to be careful with weather.
+
+They let their attention settle over the plateau the way condensation settles on stone—thin, gradual, without announcement—and they waited through many thermal tides. At first they looked for the shape they expected to find: a keeper, a face, a cry. There was no face. There was no cry. There was a vent breathing steam, a cloud thickening above it, a narrow rain waking a seep, a film blooming rust-red, a string of plated grazers bending toward the warmth, a burrower turning under ash, a stalker shifting at the wet edge. And beneath all of that, the being they had come to see: not a single body but a slow animal of process, whose heartbeat was the thermal tide and whose tissue was weather and appetite and chemistry. Vent to cloud, cloud to rain, rain to seep, seep to bloom, bloom to grazer, grazer to ash, ash to vent again. It had no skull to address. It spoke in steam and sediment, and what it said was: *let the tide run.*
+
+The power looked for an emergency and did not find one. They found death, but no waste. Lean ground, but not poverty. A dark that was warm and close and held breath, not a darkness that wanted light. Predation that was economics rather than cruelty. Quiet that was full of small ongoing business. They understood that to call these things lacks would be to arrive already deaf.
+
+They considered their kindnesses and found them dangerous. To open the cloud would be to bring a sun the mats and films had never learned, to bake the seeps, blind the heat-sense, and turn a patient economy into a scramble. To seed trees or grass would shade the steam and crack the basalt with roots and make a green commons where none was wanted. To build a roof would be to demand walls; to lay a road would be to demand travel; to give a tool would be to invent a need for hands. To appoint a keeper would be to begin the long argument that ends in an owner. Even to make a day there would have been to cut the tide into a clock and tell every living thing it was late.
+
+So they did not build, teach, open, seed, appoint, or take. They left no stone and no proof. They did not make themselves known to the grazers, who would not have known what to do with a revelation, and they did not ask the being to speak in a language it did not have.
+
+What they did was smaller and harder. They kept watch. Not as owners keep a thing, but as a guest keeps faith with a house that is alive. They took a duty of care without making a claim. If harm came from outside—a drill, a furnace, a hunger to turn the plateau into proof or profit or a monument to someone else’s wisdom—they would interpose gently, the way the cloud deck swallowed wind: no fortress, only a refusal. They would not cage the place or advertise its sanctity. They would keep its name off the maps that lead to desire.
+
+And if some true emergency came—if a vent failed, a seep sealed, the foundry’s couplings slipped so that the tide could no longer turn—they would not remake the Hushworks. They would look for the smallest place a hand could steady, and they would act only in the plateau’s own grammar: a crack warmed, a rain delayed, a plume turned, a mineral breath given back. Enough to let the tide resume. Then they would withdraw.
+
+They left one thing only: attention. It does not alter the rain. It does not warm the vent. It is simply there, like a hand that never touches.
+
+Sometimes a pool film ripples when there is no wind. It may be only tremor remembered. But if it is the power, they are not announcing rescue. They are saying: *Run your tide. I am here, and I have not mistaken quiet for an empty room.*

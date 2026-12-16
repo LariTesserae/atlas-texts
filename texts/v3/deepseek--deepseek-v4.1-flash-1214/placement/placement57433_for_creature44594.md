@@ -1,0 +1,17 @@
+**The Second of a Pair**
+
+I would begin on the rim, because that is where you see the whole Cut at once: the stair of pale benches, the scaffolds like bones, the lamps in the galleries beginning to glow. But the rim is for air and for gathering scrub. It is not where the town lives. I would go down.
+
+Not into the galleries. I would like the dark there, the clay lamps, the bats at dusk, but the galleries are untested rock and everyone knows the rule whose reason is fear. No living there. I would keep to the open benches, where the stone is raw and the air smells of wet mineral.
+
+I would find myself on the newest bench at the northern end, at the chalked line where the first house will go. The floor is clean there and the faces are fresh, still showing the bite of the wooden wedges. Nothing is built over anything yet. It is the place most honestly itself: not finished, already occupied by work. I would be there in the morning wet, carrying a clay flask of water up from the cistern, my shoulders beaded with condensation, the bound river cobble at my belt.
+
+Who would I be? Not Sall, though I would watch her pass with the tally-staff and try to hear what she hears. Not Ives, though I would clear my own bit of gutter and be afraid of his mild fine. I would be a young person on the edge of a trade—old enough to be useful, young enough that my first house is still a chalk line. I would run messages between benches, roll rubble downhill, build small sharp walls in the crevices and be praised for leaving them unrounded. I would know the first rule before I knew the notches on the staff.
+
+But what I would be becoming is the second of a pair. No one cuts alone. I would be paired with an older cousin who has cut on the old benches and is patient with my listening. She drives the wedge; I hold it steady and watch the seam. I am learning to see the crack coming—the first hair of light, the shift in the dust, the little sigh the face makes. My hand would rest on the wedge while her bound cobble rises and falls. The ticking would go on, soft and irregular, and I would hear when it went wrong before I could say why. When the stone gives, I would call it, and we would lay the block down, and Sall would set her staff to it and make another notch.
+
+I would not be the travertine. That is the wall’s own work, the one thing always adding, and I would step around it as quietly as anyone. But I would be near it often, because the seeps are near the new cuts, and I would watch the pale ribs grow where the water crosses the face and understand that the Cut is accreting as well as subtracting.
+
+In the afternoon, when the rain sheet crossed the plateau, I would stand under a spout and watch the water find its channels, and then I would go back to the face. In the evening I would climb to a house that is half quarry wall and half carpentry, and someone’s goat would walk on the terrace above my head, and I would hear its feet through the planks and count them as company.
+
+So: on the newest bench, at the chalked line, the listener of a pair not quite made. I would be provisional and dense and occupied, like the town. I would leave the edges sharp, because the edge is where the stone shows what it is, and I am not finished either.

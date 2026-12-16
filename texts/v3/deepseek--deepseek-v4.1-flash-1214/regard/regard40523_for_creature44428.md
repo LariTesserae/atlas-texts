@@ -1,0 +1,21 @@
+## The Power at the Sere Crown
+
+The Power did not arrive as weather. It arrived as attention: a stillness in the thin air, a pause in the dust’s deciding. It stood over the plateau and did not see a ruined world. It saw a finished one. That was the first thing wisdom required.
+
+It considered the obvious gifts. Rain. Wells. Green. Warmth enough to make a home. Repair for the dead Rings. A road, so the distance could be crossed. It considered each and put it down. Rain would turn intervals into floods. A well would gather life around one point until the point became a wound. Green would be a foreign language spoken too loudly. A repaired Ring is a hearth; a road is a promise that permanence can be kept. The Sere Crown does not keep promises. It keeps lee, crack, pulse, warmth, vanish.
+
+So the Power did not improve it.
+
+It did something harder. It learned the place’s grammar. It watched the lichens sign the north faces of stones. It watched wire grass hold a seam through a long dry interval. It smelled the camphor cushion and understood that a boundary can also be a hostel. It counted beetles as local events. It followed the skink’s short dashes and the runner’s tracks until the next stir filled them. It attended to the microbial majority—the true population—and saw that the visible ecology was only their edge. It listened to the live Rings hum below hearing and felt the warmth in the cold.
+
+Then it attended to the being who lived there. The runner, the long-legged one, was not a petitioner. It did not ask for rain or company or a softer country. It asked nothing. It lived by intervals: grass, cushion, lee, warmth, tracks that vanished. The Power did not decide that the runner should be happy in the way a visitor understands happiness. It decided that the runner should remain a runner.
+
+Therefore the Power’s work was mostly a keeping-away. It would guard the conditions that made the Sere Crown possible: the dryness, the distance, the silence, the thin air, the long horizon, the dust’s freedom to move. It would keep the place from being made into a destination. It would turn aside the mining fleet, the terraformer, the pilgrim who wanted a miracle, the scholar who wanted to wake every dead Ring into a city. It would not build a wall. A wall is a monument and a door. It would make the Crown uninteresting to those who would use it and unhurried for those who would attend it. It would keep the maps incomplete and the roads unbuilt.
+
+It would leave the Rings as they are. Live ones would hum and warm and comb the dust into spirals; dead ones would go on giving shade to skinks and shelter to beetles. The Power would not repair the broken ones, because a broken Ring is already a kind of home. It would not wake the dead ones, because a lit Ring is a hearth, and too many hearths make a town.
+
+For the runner it would do only what mercy could do without becoming a system. It would not feed it, or fence it, or teach it to expect. But in a killing storm, perhaps, it would add a hand’s breadth of lee—a pause in the wind, a half-degree of warmth, a shadow that came at the right hour. Not enough to change the ecology. Enough to say: this one life is not merely an interval. Then it would withdraw. The runner would not know. It might feel the storm miss by a little, or the cold ease, and go on. That is the shape of benevolence here: not to make the desert bloom, but to keep the desert from being asked to.
+
+The Power would keep a record, but no marker. It would remember the runner’s tracks longer than the dust does. It would remember the lichen’s slow signature and the microbial patience and the way the horizon lies hundreds of kilometers away and finds only more distance. It would set no shrine, no name, no permanent route. It would return sometimes, at the speed of stone, to check that the Crown was still finished and the weather still young and the dust still deciding where to be.
+
+And if it did anything at all, it did this: it refused to confuse love with improvement. It let the Sere Crown remain the Sere Crown—a high, dry, quiet country where life lives in the lee, roots in the crack, waits for the pulse, follows the warmth, and leaves no permanent route. It protected the interval. It did not fill it.

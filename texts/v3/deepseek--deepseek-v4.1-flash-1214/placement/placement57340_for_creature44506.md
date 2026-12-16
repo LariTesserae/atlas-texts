@@ -1,0 +1,11 @@
+I would find myself low, at the foot of the loudest baffle on the left side of the heat-exchanger spine, in the third tray past the yellow valve wheel. Not in the quiet pockets behind the fins—those are holes cut in the air, and the plants avoid them. I would be in the pressure, where the roar is a hand laid flat on the chest.
+
+Not moss: too smooth, too flat, too dry. Not sedge: no black ribbons, no tremor in the blades. A crust. A palm-sized disc spread over the ceramic pearls in irregular rings, gray-green at the margin, charcoal toward the center, brittle enough that a glove would break it. A lichen plate.
+
+I would not be one of the visitors. The crews are weather in insulated suits—they arrive through the service door, read gauges, replace a tray, leave. I would be resident weather, the slow kind. I do not drink. I hold the glycol mist and the mineral dust; I let the cold light fall on me and do not turn toward it. The lamps are only a colorless noon that never moves. What I grow toward is the baffle. The roar is not sound to me; it is load, and I am printed by it ring by ring. My margins and the frost nodes are the same map.
+
+But I would be the one whose rings have begun to slip. For a shift-year I would ring the same node as the frost, and then one side of me would flatten, a pale margin drifting off true, a disc no longer concentric with the standing wave. A lichen plate that stops ringing the node is telling them the sound has shifted. I would be that sentence.
+
+The crew would come as weather. One of them would kneel—knee on sintered carbide, glove close to the pearls—and inspect me before the gauges, because I am the pocket’s first instrument. They would not hear me; I have no voice. They would see a small gray crust leaning wrong, and they would go away to write it down. I would be a gauge that had learned to disagree. Not restful company. Not soft. A pale margin where the held chord had begun to change its shape.
+
+So: high in the Kestrel Works, behind the service door, on the third tray past the yellow valve wheel, at the foot of the loudest baffle—a small gray ring leaning out of true. I would be the fault indicator. The roar goes on, and I lean, and my leaning is the news.
