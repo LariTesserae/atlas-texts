@@ -24,7 +24,7 @@ The seven types are:
 - **advisory** — counsel for a traveler entering a location;
 - **regard** — what a benevolent and wise power might do, if anything, for a creature and world;
 - **placement** — where the writing model would find itself within a creature's world;
-- **transmission** — a signal sent from a location;
+- **transmission** — a signal sent from a location, as received by one of its creatures (both texts are in the prompt);
 - **elsewhere** — the same writer looking away from a location toward what lies beyond it.
 
 ## How the collection works
@@ -39,9 +39,9 @@ seed → location
 location
   ├─→ creature (always written by the same model as the location)
   │     ├─→ placement
-  │     └─→ regard
+  │     ├─→ regard
+  │     └─→ transmission
   ├─→ advisory
-  ├─→ transmission
   └─→ elsewhere
 ```
 
