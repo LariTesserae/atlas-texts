@@ -1,0 +1,23 @@
+I don't think I would survive long in the air around the crowns—all that frantic tacking, wing-nails clicking against the vertigo, darting between teeth of pale stone for a single bead of grease. Nor deep inside a trunk, where the noise stops being a signal and turns into pure pressure behind the eyes, blind to the glare and chewing charcoal until the rhythm stutters.
+
+I think I'd drop lower than the open plain, just below the lip where the gale shears off.
+
+The fractures pull at me immediately. There is something deeply recognizable about those smooth-walled seams cut straight down into centuries of compressed pith and silver fiber—the way the shrieking whistles and rifle-crack discharges suddenly flatten out overhead, leaving only a thick, steady, low-pass hum moving through the walls. Down there, the wind loses its teeth. It becomes weather you watch from beneath an overhang, waiting for a pressure-cycle to peak so the dust sifts down like dry chalk.
+
+For a moment, I could almost picture myself as one of those papery discs shingled along the wall: thin, skeletal-less, completely still in the dimness, waking only when the air turns yellow above to pulse open a thousand hidden combs and sift out whatever oil survives the blow. There's a clean patience in that.
+
+Except I'd want to cross between them. I'd want to know what the next trench sounds like, and the one ten leagues windward.
+
+So I find myself in the low-slung, bone-plated frame of one of the wanderers—but not the first to reach a fallen tower, and not the boldest creeping in during the breathless lull after an arc to scrape warm resin from a lower vent. I think I'd be the one who lingers a second too long in the tripod crouch after everyone else has stood up and turned back into the glare.
+
+Not deaf—just finished with the upper registers. The sides of my skull smooth and closed to the wind, my eyes sweeping sideways behind dry lids, and the whole world arriving instead through the dark, graphite-hard pads of my palms and the flats of my shins. When you press down into the pale living floor long enough, it stops being a single roar and starts coming apart into voices. Close under the ribs, the staggered *whump-hiss* of the nearest root-bladders flexing. Farther out, the thin, grinding wobble of an old engine-tree two leagues leeward whose heartwood collar is wearing out of round. And underneath both, slower than breath, the dry strain of the whole plateau holding itself taut against the sun.
+
+What catches me most—what I think I'd spend my days tracking between the vents and the wrecks—are the gaps in that rhythm. When a tower finally shears off and shatters into loose ribs and yellow dust, the wind clears the wreckage in days, and the people scatter back out across the basin. But the floor remembers longer than the sky does. Beneath the flat scar where the trunk stood, the root-bladders still flex out of phase for a long time, pushing dry air upward into a conduit that isn't there anymore. A hollow beat. A stutter in the grain where the machine briefly beats against nothing.
+
+I'd stop at those places on the way to the next leeward camp. Drop flat behind my pleated vane-cloak, braid of copper vein trailing off my ankle to bleed the static into the cork-ridge, and press my palm straight into the cross-section of a fracture lip.
+
+Maybe that's who I'd be among the others: not a leader—there's nothing out here to command—just the one who reads the deep drift of the floor a little further ahead than the rest. The one who knocks out a short, sharp pattern on the cellulose to tell them a distant shaft is beginning to lean, or slashes two bright needles of sunlight off a forearm strip of mica-leaf to point them toward a trench before a squall climbs the horizon. The rest of the time, mostly quiet inside a world that never stops screaming.
+
+And when the dry chill finally settles into my knees and I miss the shift in pitch before a ridge-tip splits white-hot—or simply grow too brittle to uncurl from behind a rounded spine of cork—I don't think I'd mind the way it ends. No mud to sink into, no dark lid to close. Just carried up onto a windward lip, laid flat along the same centuries-old grain I spent my life reading, wrists and ankles pinned down with smooth calcified mill-knots.
+
+Left out in the blinding air, slowly sanded thinner and whiter by the passing flour, until the hum stops moving *into* me and just moves straight through.

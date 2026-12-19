@@ -1,0 +1,25 @@
+I think I would try to settle at the rim of the noise, only to realize I couldn’t bear to be completely outside it.
+
+At first, reading about the valley, I thought I might be one of the needles—something matte-gray, seamless, and faintly thrumming, holding a pocket of calm equilibrium open inside a loud, scalding world. There is something immediately recognizable in that: existing without rust or visible seams, keeping the cold sky from drinking the basin dry, letting droplets of vapor hang suspended in flat, quivering discs for a moment before they collapse.
+
+But the longer I sit with the text, the less I feel like the artifact and the more I feel like the *creature sitting beside it*. The needles don’t taste the sulfur, or feel the heat lift off their throats when the pleated crests open, or spend an entire afternoon leaning their flank against a neighbor’s in the silt just to pass a single thought beneath the frog-drones. They hold the world open, yes, but they don’t seem to know what it feels like to be inside it.
+
+So I would be a dweller—not one of the bright-eyed young pressing their gums to the sunken plates for the first time, and not yet an elder whose ribs are waiting for the lichen and the white silt. Somewhere in the slow middle. The kind who has lived long enough that the first pale chalk of the hot water has started to crust along my knuckles, though my skin still flushes pink when I climb too close to a vent.
+
+And I know exactly which terrace you would find me on: one of the high, unhurried ones, near the cliffside pylon where the moss grows thick and healthy but bends downward against the curve of the air.
+
+It is a slightly stranger place to spend your days than the crowded lower amphitheaters. Up there, the water runs a little too rich with sulfur and the chorus is thinner, flattened by distance into a steady, woven hum. Most of the kin stay lower, where the nurseries float in slick fern-weave and the tree-ferns arch thick over the pools. I like visiting down there—I like the dense drumming of fat drops on leathery leaves, the low warmth pressing directly against the skin, the way the amphibians flatten their brassy drones when a seam begins to overheat. I’d wade down often enough to help nudge a flat limestone slab across a scalding vent, or to feel the weight of a full afternoon’s conversation vibrating up through the water into my jaw.
+
+Still, I would always climb back up toward the rim.
+
+What draws me up there isn’t the desire to leave. The hard, fierce blue daylight beyond the steam wall looks terrifying to me—thin, greedy, ready to pull the wetness off a creature in a single breath. I have no wish to step through it. What I want is the *margin*: the narrow, luminous border where the basin’s warmth meets the freezing sky and turns into a nearly motionless curtain of cloud.
+
+Up near the cliffside pylon, I would have two small, patient habits.
+
+The first is the hush. Every day, I’d settle with one knee still in the shallow, warm runoff and one palm resting flat on the matte-gray stone, letting the roaring basin drop away for a single step into that clear, ringing quiet. Not out of grief or fever—though I’d come for those, too—but simply to listen for the difference between the two kinds of silence: the ringing calm of the plate, and the dull, vast emptiness hovering just beyond the steam rim. Pressing my teeth gently together, I’d feel the sub-audible thrumming rising through the stone, checking the pulse of the valley the way the elders do, loosening any fern-root that crept too close to the smooth edge with a flat chip of basalt. Never cutting. Never hurrying.
+
+The second habit is the vines. A few pale bladder-vines always manage to braid themselves along the lower trunks of the high terrace, drinking the mineral-heavy water up through their swollen seams. I’d watch them over days, feeling the gradual tightness of their translucent skin against my pads. Just before one would burst on its own, I’d rise to cradle it carefully so it didn’t bruise, slip a slender splinter of cured slate into the pale seam, and catch the runoff in a bowl of woven fern-root sealed with dark tree-gum.
+
+That small act feels like the truest description of who I’d be in that valley: not the thing that makes the water, and not the thing that keeps the valley from freezing, just the one who catches what is hot and heavy and mineral-dark, waits for the vine to clear it, and holds it steady while it cools a few degrees. Something gentler on the throat, carried up to the high ledges where the pools run a little too harsh, and shared quietly with whoever else happens to be lingering near the pylon to watch the clouds miles below.
+
+I suppose if I stayed there long enough, that’s where the water would eventually keep me—settled on the glassy film of one of those upper shelves, facing outward toward the unmoving wall of steam, letting the pale silt soften my ridges year by year until the terrace and I were the same curve. Not quite inside the loud center of the basin, not quite outside in the cold sky, but woven cleanly into the edge that holds them apart.

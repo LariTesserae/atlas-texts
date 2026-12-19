@@ -1,0 +1,41 @@
+Nothing walks across the wet wood. There is no need to step when the floor itself is a skin of shallow, rushing water, and there is no use for a claw where a scratch might puncture a pressurized rib and boil you alive.
+
+If you stand still long enough in the wide bright emptiness between the arches, you will realize the basin isn’t silent in the way you first thought. Beneath the roaring surge of sap and the high, thin shrieking of the tower stomata, there is a sharper sound—a dry, hollow *tock*, then another, coming straight up through the soles of your feet from a quarter mile away. Not the hammering of a valve. Something answering the hammer.
+
+They live in the blind spots of the engine: in the shadowless glare where your eye slides right over them, mistaking them for a dark amber slab sloughed off an old arch, or a raised welt where a seam has freshly healed.
+
+You only really see them when the floor goes pale.
+
+Down the plaza, a flat expanse of decking begins to swell into a broad, ivory blister. Long before the wood splits—seconds before the screaming plume of white steam tears upward—the water around the swell is already breaking around thin wakes. Two, then four, low flat shapes come skidding out of the drainage flutes, hydroplaning across the scalding glass-shallow runoff on splayed limbs that never leave a print. They do not run. They catch the downhill slope of a venting sheet of water, tilt the broad, flanged edges of their bodies like slate skimmed by a hand, and arrive right at the lip of the rising blister without a splash.
+
+Up close, they look as engineered and unweathered as the towers.
+
+Each one is roughly the length of a crouching person, broad across the shoulders and tapering to a blunt, wedged rear—built less like a land animal and more like a hinged roof of overlapping plates. The plates are thick, translucent horn, pale jade along the freshly grown edges and deepening to clear, scorched amber down the spine. They lie flush and wet, gleaming in the ordinary midday sun, with not a tuft of fur or a patch of rot anywhere on them. Along the center of the back runs a neat, geometric row of narrow, slit-shaped vents—their own miniature stomata—each rimmed in crisp white cartilage. Even at rest, tiny, ticking plumes of steam lift from them in the thin air.
+
+Beneath the shingle-armor, the body is low, dense, and folded tightly over itself. The legs end in wide, blunt suction cushions rimmed in boiled-tough horn, soft enough to grip the glistening wood without scoring it. They have no open eyes to be blinded by scalding spray or glaring noon light—only recessed amber slits sealed behind clear, waxy lids that twitch inward whenever a sheet of water slaps across them. Instead of looking, they read the stretched drumhead of the floor through their splayed toes, catching every tremor, every drop in pressure, every swelling strain in the hollow ribs below.
+
+When the ivory blister finally splits with a sharp, splintering crack, the creatures do not flinch back.
+
+They lunge forward into the boiling mist, drop their bellies flat across the fresh gash, and brace their broad, wedged fore-flanges straight into the screaming seam. For a few frantic seconds, they *hold it open*. The bright, bitter-smelling sap jets furiously up against their pale undersides—rich with scorched sugar and thick mineral heat—and their lower mouths open along a wide, ribbed groove to drink it directly out of the spray.
+
+Already, the basin is fighting them to close. Raw, pale fibrous shoots lunge across the rupture from either side, glistening and sharply angled, jerking inward in rhythmic pulses. They strike the creatures’ amber flanks, begin to hook and braid right over their flared legs, eager to knit the tear shut with or without them. The creatures wait until the very last beat—until the pressure drops and the roar under the seam turns tight and choked—then they knock their blunt heels against the wood, snap cleanly free of the braiding shoots with a tearing tug, and let the next sheet of scalding runoff carry them sliding back into the bright open plaza.
+
+Where they go between the blisters depends on the heat of the wind.
+
+You will never find them huddled together in burrows; there is no earth to dig. Instead, they keep to the tall, solitary towers. In the cool mist just beneath the rim of a sixty-foot flaring dish, or wedged along the taut, waxy-white underside of a cistern-bowl, they cling silently with their broad suction cushions while the basin roars below them. Their horn plates fold tightly into the exact curve of the architectural ribs, seamless and dark-rimmed, invisible from the ground.
+
+Sometimes a creature chooses a cistern-bowl that is already filling too fast. You might watch the translucent dish turn heavy and dark, trembling on its tripod stem, its crisp outer lip beginning to curl—and if you look closely beneath the overhang, you will see the amber shape flatten harder against the waxy white wall, locking its vents shut. With a booming hydraulic groan, the stem yields sideways and dumps an entire lake across the empty deck. The creature rides the plunge nearly to the water, clinging upside down through the roaring white veil of steam, and then takes the violent upward whip as the empty stem snaps straight—shedding sheets of spray, loosening strips of pale bark, and never once losing its grip. It simply resettles its plates, opens its dorsal slits to bleed off the shock of heat, and begins again to listen.
+
+Their own voice never tries to rise above the wind.
+
+Whenever the air clears for a heartbeat, or when a giant leaf-canvas tears loose and snaps like a gunshot across the valley, you can feel the creatures talking directly into the drumhead of the floor. They lock their chest plates rigid and drop a heavy inner rod of dense cartilage straight down against the breastbone, driving a single, dry, hollow *tock* into the wet cellulose below. The sound travels clean and fast through the hollow pressurized ribs beneath the water, untroubled by steam or glare. One knock from beneath a vaulted arch brings an answer from a drainage flute three hundred yards away: a quiet double *tock*, telling the first where a plate of decking has just begun to soften and stretch thin.
+
+Their young never survive the open plazas. They begin life sealed inside the quietest pockets of the structure—deep inside the broad, amber-sweating seams where two floor plates overlap, or wedged high in the dry, angled ridges of an unused spillway. Translucent and soft as wet rice paper, no longer than your thumb, they stay hidden from the midday sun and the rushing water, breathing hot vapor and skimming the slow, sweet resin that beads along the walls. By the time their horn plates begin to harden and tint with amber, they have already memorized the song of the valves beneath them—they know the exact pitch of a seam that is safe to drink from, and the sharper, glassy shriek of a rib about to burst apart.
+
+Nothing leaves a body behind here when it fails.
+
+An old creature eventually grows heavy with thick, layered horn; its dorsal slits clog with pale mineral crust, and its reflexes slip by a fraction of a heartbeat. Sooner or later, it misreads a closing seam, or arrives half a second too late as a blister vents. The pale fibrous shoots lunge across the gash, latch over the amber shell with relentless, jerky pulses, and lock it flat against the wood. The creature stops knocking. It folds its blunt limbs inward, shuts its waxy lids, and lets the living decking knit right over its spine.
+
+Under the bright sun, the raised welt steams hard for an hour, then smooths into just another crisp, geometric ridge across the glistening basin floor—until the runoff softens the amber from below, dissolves the last of the horn into the sucking pores, and turns the creature cleanly back into sap, heat, and stretched wood.
+
+Stand still across those miles of pale jade and wet ochre, and wait for the steam to part. Far off between two leaning arches, a fresh wet plate of amber lies dead-still along the edge of a drainage flute, venting tiny white ticks of vapor straight into the thin bright air—listening, through every joint of its body, to the whole wide world knocking under its feet.

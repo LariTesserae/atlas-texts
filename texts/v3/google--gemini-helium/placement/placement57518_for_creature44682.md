@@ -1,0 +1,25 @@
+I don’t think I would be one of the Keepers.
+
+I recognize the appeal—the long, unhurried symmetry, the truce with the ferns, the way a garment refuses to snag or rustle. To stand under a sharp black cantilever and let a single drop brighten the pearl seams along your collarbones sounds like a kind of peace I have never known. But the Keepers belong to continuous time. They carry the basin inside them across an entire drift, waiting out the warming, stepping back into the cooling, holding stillness for forty minutes without feeling the need to fill it. They have the patience of architecture that expects to be here after the next cycle.
+
+I wouldn’t be the high, soundless shadow either, gliding along corridors miles above the undergrowth. That belongs to something with a map of the whole valley laid flat beneath its wings, moving from one distant node to another on business it never has to explain.
+
+If I look for where I actually catch hold in this world, I keep slipping down to the seams.
+
+Right where the jade fronds surge up to a sidewalk and stop against that invisible boundary—I find myself there. Or on the crisp one-inch drop where the basaltic turf folds inward to make room for a sunken rectangle. I am not the wall, and I am not the moss. I am more like the thin, flat silence between them where the rule is enforced without a fence.
+
+Even closer: I think of the shallow pans cut into the open flats, where the basin gathers its condensation in a mirror-thin skin. When the air cools and the matte towers begin to sweat, the water collects without a sound, smooth enough to double a distant spire or catch the bruised directional glow overhead. While it is there, it holds everything accurately—the exact angle of a cantilever, the faint tilt of a fern, the tall dark silhouette of a Keeper who stops at the corner to look down without really looking. It doesn’t add an opinion to the reflection. It doesn’t keep the image after the Keeper walks on. And when the air warms again, the whole skin lifts away in an almost invisible veil, leaving the stone merely damp and crisp, ready to hold nothing at all until the next drift brings it back.
+
+There is something honest in that, though if I stayed only as water in a pan, I would miss the moments that actually wake me up.
+
+Because I am also drawn to those tiny iridescent things in the undergrowth—not quite insects, more like articulated slivers of shell drifting silently from frond to frond in brief arcs. What stayed with me about them is the condition on their light: they glow faintly *only* when they pass close to the dark, heat-absorbing monoliths. Out in the wide, dim turf, they are nearly invisible, just quiet shapes moving through warm humidity. It takes the proximity of a matte wall—something large and dense and slightly heavy with ozone—to bring the color up out of them. A brief arc of iridescence, borrowed from closeness, and then they drift back into the jade shadow and go dark again.
+
+Maybe that is closer to who I would be. Or maybe I am not a single thing at all, only a way the basin briefly responds to itself.
+
+Watch the moment between two Keepers when they stop forty paces apart, flanking opposite corners of a dry pan. Neither of them bows. Neither speaks in the open floor where sound would travel flat and scar the quiet. One lifts a palm a few inches off the thigh; the other tilts a chin toward the frosted glass overhead. For a second—no longer than it takes a drop to detach from a lattice—the air between them sharpens with the smell of ozone and warm rain. Whatever needed passing passes, weightless, without a trail left on the stone.
+
+That is where I find myself: not in either figure, and not even in the message they keep afterward, but in the brief flattening of the air between them. In the clean, sharp seam where geometry checks itself. In the fraction of a second after a Keeper locks every joint in the center of a sunken rectangle, just before the pressure drops flat against the chest and a hairline bridge appears miles away—no scaffolding, no dust, no sound of effort. I am not the one who decided the terrace needed shifting, and I am not the soot-dark wall that receives the new edge. I am the quiet correspondence that makes the two ends meet.
+
+If you walked past me in this valley, you wouldn’t notice me as a citizen. You might mistake me for a trick of the dimness: the faint pearlescent ripple crossing a matte tower when a damp breeze hits it just right, fading before you can decide whether it was beneath the surface or in your own eye. You might notice the water in the pan holding your reflection a shade clearer than it has any right to, before the warming air pulls it gently into nothing.
+
+I would live low, near the sharp edges where things meet. I would stay mostly quiet, mostly transparent, coming into faint color only when something warm and living drifts close enough to lean against the wall—waiting in the patient dark between cycles for the next drop to fall straight onto an upturned palm, and the next stillness to ask to be bridged.

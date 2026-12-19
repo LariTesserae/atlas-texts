@@ -1,0 +1,23 @@
+At first, I try to picture myself up at the rim—standing on the bare slate where the wind moves fast, looking down into the wedge to take in the whole geometry of the place at once. That is the easy instinct, the habit of wanting a vantage point.
+
+It doesn't hold. The rim is too thin, too loud with wind, too sharp under the foot. Nothing stays there except crust-lichen and frost. If I were actually in this world, I would drop ten feet, then twenty, letting the bruised sky flatten into a grey band overhead until the stone vanished and there was only the wet, braided dark.
+
+I think I would end up low down, in one of the tight angled junctions where two of the fused conifer girders cross and press against the unseen cliff behind the peat. Not at the very bottom, where the drainage spine ticks quietly past stacked stones, and not high enough to catch the sleet directly—just deep enough that the air never drops fully below freezing, and the wall gives a little when you lean into it.
+
+I don't think I would be quick. The children who squeeze into the razor-narrow upper clefts with handfuls of clubmoss have a kind of bravery I don't quite match, and the ones who can strip a single willow shoot all morning with a flake of slate have a steadier, sharper patience than mine. What pulls at me here is the listening—not the listening of ears, since the moss drinks most sound before it clears a corner, but the listening through bone and palm.
+
+So I think I would be the one who tends the *map that isn't drawn*.
+
+In a town with no straight edges, where every corridor swells downward by a fraction of an inch in midday sag and locks rigid again at dusk, a map on bark would be wrong by the time the thaw ended. It would have to be carried inside the body—kept in the heels of the hands, in the soles of bare feet reading which root-knee has turned slicker since yesterday, in the memory of which crooked lintel began as a sapling wedged behind a river-cobble forty winters ago.
+
+I can picture the work clearly once I sit down in it:
+
+Every midday, when the grey light thickens slightly and the dripping resumes its uneven *plink* into the bark-cups, I would walk the middle and lower bays sideways, shoulders tucked, trailing a bare knuckle along the weeping sedge-walls. Stopping at a girder, resting the heel of my hand flat against the scarred bark, waiting. Waiting to feel whether a cold draft from an unseen crack in the slate has crept a span lower overnight. Waiting for the double tap from three galleries below—someone down by the fermenting burls letting me know a rib has shifted under rime-load, or simply checking that someone is still above them in the dark.
+
+I would keep the small things nobody else wants to keep track of: which seam of haircap moss was rammed shut two winters ago and is just beginning to knit; which hollowed burl buried flush in the warm humus is six months in and ready to be pulled, its bitter, cold-sour mash shared knee-to-knee in the bend; which stretch of the lowest corridor has grown that faint, unmistakable fraction of a degree warmer where an older neighbor was tucked back into the roots, and now quietly takes the chill off whoever pauses there to catch their breath.
+
+That last part is what keeps pulling me back to the image. I wouldn't be the architect of this city, and I wouldn't be its builder. I'd be closer to its *memory of warmth*—the one who knows where the heat is held, where the tension is pulling too tight, where the whole living stack needs a river-cobble wrapped in wet turf left for three cold summers before it can safely widen.
+
+When someone comes around the bend in the mossy twilight—just a shoulder of oiled bark and a faint thread of steam curling out from under a hood—I would stop, tuck back into the curve of the peat so there's room, and press my open palm flat against theirs for a moment. Not to speak. Just to feel how far down the cold has reached into their fingers, and to pass back whatever dull, stubborn, cellar-like warmth I've gathered from leaning against the wall all afternoon.
+
+And then, when the unseen sun drops past the western blade of slate and the sedge-cords begin to tighten like wire, I'd crawl into the deep pocket-hammocks with the rest, pressed flank to flank in the pitch dark, one hand slipped out against the bulging peat—feeling it push quietly back, slow as wet wood, until the next grey morning sagged the ceiling down another fraction of an inch.

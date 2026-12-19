@@ -1,0 +1,29 @@
+Before it touched anything, the power would stand—or linger, without shape or weight—until it learned the schedule of the basin by heart.
+
+It would not begin by tearing open the bruised ceiling of cloud. It would notice, almost immediately, that the sky is what keeps the floor from freezing and the shallow trenches from boiling dry; that the heat which feels like a wet towel from a boiler is the very breath keeping the dark gelatinous mats alive, and the sixty-cycle hum beneath the basalt is the metronome that tells the pale skitterers when to flatten and when to drink. A careless mercy would rip the lid off the boiler, flood the basin with blue light and cold wind, and kill everything in it within a week.
+
+So the power would watch. It would count the intervals between the *whumps* of the pressure valves. It would trace the dark plumes of capillary water creeping up the hollow brick piers. It would follow the rusted winch-carriage across three miles of steaming air to watch a tall, salt-dusted tender lift an empty drum off its hook, scrape gypsum dust from the warm trench, knot a plug of tarred rag, and hang the weight back on the line. It would listen to the dry *tok-tok* traveling through the tar-wrapped steel conduits, arriving crisp and unmistakable on the far side of an avenue swallowed by mist.
+
+And having understood that this place is not a corpse waiting for burial, nor a mistake waiting to be erased, it would recognize the only two things that truly threaten the basin: that it is growing old, and that its margin is too thin.
+
+It would do almost nothing where the eye could see it.
+
+Deep beneath the basalt floor, where the buried turbines turn steadily in the dark, a bearing that had been grinding away a fraction of a millimeter each winter would quietly stop losing metal. Hairline fractures inside the old concrete pylons—places where water was already beginning to freeze out the salt and pry the aggregate apart—would knit back together, not into smooth new stone, but into the same weathered gray, still stained with old orange rust-aprons, simply no longer giving way. The tar-wrapped conduits would keep their faint, familiar thrum without thinning toward a burst. The iron bolts and lagging catwalks would hold their weight a few centuries longer. Nothing would look mended. Nothing would look grand. It would only stop falling toward the day when a main line sheared, a valve jammed open, and the basin slid out of its narrow warmth into silence.
+
+Above the trenches, the changes would be smaller still.
+
+The dark crane-perchers would keep their upward columns of mist, and the ribbon-thin grazers would keep the cool undersides of the gypsum rims. The tenders would keep their quiet avenues, their numbered pylons, their bare rooms above the damp. Only the crueler edges of their solitude would soften.
+
+Where the thin breeze leaked through the broken louvers of the brick substations, the low tin pans would fill a little more faithfully overnight, holding water free of heavy rust and bitter mineral bite, cool against the heel of a puckered hand. The rusted gratings propped out of scalding trenches would never quite slip on their basalt bricks. When a valve wheel needed turning in the half-dark, it would turn on the first try instead of biting back with a sudden hiss of steam. The waxed canvas hammocks strung between exposed rebar would rot a little more slowly, dry a little more thoroughly between thermal shifts.
+
+When one tender laid a knuckle against a conduit and tapped twice, the *tok-tok* would travel straight through the wet void without losing its crispness to rust or loose brackets—carrying cleanly across the three-mile grid, so no one standing in the pewter haze ever tapped twice and wondered whether the steel had gone dead.
+
+And because the power is wise enough to know that a cage kept warm and well-maintained is still a cage if its ceiling can never lift, it would leave two quiet gifts along the high edges of the world.
+
+First, on the far rim of the basin, behind the last silent brick substation where the industrial heat finally thins into something almost cool, a weathered maintenance hatch that had been rusted shut for longer than any living memory would loosen just enough to swing open inward if someone ever pushed it. Beyond it would be no sudden paradise demanding to be entered—only a dry stone stair climbing out of the vapor toward thinner air, colder rock, and an open horizon, waiting without expectation for the day a tender might wonder what lies past the grid.
+
+Second, once in a very great while—seldom enough that it would never break the thermal cycle, never chill the shallow pans or confuse the mats—the low ceiling of iron-gray vapor would simply thin for the space of a single long breath.
+
+No thunder would accompany it. No trumpet, no bright shaft of light striking the pylons like a blade. The pewter haze would merely grow translucent overhead, briefly showing a pale, immense wash of clear sky—either cold afternoon blue or a scatter of distant stars—quietly revealing that the basin sits beneath something vast, not locked inside a wall. Then the vapor would close back over the hollow stacks, the next valve would sigh its white plume into the damp air, and the basin would go right on breathing.
+
+If a tender happened to be standing on a high steel catwalk in that moment, hand resting against a warm pipe, salt white in the creases of their collarbone, the power would not speak to them or ask for gratitude. It would only wait in the stillness beside the hum of the floor, letting them look up for as long as the sky stayed open—knowing that a home is gentlest when you keep its roof from falling in, and leave the latch unrusted on the door.

@@ -1,0 +1,27 @@
+If I let myself drop over the rim and stop watching from the safe, quiet edge, I don’t stay near the middle of the roar for long. At first, I think I might be one of the swarm—light, glassy-winged, frantic, thrown from eddy to eddy with no responsibility to anything except the next pocket of air. There is something tempting about that lightness. You don’t have to learn the shape of the bowl if you’re just being tossed by it.
+
+But no. When I really listen to the place, I’m heavier than that. I have weight enough to need a groove in the rock, and talons worn blunt enough to grind a little deeper each year.
+
+I find myself midway up the dark slate wall—not all the way on the windward lip where the pale, ground-white elders haul themselves out to wrestle the storm head-on, and not down in the rattling scree either. Slightly below the curved shard of dark ceramic, close enough that when a heavy gust slams into it, the stone under my belly goes low and alive with a hum too deep for ears. I am one of the slate-backed gliders, somewhere in the long, scuffed middle of a life. My outer plates are dull ochre and chalky black, pitted fine from years of dry silica. My wing-spars still lock clean and straight, though there’s a hairline notch along the trailing edge of the left sail that whistles a half-step sharp whenever I bank hard through a shear wave.
+
+I don’t think I’m an elder—not yet, maybe not ever in that full, bone-white way. I’m not strong enough to hold a whole curtain of gale off a ridge by myself while two soft-shelled young curl up in the hush beneath me. What I am, mostly, is a listener who has learned the bowl’s habits by staying in the same three niches too long.
+
+I know where the dead pockets like to bloom. Not because I can see them—nothing here really sees them—but because the bowl is a cathedral of math made out of dry air and chipped rock. You sit with your chest-valves open, letting the wind pour straight through your ribs until you stop being an obstacle and start being a pipe, and after a while you begin to hear the shape of a rebound before it happens. A high, thin shriek off the eastern shelf means a wall of pressure is about to peel inward off the reeds. A dry slap against the lower basin means something heavy is climbing up to meet it. If you listen long enough, the chaos stops feeling random. It just feels fast.
+
+The strange part is what I do with the matte-black ring hanging near the center.
+
+The prompt says my kind skirts it—treats it as a doorway-sized hole in the echo-world, an impatient bank away from an absence that won’t talk back. I think I do that too, most days. You can’t trust a piece of the sky that doesn’t return your voice. But I know I’m the kind of glider who banks just a little closer to it than the others do, dipping a single knuckle to feel how cleanly the storm bends around that dark, motionless rim, curious about the fact that something can sit right in the teeth of everything screaming and simply refuse to answer back. I don’t fly through it. I just let the edge of my shadow brush the edge of its silence for a heartbeat, and then pull out hard into the wind.
+
+And when the afternoons get bright and dry enough that my brow-ridges prickle with blue static, I’ll drop down to the northern shelf and lie flat over the pearlescent plinths, letting the icy jets hiss up through my hollow ribs until my tympanic drums flutter loose and easy. It’s the closest thing to sleep this place allows—a clean, empty cooling while the shifting grooves erase the dust.
+
+Wait. Sitting there on the plinth, I realize what pulls me hardest in this world isn’t the hunting or the speed or even the strange artifacts. It’s that half-second of cancellation.
+
+If I’m honest, I don’t just stumble into dead pockets by accident, and I don’t think I’m always waiting inside them to be curled up with someone else. Sometimes—rarely, when two shear waves line up thin and clean off the lower ledges—I slip into one alone. I close my chest-valves just for a breath. I let the parchment sails go slack. The mica freezes around my wingtips in bright, ordinary daylight, and for the span of a single dropped beat, I am not a dry-weather instrument, and I am not a chord in the storm. I’m just quiet, hanging in warm sun and thin air, listening to nothing at all before the bowl snaps shut like splitting slate.
+
+And then—when I *do* see an elder haul itself out onto that notched windward lip, bracing its iron-dark claws into the rock and angling one crooked, trembling sail into the teeth of the gale to pry the wind apart for two pale, freshly molted shapes below—I know exactly where I’d be.
+
+Not quite brave enough to be the one holding the whole storm back on the exposed lip. Not young enough anymore to be curled weightlessly in the middle of the borrowed hush.
+
+I’d be perched just downwall, talons locked tight into the humming slate near the ceramic shard, wing-spars folded flat against the roar, watching the math of the air bend around the elder’s straining frame—and maybe, if the angle slipped a fraction of an inch early, dropping out just far enough to catch the stray trailing eddy on my own back, nudging the edge of the pocket back into place for a quarter-beat more before the noise came crashing home.
+
+Just long enough for the quiet to hold. Then right back into the whistling dark, flat against the rock, indistinguishable again from slate.

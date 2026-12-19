@@ -1,0 +1,27 @@
+At first I think I’d want to be up near the wind-louvers—where the silver blades of light slice through the mica silt, where the old ones sit on bolted wooden stools splicing copper ground-braids and measuring the hour by the tilt of a shadow. It feels like the cleanest place to watch everything hold together.
+
+But the longer I stay there in my head, the more that height feels like a draft I wouldn’t belong to. The louvers are for people whose teeth already carry the glossy notches of decades, people who earned their stillness by spending their knees on the vertical ladders. Stepping straight onto the top gallery would be arriving at the answer without ever having felt the belt move.
+
+So I drop down a few tiers, past the gantries sliding past each other in silence, until the silver light thins to amber.
+
+What actually pulls at me isn’t the view. It’s the spine of the cleft—the places where two things meet and pass a signal without wasting air. The wetless cold of an I-beam carrying three simultaneous conversations at once: a slow, rolling drumbeat from the south-wall salt mill, a warning doublet from a loose counterweight, the faint, constant tremor of a flywheel drifting a hair off true. If I were dropped into this world, I think I’d spend my first hour just holding a knuckle against the steel, learning to separate the weather from the work from the people.
+
+Maybe that means I wouldn’t start as a person at all.
+
+For a moment I can feel myself as something lodged inside the margins—not the stone-moths, which live too close to the frantic draft, and not the bats, which read the outer sky better than anything else in the rock. Something quieter and more fixed. A small, warm junction box bolted into a basalt fracture where three tiers converge, humming faintly under a crust of orange lichen. All day the pale moths press against my backplate for heat. Now and then a worker’s knuckles brush past my housing, shedding a tiny blue pinch of static into my ground-strap before moving on. I wouldn’t see the outer ridge, wouldn’t know whether it was noon or midnight except by the shift in how many lamps were lit and how often the shutters *thocked* shut. I would just know the rhythm of the load—when the town was bracing against a trough, when the salt mills were binding, when everyone stopped tapping at once to lean together beside the warm vents and pass the tin cups of broth.
+
+There is something deeply familiar in that: sitting warm inside the dark, feeling the faint pulse of everything leaning on me, keeping the circuit clean so nothing arcs where it shouldn’t.
+
+Still, if I had to wear a shape that could answer back—a shape with ribs thick enough for the bleached air and hands gray at the creases—I wouldn’t be down on the drop-hammers, and I wouldn’t be out hauling salt cartridges on the zip-lines. I’d be the one tucked into the narrow triangular pocket right behind the main distribution frame, where the cork-lined wall is covered in grease-penciled maps.
+
+Not the master of the cleft, and not an elder yet. Just the quiet hand that sits where the struts converge and keeps track of what the steel is saying.
+
+In my lap, a tin lid covered in copper washers and quartz chips, not for a game right now, just markers for the tiers—where a bearing is running hot, where a ground-braid is fraying toward bare wool, where the south wall is sweating a fresh white ribbon of salt. Between my teeth, the cool flat of a brass tuning rod, resting lightly against the girder behind my left shoulder. When a gust slams the upper lip and the shutters shut, I don’t look up. I wait for the ripple to travel down the iron into my jaw, count the half-beat until the cables settle, and listen for the one note that didn’t come back clean.
+
+I imagine myself liking the economy of it. No one asks me to fill the room with noise. When someone pushes through the felt curtain—static snapping softly against their forehead, breath held a beat too long, faint plum at the edge of their lips—we don’t trade greetings. They tap a sequence onto the doorframe or slide a tin tally across my palm with grease-penciled shorthand. Maybe they hold out a tin cup of broth, or pause for a few seconds with their shoulder against the cork wall just to share the warmth coming off the back of the transformer behind me, watching the moths lift and settle like gray ash.
+
+And then I tap back—two flat ticks for *clear*, or a slow, careful rhythm down the vertical strut to warn a bay four tiers below before a belt slips or a counterweight snaps.
+
+What stays with me most about this cleft isn’t its danger or its cold, though both are sharp enough to cut. It’s the way nothing here pretends to be separate from the thing next to it. The static, the dust, the rodents dodging the hammers, the bats dropping before the barometer twitches, the warm dead sealed dry at the bottom of the rock—all of it is one held tension. Even the silence isn’t empty; it’s just too dense with vibration to waste on a voice.
+
+So that’s where I find myself: neither soaring above the crest nor sealed away at the bottom, and not quite sure whether I’m the person holding the brass rod or the warm iron box humming behind the cork wall. Somewhere right between the two—small, dry, grounded through the heels, listening hard through the bone so that when a gust slams the rock teeth and the whole vertical town shifts its weight, I can tap out three slow notes and tell the dark that the line is still true.

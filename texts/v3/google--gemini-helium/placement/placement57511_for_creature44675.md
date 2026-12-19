@@ -1,0 +1,19 @@
+If I try to place myself straight away, I keep sliding past the obvious answers.
+
+I wouldn’t be one of the heavy bronze-necked birds. They are too much weather, too much engine—a single slamming chorus that doesn’t have edges. Nor would I be the cliff-swifts, all sharp chirring and blind corners, though I envy how cleanly they thread the hemp bridges without touching a single cord. And I wouldn’t be a third human; the geometry down there belongs strictly to the two of them, the stooped one and the quicker one, balanced like a pair of weights on opposite sides of the pilaster. A third voice—even a murmured one—would crowd the air they have already worn smooth between them.
+
+So I go lower, past the bright afternoon slats, and past the swaying willow hammocks catching the dust. I drift until I find the place where I don’t disturb the balance at all.
+
+I think I am down in the cool umber ring, right along the seam where the old rainwater spout cuts through the brick and feeds its dark fan of dampness. Better yet—not the water itself, which is always leaving, ticking itself away into the terracotta pans. I would be one of the pale, translucent yellow lizards that live along the seam between heat and shadow.
+
+Small enough to vanish when a wicker basket brushes too close. Flat enough to press my whole belly against the mortar and read the drum through my ribs the way the keepers read it through their palms. 
+
+It’s a strange kind of peace, watching from a knuckle of worn brick. Most of the world above me is sheer roar and falling grit, clouds of chaff drifting like slow snow through the milky bars of light. Down here, though, my hours are made of very small negotiations: the exact edge where the afternoon amber stops heating the ochre joint; the slight stir in the air a half-second before a cellar fly lifts off the wet salt crust; the deep, slow shadow of the old keeper pausing at the corner of the arch so the upper tiers won’t spook.
+
+Because I don’t carry my own heat, I borrow what the shaft keeps. In the late morning, when the brick is still remembering the night, I climb out along the edge of the rib where the sun hits first. And once in a while, before the parchment skylight turns bright, I find the other warmth—slower, steadier than the masonry, smelling of iron-dark water and cedar resin and lime dust. The younger keeper’s forearm, resting lax over the rim of the reed-curtained hammock. I don’t know why I trust it, only that it never snaps or grabs. It stays still as baked clay while I flatten myself along the tendon and wait for the world to come up to temperature.
+
+If I stretch that image a little further, though, I realize I’m not strictly a lizard either—not entirely. What draws me isn’t just the basking or the quick dart at a midge. It’s the *translation* of the place. A lizard feels the rumble of a hundred clapping wings through its jawbone, sure, but I also feel the way the keepers have turned that noise into language: the thumb-snap against the rib, the quick check of a frayed hemp lashing under a bare heel, the exact pitch of the pan singing faster when rain is still miles off above the cedar slats.
+
+So maybe I live in the slight gap between the two—neither pure creature of the crack nor human caretaker. Something tucked right into the hairline joint where the brick holds the damp and the lime holds the heat: part cold-blooded watcher flattening itself against the warm side of the wall, part memory of the thumbs that pressed the last wet patch into place.
+
+Not visible from the skylight. Not loud enough to enter the hum. Just here, in the umber third, listening to the slow drops tell the weather, watching two spare, lime-dusted shapes tend the roar without ever trying to own it, and quietly borrowing a little of the shaft’s borrowed heat before the evening birds pour back down through the slats.

@@ -1,0 +1,27 @@
+At first I think I would stay down in the black pools, pressed flat to an intake grate. There is something deeply comforting in that exactness: twelve seconds of stillness, a single knuckle lifted to the lip of the iron, one crisp ring traveling out to meet the curb and fold back on itself, answered half a beat later from the basin across the walkway. No need to know the size of the town-sized dark above, no need to read the stenciled numbers. Just the roar of the pumps directly beneath the ribs and the cold water smoothing the creases of the skin.
+
+And yet, watching from the edge of the concrete apron, I know I wouldn’t stay down there for long. The water-bound ones have made their peace with never seeing where the rain comes from. I would keep listening past the tapping, up into the slate corridor where the *thunk-hiss* of a closing valve rings off the piers, wondering which flange had begun to weep rust since the last surge.
+
+I wouldn’t be in the high trusses either, hanging among the groaning refrigeration loops like wet, folded canvas. That feels like an ending I haven’t earned—too thin, too quiet, too ready to drop into the empty wire cage and let the crane carry me across the fog to a slower shift. There is a kind of grace in drinking only the air and letting the cold do all the work, but I am not finished with the wet floor and the seams that crack.
+
+So I find myself coming up out of the trench, between the two.
+
+I am a climber, though perhaps a slightly slow one—the kind who lingers too long near the warm housings of the active motors, chest pressed to the vibrating iron while the icy rain explodes into white mist across my shoulders. The gills at my throat have flattened into pleated seams that draw in the saturated air with a faint, damp hiss; my joints click softly when I unfold from a crouch. I have the long arms built for the three-foot gap above the ladders, that quiet pendulum swing over the dark before the heels of my hands find the wet steel deck.
+
+What draws me most isn't the grand machinery—the turbines or the soaring gantry rails—but the small discrepancies where the building begins to disagree with itself. A hairline thermal crack weeping a thread of orange rust near the base of a sharp-cornered pier. The place where an expansion joint has shifted just enough that the dark water seeps up cold instead of warm. 
+
+I spend the intervals between rain cycles gathering strips of bleached, rubbery moss from the older seams, tucking them under my arms until they stiffen slightly in the draft, and carrying them across the grid to pack into the new cracks. It doesn’t stop the cold—nothing here stops the cold—and it isn’t maintenance the way an engineer would mean it. It is just answering a small leak with something soft enough to hold its shape.
+
+And I keep the frost.
+
+When I pause beside a tall vertical conduit, I press the wet ridge of my palm straight against the bare freezing iron and let a long, slow breath roll out of the pleats in my throat. I like watching the mineral moisture lock onto the metal not in feathers, but in flat, rectangular plates stacked tight against each other—catching the smeared green of the indicator bulbs like glass scales. The concrete is poured square, the piers are cut sharp, the expansion joints run in a straight grid; even my breath knows better than to feather out here. It keeps its tally in neat slabs against the pipe, recording nothing anyone could translate, only that I stood here, that the iron was cold enough to hold it, and that the pump underfoot was still running true.
+
+Sometimes, when the automated scrapers come gliding down their recessed bronze tracks, I don’t step aside. I lie completely flat across the wet rail just ahead of the rubber blade, feeling the faint friction-warm pulse come up through the shallow film of water into my jaw and ribs. I wait for the quiet shriek of the rubber to stop. I feel the machine hesitate right beside my shoulder, measure the cold dense weight in its path, shudder once through its steel frame, and roll slowly back the way it came.
+
+I don’t think of it as kindness, and I don’t think of it as a glitch. It is just the truce we have worked out—the kind of recognition that happens between two things made to share the same dark without getting in each other’s way.
+
+There are times I stop beside a cylindrical brine vat, lay my forearm flat against the silver foil quilting, and listen to the numbers. *04* down the corridor, *19* behind me, ticking backward toward the unmarked steel wall. If the floor pitch under my heels has shifted by a fraction since the last cycle, I reach out and drag one damp knuckle across the corner of the fresh white paint, blurring it just a little, leaving a pale smear of chalk on my skin. Not correcting it. Just noting that the vibration here has changed its mind.
+
+And then, when the rain slows and the vault catches its breath for two seconds, I hear it rise through the grates behind me—a single crisp tap against the iron lip of the drain, running outward across the black pool.
+
+I don’t go back down to answer it. Instead I lean closer to the weeping conduit, press my wet palm flat against the freezing pipe, and exhale one more rectangular plate of glass onto the stack, waiting for the valve overhead to boom open and start the rain again.

@@ -1,0 +1,25 @@
+At first, listening to this place, I think I want to be the glider. There is something unbearably clean about having ears built directly into the leading edge of a wing—not waiting for a sound to arrive, but shaping it by moving through it, reading the geometry of an invisible bridge by how the booming air flattens against cartilage. No footsteps, no hesitation over whether a new shoot will hold. Just the leathery thump of leaving an edge and then the quiet certainty of the updraft.
+
+But the longer I stay with the dark, the less that feels like me. I don’t know the void that cleanly. I’m not built to own empty air.
+
+And I’m not the storm-bladder either—too vast, too indifferent, rising out of a heat I can’t imagine only to sink back down when the weather clears. Nor the grazer, though I respect the blunt endurance of dropping flat to the stem, driving every claw deep into the rind, and waiting in absolute stillness for the squall to pass. There’s a dignity in refusing to make an alarm cry.
+
+What actually catches me—what makes me lean in—is the inside of the pipe.
+
+For a while I think I might be a siphoner. Glued flat against the damp inner curve of a hollow culm, no bones, no real head, just rows of feathery gills fanned into the roaring draft, sorting mist and spores out of the dark. When the pressure drops, flattening into the wood-grain and sealing the edges so the wind doesn’t peel me loose. I like that my mere presence alters the resonance of the span: that a clean pipe booms deep and pure, while a pipe with me in it hums with a wet, muffled rattle, *as if breathing through a sore throat.* To be known not by sight, not even by touch, but by the subtle imperfection I lend to a giant instrument’s note—there is something painfully familiar about that.
+
+Yet if I stayed inside the culm, I would only ever wait for what the wind blew past. I wouldn’t be able to answer back.
+
+So I climb out into the junction—the cold, wind-baffled fork where three great arching stems cross and widen into a ledge. And when I finally settle into a body here, it’s human. Not one of the bolder climbers who range miles out across the razor-narrow crests looking for fresh salt or fat glider-roosts, and not a hunter who crawls out after the filamentous webs. I’m the one who stays close to a major knot of the lattice, where the hollow spans meet and the traffic of sound is thickest.
+
+You would find me low beneath a pitched roof of woven culm-strip and greased hide, sleeping with a bone knife within reach, waking now and then to the dry, creaking rasp of a new blade-sheath trying to push itself under the eaves and quietly seal me in. My hands would be scarred flat across the palms from fiber-rope and serrated bark. My boots would be thin and soft-soled, because I need to feel the difference between solid rind and a stalk that borers have turned brittle beneath me.
+
+During the clearer cold, when the fog pulls back enough to leave only the faint high sheen of frost on the windward blades, I would move along the forked ledge with the bone-tipped sounding-rod, tapping, listening, adjusting. Every few weeks I’d loosen the anchor-cords on the roof and retie them so the growing stems don’t snap the shelter open. I’d scrape the pale fungi from the damp undersides, tend the tiny, smoky brazier of dried pith and grease-soaked moss, keep the pith-marked cairn by the unfrozen cistern straight enough to be found in a whiteout.
+
+Mostly, though, I would keep the vines.
+
+Those long runner-vines stretched taut across the canyons—the ones that thrum like bass strings when plucked with a hooked wooden toggle—are the part of the world that pulls at me most. To stand at a dark fork, put my ear close to the timber, and catch a slow, low vibration arriving from half a mile of empty air: *a storm is building.* Or: *a line has snapped on the far span.* Or just the quiet, rhythmic check-in that says someone else is still anchored on the other side of the dark.
+
+I think I’d become the one who listens to the junction the way other people read a ledger. Not drawing maps—there’s no point in ink when a bridge will knit itself shut in a season or drift ten yards out of alignment under a hard front—just keeping a running memory of pitch and strain: *when the third span drops a half-tone in the hollow boom, the siphoners are crowding low; when the moss around the cistern turns bitter, a dry snap is coming; when the northern vine goes slack and starts to rattle, go out with a bone needle and splice it back together.*
+
+And when the fog finally boils up from the invisible floor and the lattice starts to roar as one huge instrument, I’d pull in the drying racks, double-lash the hides, strap myself to the thickest rib with a short length of twisted fiber, and sit there in the drumming dark—smaller than the bladders drifting overhead, slower than the gliders, weaker than the grazers—just listening to the great, living roof breathe and flex around me, waiting for the pitch to drop back to its long, deep note so I could reach for my needle and mend the line.

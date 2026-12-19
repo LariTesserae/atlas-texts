@@ -2,7 +2,7 @@
 
 Every endpoint folder in this repository, grouped by model family for browsing. Grouping is a convenience; the folder name (the requested endpoint) is the authority. See `SCHEMA.md` for what an endpoint means and the evidence grades.
 
-- **198** source folders · **221,448** texts
+- **199** source folders · **222,598** texts
 
 ## aion-2.0  ·  1,147 texts
 
@@ -401,6 +401,12 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
 | `google--gemini-4-neon` | 825 | 2026-11-19→2026-11-29 | creature·250, location·250, placement·250, transmission·75 | route | event-observed 825 |
+
+## gemini-helium  ·  1,150 texts
+
+| endpoint (folder) | texts | dates | types | granularity | evidence |
+|---|---:|---|---|---|---|
+| `google--gemini-helium` | 1,150 | 2026-12-18 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·75 | route | event-observed 1,150 |
 
 ## glm-4.5  ·  1,150 texts
 

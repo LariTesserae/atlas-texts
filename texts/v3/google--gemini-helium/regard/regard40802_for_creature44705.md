@@ -1,0 +1,35 @@
+The first impulse of kindness is nearly always a mistake.
+
+When the attention settles over the plateau, it arrives with the habits of lesser places—places where dryness means hunger, where thin air means gasping, where wide empty stone means something failed to take hold. For a long moment, the power hangs above the flattened curve of the sky and thinks of rain. It knows how easy it would be: a single dark shelf of cloud coaxed past the altitude limit, a slow grey veil drawn across the razor-white glare, a quiet soaking down into the pale cracks of the limestone. Softness. Damp shadow. Water running down the sculpted flutes into clear little pools.
+
+Then it looks closer, and stays its hand.
+
+Because if rain fell here, the deflation pavements would tear apart in an hour. Every cobble the wind spent eons fitting edge to edge would loosen and tumble; the entire stone archive—every turned iron-stained pebble, every finger-width gap between quartz chips—would wash away into mud. The dense amber resin in the fan-trees would burst their stems, flooded by a thirst they never evolved to hold. The pre-dawn frost would turn heavy and wet, rotting the pale velvety pores beneath the fronds, rotting the braided bark, rotting the clean, leathery dead laid high along the upper shelves. The sky would thicken with haze until forty miles collapsed into five, blurring every groove along the distant ridge. The great invisible pollen rivers would drop dead into the silt. And the people—narrow-chested, sealed in wax, built to pull mist directly out of freezing light—would drown in the generosity.
+
+The power waits. It stops trying to translate the plateau into another world’s mercy, and begins to read it the way one reads a shallow groove along a sandstone swell: every hairline fracture, every loose grain, every small shift of weight.
+
+It watches a morning arrive. It watches the frost sublimate straight from dry stone into shimmering vapor without ever touching liquid. It watches the wide-eyed figures kneel in the blue shadow with their bark collars drawn tight, pulling the bright cold air cleanly into their chests. It watches a traveler pause ten miles out across the bare pavement, tilt a thumb-sized wafer of polished mica, and drop a single white needle of sun onto a ridge where someone answers a heartbeat later with a ground-level star. It watches a woman lift a heavy verdigris frond to sweep quartz dust from the pores beneath, not hurrying, not forcing a root one inch past where the mineral seam runs.
+
+And the power understands, with something very like awe, that nothing here is broken. Nothing here is waiting to be rescued from its own life. What looks like austerity from a distance is actually precision. To soften it would not be to heal it; it would be to erase it.
+
+So the first thing the benevolent power does is withdraw every loud gift. No storm. No miracle spring. No crowding of the wide spaces between groves. No booming voice dropped into air too thin to carry even a shout without turning it ridiculous.
+
+Instead, it learns the plateau’s own grammar of care: small, quiet, exact, and invisible to anything that is not paying attention.
+
+Far beneath the bedrock, deeper than any fan-tree root can reach, a slow tectonic pressure has been pinching the limestone shelves for centuries—quietly narrowing the hair-thin mineral seams that feed the oldest groves along the eastern terrace. Left alone, those seams would snap shut within a generation, not in a flood or a blaze, just in a slow, unremarked drying that even the people’s patient stewardship could not repair. The power reaches down with the lightness of a thumb against a loose cobble and eases the strain a fraction of a hair. It does not widen the seam into a river. It does not coax a thicket outward onto bare rock. It simply keeps the seam open enough that the roots still have to work, and still have something to find.
+
+Far above, at the edge where the indigo night meets the curve of the sky, a rare, violent wet front climbs too high off the distant lowlands—an aberration that comes once in a thousand years, swollen enough to spill sideways onto the plateau and scour decades of stillness clean. The power does not crush it with thunder. It bends one high ribbon of cold pressure ten degrees to the west, the way a traveler slides a chip of quartz aside so the light catches it cleanly. The storm slides past far below the pale rim of the terraces. Down on the ground, nobody looks up. A glider tilts its wing slightly earlier than expected along the western bench, reads the shifted draft, and drifts back toward the center. Someone notices, weighs down a few drying plates of moss wax with fitted cobbles, and goes on with their day.
+
+Only once does the power come closer than the bedrock or the upper air.
+
+On a bright, wind-scoured morning, two kin carry an elder slowly up toward the highest, cleanest limestone shelf above the tallest thickets. The elder is wrapped neat in woven bark-fiber, dusted with fine white mica, palms and eyelids sealed clear with amber resin. Ahead of them, across the pale curve of the upper bench, a strong midday thermal is already gathering speed off the lower basins—nothing unnatural, just the plateau’s ordinary breath turning sharp enough to tug at a shroud and scatter the dust before the fitted cobbles can be laid down.
+
+The power does not stop the wind from belonging to the world. It only holds a small pocket of stillness along that single scalloped flute of stone for the span of time it takes two people to kneel, set the body straight, wedge the quartz wafer toward the rising sun, and tuck each heavy cobble along the edge without haste. No warmth descends from the sky. No chorus hums. The thin air stays cold and razor-clear. When the kin lay their palms flat against the limestone for a moment, rise, and turn back down toward the cool crisp shadow of their grove, the pocket releases, and the wind glides back into the flute like something returning to its rightful seat.
+
+Before leaving them to their long patience, the power lingers one instant longer, watching the quiet figure at the edge of a thicket turn their head—deep amber eyes reading forty miles of clean white stone—and realizes why it feels so close to them.
+
+They are already practicing the same craft, only at the scale of hands and pebbles. They sweep the dust from the pores of a leaf. They ease a peeling plate of horn free from a grazer’s back. They turn a single cream cobble iron-side up so the next soul crossing the glare knows someone passed this way, and cared enough to leave a clean mark without breaking the floor.
+
+So the power does not ask to be seen, or named, or answered with a raised monument. That would interrupt the line of the terrace.
+
+It simply stays nearby, at the far, unlit edge of the plateau’s balance—holding the deep rock steady, turning the stray storm aside, letting the rime bloom and vanish straight into light, and leaving every stone precisely where it belongs.

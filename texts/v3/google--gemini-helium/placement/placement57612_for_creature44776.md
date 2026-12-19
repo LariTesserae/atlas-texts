@@ -1,0 +1,31 @@
+I think I would find myself halfway into the afternoon, kneeling at the edge of a freshly cut fissure-shelf—not down in the wet green velvet where the vents breathe, and not out on the raw ochre flats where the thermals peel the air straight upward, but in that narrow, stubbled lip of callus-wood between them. The sun is hitting the curve of my split hood in a flat white bar. My eyes are rimmed with charred pith and wax. The wind is dragging across a dead bark-vent somewhere half a mile off, holding a single brassy note that sits just behind my temples.
+
+If I am honest about who I would be here, I would not be a runner with a bronze-collared rod, covering ten miles between dawn and noon to beat a squall. My knees wouldn't hold out on the thin crust, and I wouldn't have the nerve for the long, exposed glare. And I wouldn't be one of the sharp-eared young scouts who crouch above a valley trying to pick the gallop of a six-limbed pack out of the ambient roar.
+
+I would be right in the middle of settling in—old enough that the high, papery whistle of the gliders overhead has mostly thinned out to a feeling in my jaw rather than a sound, young enough that I still bother to cinch the tendon straps tight under my chin before midday.
+
+I think I would be the one who takes care of the quiet things.
+
+In a band of eight or nine, everyone knows how to lay a tendon snare for the armored hoppers, how to wedge a copper pan beneath a vent without bruising the callus-wood, how to read the sweat-ticks clustering high on a lip. I do all of that too, automatically, the way you keep breathing in thin air. But what people hand to me, when the dusk cools enough to work by, are the things that stand between the continent and the inside of a head.
+
+A cracked leather ear-damper whose moss-wool has packed hard and slick with old sweat and no longer eats the vibration. A weighted flap from an abandoned quiet-pit, chewed brittle along the hinge by sun and blister-wasps. A pair of strider-hide sandals worn too smooth on the heel, so the wearer can no longer feel the difference between a thick fused seam and a brittle insect vault before putting their weight down.
+
+I like working with materials that refuse to ring. The whole plateau is tuned like a drumhead—taut vascular lattice, dry sap-pipes, hard sun-baked bark—so my hands naturally go toward whatever swallows a knock. Waxed fungal felt, soft as dead skin, that gives without snapping back. Shredded moss-wool combed out between thumb and knuckle until it traps pockets of dull air. Cork shaved into damp, crumbly curls with a ground-down sliver of bronze that used to be someone's grandaunt's knife.
+
+Sometimes, when a band stays a full fortnight at a good fissure, I go down into the quiet-pit by myself before the heat peaks, just to re-pack the walls. That is the part of my life I would love most—and maybe the only reason I wouldn't go quietly mad out under that plain, merciless blue sky.
+
+There is a particular hour around eleven in the morning when the air turns sharp and empty and the stridulation underfoot begins to rise into its midday roar. Everyone else is out finishing the morning checks, hauling the dew pans back into the shadow of the windbreak, pinning down the glider-membrane troughs in case the distant clouds turn dark. I lift the heavy quilted flap, drop feet-first into the amber gloom, and pull the leather down over my head until it settles flush with the crust.
+
+The drop in pressure hits my chest like stepping out of a current.
+
+I unstrap the dampers and hang them over my collarbone. Down here, working by touch and the narrow slit of glare leaking through a seam, I pull out the old compacted padding where the beetles have been chewing, scrape back the damp edges of dead pith, and press fresh moss-wool tightly into the corners. I listen—not to the sky, not to the herds, just to the quality of the muffle. If there is a thin spot on the north wall where the outer wind leaks in as a faint sandy hiss, I feel it with the flat of my palm before I hear it, and I pack it double with fungal felt.
+
+You learn to know a place by how it leaks.
+
+Maybe that is also why I would end up knowing the dead pits better than most. When the band stops near a pale oval in the ochre grain—one of those faint, smoothed scars where the crust has healed over someone's ribs and worn-out striking-rod—I am the one who kneels beside it, puts a forearm down against the warm floor, and checks whether the floor below is still dense and quiet. Sometimes, if the afternoon glare has been too fierce and the wind is shifting, I sit there for a minute longer than I need to, tracing the seam with my thumb. Nothing speaks back, of course. Just the slow, deep pulse of sap moving through the dark chambers far below, the far-off drum of a strider punching a new hole in the crust, and the flat heat rising through my knuckles.
+
+In the afternoon, when the rest of the band ducks into the pit I packed, curling head-to-foot in the dark while the hiss of a quick squall drums across the leather flap above us, I like being near the back wall where my shoulder blades can rest against the thick moss-wool. No one talks much even when they take their dampers off—we are all too tired, our lips cracked and salt-pale, our chests working softly to catch up with the heat. Someone passes the copper cup of tepid, herbal-tasting dew. A child presses their face into their mother's sleeve and makes a small, humming sound against her ribs, testing the resonance of the one soft thing in a hundred miles.
+
+I sit there with my knees tucked up, rubbing a pinch of grease into a frayed tendon strap, watching the amber gloom shift when a cloud moves across the ordinary blue sky overhead. My ears have stopped ringing. The continent is still roaring furiously three feet above my hair, and deep beneath my heels a billion insects are grinding through the dark.
+
+But in here, for an hour, the ground holds its breath. And my hands are the reason it stays quiet.

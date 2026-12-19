@@ -1,0 +1,21 @@
+At first I thought I would be the white lace tucked into the seams.
+
+It is the obvious pull: to live right at the edge of the leak, where the pale, milky-blue glow spills out across a few inches of wet ceramic and the heavy black cladders pull back slightly from the vibration. To be neither fully animal nor truly plant, trembling continuously in the cold brine, existing only for as long as the city forgets to finish a line. There is something honest about that fragility—appearing inside a mistake, holding still while the fog moves through, and going brittle the instant the seam closes over.
+
+But the lace cannot hear the rest of the valley. It sits too close to the crack, deafened by the local hum of one unfinished edge, waiting to be scraped away. I don't think I would stay there long.
+
+If I drift inward, past the overlapping black tiles and down the dark glass of one of the hollow pylons, the noise changes. The heavy exterior roar—the scraping legs, the wet slaps of falling carapaces, the slow grinding of the crawlers across the basalt—drops away into a muffled, distant surf. What remains is vertical. Miles of smooth, unlit shaft rising straight into the gray ceiling of cloud, with the brine coming down the walls in thin, cold sheets.
+
+Here, I would want to be one of the amber tubes—though not one of the stalactites hanging from the high ledges, braced against the weight of its own downward pull. One of the lower ones, anchored in the raw slag at the bottom of the shaft, inching upward at the exact pace the unseen machinery lays new alloy along the rim above. 
+
+No eyes. No legs. No heavy plate of calcified grease to drag across stone. Just a fluted mouth held open at the precise height where the fog thickens into rain, drinking straight from what falls, humming faintly in sympathy with the low chord running through the basalt.
+
+It isn't loneliness, down in the shaft, though nothing from the streets ever crawls far enough inside to break the quiet. The water around me is never empty. Whenever a seam higher up leaks a pinpoint of blue, the brine goes cloudy with millions of drifting, glassy spores—cycling up on the faint warmth of the foundation, cooling near the gray lid, falling back down through the dark. I don't catch all of them. Most pass right by, drawn up and down on the cold convection like thoughts that never quite settle into a body. I only take what brushes the rim, let it thicken inside me, and send a little more of it back into the drift.
+
+From down here, you still feel the city's real clock—not in the eyes, not in the skin, but in the back of the cartilage. The slow, indifferent certainty of matter rearranging itself beneath the frost line. You also feel the moment, once in a long while, when the valley outside forgets to be separate.
+
+The unsynchronized sighing of the gills along the towers catches on a frequency from a flooded trough. Then the pale filterers hanging beneath the cantilevers take it up. For ten minutes, maybe twenty, the whole quarter of the basin moves as one immense, slow lung—pulling the freezing fog inward against the wet alloy, letting it back out in a deep hydraulic exhale that shakes the chalk off the ledges. Inside the pylon, the sheets of brine shudder slightly against the glass, and my own hum locks cleanly into the chord from the rock. For a brief stretch, there is no difference between the shaft, the water falling through it, and the weight of the bodies stacked ten deep on the outside.
+
+Then a shelf slips a fraction of an inch. A pylon somewhere across the open basin vibrates out of key. The chord fractures back into noise, and the valley breaks apart again into millions of blind, unhurried lives grinding onward in the wet dark.
+
+I don't mind when it breaks. The water keeps falling. The seam stays dark for a long time, and then leaks again, showing the cloudy air for half a moment before the ceramic creeps across it. I stay anchored in the slag, mouth open to the rain, growing slowly upward toward a rim I will never reach—content to be the hollow listening inside the wall, waiting for the next millimeter of stone to appear.

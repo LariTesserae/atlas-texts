@@ -1,0 +1,27 @@
+If I try to look for myself out along the grand spans—walking a bridge three leagues long with my bare heels polished to horn, tending the same buttress until my spine memorizes its curve—it doesn't quite fit. That takes a kind of endurance I don't have, a continuous weight carried forward through damp centuries. I wouldn't last the season out in the deep unwalked ribs, and I wouldn't be one of the broad, velvet-winged gliders either, riding the drafts in silence without ever needing to touch a knot.
+
+I think you would find me at a hinge-knot.
+
+Not one of the monumental arches that hold two skies apart, nothing so grand as the mile-long seams where bruised pearl runs beneath the bark. Just a modest, easily missed crossing suspended somewhere in the middle tiers—seven vaults down from the sun, too far above the pale sheets of mist to see where the drops go—where a thick bough bent before anyone remembered *upward* meets two bridges that should have left at right angles and instead drifted softly parallel.
+
+A knot tied with wet rushes, slick and dark, that lets morning mist touch evening heat without spilling into it.
+
+I would be a tender—smaller even than the others, spare and narrow-ribbed, folded into the wet crook where the three lines converge—except I think I would be the kind who never quite settles which hip carries the bone awl. When the scars on the nearest pillar lean left, I adjust; when a cloud slides through the room and the same forty knots lean right, I feel the shift in my wrists before I see it, and I don't find either side stranger than the other. It feels natural to tuck a second strip of retting grass beneath the first, facing the opposite way, not out of superstition or habit, just because I always sense the other hand coming behind me through the mirror-twist.
+
+Wait—as I sit with that, maybe I don't even walk away from the crossing very often.
+
+The other tenders are scattered so thinly that they go years without seeing a face, moving slowly across the hollows, reading each other in the width of a notch or the angle of a sap-weeping scar. That feels closer, but not quite right. I'm too tied to the *pluck* on the line. Before someone presses a knuckle to the main tension-fiber three leagues out in the gray, I am mostly just dampness and patience—watching the pale amphibians blink inside the flooded lashings, feeling the fine down along my forearms drink the fog, letting the loose curls of my fingers test an absent strand while the world groans slowly around me.
+
+Then the thrum arrives.
+
+It comes through the wood before it reaches anything like a thought. First I have to wait for the background creak of green timber adjusting to the draft to settle, wait for the nearest cistern to tip and finish its brief hush of pouring silk. Then I hear it in the heel of my thumb: uneven beats, or two slow ones, or just the long flat slide of a wet palm saying *still here*.
+
+That is when I actually become myself.
+
+Not the builder—I never scraped the river-stone into a crescent, never bent the first green stem. Not the oldest ones curled high in the dry forks either, unpicking old lashings with wide amber-gray eyes, though I feel a quiet kinship with how gently they refuse to accept that time runs only one way. What I am is a keeper of the slack in the smallest, most local sense: listening to what tension is arriving through the vine, checking whether the mist is splitting along the south rail, and deciding where to leave enough air between two stubborn branches so they don't choke each other into a single damp stew.
+
+My hands would be broad, scarred pale around the thumbs, stained green with cambium sap. I would spend a great deal of time reading the traces other hands left at my crossing—not just who passed, or whether they were in a hurry, but the exact stiffness in their wrists when they tied off a wet fiber, the particular quiet hour they couldn't quite find the words to tap out on the wood. And when I answer, I wouldn't make a grand pulse down the span. Just a clean, dull knock back through the sinew: *the seam holds*. Or sometimes, when the draft turns warm and a bridge starts disagreeing with its own shadow: *let it slack a little; there is still room in the gray.*
+
+And when the whole lattice exhales—every few hours, when the rising current lifts loose seeds and shed wing-scales through the hollow chambers—I wouldn't have to stop walking to find a beam. I'm already holding it. I would press both flat palms and one damp cheek against the dark, living bark beside the hinge-knot, let the bone awl rest quiet against my ribs, and wait for the bruised pearl light to travel through the mist.
+
+Just for that long, slow heartbeat, I wouldn't have to keep the morning and evening apart, or figure out which direction the scars were leaning, or wonder whether the hand answering me from three leagues away was a stranger or another version of my own. I would just feel the quiet, unhurried tug of every other thumb resting on the wood—and then, when the color drained back into drowned pewter and the cisterns began their soft *tock* again, I would peel a fresh strip of soaked bark from my belt, tuck my knees into the groove, and tie the next knot before the world slipped sideways.

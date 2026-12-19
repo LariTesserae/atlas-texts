@@ -1,0 +1,45 @@
+They come into the basin one or two at a time, never in a line long enough to lose track of where each foot belongs. At first, against the bright silver sheets running down the obsidian, they look like nothing more than dark wedges of stone that have shifted out of the lee of a ridge.
+
+When one moves, it is always with a pause before the weight transfers—a slow test of the ankle, a slight lean into or away from a pull that isn’t visible in the wind.
+
+They are shaped by the thinness of the air as much as by the slant of the ground. Their chests rise shallow and steady; their mouths stay shut behind folds of damp, soot-darkened wool tied over the nose and chin. In a valley where shouting wastes breath and gets swallowed anyway by the hiss of the ridges, they keep their voices for the windbreaks. On the open shale they talk with a blunt iron chisel tapped twice against black glass, or once against milky quartz, depending on whether they are telling the other to stop or to step around a soft seam in the light.
+
+They dress heavily against the wet, though nothing keeps the cold out for long. Over their shoulders hang capes of stiff, oil-rubbed hide stitched with sinew and patched with smaller flaps of dark felt—dark enough to drink the glare instead of throwing it back into their eyes. Beneath those, every seam at knee, wrist, and boot-top is bound with waxed twine and rubbed raw with tallow. Their soles are thick plates of stacked leather pegged with iron stubs, worn down unevenly on the outer edges from years of walking across ledges where the floor insists on tilting east when the eye says it lies flat.
+
+Because the sky is too bright to meet straight on, they almost never look up.
+
+Their faces stay angled slightly down, half-hidden under broad, split brims of hammered horn or dark slate-colored cloth pinned close to the brow. A few wear narrow slats of dark volcanic glass lashed to leather bands across the bridge of the nose, ground thin enough that the world through them turns the color of steeped tea and bruised iron. Even with the slats, the whites of their eyes stay veined with red, and the skin at the corners is chapped pale and creased deeply from squinting against the mica-flash of the runoff.
+
+You can tell how long someone has been working the basin by their hands. Newcomers keep their gloves on until the wet leather swells stiff and useless. Those who stay pull them off to feel the stone—bare palms reddened and stiff, nails thick and dark with ground obsidian, the hollows between thumb and forefinger stained a faint, stubborn verdigris from twisting copper wire and scraping green scale off the cairn-chips. Their knuckles are knotted from cold water, yet they move with an unhurried, neat precision, like watchmakers handling very heavy parts.
+
+What they come for is not shelter, and not ore, though they spend half their days with iron chisels pressed to the rock.
+
+They are tenders of agreement.
+
+Watch one arrive at a gully where the copper gutters have begun to slope uphill. They do not force the metal back down or pry the rivets free. Instead they crouch on their heels, unroll a scrap of oiled hide, and lift out two or three notched pebbles on fresh twists of wire. They hang them from the nearest iron pegs, stand back, and wait for the loud flat crack to roll across the valley. When the crack passes and the brief rush of displaced air dies away, they watch how the pebbles settle. If two hang true and the third pulls sideways toward the doubled eastern ridge, they mark the wet shale beside the peg with a short, firm score of the chisel—a dry notch that turns bright white for an instant before the weeping water fills it.
+
+Then they adjust the troughs to follow the water, not the slope. They chip narrow channels sideways across the face of a shelf so that a braided silver stream running horizontally through open air drops cleanly into the groove before it forgets its weight. They tilt the clay bowls beneath the hovering lenses of mist, steadying them with wedges of pale shale, waiting patiently until a lens shivers, tips, and empties itself with a sharp splash that barely misses their sleeves.
+
+Sometimes they collect the water from those bowls in flat-bellied flasks stoppered with beeswax and pitch, especially the water caught straight off a lens after the glare has passed through it—water that bites the tongue like cold iron and refuses to freeze even on the windward side of a ridge. Other times they leave the bowls right where they are, ringed around a cairn, and watch how the surface trembles.
+
+It is while waiting beside those bowls that they gather the white lace.
+
+They have to be quick, and quieter than usual. Under the deepest overhangs, where the light arrives only as a reflection off wet basalt, the translucent crust spreads in flat, brittle fans across the underside of the rock. Most of the year it looks dead—just dry salt-rime spun out by the constant spray. Yet when the glare sweeps across the valley and throws a cold bleached track nearby, the lace shifts. Not fast enough for a passing eye to catch, but if you hold a candle—or simply your palm—close beneath an overhang, you can hear it faint and papery, clicking softly against the stone as it pulls itself flat against the wet.
+
+It lives on the disagreement between the rock and the sky. Where the water runs straight and the shadows match the sun, the lace dries to chalk and blows off in the wind. It only thrives in the dark seams where gravity slips slightly sideways, and where the extra shadows pile across one another like stacked glass.
+
+The tenders scrape it away carefully with flat bone spatulas, never taking more than the outer fringe of a fan, letting the brittle white curls fall onto a dark slate tray. If a flake drops into a clay bowl of lens-water, it does not dissolve. It stiffens, turning glassy and pale blue around the edges, then sinks straight to the bottom—or, in the gullies closer to the eastern margin, stays hovering half an inch beneath the surface, rotating slowly with the hum of the air.
+
+They do not speak of what the lace is. They eat none of it, though they sometimes press a dry crumb beneath their tongue when the altitude begins to close their throat, spitting it out minutes later onto the black glass once the ringing in their ears steadies.
+
+And there is something else in the overhangs, deeper than the lace, that never shows itself fully to the tenders even when they crouch three feet from it.
+
+It has no face to turn away from the glare and no breath to lose in the thin air. When the loud crack splits across the basin and the air and stone renegotiate where their edges belong, you can occasionally see a flat, pale fold slip from one dark seam to another across the underside of an obsidian table—wider than a hand, thinner than wet shale, with a faint pearly gleam along its margin like the rim of a hovering lens. It never crosses the open white rock. It moves only where two shadows overlap, sliding through the darker third shape that belongs to no ridge in sight.
+
+When the tenders hear the faint scraping sound of it shifting above them, they don’t scramble back or raise a chisel. They simply lower their hands to their knees, steady the brim of their hats, and stay still until the shadow eases back into the wet crack. Now and then, one will leave a single shallow chip of hammered bronze beside the overhang, green with mineral scale, weighted with a notch of milky quartz so the wind won’t take it. Whether it is a marker for the next person coming down the shelf, or a small polite weight offered to keep the seam pinned shut for another season, not even the tenders would bother to say.
+
+Up inside the low dry-stone windbreaks, wedged tight in the lee of overlapping obsidian fans, they keep almost nothing of their own. A tin of mutton tallow hardened pale by the cold. Two spare lengths of coiled copper wire hung from a peg driven into the shale. A bundle of dry willow twigs packed up from somewhere far below the glare, never burned in a heap—only shaved into thin curls and lit inside a hollow clay cup to boil a swallow of bitter moss-tea when the light begins to pulse too fast across the walls.
+
+When they finally sleep, they sleep sitting half-upright against the stacked shale, oiled hides drawn up to their cheekbones, iron heel-plates wedged firmly into a groove in the floor so that if the valley leans during the dark, they lean with it.
+
+Then the bright white air sweeps back over the basin rim, throwing every wet blade of glass, every crooked plumb-line, every waiting bowl of cold water into sudden silver relief. The people uncurl stiffly from the stone, test their breath against the wool over their mouths, and pick up their chisels. Beneath the overhangs, in the double-thick shadows that slant the wrong way, the brittle white lace spreads quietly toward the edges of the wet—and far down the gullies, behind the fractured walls, the hidden water keeps thudding in its dark channels, steady as the pulse in a wrist pressed hard against cold rock.

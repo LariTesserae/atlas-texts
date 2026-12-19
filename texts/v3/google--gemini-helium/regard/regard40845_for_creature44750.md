@@ -1,0 +1,33 @@
+A wise power would not arrive here with light. Light on this plateau is already flat and forgiving enough for the work being done, and anything brighter would only bleach the emerald out of the moss and confuse the pale filaments crawling along the coils. Nor would it arrive with silence, though a merely kind power might be tempted to. A merely kind power would hear the horizon-to-horizon roar of the turbines and the unweathered cataracts and mistake it for distress; it would hush the valley lips, soften the freezing wind by ten degrees, lay down a carpet of warm loam beneath the ferns, and scatter small, bright birds across the gaps between the pylons. Within a month the moss would turn black and sour at its roots. The young behind the waterfalls would fail to cure. The elders would climb to the tops of the stacks and find the air thin of ozone, waiting for a current that no longer sang against their ribs. The plateau would fall quiet, and inside the quiet, the people who belonged to it would suffocate.
+
+So the first thing a benevolent and wise power would do is nothing at all—for a very long time.
+
+It would settle its attention across the continental shelf the way the stratus settles against the upper escarpments: without hurry, pinning nothing down that wants to move, disturbing no centimeter of the curtain-line where the shear of the wind balances the weight of the water. It would listen to the acoustic floor until it could tell the difference between the cataracts and the sluiceways, between the iron groan of a viaduct holding its load and the hairline shift of a rib membrane forty kilometers away, turning a single overtone out of alignment with the cliffs.
+
+It would watch the porcelain-plated figures wade through the wet ferns without tearing a stem. It would watch them scrape calcium from the rim of a sluice-gate, ride the sweating flanks of the cisterns out of the fog and back into it, and hang inverted beneath the humming busbars with silver threads of discharge ticking cleanly along their sharp edges. It would trace their hollow, vaulted chests and realize that what looks like emptiness from the outside is simply the space a note needs in order to live.
+
+It would ask itself, briefly, who built the city and where they went—and then, if it is truly wise, it would resist the urge to solve a mystery that is not causing anyone grief. It would not pry open the sealed hatches on the cisterns or fill the doorless concrete bays with ghosts or answers. If the builders left an equilibrium behind, the kindest reading of an empty workshop is that the work succeeded.
+
+Only then, after long listening, would it look *beneath* the surface.
+
+The danger to a place held at perfect balance is never the cold, the height, or the noise. It is the slow, blind thing that happens where no creature can reach. The power would trace the weight of the continent down through the newly fractured slate, past the roots of the alpine sedges, into the deep faults still settling from the uplift. It would look inside the sealed housings of the great generator halls—places too hot, too dark, and too loud for the porcelain-plated tenders ever to enter—checking the bearings, the copper windings, the buried footings of the braced piers where running water cuts quietly out of sight.
+
+Where it found a small, unmeaningful cruelty gathering in the dark—a stress fracture creeping toward the spine of a primary aqueduct, a mineral seam about to choke a deep intake valve no scraping plate could reach, a coil drifting slowly toward a catastrophic short that would burn the mist off an entire ridge—it would pause and consider.
+
+Not to freeze the plateau in amber. Stone must eventually wear; uplift must eventually soften; even an unhurried city cannot hold its breath forever, and denying these beings the right to meet a changing world would be a gentler kind of cage. Instead, it would intervene the way a gardener clears a single fallen stone from a stream so the bank does not wash out all at once. It would mend the hidden fracture just enough to turn a sudden collapse back into a century of gradual settling. It would lift the quiet silt from the buried intake without altering the flow by a single liter a second. It would steady the drifting coil so that the pitch of the turbine hall did not wobble, did not climb, did not drop out from under the speakers who depended on it.
+
+Not a single fern would notice. Not a drop of condensation would fall out of turn. The world would keep its hard, pale daylight and its sharp air smelling of wet iron and ozone.
+
+And then, perhaps—having repaired nothing visible and claimed no credit—the power would want to offer one small, unnecessary kindness, simply because it had looked upon something austere and lovely and felt the quiet affection that comes from understanding it.
+
+It would not speak in words, which would die half a meter from any mouth. It would not shape itself into a towering form on the basalt ridge to ask for awe or gratitude.
+
+Instead, late in the unchanging afternoon, when the older, ochre-stained one and the pale younger one sat together on the high causeway overlooking the falling sheet of water—just after the older had tilted its mantle to touch the younger's and let a single porcelain *tick* ring out and vanish into the chord—the power would place its attention against the bare rock shelf fifty kilometers away.
+
+Very gently, carefully tuning itself to the standing waves bouncing between the sheer, flat-faced cliffs, it would shift a single passing overtone by a fraction of a pitch.
+
+Ten kilometers from the nearest tower, beneath the soles of anyone standing on the stone, the unbroken hum would waver for a heartbeat—a clear, glassy flutter running straight through the continental shelf, warm at the edge of the ear without warming the air, like a thumbnail drawn once across the rim of a cold cup. Not a command. Not a prophecy. Just the highland's own note, answered from the mist, steady and unhurried, before settling back into the roar.
+
+On the causeway, the two figures would not startle. They have no faces to turn toward a distant horizon. Only the thin wet membranes inside their slatted ribs would shift, tightening for a fraction of a second to hold the unfamiliar overtone as it passed straight through them.
+
+And the benevolent power, having checked the dark seams beneath the stone and left its own small note open in the acoustic floor—there to be found again, quiet and patient, if the long breath ever falters—would step back into the pale stratus, leaving the city and the beings who keep it exactly as they were: loud, cold, immaculate, and whole.

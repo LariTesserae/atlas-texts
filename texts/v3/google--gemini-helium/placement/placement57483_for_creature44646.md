@@ -1,0 +1,31 @@
+I would be the one who comes up the steps at dusk with a wooden gauge-stick and a folded rag in my belt—the keeper of the lower channels, not the mason who built the chamber, though I still carry his lime dust dried pale in the creases of my knuckles.
+
+For me, the room is mostly a sound beneath my sandals. The terrace above it holds the afternoon heat long after the sun drops behind the ridge, its flagstones blinding white under bare sky, smelled faintly of dry thyme and baked clay. In the middle of that flat expanse, the whitewashed brick shaft opens straight down like a chimney laid on its side, its stone collar just high enough to catch the shin of a careless walker. Most of the household passes it without looking. The air directly above it always hangs thick and faintly mineral—a soft breath of wet stone rising into the dry summer heat.
+
+I spend my days listening to what the water does after it leaves that room. Below the terrace, the warm run feeds stone troughs and a narrow shaded courtyard basin where linen is steeped and feet are washed before supper. When the flow slows or turns gritty, I am the one who climbs back up to the narrow flagstone hatch, sets my heels against the edge, and lifts the iron ring.
+
+From the upper side, the chamber never looks quite as large as the sound it makes. Leaning down into the damp warmth, I see first the blinding mirror of the water throwing the rectangle of sky back into my face, and then, once my eyes adjust, the sharp pale-pink walls and the thick emerald beard streaming sideways from the terracotta pipe. The roar comes up at me hollow and heavy, bouncing off the curved vault until it vibrates in my ribs. I never climb down into it unless I have to; the heat makes my forehead bead at once, and there is no place to stand except the submerged steps.
+
+Instead, I work by feel. I lower my notched cedar stick through the shaft to measure the level against the brick collar. I reach down toward the hammered bronze latch set into the oak frame—using the folded rag because the metal bites into wet skin when the timber swells—and pull it up a notch or knock it down. Every time I touch it, I feel a faint, clean shudder travel straight from the current beneath the gate into the bones of my wrist. Then the boom changes pitch, the water drops or lifts a thumb's width against the darkening plaster, and the conduit below the terrace sighs with fresh warmth.
+
+Yet lately, if I am honest, the chamber has begun to puzzle me.
+
+The mason told me before he left for the next valley that a new settling basin takes three full summers to break itself in. The lime grit has to wash out of the mortar, the trowel-marks have to dull, the oak gate has to seat itself, and the sharp edges of the submerged limestone steps stay crisp enough to nick a shin until the spring wears them down. He warned me I would be scraping terracotta crumbs and pale sand out from under the sluice sill every week for a year.
+
+I have climbed down with the long-handled iron rake four times since spring, expecting a drift of grit piled up against the raised oak timber. Each time, I found barely a pinch. The water runs clear as glass into the lower troughs. Only when I angled my stick into the shadowed corner behind the lowest stone ledge did I feel the grains gathered there, banked softly in the slack water between the little velvet islands of moss, as neatly as if someone had swept the floor toward a rug.
+
+There are the leaves, too. A few pale, papery ones drop in from the terrace hedge every afternoon, spiraling through the sunlit column of the shaft. I have watched them vanish downward from the surface, and I have stood waiting at the grate downstream where the conduit spills out. They do not arrive right away. Sometimes a whole quiet afternoon passes, and then the next morning I find only a delicate, clean skeleton of veins pressed flat against the iron bars, stripped of every scrap of green.
+
+Once, in the slack heat before sunset, I knelt at the brick rim longer than I meant to. The white square of sky had slid off the center of the floor and was leaning steep against the west wall, throwing the opposite steps into luminous turquoise shade. My gaze fell on the middle bench, right where the riser meets the tread. For a moment I thought the mason had grown sloppy at the end of his shift—that a thick lump of uncured rose plaster had slumped out of the joint and set hard, roughly the length of my forearm.
+
+I dipped the cedar gauge-stick down to tap it.
+
+Before the wood came close, the raking light shifted with a passing ripple from the pipe, and for half a breath the pale mass did not stop the light the way mortar should. The brightness sank *into* it, milky and quiet, showing a faint pulse just beneath the surface—too small and too regular to be a trick of the caustics. Then my own shadow fell across the shaft, the stick clicked against bare limestone, and I realized my palm was shaking against the wet wood.
+
+When I looked back at the corner, it looked just like the plaster again: flat, rose-colored, crisp as the mason's float.
+
+I lifted the stick straight up, let it drip onto the flagstones, and closed the hatch.
+
+Maybe I am only looking at what heat and glare do to tired eyes. Or maybe a new room built to hold warm water and loud stone keeps its own quiet company until the edges soften enough to invite the rest of the world in. Either way, I have no reason to drain the basin and pry at the corner. The water comes down clear. The grit stays tucked away from the gate. The oak sill closes clean when I knock the bronze latch down.
+
+Sometimes, though, at peak noon when the terrace air shimmers and the whitewashed shaft glares too bright to look into, I stop beside the lip for a minute anyway and listen to the *glug-thump* of the pipe below. On the water's blinding silver skin, slow, soft rings drift outward from the center—no breeze touching the terrace, no leaf falling—and I simply stand in the hot quiet, let the cool shadow of my shoulders stay clear of the opening, and walk on.

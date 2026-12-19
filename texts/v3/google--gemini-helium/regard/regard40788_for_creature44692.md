@@ -1,0 +1,29 @@
+At first, it almost ruins the place.
+
+That is the oldest hazard of benevolence: looking down at a wet, loud, bent-backed world and immediately reaching for the sun. Coming down over the ridge through the drifting silver-white cloud, the power takes in the bowl all at once—the roaring mash of water and iron and shouting, the children asleep in damp willow cradles, the swollen knuckles stained black at the cuticles, the endless shivering scramble of hooves and pulleys and cold runoff. Its first, unthinking kindness rises like warm air: *Part the cloud. Dry the planks. Quiet the wind. Give them a flat, bright afternoon where nothing has to be lashed down and a man can lie still without going stiff as wet oak.*
+
+Then it waits, just inside the outer gate-arch, and listens.
+
+It stays long enough for the noise to stop sounding like chaos and start sounding like grammar. It hears a sluice gate drop half a tone, thickening with grit, and watches three men catch the warning in their shoulders before they ever look down. It sees the goats shoulder past the mules without collision, steered by hooked hazel staffs and the off-beat clank of throat-bells. It watches a woman tuck fresh bog-myrtle into a wet seam and grin sideways at an alpine crow stealing fish heads from underfoot. It notices how the people rest around the charcoal braziers—not by stopping, never by stopping, but by trading a heavy lever for a bundle of willow shoots so the blood keeps moving and the damp stays outside the ribs.
+
+It follows the meltwater all the way to the bottom, past the rock-dammed trout pools and the soft retaining walls, into the cold, acid dark beneath the sedge. There it sees the horsehide bundles stitched with green yew, whole and unrotted. It watches a gnarled elder fish a blackened iron spike out of the spring heave, scrub the algae off with wet gravel, and pass it up the ladders to be lashed back into the town.
+
+And the power pulls its hand back from the sky.
+
+To dry this place would be to rot it. Take away the cold runoff and the peat wakes up, softens, turns foul; every grandmother’s silver pin and cured bone down in the dark begins to dissolve. Take away the cloud and the sphagnum cracks, the trout gasp in shrinking channels, the willow nesting baskets grow brittle, and the swifts leave for higher ridges. Quiet the roar and the bright, clipped two-note voices lose their measure—the whole basin would stand blinking in an awful, ringing stillness, waiting for something to break. Even smoothing their wide feet or straightening their low hips would only turn them into tall, narrow strangers whom the next ridge gust would peel straight off the upper catwalks.
+
+This is not a broken place waiting to be mended. It is a tight, ferocious engine built entirely of friction, and the people inside it have already learned how to live without pretending the bowl belongs to them.
+
+So the power does almost nothing that anyone inside the sinkhole would ever call a miracle.
+
+What it does happens mostly out of earshot, below the roots and inside the unglamorous grain of things.
+
+First, it settles two hundred feet beneath the moss, where the cold limestone carries a slow, invisible weight no ear tuned to sluices could catch. There is a hairline seam running along the lower throat of the basin—four winters of heavy freeze-thaw away from splitting wide enough to drain the whole bog out the bottom in a single spring. The power lays a quiet palm against the chalk and knits the seam shut, not so rigid that the spring heave stops—the ground still needs to breathe and spit up old iron—just strong enough that the braided channels stay full and the peat stays cold and acid for another thousand generations.
+
+Second, it respects the rule that nothing here arrives finished. It leaves no dry marble roads, no glowing hearths that never need tending, no silent gardens. Instead, it nudges only the cruelest edges—the parts of the suffering that teach nothing and keep nothing alive. Down in the deep mossy pockets where the eldest live, the damp that slips past the tallow presses just a fraction lighter on old lungs. Charcoal under the low tin hoods draws a cleaner draft, giving the same steady heat with less blinding peat-ash. Up around the rims, the wet-barked yew and dwarf alder lay down heartwood just slightly denser and tougher, so fewer struts weep sap and snap without warning. Knuckles still thicken, wind still chaps the cheekbones, water still bites into the heel of a boot—but the wear comes a little slower, like a well-oiled hinge instead of dry iron grinding on stone.
+
+Third, it refuses to ask for anything back. No voice splits the cloud. No altar is left dry in the center of the market, inviting the townsfolk to stand still and stare at it. If this place ever gets a story about a god who paused at the rim, it would only clutter the walkways.
+
+Just once, as the power draws its attention back up over the green lip of the sinkhole, it catches sight of the brief noon break when the cloud thins and silver-white daylight hits the wet clover roofs. Plumes of midges and heavy bumblebees boil upward. The swifts drop screaming out of the rafters to catch them; a dog barks once to answer another dog three tiers across; a pulley creaks alive to haul blue-stained yarn out of the damp before the next whiteout rolls in. Down near the bottom, a child watches from a willow cradle as an elder lifts a fresh, whole length of old horn strap from the mud, scrubs it bright under a hollowed-log spout, and shouts two sharp notes up the ladder.
+
+The power stays invisible in the mist a heartbeat longer, satisfied—listening to the pitch of the sluice, the hollow drum of hooves on wet cedar, and the steady, roaring heave of a town that keeps moving. Then it lets the cloud close over the bowl again, leaving the ridge as loud and wet and fiercely alive as it found it.

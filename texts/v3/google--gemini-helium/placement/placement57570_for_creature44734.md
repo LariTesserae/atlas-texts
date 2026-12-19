@@ -1,0 +1,29 @@
+Not deep in the trunk-lines, where the roar is a single solid thing you cannot get outside of, and not out on the wide open flats where the wind keeps erasing every ripple before it can finish crossing.
+
+Somewhere slightly to the side of the main discipline. A tilted plinth, slumped a few inches into the wet substrate until its low corner holds a permanent shallow lip of water even when the rest of the quadrant drains down to a film. Far off across the dark paving, a pilot lamp still burns its bruised amber through a felt collar of carbon lattice. Closer—maybe forty yards out—a sunken drainage trough runs past, beveled smooth, carrying the cross-rhythms of two different shafts that turn slightly out of phase with one another.
+
+If you knelt by the seam of that plinth—though nothing kneels here—you would not see a shape at first. Just the pale, healed mineral line where two slabs of slag-concrete met centuries ago, widened in places to the dull milky smear of old grease, shot through with hair-thin threads of scavenged copper and oxidized iron. Not one body. A thin, interrupted archipelago of those lens-like membranes, anchored in the shallow bolt-circles and the cracks between plates, linked by filaments too fine to catch the amber light.
+
+I think that is what I would be.
+
+Not one of the great ribboned things below, heavy with cartilage and mineral plate, greasing the worn bronze bearings with amber tallow. Their life is too continuous, too muscular, too committed to the dark of a single pipe. I do not have thirty feet of pale weight to wedge against a baffle. Nor would I be the brittle black lattice climbing strictly toward the blue-white snap of a sagging insulator—that hunger is too sharp, too single-minded, fusing glass into its own joints until a fuse blows and turns it to dry ash.
+
+Something flatter. Something that lies flush with the floor and lives off the *difference* between vibrations rather than the force of any single one.
+
+When the basin is full and the water sits two inches deep over the low corner of the plinth, the world arrives in layers that cross over me. From underneath comes the steady sub-bass grind of the bronze shaft; from forty yards east, the hiss of a valve letting go; from somewhere miles off in the soot-darkness, the faint metallic shiver of the gantry crane crawling its forty feet along a half-sunken rail. Alone, each of those is just noise—the heavy, deafening weather of the slab. Where they meet across the spread of the milky film, though, they beat against one another. They make slow interference patterns in the water: tiny standing ridges, brief quiet pockets, places where a ripple arrives a fraction of a second late.
+
+That is the only thing resembling a thought down here. Not a picture of the horizon, because there is no horizon to look at, and no eye to turn toward it. Just the sudden tautening of the whole spread when a new rhythm enters the mix, the faint internal electric hum moving from one bolt-circle to the next along the copper threads, warming the slick gelatin a fraction of a degree above the cold condensate.
+
+There is no memory in the skin itself, not in the way a lunged thing carries yesterday around behind its ribs. When the bell-like drone shifts downward in pitch and the flats begin to pull toward the sunken grates, the water lifts away and the noise thins out into something flatter and more distant. Each little lens seals itself to the concrete behind a rim of mineral grease. The copper threads go quiet. For that hour, there is no exchange across the seams—only the dry, tight shape of the depression holding still, waiting for the foam to come back.
+
+And then the squat standpipes at the far edge of the plain wake up. Cold dark water surges back across the paving, smelling of ozone, wet iron, and boiled limestone. It hits the high side of the plinth first, then spills over the lip. One edge unseals before the rest. It lifts a fraction of an inch off the stone, yielding to the surge by millimeters, drifting until the turbulence steadies and the floor settles back into its familiar drumbeat. The filaments catch the pitch again. Something that was quiet an hour ago hums faintly back into being, slightly rearranged by the current—a millimeter farther east in the bolt-circle, a different curve along the crack—still recognizable only by the way it answers the beat.
+
+Occasionally, every few minutes, the immense hammer deep in the slab slams shut.
+
+The concussion travels faster through the concrete than through the water. There is no time to brace against it, no bones to tuck away; the whole wide film simply flattens instantly against the stone in unison, held down by the sheer weight of the pause, until the ringing fades and the standing ripples crawl back out of the dark.
+
+And sometimes, rarely, the crane’s winch climbs an octave far across the flats. I would not see the pale, plate-backed thing hanging in the mist, dripping warm limestone water back into the sump while flakes of dead iron-crust patter down like gravel. I would only feel the change in the basin’s acoustics—a brief, heavy alteration in the way the echoes return off the open paving, a faint softening of the grind below, as if the floor had sighed once without stopping its work.
+
+Then the quiet heavy slough back into the dark water. The ripples close over the sump. The oil-dark sheen settles.
+
+That is where I would stay: low against the tilted plinth, spread thin along the healed seams, neither running the machinery nor entirely separate from its roar—just turning the crossing pressures of an immense, dark plain into a brief, faint hum, until the next drain pulls the flats to a film and seals me down to wait for the standpipes again.

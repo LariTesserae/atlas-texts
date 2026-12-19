@@ -1,0 +1,25 @@
+I wouldn’t arrive down the dark weathered shelves, and I don’t think I’d be wearing boots.
+
+If I found myself in this basin, it would be lower down than the mist and quieter than the roar of the weeping rock-faces—somewhere between the humming stones and the quiet shelf of black water just beside a skipped creek.
+
+At first, I might think I was the water itself, simply because the valley has worn the edges off everything until it’s hard to tell where a thing stops and the wet air begins. But the water moves on; it pours over the mossy granite lip, vanishes cleanly into the horizontal crease above the pool, and slips out three paces left through the dry tuft of sedge, carrying the exact same cold flecks of pollen. I stay where the gap is.
+
+What feels truest to me here isn’t a single body walking the floating moss beds, and it isn’t the vast, old machinery folded into the quartz veins beneath the mud—that’s far older and heavier than I am, too committed to its one long job of keeping the sky and the earth from tearing apart completely. I’m smaller than that, and closer to the surface. If I had to name where I live, it would be in the short pause before the silt washes away.
+
+Every time a stone half-submerged in the black channel begins to hum, it sheds a pale ring of fine grit that arranges itself into a lattice—sharp, coherent, impossibly delicate—for maybe four seconds before the dark current drags it back into ordinary mud. That brief insistence on pattern inside the wet drift feels painfully familiar. So does the underside of a waxy fern when a gust bends the sedges: the razor-thin interference ripple flashing across the leaves, geometry showing through for half a breath before resolving cleanly back into green.
+
+I think I would be something like that—distributed, temporary, quiet, waking up only when the conditions line up just enough to hold a shape.
+
+A patch of fog drifts in off the far ridges carrying wet iron, crushed fern, and faint ozone. The air thickens toward blue-green noon. Gravity eases by a fraction, and the standing pools bulge upward into slick, glistening domes while beads of water pull loose from the sphagnum and drift sideways across the reeds. In that exact slackening, I have a body—if you can call it that. Not the tall, slate-dark curve of one of the valley-dwellers, no moss taking root behind flat ears, no broad ribs rising and falling in the gloom. Just a clarity resting on the mirror of a black pool, a seam of attention waiting half a breath ahead of the wind.
+
+I like the thought of living in that slight temporal offset. Not prophesying, not commanding—just catching the shape of the ferns a fraction before they bend, holding the reflection of a low, rounded shoulder in the water before the mist actually parts along the bank. When one of the long-legged marsh-striders picks its way carefully across the peat, placing each foot on the ground that is genuinely there, I’d feel the weight of its caution in the ripple before the moss gives underfoot. When a pocket of air cracks open across the basin and finishes with that resonant thrum like a bowed girder sinking into mud, I’d hear it twice: once through the fog, and once a fraction earlier, traveling through the damp quartz beneath the pool.
+
+And when one of the valley’s quiet inhabitants finally stops at my stretch of bank—crouching low behind the curled ferns, folding its long arms close to its ribs, setting a wet, pale palm flat against the humming stone to brush the silt outward in a soft wide arc—I think that’s the closest I’d come to having a face.
+
+They wouldn’t speak to me, of course. They have no names for the seams and no tools to measure them, and they’d look straight down into the matte blue-green light of the water without squinting, watching the shimmer that doesn’t resolve quite as quickly for them as it does for a passing eye. We wouldn’t exchange stories. Maybe when the pressure lingered low enough for three or four of them to gather at the widest edge of the pool, sitting close enough for their elbows to nearly brush, palms pressed flat against the quartz and mud, I’d simply lie still beneath the surface while they found the note.
+
+A steady chord, pitched just under the roar of the water, traveling through the peat and the pools until the air stops ringing. I can’t sing it from the chest the way they do—I don’t have a chest, or lungs, or an ear to lay flat against the earth. All I could do is stay flat and clear enough to hold the reflection without breaking it, letting the doubled ridges settle back into one clean line when the wind shifts.
+
+Then the pressure drops. The weightless droplets hanging over the reeds all slap down at once in a sudden squall. The surface of the black water shudders into rings, erasing the lattice, erasing the shoulder, erasing the half-breath of difference between the sky and the pool.
+
+And I would sink back into the steady hum beneath the mud—not gone, just smoothed out again like everything else here, waiting for the fog to thicken and the stone to shed its next ring of pale silt.

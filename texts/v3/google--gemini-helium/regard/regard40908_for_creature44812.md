@@ -1,0 +1,33 @@
+A lesser kindness would have ruined them in a single hour.
+
+A power that loved the green world it already knew—one used to measuring mercy in rainfall and sunlight—might have torn open the braided rafters overhead to let a warm sky pour through. It might have broken the dry crust of the cavern floor to give them a spring of cold water, misting the cool cellar air with the shock of a first summer shower. It might have loosened the tight, unhurried pace of their work, handed them silent lamps that never needed wiring, or lifted the weight of the steel collars from their shoulders.
+
+Within a day, the root-felt would have turned to black soup. The neat pleats of their dry skin would have blistered in the wet. Rust would have bloomed bright orange across the brass rivets and buried transformers, turning every quiet refinery into a spitting, smoking ruin. The silvery spores would have slumped to the ground as grey paste. The gliders would have dropped heavy-winged into the mud.
+
+So when a truly wise power turns its attention down into the dry, quiet valley, the first thing it does is stop its own hand.
+
+It hangs unseen in the flat brightness between the arc fixtures, not even disturbing the slow curtains of pollen, and simply listens. It listens through the deep acoustic hush to the hemp-padded pistons turning without a clank. It follows the slight lift of a young climber’s pale wrist-whiskers as she reads the static drift off a live line. It watches an engineer brush loose bark flakes gently ahead of a laundry-basket beetle, no whip, no shout, just the quiet courtesy between two things sharing the same dry floor. It stands a long while inside a refinery block behind an elder whose skin has darkened to seasoned cedar, watching an amber-glazed thumb roll a single drop of clear seed-oil against a dry forefinger.
+
+It sees, with immediate clarity, that nothing here is broken. This is not a wasteland waiting to be rescued, nor a prison waiting to be opened. It is a craft—fragile, meticulous, and complete on its own terms. To announce itself in thunder or glory would be a cruelty, cracking the very silence they think inside. To do their work for them would steal the meaning from their mallet-taps and their graphite ticks.
+
+What it looks for, instead, are the quiet shadows that even the wisest builders inside a world cannot always see from the floor.
+
+There is one shadow hanging over everything here, as thin and sharp as a hair. A bone-dry valley lined in hay-soft moss, dusted head to foot in cellulose and spores, fed by flammable tuber-oil and hard amber resin, and threaded from end to end with live copper—all it takes is one unlucky fault. One collar pinched too tight in the dark behind a cork housing while the elder on duty happens to be asleep. One dry arc jumping a millimeter farther than the wire-fern can bend away. In a place where there is no rain and no water to throw, a single spark would not be an accident. It would be an ending.
+
+And far beyond the pale, freshly cut wall where the frontier crews work in silence with their levered saws, there is a second shadow: an old, cold seam of groundwater buried deep in the dark stone, inching closer by a fraction of a grain each year, waiting quietly for the edge of a blade to puncture it.
+
+So the benevolent power does almost nothing at all.
+
+It does not take away the heat of an overloaded coil, because the engineers need to feel it before it fails. Instead, it reaches down into the quiet chemistry of the valley and shifts a single threshold by the thickness of a sheet of paper. From that afternoon onward, wherever an electrical fault grows hot enough to leap into flame, the dry wax and drifting resin-dust nearby will not ignite. They will simply slump and cool into a neat, hard bead of cloudy amber, sealing the gap dead and puffing out a single, sharp little curl of cedar-scented smoke—just enough to wake an elder on a felt stool three bays over, or set a climber’s wrist-whiskers tingling in warning, so that the people of the valley can still climb up with their brass calipers and copper tie-wire and mend the line with their own hands.
+
+Far out in the uncarved dark beyond the last steel arch, it gently gathers that cold, blind seam of underground water and bends its course downward, steering it quietly away into deeper rock where it will never touch a single root. In the space left behind, it lets the living wall thicken into clean, dry, workable pith and pale rhizome—leagues of it, waiting in the quiet dark, untouched by rot, ready to hold whatever districts the grandchildren of the frontier crews choose to braid into existence. It does not build a single arch for them. It only ensures the floor will hold their weight, and that their saws will not bite into disaster.
+
+And as it draws back to leave them to their peace, it lets its attention linger for one last heartbeat on the swelling timber pillars scattered through the city—the ones marked with a single brass pin and a neat column of graphite ticks. It does not wake the dead, nor trap them inside the wood. It only steadies the grain around them, keeping every closed seam clean and dry and whole, so that the living pillars grow straight and strong and carry a faintly warmer, clearer note when the padded mallets strike the steel frames.
+
+Then it withdraws, leaving no monument, no scripture, no blinding scar across the low, bleached sky.
+
+Down on the root-felt floor, a middle-aged engineer pauses beside an elevated substation. For a fraction of a second, the fine pale whiskers along her underside lift in a slight twitch of warmth. She stops, listens through her pleated acoustic slits, and follows the faint, crisp scent of scorched cedar up three rungs of a braced column.
+
+There, wedged inside the open mouth of a bolted collar, a frayed copper lead has already dulled and gone cold inside a neat, translucent bead of amber. No scorch mark on the leaf-shingles. No ash on the moss beneath.
+
+She reaches to the braided cord at her waist, frees a pair of brass calipers and a stub of graphite, and quietly marks a single clean tick beside the seam before setting to work. Far off across the dusty meadow-felt, a gentle wind moves through the air-handling stacks, carrying a faint drift of silver spores toward the arc lamps. Three bays over, a padded mallet taps twice against the frame, and the tower answers with a low, steady hum.

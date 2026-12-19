@@ -1,0 +1,33 @@
+First, it would stop itself.
+
+A lesser kindness—an anxious one, or a young one—would see the bruised pre-dawn sky and immediately reach for the sun. It would think: *Look how cold they are. Look how damp.* It would warm the wind, dry the concrete, scrub the fine gray soot from the velvet fern, and pull the horizon down into a neat, comforting curve. It would knit the severed rail trestles together so they met their far hills on the first try. It would force every descending spiral staircase to end faithfully below where it began, tie every lagging shadow securely back to the boots that cast it, and smooth the razor-sharp cleavage planes of the rising rock into polite, ancient, finished hills.
+
+And by noon, the place would be a tomb.
+
+The wise power understands this almost at once. Looking down—or rather, stepping carefully into the thin, metallic air of the basin, keeping its breath small and slow so as not to stir the low sheets of vapor—it listens the way the locals do: *under* the engine-pulse. It hears the brassy honk of the notched-wing birds tucked into the warm turbine baffles. It hears the *click-clack* of chalk-pale grazers jostling along the sweating aqueducts. It feels the slow, stubborn heat of the bunk-rooms wedged safely behind the green-tinted factory windows, where wool liners hang damp from the power leads and tin mugs ring against bolted steel tables.
+
+This is not a broken world waiting to be mended. It is a casting still in the mold, loud and steaming and alive, inhabited by people who have learned the rare, magnificent grammar of living inside a thing that has not finished deciding its shape. To finish it for them would be to evict them from their own home, to bleach the rust-orange gills of the blind swimmers in the sumps, to scorch the swollen curtain-moss, and to turn the patient craft of the bolters into a relic overnight.
+
+So the power puts away its urge to straighten the lines. It leaves the sky its dim, protective slate. It leaves the basalt raw, ribbed with formwork grooves, still rising a millimeter a century. It leaves the oil-rainbows on the puddles and the soot-creased knuckles of the crews.
+
+And then, very quietly—moving more like a master rigger working an off-shift than a god—it begins to tend the margins.
+
+It does not stop the rock from shifting, but it tunes the *tink* of fresh fractures so that the stone always sings a clear, unmistakable note a few heartbeats early—never catching a bolter mid-step on an un-chalked ledge, never trapping a rig-crew under a sudden ridge of newly extruded basalt. When a heavy mist bank rolls in blind off the unfinished cliffs, the notched-wing birds always catch the change in pressure just a minute sooner, their brassy cries rolling cleanly off the flat rock walls so every climber has time to tie off.
+
+It respects the disagreeing geometry of the stairwells and doors, knowing that the people here have already built a quiet hygiene of brass plumb-nuts and grease-pencils around it. Only, in the deepest, most rusted pump-houses where the air turns confusing and a lone worker’s ears pop unexpectedly in the dark, the power slips in the smallest mercy of friction: a wet handrail that never quite turns slick enough to throw a gloved hand; a dry hinge on a bulkhead door that gives freely instead of jamming when the pressure shifts.
+
+Inside the warm iron ribs of the city, where domestic life clings to the boilers, the interventions are smaller still. The power cannot make the plateau dry—the ferns and liverwort and amphibians would perish if it did—but it touches the wool coats hanging by the hatches so they lose the worst of their biting chill by morning. It touches the tin mugs set on the cold steel decking so the tea stays warm five minutes longer while a tired adjuster talks softly under the engine-thrum. Down in the deep trenches and half-flooded sumps, it keeps the oil film in the puddles just thin enough that the pale swimmers never choke, and the mineral crusts on the aqueducts just thick enough that the armored grazers never starve or tear loose a vital valve-seam in hunger.
+
+It lingers longest near the edges of the yards, beside the older hands standing quietly beneath the trembling lenses of mist.
+
+The power knows why they wait there with their notebooks full of careful, patient corrections. It is not merely curiosity; it is the quiet, high-altitude ache of living beside shifts you cannot quite step onto. A wise power knows it cannot safely fuse the doubled rails—collapse the layers of time and altitude, and the whole basin would tear itself apart in a roar of crushed iron. Yet once in a great while, when the engines drop for a rare maintenance stop and the plateau goes briefly, startlingly quiet, it leans into the empty air-gap between a severed trestle and the unbridged hillside twenty feet below.
+
+It lets the sound carry.
+
+Just once, a living bolter standing in oiled wool at the stub of a mid-air rail calls out—or lifts a gloved knuckle to tap the ordinary greeting against the wet steel. And this time, across the shimmering lens of mist, the far figure in the older leather helmet pauses. It stops beside its glistening flatcar of dark slab-stone, raises a quiet hand, and taps back against a rail that doesn't quite share the same altitude.
+
+The knock comes cleanly across the void. Neither loud nor frightening—just one worker acknowledging another across an unfinished ridge.
+
+And when a boilerman finishes his tea on a cold basalt bench and walks back inside through a heavy iron bulkhead, the power leaves his dark, hunched silhouette alone on the damp concrete. It does not hurry the shadow back to its owner. It lets the mist bead gently along the outline for ten, maybe fifteen quiet minutes—keeping the air around it still and unbothered while a pale grazer clicks blindly over its boots—until the shadow feels ready to peel itself free and drift slowly under the door frame after him.
+
+When the power finally withdraws, it leaves no monument, no sudden noon, no golden crack split across the bruising dusk. The only sign that anything kind ever walked the plateau might be a faint, fresh arrow chalked cleanly on an unfamiliar bulkhead door—pointing *away* from where your eyes tell you the bottom is—or a single brass shim slipped gently beneath the groaning foot of a turbine, holding true against the slow, upward pressure of a world still pulling itself from the mold.

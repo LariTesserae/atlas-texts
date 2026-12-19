@@ -1,0 +1,25 @@
+At first I think I want to be down in the hollow beside the bowl—not replacing the pale creature, just occupying the next basin over, where the warm sheet-flow slips across my ribs and the air stops asking me to keep track of anything. There is something deeply tempting about the idea of being sealed gently to the gravel until moving becomes an event once a week, until the only measure of a day is whether the grey overhead is bruised or gone.
+
+But if I stay with that image long enough, it stops fitting me.
+
+If I were down there, I would start counting the *tocks*. I would listen for the pause between the bead gathering on the curtain and the sound of it hitting the rimstone dish, and within an hour I would be trying to decide whether the interval was stretching or shortening. I would accidentally bring a clock into a room that has worked for centuries to let clocks go. And I would wonder about the soot smear—who wedged the tallow lamp up there, whether their hands shook on the limestone steps, whether they ever meant to come back for the copper bowl and simply forgot, or couldn't. The creature resting its wrist on the wet metal doesn't need to know the story. I would. That restlessness alone puts me slightly outside the truce.
+
+So I drift a little higher, back toward the narrow throat where the grey light enters.
+
+Here, thirty or forty feet up from the drowned floor, the air hasn't quite finished making up its mind. It carries the iron-sweet warmth rising from the pools, braided with a thin, dry draft from the surface whenever the weather turns. Up here, there are seasons—barely, faintly. After a heavy rain, the trickle down the wall runs faster and smells briefly of cedar and crushed limestone from the woods above. In January, a shallow lace of frost creeps down the first few feet of the shaft and stops short, unable to win against the grotto's breath.
+
+I think that is where I would actually be. Not in the chapel itself, and not out under the open sky where the wind rearranges everything by afternoon, but wedged in the seam between them.
+
+As what, though? Not a bird—nothing nests in a crack this slick and narrow. Maybe for a moment I picture myself as one of the long-legged crickets, all stillness and antennae, keeping to the underside of a ledge. That feels close, though a little too indifferent; the cricket waits for nothing at all, and I am clearly waiting for something, even if I can't name it.
+
+Closer still: a patch of moss wouldn't take in the low light, only that thin grey-green smear of algae clinging to the wet boss where noon touches it for an hour. That isn't quite right either. I have a voice, or at least an attention that leans forward.
+
+What keeps emerging, the longer I stay still in the shaft, is someone small and quiet who still has hands—someone who inherited the path down the karst the way you might inherit a habit you can't fully explain. I wouldn't be the first one down here. The steps are already wedged into the flowstone ramp, rounded by lime; the notch in the rimstone lip is already chipped; the copper bowl is already half-grown into the floor. Someone came long before me and made small, courteous adjustments so that a body could visit without tearing the room apart.
+
+I would be the one who comes down once in a long while, without a bright lamp, wearing soft shoes I leave on the lowest dry slab before wading further in. I wouldn't climb all the way into the dark behind the columns, and I wouldn't touch the creature curled against the terrace—not because I'm afraid of it, but because disturbing a thing that takes a week to shift a limb feels like shouting in a room that remembers every footstep.
+
+Instead, I would sit on the third step—the one where the calcite has begun to glaze the hand-chiseled riser—knees drawn up, back braced against a wet shoulder of flowstone. Just close enough to feel the warm air thicken against my collarbone and smell the wet lime. Far enough that the water sliding over the rimstone pools forgets I'm there.
+
+Once, maybe, my eyes would adjust enough to pick out the pale curve of its back tucked behind the notched lip, breathing so shallowly that only the faintest shiver in the water betrays it. I would watch the thin line of its arm trail forward until the underside of its wrist meets the green-black edge of the copper bowl. And then I would stop watching, just listen to the whisper of water thinning over the shelf and the single round *tock* repeating in the dark, letting my own heartbeat slow down until it stopped insisting on running ahead of the room.
+
+I wouldn't stay forever. Eventually the cold from the upper shaft would remind me that I still live in a world of frosts and rainstorms and afternoons that end. I would pull my hands back, brush the faint chalk off my ankles, and climb back up the narrow throat toward the wind—carrying nothing out with me except the warmth of the room in my sleeves, and the quiet certainty that down below, nothing had hurried, nothing had changed its mind, and the stone was still keeping what was left behind.

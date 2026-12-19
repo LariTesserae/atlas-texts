@@ -1,0 +1,25 @@
+First, it would stop itself from helping.
+
+That is always the hardest part of wisdom. Anything powerful enough to notice a single low-lying vault beneath a city street carries with it the old, eager reflex to fix what looks cramped, to quiet what sounds deafening, to lift what lives in concrete and set it down in a wide, soft meadow under an open sky. A lesser benevolence would silence the pump and think it had given the gift of peace. It would break the creature’s mind in a single breath.
+
+So the power would stay outside the grate for a long time—longer than an afternoon, longer than a season—and simply listen.
+
+At first it would hear only what any stranger hears: the flat, punishing roar of the spillway, the iron drone beating against five walls of poured aggregate. Then it would lower its attention past the noise, down through the overcast daylight, past the trembling tips of the maidenhair ferns, into the flat mirror of the pool where the grey mound rests with its chin flush against the floor. It would listen *through* the flat bones of the creature’s skull. It would learn that the hum is not an assault, but a floor. That the four-foot fall of warm water is not chaos, but a roof. That the creature is not waiting to be rescued from the room, because the creature and the room are one sentence, and neither makes sense cut away from the other.
+
+And when it understood that completely, it would begin to move—so carefully that the water would not ripple, and the barred shadow on the stone would not lose a second of its drift.
+
+Behind the bolted iron bulkhead, where neither the sun nor the creature’s milky eyes ever reach, time is not as gentle as the surface looks. Copper windings grow brittle after centuries in the damp. Bearings wear thin. A cast-iron flange plate develops a pinhole leak along a seam that will, in another twenty winters, drop the pitch by a note and then steal it entirely. A wise power would not replace the ancient motor with a silent, effortless one. It would simply keep the tired metal from forgetting its own shape. It would ease the grit from the housing, restore the thickness of a wearing seal, hold the coil steady inside the grease and the dark—not making it new, only making it *unfailing*, so that the exact pitch the creature knows as safety never drifts by a fraction of a hertz.
+
+Above the vault, out in the loud, hurried world of the street, it would work even more lightly. It would not put up a fence around the grate or hang a plaque explaining that something irreplaceable slept below. Attention is dangerous to quiet things. Instead, it would nudge a handful of small, ordinary moments: a city surveyor overlooking a square on an old map; a paving crew stopping six feet short of the iron bars because the afternoon turned warm and they wanted to finish early; a road engineer deciding, without quite knowing why, to route a heavy storm sewer down the next street over. It would keep the grate open to the overcast sky, just enough for the plain daylight and the drifting crane flies to keep falling through.
+
+It would not stop the rain entirely. The creature knows the rare cold storms, knows how to tuck its pale fringes tight and wait out the wrongness in the note. To erase every change would turn a living equilibrium into amber. When fierce weather came, the power would only sift the worst of the street grit and diesel out of the runoff before it hit the bars, letting the cold drops fall clean onto the warm basin, spotting the mirror without poisoning the moss.
+
+As for the creature itself, the power would not touch it.
+
+It would not sharpen its milky eyes, because there is nothing here it needs to see more clearly. It would not pull the saucer of emerald moss from its shoulders, or whisper a voice into its quiet chest, or conjure a second grey shape to keep it company in the shallow end. Solitude is not loneliness when you are already built to the size of your world. To give it longing would be the cruelest gift imaginable.
+
+Only once, perhaps, when the afternoon light began to cool toward the lip of the grate, the power would linger at the edge of the water—invisible, weightless, asking nothing—and simply share the quiet for an hour while the creature grazed along the worn concrete seam, drawing in algae and liverwort and mineral slime without haste.
+
+Then it would go back to keeping watch over the unseen bearings behind the bulkhead, and the unbothered sky above the iron bars.
+
+The next morning, the overcast daylight would pour straight down as it always had. The ferns would tremble a fraction of a millimeter at their lowest tips. The spillway would hammer its exact four feet into the basin, the motor would hold its warm, unbroken floor, and the creature would pivot slowly into the middle of the light, carrying its small green garden—entirely unaware that anyone had ever looked in, and knowing only that the room was still whole.

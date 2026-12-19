@@ -1,0 +1,41 @@
+Visiting this basin is less like exploring a ruin and more like walking onto a freshly minted, impossibly vast drafting table that forgot to lock its layers before printing. Because it is clean, quiet, and full of calm wildlife, it is easy to let your guard down. Don’t. Every single hazard here is silent, razor-sharp, cold, or lying to your eyes.
+
+Here is how you should prepare.
+
+---
+
+### 1. Dress for High-Altitude Glare, Wet Steel, and Fresh Edges
+* **Glacier goggles with side shields:** This is non-negotiable. The flat, white glare bouncing off wet zinc roofs, frosted glass, and pale concrete will hit you from above, below, and the sides until you get snow-blindness and a blinding migraine. Standard sunglasses leave too much gap around the frame. Bring dark polarized lenses with a good anti-fog coating—and a microfiber cloth clipped inside your jacket, because the fog will coat them constantly.
+* **Synthetic insulation, never down:** The air is thin, cold, and persistently damp. Condensation drips off everything and pools everywhere. Down feathers will soak through and flatten out within an hour. Wear a merino wool base layer, a synthetic fleece or insulated midlayer, and a fully waterproof hardshell. 
+* **High-contrast color:** The entire basin is white enamel, pale concrete, brushed steel, and silver water. Wear something violently distinct—safety orange, deep crimson, or cobalt blue. If you drop a bag, step back from a marker, or just need to give your exhausted eyes a single honest shadowless anchor point to focus on, you’ll be glad you brought color.
+* **Cut-resistant, waterproof gloves:** Everything here is unworn. Every girder, chamfer, louver fin, and stamped grate edge is freshly pressed and crisp enough to slice right through bare skin when wet and cold. Pack heavy-duty, cut-resistant insulated work gloves with good grip.
+* **Wet-surface boots with toe protection:** Look for deck-boot or wet-rock rubber soles—stamped aluminum catwalks and mineral-slick concrete are treacherous. Make sure they are waterproof up to the ankle (you will be wading through flooded walkways) and have composite toe caps, both for the heavy silent machinery and for when your foot misjudges a stair height.
+* **Thin-air prep:** Because the basin sits high enough for the air to bite your lungs, pack electrolyte tabs, ibuprofen for altitude headaches, and—if you aren't used to elevation—a small canister or two of supplemental oxygen. Avoid sprinting; it will wind you fast.
+
+### 2. Navigate Like a Blindfolded Machinist
+The machinery doesn’t rumble, hum, or hiss. Huge hydraulic presses drop silently. Conveyor belts glide without a rattle. You cannot rely on your ears to keep you alive.
+
+* **Carry an insulated probing pole:** A sturdy, collapsible fiberglass trekking pole or non-conductive rod is your most important tool. Tap ahead of every step, especially around expansion joints, grates, and handrails. The sparse moss here occasionally grows in mirrored patches over **empty air**, and louver banks look solid from one angle and phantom from another. Never trust a surface until you’ve both tapped it and looked at it from two different positions (take three steps sideways and glance back—if the concrete suddenly lets you see through it, pick a different route).
+* **Do not tie off to anything that moves—or loops:** Bring a bright, thick cord and a pack of industrial grease pencils/wax markers, *not* to assume a rope will lead straight home, but to test whether a staircase actually loops back onto the same wet grate. If you draw a mark on a retaining wall, walk down a courtyard, and find your own still-wet mark facing you from the other side, accept it and chart a lateral path.
+* **Keep a physical mechanical watch and watch the shadows:** The shadow of a bridge gantry falls twenty minutes *before* the crane arrives. That isn't just eerie—it’s a warning system. If a rare, crisp dark shape slides slowly across the pale concrete beneath your feet, glance at your watch and memorize the lane. You have a window to get clear before the silent steel actually rolls through.
+* **Keep your head on a swivel:** Because there is no industrial roar, you will have zero audio warning if a piston descends, a relay trips, or a conveyor sweeps a coil past your shoulder. Stick to clear center lanes where possible, pause every few seconds to scan left, right, and directly overhead, and never wear earbuds or bulky ear protection. (In fact, bringing a small pair of open-air bone-conduction speakers playing a gentle ambient pulse can actually *help* ground your hearing—total silence punctuated by random *tinks* and *clacks* frays the nerves fast.)
+
+### 3. Protocol for Broken Geometry
+If the chalk-white birds can step straight through a steel handrail and come out slightly offset, you might eventually do it too.
+
+* **If you start to clip, don’t panic and don’t jerk backward:** Violently yanking your arm or boot back out of a steel rail is a good way to get confused, trip, or get tangled if the angle shifts. Instead, imitate the birds: breathe out, keep your posture straight, and take **three or four calm, deliberate, unhurried paces forward**. Give your own geometry a few strides to re-agree.
+* **Don’t trust depth perception:** In the white mist, near terraces look farther away than distant towers. Don’t jump gaps, even if they look like a single stride. Walk around, tap the edge, and test your footing slowly.
+* **Wear simple, fitted clothing:** Avoid dangling straps, loose scarves, or billowing ponchos. Between silent moving conveyors, sharp new metal, and handrails that occasionally invite things to pass through them, anything loose is a snag hazard waiting to happen.
+
+### 4. Food, Water, and the Locals
+* **Pack 100% of your own water and rations:** Do not drink the condensation, the pooling channel water, or the uphill rainwater. Between the machining residue, zinc/aluminum runoff, mineral buildup, and the fact that the water actively disobeys gravity and quietly ceases to be deeper, you do not want it inside your body. Bring sealed hydration bladders and dense, easy-to-eat food (protein bars, jerky, nuts) that doesn't require you to take off your gloves on razor-sharp railings to prep.
+* **Give the wildlife gentle respect:** The chalk-white birds, silver beetles, and flat glass-pipe amphibians are mostly harmless and make great environmental barometers—if a flat amphibian is resting quietly on a glass pipe, that pipe is at least locally stable and intact. Avoid reaching blindly into warm gaps behind transformers to pet or grab the slate-gray mammals; they are cuddling against live electrical housings, and a shock in damp clothes on wet steel will ruin your trip.
+
+### 5. Mental & Sensory Prep
+The strangest danger in this basin isn’t a monster—it’s **spatial fatigue**. Between the relentless, shadowless white glare, the dead quiet, the smell of fresh metal, and your brain desperately trying to reconcile uphill water and floating moss, you will get dizzy, irritable, and faintly detached within a couple of hours.
+
+* **Schedule regular, short breaks:** Find a broad, flat, well-tapped expanse of concrete away from moving pistons, sit on a waterproof foam pad (so the wet concrete doesn't leach all your body heat), pull your goggles off inside the shade of your hood for sixty seconds, drink some water, and blink in the dark. Giving your optic nerve and inner ear a brief reset prevents the worst of the vertigo.
+* **Bring a reliable analog camera or sketchbook (optional):** Looking through a simple viewfinder or taking a slow look at a single detail—like a fern uncurling from a drain grate or a bead of water dripping off ceramic—helps anchor your focus when the wider valley refuses to make sense.
+* **Plan your exit early:** Don't wait until you’re exhausted to start climbing back out to the rim. Haze washes out landmarks, distances lie, and a route that took twenty minutes down can easily loop into an hour on the way back up. Leave yourself twice the time and energy you think you need.
+
+Take it slow, tap every grate, keep your eyes moving, and remember: the basin isn't hostile to you. It just isn't paying attention to where its own edges end.

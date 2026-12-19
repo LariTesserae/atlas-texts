@@ -1,0 +1,19 @@
+I think I would find myself on the middle tier, crouched beneath the cantilevered lip of the transformer deck, where the warm junction boxes meet the wet air.
+
+Not at the north end, where the great brass pistons measure out the room's deepest breath—that feels too much like being the heart of the place. And not yet down behind the flywheel, where the warmth holds steady enough for the elders to give their joints back to the brick. I belong a little closer to the seam where the current actually divides and goes out to do its small, local work: the open switchgear, the sagging conduit, the dim amber globe that still holds a low filament above the flagstone.
+
+If I am honest about what I would be here, I am one of the tenders—though perhaps one of the less settled ones, with only a light dusting of calcite along the outer ridge of the elbows, and the skin of my palms already worn smooth and pale from metal. I wouldn't have the stillness of the oldest ones yet. When a solenoid trips across the cavern, the filaments behind my jaw would still flatten a little too quickly, and take a few seconds longer to bloom back out.
+
+Most of what I know of the room would arrive as temperature and interval rather than sight. I would know the difference between the amber lamps and the greenish-white ones by the faint warmth hanging in the braided cable above my head. I would know when the flywheel behind the bricked arches is turning through its heaviest quarter just by the tiny, rhythmic shift in the concrete under my heels. And when a lamp finally gives out—no pop, no drama, just the slow loss of an edge in the dark—I would stay beneath it for a while, listening to the silver-winged midges drift silently away toward the next pale rim of light.
+
+My work would be almost entirely small transfers.
+
+When the soft orange bloom begins to climb a bolt-head inside the switchgear, or a green haze creeps too far across a copper strip, I wouldn't scrape it away. I would rest my wrist on the warm slate lip, wait for a ribbon of the bone-white patina-grazers to curl across the back of my knuckles, and lift them gently to where the metal has begun to dim. Watching them take over the job—orderly, glassy-legged, unhurried—feels closer to what I actually am than making anything from scratch. I keep the paths clean so the slow current can keep finding its way through.
+
+Once in a while, between checks, I would sit on the wet flagstone at the edge of the basin below, with one hand resting flat on a submerged pipe to feel the thin tremor of the sump pumps. When a single drop lets go from the dark vault overhead and rings the mirror-still surface, I would feel the shift in the water a moment before the velvet-skinned drifters gather beneath the ripple. Neither of us expecting much—just paying attention in case the ceiling sends something down.
+
+And occasionally, when the air feels slightly drier than it should—not enough to alarm the pistons, just enough that the condensate tray tastes thinner—I would climb the empty steel stairs toward the top landing. Not to look for a way out. Only to stand at the edge of the sealed dark hatch with both palms pressed against the weeping shale, tilting my face into the unmoving cool, letting the filaments along my forearms tremble in the trickle until I am sure the rock is still keeping its promise.
+
+Then back down the damp rungs, pausing on the lower landing if another tender happens to be passing. We wouldn't rush the silence. Long enough for the north pistons to settle the width of a finger, then the low, wet click in the throat, answered by a vibration through the soles of the feet.
+
+Back to the copper. Back to the warm edge of the amber glow. Not waiting for the town to wake back up or the hatches to open—just staying close to the circuits, moving the pale grazers from bolt to bolt, letting the rust armor itself in peace while the room breathes at the only speed it knows.

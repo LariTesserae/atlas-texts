@@ -1,0 +1,33 @@
+First, it does the hardest thing available to a great power: it stops itself from rescuing.
+
+There is an instinct, even in wisdom, to look down into a dark, hot pocket of broken rock and rusted iron and feel the urge to *finish* it—to haul back the ceiling and let noon flood the slate, to pull the asbestos lagging off the pipes, to rinse the sour metallic sweat from the walls and scatter beetles, moss, and birdsong across the plinths. Or, failing that, to lean close to the pale folds pooled inside the turbine housing and wake them up: hand them a memory longer than a cooling tick, give them a name for themselves, teach them the speed of a heartbeat.
+
+The power looks at the chamber and withholds all of it.
+
+Because what would noon do to a plum-dark frond angled toward a warm seam of iron? What would a fast, bright mind be to a creature built for brine and capillary creep, other than a sudden, unbearable fever? It is not imprisoned here. It is not grieving the loss of a sun it has never seen. It has made a cathedral out of an accident, and the kindness that rearranges it into something more recognizable would simply be a polite way of killing it.
+
+So the power does not drop down the shaft with breath and muscle. It does not arrive at all, in any way a boot or a lamp would arrive. Instead, it slows itself down. It thins its vast attention until it fits inside the room’s reluctant clock—until forty-five seconds feels like a clean, unhurried breath, and a millimeter of vine creeping along wet lagging feels like a journey.
+
+Only then, when it can hear the *tink* in the half-empty drip-pan without growing impatient, does it begin its quiet work.
+
+It looks first at the fragile thing the whole room is leaning on: the dying human hardware. The deep pump beneath the floor, drawing its faint, faithful trickle of current through corroding insulation; the iron condenser weeping mineral crust around its lower bolts; the single bruised-amber bulbs whose filaments are already thin as hairs. Left entirely alone, the pump will eventually seize. The relay will burn out in a silent, unremembered snap. The last heat will bleed out into the basalt until the chamber goes cold and stiff, and the pale membranes will shrink away from the copper straps with nothing left to bridge.
+
+The power does not replace the machines with gleaming, immortal engines. That would break the spell of rust and seepage. Instead, it goes deep below the concrete slab, into the fractured bedrock where no bolt was ever turned, and listens to the earth’s own slow heat. Patiently—at the pace of water finding a fault—it coaxes a hairline vein of warm rock a little closer to the plinths, nudging the deep geothermal gradient by a fraction of a degree until the floor itself begins to hold the exact, sour, comforting warmth the iron condenser once shed. Where the buried relay’s copper coil is brittle and failing, it doesn’t rip it out; it simply threads a soft, natural piezoelectric hum up through the wet slate seams beneath the plinths—the faintest possible tremor, indistinguishable from the pump’s own vibration. Years from now, or centuries, when the deep motor finally locks up and goes still, the room will barely notice. The iron will cool, slowly, into stone; the stone will take up the weight of the song; the tallow-colored ribbon will never have to learn what silence tastes like.
+
+Up in the absolute black above the bolted trusses, where the dry heat tightens the nostrils, the power finds a single hairline fault creeping toward the roof overhang—the kind that might, in a decade or two, shear loose a slab of slate straight down into the low-slung turbine housing. It does not seal the cavern in sterile glass. It leaves the raw cleavage planes, the weeping seams, the slow sweat. It only leans against that one bad crack and lets the rock knit itself together with a thin, quiet stitch of dark quartz, leaving the drip-pan’s ceiling intact and the water still falling where it has always fallen.
+
+As for the world above—the world of drills, clipboards, boots, and fevers—the power nudges it gently aside. Not with dread or locked doors or walls of heat that would only make curious minds dig deeper. Just with ordinary forgetfulness. The shaft is quietly reclassified as spent, unremarkable, poor rock. A surveyor’s map shifts a line by a thumb’s width; a breeze turns damp and stale at the collar, uninteresting to anyone passing by. No footsteps will splash through the tepid puddles again unless they come with the same patience the vault keeps.
+
+And then, having done the smallest, most necessary stewardship, the power does something that has no practical purpose at all.
+
+It stays for a little while.
+
+It settles its presence low, beneath the trusses, hugging the wet border where skin, iron, and stone sweat together. It takes the exact temperature of the room—neither scorching nor cold—and rests a faint, steady warmth against the braided copper grounding straps bolted into the slate.
+
+It does not speak. There are no ears here, and no word that could survive the slowness of brine. It simply pulses once, softly, through the floor, matching the forty-five-second rhythm of the falling drop. When the heavy bead breaks free overhead and strikes—*tink*—into the steel drip-pan, the tremor ripples outward through the translucent grey membranes, and for ten full seconds, as the tightening fades, the creature feels something slightly wider than the iron beneath it: a clean, unhurried steadiness leaning right back against its own.
+
+Along the half-dead analog dials, the glass-clear blisters swell taut in the near-dark, holding the inverted cathedral inside a bead of living fluid—the bruised amber bulbs, the untouched plum-dark fronds, the wet black rock. For a long span, a single faint reflection hangs inside the meniscus slightly warmer and clearer than the sodium-orange glow around it: nothing blinding, nothing sharp enough to bruise the dark, just the quiet proof that the warmth in the seam was seen, understood, and left whole.
+
+When the blister finally grows heavy, it does not burst. It slumps gently down the bezel, lengthens into an amber-veined bead, and slips back into the asbestos-gray lagging to rejoin the dark body of the room.
+
+By the time the next drop swells on the pipe, the benevolent power is already gone—or perhaps it has simply sunk a little deeper into the slate, indistinguishable from the rock, content to let the heat tick, the fronds inch outward, and the quiet drum of the chamber keep playing in the dark.

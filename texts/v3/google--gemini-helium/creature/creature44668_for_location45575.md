@@ -1,0 +1,31 @@
+If you wait long enough for your eyes to stop arguing with the glare, you realize you have been looking straight through it.
+
+In a chamber with no shadows, shape has to announce itself by habit rather than edge. You saw the habit first—the three shale chips leaned over an empty inch, the basin pressed into wet clay, the ring of seven sand grains holding a drop of water hostage. It is easy to assume they were made by the glass-shelled mites or the pale, spindle-legged scavengers. They are not. The scavengers are merely helpful, the way loose thoughts are helpful to a mind that hasn't finished assembling itself.
+
+Whatever actually lives here is about the length of your palm, and it sits in the corner where the calcite gives up and turns to mist.
+
+At first, it looks like a slump of raw, unfired clay left behind on a shelf—matte grey-white, heavy-bellied, blunted at both ends. It does not breathe the way a lunged animal breathes, though every few moments the pale cold fog trailing off its flanks tightens slightly, draws inward, and loosens again. There is no sheen of oil on its skin, no bristle of hair, no pigment anywhere. It smells of wet chalk and cold steel that has never been forged.
+
+When it moves, it does not get up all at once.
+
+Its front half finishes becoming solid first: two stubby, broad-tipped limbs that press against the unweathered shale with the clean, careful firmness of small thumbs. A blunt snout lifts, testing the sourceless air. Behind it, the rest of the body negotiates with the floor—a ridge of soft, segmented stone that resembles a spine if you don't look too closely, a pair of rear limbs that arrive a half-second late and settle with a tiny, dry *tick*, like settling gravel. Along its sides, where a ribcage ought to be, the shape simply blurs out into cool vapor. And hanging in the empty air a quarter-inch in front of its smooth, featureless face are two clear beads of condensation, shivering slightly, waiting for sockets to arrive. It seems to see through them well enough.
+
+It has no teeth, no claws, no shell of its own. It is not finished enough to be dangerous, and not finished enough to be easily prey.
+
+As it crosses the bright, flat floor toward the ring of sand, distance briefly stutters beneath it—the creature lengthens by a thumb's width, then compresses again, wearing the room's hesitation like a loose coat. The tiny glass mites scatter in jagged bursts around its blunt feet, then just as quickly return, climbing over the pale curve of its back as though it were a ledge that happened to be walking. The splinter-legged centipede, curled near the clay seam, holds rigidly still as it passes; its out-of-sync legs flicker once, twice, then drop quiet. Even the predators here seem to grant it a wide, unhurried berth—not out of fear, perhaps, but out of the same vague deference a draft gives to the hand holding the pencil.
+
+It stops at the ring of seven sand grains and lowers its face until its floating droplets nearly touch the water drop inside. It does not drink. It only lingers there, studying the small, stubborn sphere that refuses to evaporate. After a long moment, it extends one thumb-pad and nudges a single grain of sand a hair's breadth inward, tightening the circle. It pauses, tilts its blunt head—both floating beads dipping neatly in unison—and seems satisfied.
+
+That is mostly what it does. It practices.
+
+Nobody taught it what a roof is for, because it has never rained here, and there is no sky to hide from. Yet it leans three chips of shale against a ridge, and when the spindle-legged scavengers deliver a milky shard of quartz, it nudges the stone flush with the others, measuring the gap underneath with the flat of its snout. Nobody taught it the value of keeping a record, yet it moves patiently to the shallow clay basin, picks up a freshly shed glass carapace between two blunt pads, and sets it gently into the stack beside others of its exact width. If one is slightly larger, it moves the smaller ones down a fraction of an inch. If a ridge of shale behind it quietly revises its grain while it works, the creature turns, considers the new geometry for a silent minute, and rearranges its basin to match.
+
+Sometimes, a part of it forgets to stay. You will see one of its pale, thumb-like pads suddenly lose its crease and thin into cool mist right as it reaches for a pebble. The pebble falls upward a half-inch before settling, and the creature does not flinch or hurry; it simply holds the empty seam of its arm still in the flat white light, waiting calmly for its fingers to remember themselves. When they condense back into matte grey substance, it tries the pebble again.
+
+If you stay very still in the crawlspace, it will eventually notice the one thing you brought into the pocket that does not belong to it: the stubborn, smudged grey stain beneath your palm.
+
+Because shadows cannot hold their shape here, your darkness keeps thinning out, hesitating, and giving up against the glare. The creature watches it with an intensity that feels startlingly close to hunger—not for flesh, but for the idea of an underside. It edges closer, sliding across the unweathered plane with its faint, chalky *ticks*, its floating eyes trembling over the flat white air.
+
+It stops at the edge of where your shadow fails. Carefully, delicately, it reaches out with its blunt, thumb-like limb and presses the barest tip against the stone where the grey smudge just vanished. Then it lifts a thin flake of shale from the floor and leans it gently beside your knuckles—building a tiny, crooked roof over nothing at all, as though hoping to catch the dark before it dissolves again.
+
+Behind it, the unfinished walls burn quietly with their cold noon. A pair of spindle-legged scavengers drift out of a misty corner, carrying another scrap of quartz. And the small, half-made keeper of the pocket settles back onto its unfinished haunches, waiting—patient, damp, and deeply attentive—to see what else the world might finally decide to become.

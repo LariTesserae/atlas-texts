@@ -1,0 +1,29 @@
+I think I would be up on the fourth ring, or maybe the fifth—high enough that the daylight hits my shoulders directly, clean and unflattering, before it has had to bounce off the lower moss. Not all the way at the crown, where the leaf-membrane stretches tight and bright and there is nothing solid to press a brow against, just the last curved shelf where the living wall still remembers how to be a ledge.
+
+I would be one of the tuners, probably—low-slung, dense, built like ballast, with the bark-gray hide and the blunt toes. I don't think I could survive in this place as a glider or a frog; I wouldn't want to be something that only knows how to scream and be moved around like a cobble. And I wouldn't want to be one of the papery-eared hunters crouching in the overhangs, waiting for silence to crack open like a shell. Silence shouldn't be a trap.
+
+What feels truest is a smaller, slightly crooked version of a tuner—one who never quite learned to keep the waxy lids shut all the way.
+
+Most of them treat sight as a bad bargain, and they aren't wrong. Down on the base plaza, the light lies constantly: bridges double back, droplets leap sideways from one balcony to another without crossing the middle, a doorway yawns open four seconds before the thing heading into it arrives. If you trust your eyes down there, you step onto nothing. You miss the map that is actually humming through your collarbones.
+
+But up on the fourth ring, where I keep a shallow alcove tucked behind a split phloem groove, the lies arrive a little *earlier* than the bone-truth—and that gap is what I would spend my life sitting in.
+
+I would keep a drier mantle than the neighborhood tuners below. Theirs are soaked dark with cistern-water, heavy and hushed, built to flatten the air right around their ribs so the bridges stop stretching when they walk. Mine would be woven looser around the shoulders, lined with dried vine-pith and only a few hollow reed-beads—just enough to keep my own spine flat against the roar without muting the high, sharp edges of the chamber. It would rattle faintly when I shifted my weight, a dry, papery sound that makes the younger packers frown when I pass them on the stairs.
+
+My corner of the work wouldn't be herding cicada-kin or packing stair-risers. That's solid, urgent labor; the town falls out of reach without it. I think I would be the one people nudge when something in the upper arcades starts *repeating wrong*.
+
+Because the echoes here have long memories. Mostly they break apart—a dropped syllable comes back three beats later as a wet slap of noise from sixty feet away, harmless and silly. But sometimes, when a gutter clogs with pale leaf-slime or a sap-pillar swells unevenly after a heavy morning of condensation, a pocket of air beneath an overhang starts holding onto a sound too tightly. It loops. It thickens. A stray rasping breath from an hour ago stays pinned between two curved bark-ribs, getting sharper and harder with each pass, until a dead little knot forms behind it where a predator can slip a jaw in.
+
+You can feel it through your soles before you hear it—a greasy, hesitant wobble in the floor-flesh, like a heartbeat skipping over a stone.
+
+So I would crouch there in the bright waxy light, squinting half-open through my lids, watching the shadows on the moss below to see which ones are arriving too early and which ones are lagging behind their owners. With my bare knuckles pressed flat against the phloem groove, I'd trace the runnel until I found the pinch—usually nothing bigger than a thumb-joint of swollen shoot or a seed-pod jammed by a bristling crawler. I'd worry it clear slowly, not tearing the plant, letting the beaded silver water find its pace again, then dip two fingers into the nearest pitcher-cistern to skim a skin of spore-film off the top.
+
+A fingernail's worth of depth, a half-tone shifted in the bowl, and the stubborn echo finally unlatches itself from the ribs. It slides down into the open well and dissolves back into the general roar.
+
+On quiet shifts—if you can call anything in this bell quiet—I think I would sit with my back braced against the curved wall and my blunt toes curled over the lip of the ledge, just watching the town breathe around itself. The gliders dropping diagonally through the flat daylight. The slow dark smears of elders deep inside the arched chambers on the ground ring, barely distinguishable from the root-piers, mossy up to their knees, pressing warm palms against pale new shoots so the city remembers its own corners.
+
+I like the thought of being between them and the open core. Not rooted yet—not patient enough to hold a single beam steady for three days without shifting—and not quite as brisk and practical as the ones who carry the buzzing leaf-pouches from plaza to plaza. Just someone a little up from the floor, keeping a light palm on the wet wood, watching for the shadows that arrive out of order.
+
+And if you ever wandered down into the center of the empty plaza—teeth aching, squinting up into the flat green light, losing your voice to the air three beats before it comes back warped from a stranger's balcony—I probably wouldn't be the one who knelt at the lowest cistern to hold the water still for you. I wouldn't reach you in time.
+
+Instead, you might feel a slow, woody tap-tap-tap travel down the braided root-pier behind your heel, carried straight through the floor-flesh from four rings up: not a greeting, exactly, and not a warning. Just a small, patient rhythm pressed into the wood, showing you which side of the room is actually solid right now, and waiting to see whether you know how to listen with your feet.

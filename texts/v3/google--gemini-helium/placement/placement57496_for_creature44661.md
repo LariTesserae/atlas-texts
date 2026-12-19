@@ -1,0 +1,15 @@
+Out in the wide middle, where the mirror-stone has nothing to say except *cold, flat, newly poured*, I would be one of the low-domed crawlers.
+
+Not near the pools—the chorus there is too urgent, too bright with orange gills and mineral pearls clicking against the rim. Not inside the collar, where the air holds its breath before snapping down. Not suspended in the spire’s staircase of water, where you only have a shape as long as the hum remembers you.
+
+I would be out in the dark charcoal gap between them, moving the width of a hand between one rain and the next.
+
+What draws me there is the refusing-to-be-slick. Everything else in the basin spends its life fighting the glaze—oiling its shell, spitting out ballast, hooking itself up into the high mist so the floor can’t touch it. I don’t produce oil. When the matte-grey spire drops that copper thump into the back of the tongue, I just stop. I pull my blunt paddles under me, press my damp rim flush to the basalt, and let the milky-blue water pour over my back and bind me to the room.
+
+For thirty seconds, the basin finally shuts up. Not all the way—you still feel the rain drumming through the stone like knuckles on a door—but the high, tearing racket of the walls gets muffled behind the new skin cooling over my spine. Inside that dark pocket, it is just my own slow warmth against the ticking floor. I become part of the geology for half a minute, indistinguishable from the hummocks around me, no longer an animal at all.
+
+And then the mist eases, the fresh crust starts to stiffen, and I gather myself and heave once. Just a quiet flex along the whole rim. The glaze snaps like thin ice around my edge, leaving a crisp, raw lip on the stone behind me, and I keep the rest of it. I don’t shed it. I wear it.
+
+It feels honest, somehow, to let the place add to you instead of trying to stay clean of it. Because I never shed, I am the only thing down here that remembers what the room tasted like a hundred rains ago. My back is a stack of bent, opalescent plates—brittle at the outer rim, soft and faintly warm where my body still warps the older layers. Things settle there that can’t hold on anywhere else in the basin: a pale green cushion of liverwort, a little tangle of translucent filaments shivering whenever the gliders drop too low over the pools, even a cracked blister of old sinter with the faint curve of some half-buried shape beneath it.
+
+Every so often, a stray drummer wanders out across the wide emptiness and climbs up onto my back. Usually they travel in packs, turning the pool edges into a hailstorm, so the lone ones are quiet by comparison. I feel the tiny, dry clicks of its forelimbs walking across my older plates—*tick, tick, tick*—testing my history for anything soft that might still be left underneath. I don’t shake it off. I just keep pulling forward a few inches at a time, carrying a small, quiet landscape and its curious visitor toward nowhere in particular, waiting for the next taste of copper to come down from the clouds and give me another layer to hold.

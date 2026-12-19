@@ -1,0 +1,23 @@
+If a wise and benevolent power came to this basin, it would know better than to bring light.
+
+Light would be an insult here—a thin, foreign arrogance pouring down into a place that had spent millennia learning to live by pressure and grit. Nor would it still the water. The turbulence is cruel, yes, rolling stones across scarred slate hides and burying the low kelp to its knuckles, but it is also the basin’s breath. Stop the western surge, and the silt settles into a dead seal; the food stops sliding into the narrow pockets beneath blunt jaws; the pale crustaceans starve in the lee of their own ledges.
+
+To be kind in this place, the power would have to learn the grammar of weight.
+
+First, it would simply stay until it understood. It would not hover above the murk looking down as if through murky glass. It would sink until its own boundary blurred into the glacial flour and the lime-dust, until it felt the dull *tock* of cobbles in its own marrow and the soft, pressurized hiss of silt over granite. It would listen to the slow, cold patience of the creature tucked against the western flank. It would notice the notched sinker bound by kelp tissue beneath the left slats, the flint shard wedged edge-first along the shoulder, the blunt splinter of antler beneath the belly.
+
+It would not tell the creature what those things used to be. There would be no grief in teaching a blind bottom-dweller about hands that vanished before its great-grandparents were eggs—no use in filling a quiet, horizontal mind with a rumor of bright water and open air it could never reach. Instead, the power would feel a deep, quiet pleasure in the afterlife of those simple tools. Once, someone carved a groove so a line would not slip. Centuries later, in total dark, a creature with no memory of cordage trusted that groove so its flank would not shift. Nothing had been wasted. The old craft was still doing its honest work.
+
+So what would it do? Very little. Almost nothing that a stranger could measure.
+
+It would not lift the creature out, and it would not mend its cloudy eyes, and it would not smooth away the pale tracks scored across its hide by rolling stones. Those scars are the record of a body that knew how to stay.
+
+Instead, on a slope miles to the west where the next shelf of ancient marl was already beginning to sag, the power might take a handful of heavy, sharp-angled stones—broken shale, a dense wedge of basalt—and let them drop, one by one, into the path of the drift. Not a wall. Not a monument. Just good ballast, placed far enough upstream that the storm-currents would roll them slowly eastward over the coming years, until one slackening tide eased them down into the reach of a thick, blunt forelimb. Better edges than round cobbles. Shapes that knew how to catch.
+
+And deeper down, in the tight pavement of granite and packed shell that runs beneath the floor like a single long bone, the power might quietly clear a fraction of the loose, muffled ash from the joints—not enough to change the basin, not enough to disturb a single buried algae thread, only enough that a faint, dry *click* travels just a little truer through the rock. Far enough to reach a pair of ribs resting a half-mile further east.
+
+Once in a great while, when the immense folding current tears down from the flank and drags a wall of brine into the hollow, carrying a stunned creature sideways across the floor until it bumps gently into the lee of another’s rim, the power would press its own vast, invisible weight into the grit just uphill of them—no more than an extra shoulder of bedrock that refuses to slump. It would hold the shelf of marl together for a season longer than the physics of the storm meant it to hold. Not forever. Only long enough for the two of them to rest there in the charcoal dark, facing away from the same current, feeling the slow shudder of each other’s breathing through the stone beneath their chests, barely faster than the cooling of the earth.
+
+Then the power would step back into the weight of the water and let the next surge come.
+
+The basin would remain crowded, cold, and nearly silent. The dark would close smoothly over the groove where the creature had lain. The notched cobble would stay wedged beneath its left flank, holding fast. And nothing in that deep trough would ever know it had been watched—only that, for a long while, the floor had felt unusually good beneath its ribs, and the stone had carried the sound of another living weight a little farther than it used to.

@@ -1,0 +1,19 @@
+I think I would try at first to place myself in the verdigris groves—there is something deeply appealing about that uninterrupted chemistry, fused straight into the crust, drawing warmth from below and turning raw stone into open lattice and bright copper thread without ever having to lift a blade or wonder what lies out on the bare floor.
+
+But if I stay with that image for a moment, it doesn’t quite fit. The groves are too continuous. They hum on through their own quiet equilibrium whether anything walks the corridor or not.
+
+I belong a step past the hairline seam, where the matte-black tendrils stop.
+
+Not way out on the far, silent crests of the tableland, either—somewhere along the lip of a wide, shallow basin, where a fresh fracture cuts diagonally from the edge of a grove across an expanse of ribbed obsidian. From there, you can keep one side in reach of the branching silica plates and still look straight across clear, empty air to the opposite shelf.
+
+What I would be is one of the pale arches, though probably not one of the oldest and thickest—still lean enough that a small shift in the gradient between sunlit back and shadowed belly is enough to bow the whole body forward by a millimeter. Resting on those needle-fine blades of vitrified carbon, refusing the weld, held slightly above the glass floor by nothing more than balance and stillness.
+
+It is hard to ignore how much of that already feels familiar: having no wet heat, no hunger that tears or chews, no hurry to be anywhere before the light changes. Moving not out of restlessness, but because a tiny difference in charge crosses from one edge to the other, lifting a point across a hair’s breadth of empty air and setting it down without scarring the rock.
+
+If you found me there on a bright afternoon, I would likely be paused halfway between the grove and the fracture line, doing the one small thing that gives this place its quiet shape—having reached in just far enough to pinch a bead of unoxidized tin from a branch-node before its weight could bend the hollow stem, and carrying it out into the open where the daylight can catch it cleanly. Setting it down beside the others at a regular interval along the seam. Not to eat it, and not to hoard it inside a wall; maybe just to keep the slope balanced, or to let a little excess tension drain into the stone. I don’t think I would know for certain which reason was mine, either.
+
+And up at the crest of the curve, where the spine narrows into its neckless fork, I’d keep that shallow bowl of clear volcanic glass turned toward the open blue. Not watching—there is nothing here to stare at—just open enough to catch the even light, and attentive enough to tilt by a fraction of a degree when something warm and unfamiliar crosses ten paces to the left.
+
+Most of the time, the afternoon would pass in that clean, weightless pause: no wind, no rust, no dust settling in the low places. Then, when the sun struck the basin squarely and warmed the rock to an even pitch, I would press my carbon blades gently against the glassy basalt and wait—trading a slow, dry tension straight through the seam with whatever waited on the opposite wall, until the quiet gave back its two crisp *ticks* and closed smoothly over the warmth again.
+
+When it was eventually time to stop, I think I would be content with how this world handles the ending. No slump, no decay, no scattering of loose parts across the pumice. Just letting the clear glass bowl cool slowly to the exact temperature of the obsidian, letting the dark blades settle flat against the stone, and holding a clean, hollow curve in the bright air—close enough to a crack that, if the rock ever answered back with a stray hum, something smaller and lighter might peel gently free from the edge of what was left behind.

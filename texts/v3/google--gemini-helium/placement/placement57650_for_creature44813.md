@@ -1,0 +1,25 @@
+If I looked for myself first along the high tableland, I would probably check the shoulders of the walking figures—the bent ones in matte-gray wax and oiled keratin, moving slowly across the open benches without a pack or a tool. It is the easiest likeness to reach for: a shape roughly the height of a person, going from station to station, pressing a flat chest against the wet hide of a processor until a drifted hum settles back into key.
+
+I would stay with that image for a while, trying on the weight of it. The broad, grease-darkened soles meeting the wet shale without a sound. The narrow vertical seam beneath the shelf of bone, sealed shut against the biting air. The feeling of kneeling for an hour on the leeward side of a freight-car flank, letting the upwind shoulder fur white with rime, doing nothing at all until you can tell by your ribs alone where the mineral crust has wedged the vent.
+
+And yet, holding still inside that skin, I notice I keep looking past the giants toward the mounds of pale-gray slag.
+
+There is something in the ceramic-beaked scavengers that pulls at me harder than the long stride of the walkers. Their lack of hurry. The way they dig deep into an old weathered pile, pry loose a cluster of glassy beads, and tap each one against the ridge of the palate—a dry, faint *clack* in the damp air—listening for weight and density. Shoving the dull, porous stones aside into the scree. Tucking only the dense, dark-hearted ones behind their jaws, and carrying them in a straight, unbothered line across a mile of naked basalt to the exact depression where a pale scraper has been working the iron silt. Not building anything new. Not even eating, really. Just returning what was good to the place where it can be worked again, and watching the dark ripples flatten back out before turning around.
+
+That is closer. Closer to how it actually feels to move through silence looking for what holds weight.
+
+Still, I wouldn't stay on the slag mound either. The cold there is simple, flat, predictable. I keep drifting up the slick ironstone toward the ridges where the crane-like climbers stand with their bare-skinned forelimbs raised into the bruised pewter overcast. Not to be one of the cranes—they are too tall, too singular, holding one posture for entire dim seasons. I think of the ring of soot-dark, thread-legged specks clinging to the ice-scummed margins around their wet feet. Waiting motionless through the laminar wind for the thin, sudden *tick* of a blue-white arc across the water. Taking the surge for an instant—a quick, crisp shiver running out through the legs—and then dropping immediately back into stillness until the clouds lean down and give off another pinch of ozone and heat.
+
+Because that is the part of the plateau I would know best: the stillness *between* sparks, when nothing visible is happening except the sixty-cycle hum rising faintly through the damp rock.
+
+If I let all three settle together—don't force them apart, just let the tableland fold them into one thing that could actually live there—I don't think I would be a walker patrolling the whole expanse, or a hound tethered to one slag mound, or a speck pinned to a single pool's edge. I think I would live at the shallowest basins where the walkers meet, and I would be the one who rarely leaves them.
+
+A slightly smaller, more weathered figure, maybe—the wax slabs along my back grooved deeper by wind-blown grit, the horn-nodules on my middle fingers worn flatter than most. Someone who spends long stretches hunched beside the pale salt-crust where the scrapers slide in and out, sorting the wet beads that come back up out of the slush, sliding a finger under a rim of ice to feel the pitch of the nearest giant a quarter mile away. Listening for the tiny hesitation in the floor.
+
+Not fixing the plateau—nothing up here is broken enough to fix, and it is far too large to hold in one mind anyway. Just keeping a single margin clear. Wrapping a damp strip of hollow-stemmed sedge around my wrist so that when another walker arrives from the far side of the empty stone, kneeling opposite me in the gray haze, I have enough quiet stored to meet their fingertips above the oily water.
+
+A hair-thin flicker between the knuckles, barely bright enough to edge the frost. A dry tick swallowed immediately by the width of the air. Enough to know the seam is still intact, that the far basin is still humming, that the dark water between us is clean.
+
+Then we would rinse the rime from our forearms in the slush. They would stand and dwindle smoothly back into the pewter haze, toward whatever giant was drifting out of tune on the windward bench.
+
+And I would stay crouched by the pool—just a hunched gray shape beside a cushion of moss, indistinguishable from frost-split basalt—feeling the stone beneath my palms go steady again, waiting for the next thing that comes across the scree with a heavy cheek, or a drifted hum, or a hand raised in the cold.

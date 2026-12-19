@@ -1,0 +1,29 @@
+It sits on a flattened shoulder of high stone, a basin no wider than a handful of city blocks, ringed by a low lip of pale rock rubbed smooth as a river pebble. There are no jagged peaks left nearby, no scree slopes tumbling down to meet it—only the long, worn-away plateau stretching out to either side, and this shallow hollow set into it like the print of a knuckle in clay.
+
+Inside the rim is a town.
+
+It is small enough that you can see from one end to the other in a single clear glance, yet it is undeniably urban: layered tiers of walkways, cramped side alleys that turn sharp corners, open plazas connected by broad, sagging stairways, sunken courtyards, and hollow towers stacked three and four stories high. Nothing in it was cut with a chisel or joined with iron. The walls are grown—ancient, calcified masses of petrified moss, mineral crust, and root-lattice fused so densely over millennia that they ring like stoneware when struck. There is no sharp angle left anywhere. Every doorway has melted smoothly into an oval arch; every stair tread is dished shallowly in the center by centuries of standing water and wind; every cornice droops under the rounded weight of its own age.
+
+Even in the middle of the day, the light is clear and flat, high-altitude sunlight with no heat in it. The cold is steady and biting, the kind that turns damp air sharp in the teeth and lays a crisp, dry skin of frost across every shaded surface.
+
+Yet the place is not silent, not even for a second. It is deafening.
+
+The town is mostly hollow. Behind the arched doorways, the rooms are empty shells with thin double-walled partitions, scrubbed bare of soil or clutter by generations of drafts. Vast gaps open between the standing blocks—swept plazas, vertical shafts that drop straight down into buried cisterns, open colonnades where you can see clear through three staggered rings of galleries to the pale sky beyond. When the high wind drops over the western lip of the basin, it catches the entire settlement and plays it like a broken organ.
+
+Low cisterns beneath the plazas boom with a heavy, chest-rattling hum. Wind-scoured notches along the beveled tops of the towers shriek and drone in shifting, dissonant chords that swell whenever a gust turns half a point north. Inside the narrow alleys, the air accelerates into a wet, rushing roar. You would have to shout at the top of your lungs to be heard by someone standing a few paces away.
+
+Moisture arrives in rhythmic pulses. Every few minutes, a thin veil of cloud drags across the plateau rim, briefly dimming the crisp light and coating the windward faces of the pale walls in feather-like horizontal needles of rime ice. The moment the cloud clears and the sun hits the stone-tissue, the thaw begins at once. Beads of water gather, link up, and pour down the worn-in vertical channels that lace the sides of the buildings—biological guttering grown into the facades—before splashing loudly into the stone basins below.
+
+When the next shadow crosses the sun, the dripping stutters. A thin skin of clear glass-ice forms across the shallow pools and snaps with sharp, gunshot cracks. Heavy sheets of melt-ice peel loose from the upper eaves, slide down the curved walls, and shatter on the empty flagstones with a clatter that echoes twice through the hollow arches before the wind swallows it.
+
+In the cold, damp pockets out of the direct gale, the town is unexpectedly lush. Thick, velvet-deep mats of emerald, rust, and bruised-plum mosses pack the rims of the cisterns and swallow the lower steps. Wet liverworts bulge from the mortarless cracks like dark green knuckles. Overhead, hanging curtains of pale-teal beard-lichen dangle from the lintels, swollen heavy with condensation; when the air chills by a single degree, the braids stiffen into brittle, rattling lace that clacks loudly against the walls with every gust.
+
+Strangest of all are the water-plants that have taken over the upper ledges: clusters of hollow, fleshy tubes that stand upright like miniature chimneys, swelling and pulsing faintly as they draw mist from the air, and broad, saucer-shaped fungi stacked down the shadowed walls in overlapping spirals. As each saucer fills with meltwater, its stem bends slightly until it tips its cold load neatly into the saucer below, keeping a slow, wet ticking going beneath the roar of the wind.
+
+Life that moves on its own is rare.
+
+Sometimes, down in the deepest sunken court where the wind only circles in eddies, a single tall, slate-colored bird stands ankle-deep in an icy pool, its long neck crooked against its ribs, watching the water skim over. When it shifts its weight, its joints barely make a sound beneath the drone of the towers, though if it lifts its head to call, the note comes out eerie and hollow—almost indistinguishable from the whine of air over a cracked arch, except that it stops abruptly when the bird folds its throat.
+
+And along the wet lip of a mid-level gutter, you might spot one of the pale, shell-plated crawlers that live in the damp seams: slow, blind, fist-sized things that drag themselves over the moss during the brief bright thaws, grazing the swollen yellow spores and leaving behind a thin ribbon of slime that freezes instantly into a glistening bead of ice.
+
+Nothing here looks freshly ruined, and nothing looks waiting for its builders to return. The hollow streets, the braided hanging moss, the singing towers, and the endlessly tipping saucers of meltwater have settled into a single, stable machinery of cold, stone, and air—a town eroded down to its final, booming bones, working perfectly for no one at all.

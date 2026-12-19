@@ -1,0 +1,29 @@
+At first, the power listens the way anything wise listens to a locked room: without knocking.
+
+It does not arrive as light, because light here is a scarce and careful thing, kept in thimble-sized saucers behind hoods of beaten copper. It does not arrive as a voice, because the room is already full to the ceiling with its own speech—the flat base roar of the crown fissure, the bright clay clatter of ten thousand drops, the slow, interlocking *tock* of soapstone troughs tilting and righting themselves in the dark. So it simply lowers its vast attention down through the limestone, past the deeper passage and the horizontal seam no taller than a forearm, and learns the shape of the place by its wetness.
+
+Over a long span of quiet watching, it understands the temptation to interfere, and sets every version of it gently aside.
+
+It knows how to bring sunlight—how to widen that hairline bruised-gray crack behind the seep until the whole curving vault fills with gold and warmth. Yet it looks at the pale, milky skin of the builders, the clear folds over their small eyes, the glassy swimmers turning in the high cisterns, and realizes warmth would kill them softly. Algae would choke the slate flumes. Moss would pry the dry-laid joints apart. Rot would find the sinew tied beneath the drips before the lime could turn it to bone.
+
+It knows how to quiet the din, to gift them air thin enough for spoken words, to lift them out of the tight, bulbous alcove and set them in a dry, open country where the horizon has no walls and things grow green without being grazed in the dark. Yet it watches one pause beneath a copper awning, chin pressed flat to wet shale, gills opening like pale ferns to read a gutter three tiers down, and knows that to silence the chamber would be to blind them. The roar is not their prison; it is their hand resting on the pulse of one another.
+
+It could give them furnaces, forged iron, timber, medicine, long years without mineral crust freckling the ridges of their brows. It could tell them their own names, or teach them the name of the maker who was leaning close to the stone.
+
+Instead, it sits very still—for the length of many seasons, though the room barely notices the passing of a single year—and learns to love the city precisely because it asks for nothing. It watches the tiny bones of the dead rinsed clean in the lower cisterns and notched cleanly into the undersides of new walkways, holding up the lanes without grief or waste. It watches a single builder string a twisted thread beneath a drip for grandchildren it will never see. It watches how completely the erosion has finished arguing with the architecture, and how completely the inhabitants have made their peace with the cold.
+
+So when the power finally acts, it does not enter the room at all. It works entirely in the dark rock behind the walls, in the slow, patient language the pocket already speaks.
+
+High above the chamber, far beyond the reach of any tiny lamp, it sets a subtle hand against the weight of the mountain. Where a hairline fracture had been creeping slowly toward the crown fissure—a harmless shift today, a ceiling fall in three centuries—it coaxes the limestone to lock a fraction tighter into its natural arch. It checks the deep aquifer feeding the cold sheet behind the seep, guiding its path past a vein of bitter sulfur that might have soured the cisterns decades from now, ensuring the water stays steady, mineral-rich, and utterly indifferent to drought or storm above.
+
+Down in the deeper, quieter passage outside the horizontal seam, it bends nothing loudly. It does not seal the crack with magic stone or turn the city into a locked secret. It only softens the way stray footsteps and lanterns pass along the wall, nudging the ears of careless or hungry passersby a hair's breadth away from the mistake in the rock—so that any who might come with iron bars, bright torches, or the desire to take the pocket apart simply keep walking down the corridor without knowing what they missed.
+
+And inside the crown fissure itself, far back where the water moves slowest, it lets rest a modest cluster of raw, dull native copper grains wedged cleanly in a shelf of chalky gravel. Not a treasure hoard, and not a shortcut—nothing that could disturb the economy of the lanes or make a pebble hammer obsolete. Just enough that, one flake at a time over the next hundred years, the silt traps in the upper basins will yield slightly less poverty to whoever patiently sorts them in the dark.
+
+Then the power withdraws its attention from the air inside the seam, careful not to leave so much as a lingering warmth against the wet shale.
+
+Down on the nearest cantilever, a smooth pale shape pauses on its sideways climb. It has been measuring a faint, unfamiliar steadiness—not a breath, not a draft, only an imperceptible stillness in the pressure of the deeper rock, as if the mountain itself had exhaled once and settled more firmly onto its own shoulders. The builder flattens its chin to the wet stone, spreads its feathery gill-tufts into the spray, and listens while the tipping-troughs clap and tumble around it.
+
+Nothing in the water has shifted. No weir has jumped its wedge. No drain has slowed.
+
+Satisfied, the pale shape draws its gills neatly shut, gives the nearest gutter-lip a single gentle tap with its forelimb, and slips back behind a dark clay shutter. Behind the walls, unseen and unthanked, the power stays close enough to hear the bright, clattering rhythm resume—content to be only another piece of the deep earth holding the ceiling up, while the roaring little city goes on exactly as it always has.

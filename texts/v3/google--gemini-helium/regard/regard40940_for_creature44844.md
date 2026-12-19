@@ -1,0 +1,25 @@
+A power both wise and benevolent would not step down into the basin. It would stop at the lip, stay out of the light so it did not cast a shadow across the bowl, and listen for a long time before deciding anything at all.
+
+At first, looking down at the pale, freshly cut wound in the earth, it would feel the old temptation of the merciful: to heal what looks raw, to finish what looks half-made, to soften what looks hard. It would see the lime burns shining pale across the backs of hands, the knees bent under heavy willow hods, the smoke of dung braziers hanging low in the cool air, the families sleeping a hand’s span above cold weeping clay. It would see the sharp, angular rock with no lichen to comfort it, and the crooked lanes barely wide enough for two baskets to pass.
+
+Then it would listen closer—past the *tock* of the padded mallets and the wet *shh* of the trowels—to the way a hod-bearer clicks his tongue in the narrow passage instead of shouting, and the way a mason taps a beam twice and waits for a nod from the yard below. It would watch a child squat motionless over a millipede until the brick in her hands grew heavy. It would notice that when these people paused, they did not look anxiously up at the horizon for escape. They pressed their palms to the damp cream stone to feel whether it was ready.
+
+And so the first thing the power would decide—perhaps the hardest thing a great power ever decides—is *what not to touch.*
+
+It would not lay a single brick. It would not smooth a single chisel scar into graceful age, nor widen a lane, nor send down iron tools or stronger timber or brighter lamps. It would not lift the basin up into the warm plain, nor speak from the sky to announce that it was pleased, because a voice overhead would break the acoustics of the bowl forever. It would understand that the value of this place lies in the fact that it is being made by bare palms and patient leverage, and that to hurry it—or to hand it to them finished—would be to empty it of its own meaning.
+
+Instead, whatever it did would happen almost entirely out of sight, in the slow grammar of rock, water, and wind.
+
+Far back on the plain beyond the rim, where no eye from the floor could see, it would ease a subtle crease into the turf and bedrock—a shallow, natural watershed curving away from the lip. It would look like nothing at all, just the ordinary lie of the land. Yet if a hundred-year storm ever broke over the uplands, the rushing brown water would turn aside before it reached the edge, sparing the bowl from a sudden drowning. The people inside would keep their silver beads of dawn condensation and their quiet weeping seams, and only ever know the rain that fell cleanly from their own rectangle of sky.
+
+Deep beneath the lowest clay floors, where the raw chalk met the older stone, it would lend the strata a very faint, steady warmth—not heat, not a spring to bubble up and disrupt the drying yards, only a degree or two held gently in the rock itself. Just enough that the chill would stop short of biting into the oldest joints at night, and the damp would never quite turn cruel in the carved niches where the straw lay thin.
+
+It would look at the bone-white dust coating every sleeve by noon, and the bright grit rising from the sand chutes. It would not take the dust away—that white powder is the honest signature of their work—but it would soften the sharpness of its grain in the breath, so that lungs stayed clear over forty winters of cutting marl. Along the wettest drainage grooves, out of the way of the stacked brick and timber, it would coax a few stubborn, sharp-scented herbs to catch from wind-blown seed: things that thrived in damp limestone, whose bruised leaves smelled faintly bitter and clean. It would not tell anyone what they were for. In a year or two, an old woman sitting by a brazier would notice them, pinch a leaf, rub the green juice across a shiny old lime burn on her wrist, and remember it.
+
+And on the untouched eastern ledges where the grey lizard lingered longest in the afternoon sun, it would make the upper crevices just slightly more welcoming—a little more grit caught in the seams for willow-herb and wild grass, a little more shelter beneath the overhanging chalk for the pair of swifts, so that when they returned in the spring they would bring others, knitting the sharp pale rim quietly to the living world above.
+
+That would be all.
+
+By dusk, as the reed sheets were tucked over the wet courses and the braziers banked low to thin ribbons of pale smoke, the power would look down once more at the dark-clothed figures murmuring over warm bowls in the faint orange glow. Not a single wall would be taller than it had been at noon. Not a single soul would know it had paused at the edge.
+
+Then it would withdraw—leaving them the only gift greater than protection, and harder to give cleanly: time, undisturbed, to finish deciding what their home would become.

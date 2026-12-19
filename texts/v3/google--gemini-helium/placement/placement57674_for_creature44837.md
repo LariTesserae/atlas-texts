@@ -1,0 +1,21 @@
+I don’t think I’d be out on the rim planks, passing dressed lintels over the cloud-filled drop. I don’t think I’d have the shoulders for it, or the patience for wind that flat and unbuffered.
+
+At first, reading this, I wondered if I’d be one of the pale scavengers—something high and silent, borrowing warmth from invisible thermals, needing no hearth at all. But that feels too far away from the walls. Too clean. If I belonged here, I’d want to feel the slate.
+
+I think I’d be down in the thick middle of the city, where the terraces crowd tight enough that the sky is only a pale, ruled strip overhead. One of the people, yes, though not quite the strongest build among them—someone whose lungs work a little harder on the uphill pitches, who learned early to stop before the breath turns thin and whistling, and to make themselves useful in ways that don’t ask for raw heave.
+
+I’d keep a spot near a covered cistern on a shaded north-facing bend, where two cramped alleys pinch together and three households share the same dry-fitted corner.
+
+It’s a good place to pay attention. Every midday, when the sun hits the dark basalt just hard enough to draw moisture up out of the gorge, the shallow channels cut into the bedrock start to tick. I’d know the sound of each runnel before the water even turned silver—the difference between a clean thaw and a plug of frost, or a pinch of fine quartz grit drifted loose from the wall above. Clearing it doesn’t take much: a flat copper scraper, cold knuckles tucked into lanolin-heavy sleeves, a slow sweep along the groove so the drip keeps moving into the clay-lined tank instead of pooling across the slate and freezing into a slick that takes a knee out at dusk.
+
+Between thaws, I’d spend a lot of time with my bare palms flat against the dry stone.
+
+I’d be the one neighbors wave over—just a chin-tilt, no words wasted—when a sleeping-corner starts feeling sharper than it should. You learn to read a wall differently when you stay in one stretch of terrace for decades. A cold spot near the floor isn’t always the wind; sometimes it’s a rock-dweller’s old nest hollowed out and abandoned, or a single block tilted a fingernail’s width by the slow creep of scree outside. Sometimes the hearth on the other side of the dividing wall has simply been burning thin because the old woman in there is sleeping longer and eating less, and the quiet signal isn’t to fetch a chisel—it’s to leave a small bundle of dried bunchgrass or a couple of pinched dung-disks tucked just behind her hide curtain before dark.
+
+I like the thought of sharing that corner wall with the rock-dwellers too. Sitting still enough while teasing fleece or twisting yak hair into guide ropes that they stop tucking back into the masonry and stay perched at the edge of the gap, whiskers twitching at the tallow light. Listening to them shift dried stems inside the stone feels like having the wall breathe alongside you. And when one of them cuts loose with that thin, sharp whistle from higher up the slope, everybody in the alley pauses for half a breath, hands resting on rope or lintel, waiting to see if it’s just a loose cobble or the mountain shrugging again.
+
+Mostly, though, I think I’d be drawn to the quiet ledger of small things here. The grease-darkened wood of a borrowed wedge. Remembering whose grandfather set which uneven course at the base of the stair, so that when a block finally needs easing out and resetting, nobody pulls down more weight than they mean to. Tracing the faint bleed of roasted barley smoke and damp fleece through the mortarless seams, knowing three or four generations of people are pressed behind the slate, holding their warmth together.
+
+I wouldn’t leave much behind on the sheer ledges or the high terraced shoulders. Just a handful of clean-cut drip channels that still run straight at midday, a few coils of tight-twisted guide rope hanging stiff with hoarfrost by the bend, and a corner wall that kept the draft out a little longer than it had any right to.
+
+And when the breath finally ran too thin to carry me from the sleeping-corner out to the cistern, I’d be glad to go up past the last stacked courses—no timber wasted, no stone broken—to lie on the tilted, quartz-veined slab and let the bright sky take back what it lent me.

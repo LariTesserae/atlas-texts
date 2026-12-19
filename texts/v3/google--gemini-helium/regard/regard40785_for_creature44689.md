@@ -1,0 +1,37 @@
+A lesser kindness would have ruined them within an hour.
+
+It would have been so easy to look down through the shotcrete arch, feel the flat baking pressure rising off the ironwork, and decide that this cramped pocket needed rescuing. To blow a clean, cool wind down the baffled vents. To widen the narrow service alleys, scrub the dark grease from the seams, turn the bruised amber light into something open and white, and give the silent things inside a sky to look up at.
+
+And the moment the cool wind hit, the gray shapes would have snapped inward with dry, cracking hisses. The bright light would have meant nothing to their blank slate fronts. The moisture carried in on a benevolent breeze would have pitted their chalky ridges into smoking scars, until they retreated down into the basement pits and were never seen again.
+
+Wisdom begins by refusing to flinch at a place simply because it is not built for you.
+
+So the power does not arrive with a voice, or a glare, or a sudden cooling of the air. It comes down through the cavern the only way anything can be truly met here: through the quiet, steady weight of the rock itself. It waits through an entire thermal tide before moving a finger. It lets the amber lamps dim half a notch, lets the relays kick over in the pits, and listens—not with ears, but through the low, trembling hum inside the brick manifold towers.
+
+In the stillness of those twenty held-breath minutes, it reads the grammar of the hamlet.
+
+It sees that these beings are not trapped in the heat; they are *made* of it. It watches the sharp-edged newcomers lean into the warm plaster and slightly open their greased flanks, venting their clean kiln dust into the swelter as though standing in a noon field. It watches an elder—thick-sided, bottle-green with decades of baked tar—drift slowly along the fourth tier, testing a railing before committing its heavy weight. It notices the deliberate, irregular *tinks* tapped between two flat gray arms against the same bolt head.
+
+And it notices the thin, fragile bargain that keeps them whole: the cold return lines wrapped in dark felt, sweating mineral water into the tight joints where the olive rosettes cling. The dwellers shrink from that wet cold, flinching whenever a stray drop hisses against their crust. Yet without those stubborn cold seams, the lichens by the steam sump would never grow, never dry into crisp papery ribbons, never crumble into the glassy ash the dwellers pinch between flat fingers to patch their own joints.
+
+The wet and the dry are at war here, and the war is what feeds them.
+
+When the dampers slip open and the indoor rain rolls down through the dense iron lattice, the power finally acts. It works with the small, invisible precision of a night mason repairing a house without waking the sleepers.
+
+First, it looks past the freshly cut basalt walls and the soot-free concrete, into the stone itself. The cavern is new—too new. Its edges are sharp, its dust still ungraded by time, and the immense weight of the earth above is still settling around the fresh excavation. Deep behind the third-tier masonry, the power finds a hairline stress fracture where groundwater has already begun to pry two plates of slate apart. In ten years, or fifty, it would have let go—flooding the shaft, drowning the alleys, shattering the dwellers before they had ever worn their corners smooth. With a quiet, unhurried pressure, the power eases the rock into a truer seat. It seals the seam from behind with dry mineral stillness. It does not widen the cavern, and it does not light it. It only gives this cramped vertical district what the older, bottle-green ones had in the shafts below: enough centuries to age.
+
+Next, it turns to the fourth- and fifth-tier landings, where the pairs gather to tap against the railings. Directly above one favored stretch of bolted rail, a bare copper elbow has been sweating cold condensation straight onto the iron—turning a dry meeting place into an obstacle every time the tide exhales. The power does not stop the pipe from sweating; a cold pipe must sweat. Instead, it nudges the edge of an existing lead flashing lip a quarter of an inch outward. Just a fraction of a degree. When the next drop swells and falls, it misses the rail entirely, clearing the shoulders of whoever waits beneath, and lands neatly into a crack of raw concrete three inches away—where a squat olive rosette had been shriveling at the edge of its reach.
+
+Down near the steam sumps, it performs a similar small mercy. For weeks, half the papery gray lichen curling off the hot brick has been dropping straight into the dark, wet drainage trough, vanishing into sour steam before any dweller could crouch low enough to gather it. The power lifts a thin, flat shard of unmounted slate already lying forgotten in the grit and leans it tightly into the angle between the manifold wall and the trench. A tiny, dry shelf, warmed evenly from beneath. From now on, when the scorched ribbons peel loose, they will catch on the dry slate and wait.
+
+It is tempted, for a moment, to smooth out the uneven rattle of one high baffle, or to soften the harsh snap of an expanding iron bolt. It holds back. The small noises are the pulse of the room; smooth them away, and the world goes eerily slack. It is tempted to warm the cold return lines just a fraction, or to hush the damp indoor rain. It holds back there too. A tide that never turns is no longer a weather; it is only stasis.
+
+Only once does it offer something that was not already half-present in the architecture. High on the sixth tier, in a blind corner squeezed between a brick enclosure and a plaster-coated wall, there is an alcove so narrow the damp draft scarcely reaches it. The power gently settles a cracked baffle above its mouth, angling it so the wet breath of the dampers parts cleanly around the corner. Inside, it coaxes a fraction more dry, steady heat out of the masonry—barely half a degree, nothing the relays would register—making a quiet pocket of bone-dry warmth. A place where the oldest ones can rest through the indoor rain without folding completely shut, and where the sharpest, newly fired ones can stand close to the coils and let their edges cure in peace.
+
+Then the power steps back before the amber lights can flicker, before a single grain of dust is moved out of place. It leaves no mark, no bright sigil bolted beside the numbered enamel plaques, no promise of a cooler world beyond the arch. It asks for no eye to turn upward, because there are no eyes here to turn.
+
+Below, the dampers groan slowly open. The humid draft sweeps downward through the twelve stacked tiers, thick with the scent of wet copper and hot alkali. The dwellers fold back into their dry lees with small, scattered snaps, waiting out the drip.
+
+One pair stays a moment longer on the fifth-tier landing than they ever have before. They wait for the cold bead that usually strikes the railing between their flat gray arms. It falls instead into the concrete seam below, dark and quiet, feeding the waxy leaves wedged in the stone.
+
+The pair does not look up. They simply rest their broad pads on the dry iron, lean a fraction closer to the brick tower, and tap twice—slow, deliberate, and unhurried—into the hum of the vault.

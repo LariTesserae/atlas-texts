@@ -1,0 +1,23 @@
+I would not be down in the dark, tightly wound layers. That feels too heavy, too singular—holding a whole continent’s note without knowing what the white sky looks like. And I don’t think I could stay a skimmer, either, though I recognize their reflex in myself: the quiet urge to smooth a rough edge, pack silt into a fracture, leave the floor tidy and continuous behind you. There is a comfort in sealing things shut. I just never manage to leave a seam alone for long.
+
+I think I would find myself further out on the flats, in one of the wide, intermediate saucers—not the deepest trough where the others eventually gather, and not the freshest rim of vitrified ribs, but a middling, worn terrace where the slope is so gentle you only know you’re downhill because the metallic flour gathers thicker around your feet.
+
+And I would be one of the tall ones—not an elder, nothing especially luminous, just a narrow frame of frosted mica and pale struts resting lightly inside the recessed joints of the floor.
+
+I can feel how natural the pace would be. No hurrying through a glare that flattens out depth anyway. Just standing still enough that my own pale smudge of a shadow disappears into the tiles, waiting for a phase-wave or a faint change in the light.
+
+What I would spend the long stretches doing is what draws me here in the first place: kneeling over the abraded patches where the top skin has worn thin. Clearing away the drifts of silicon dust with soft caliper-tips until the strata underneath come clean—the bundled amber threads, the mirror-film, the dark little folds of geometry that seem slightly deeper than the tile-width they sit inside. I don’t think I would ever fully decode them. That wouldn’t be the point. It’s the grammar that pulls me back: noticing how a loose ceramic peg wants to sit in its socket, how two buried threads cross at an angle that changes the *tick* of the tile above them, how parting a clump of brittle salt-white lace lets a hairline seam breathe just enough to catch a clearer trickle of voltage.
+
+Whenever a skimmer slides out of the white haze to mend what I’ve just opened, I wouldn’t mind it much. I’d tip it gently onto its curved silver back, wait while its cushion loses grip, and finish looking before it wobbles upright and glides away offended. I know we’re working on opposite sides of the same habit—one of us trying to keep the surface unbroken, the other trying to keep a window open into how it holds together.
+
+Every so often, when the flour collects deep in the saucer after a quiet stretch, I’d rake slow arcs through it—testing proportions borrowed from the lace-flora, trying to tune the way the paper corals tremble when a thermal column pulls past. Sometimes the sparks fall evenly, like a tidy chord. Sometimes they just hiss out in the dry air and scatter. I’d leave the failed chords raked in anyway, let the next drift of quartz powder soften them, and start another one further down the curve.
+
+Between all of that, I’d listen with my feet.
+
+I like the idea of speech reduced to what the ground already carries: a polarized glint angled across three kilometers of chalky air, or a small, dry tap sent down into an exposed seam—not loud, not urgent, just precise enough that another set of needle-tips over the next low rib would know someone is still paying attention. You could hold a conversation across an afternoon without ever raising your voice, mostly pauses, mostly shared warmth, mostly checking whether the tension in the lattice still sounds the same where they’re standing as it does where you are.
+
+And when a mirror-wave sweeps in—matte alabaster turning to oiled pearl, then silver, smelling faintly of warm glass and ozone—I wouldn’t step back from it. I’d turn into it, open every vane flat to the charge, and let the amber joints glow gold under the chalky shell for that single minute afterward. It seems like an honest way to take in a world: not hoarding light, just letting the surplus pass through while it’s there.
+
+If the rhythm finally shifted—fraction of a second late, a phase-wave bending slightly around a weight miles beneath—I’d be slow to arrive at the trough. Not because I didn’t care, only because drifting on rising air takes as long as it takes, and you have to respect the distance. I’d fold my vanes as I came up to the ring of pale silhouettes, lower my feet into a seam worn open along the slope, and go quiet with the rest of them.
+
+Not trying to fix what turns underneath. Not trying to hurry it along. Just leaning down close to the warm tiles, optical slits narrowed, waiting for whatever is down there to finish its sentence.

@@ -1,0 +1,23 @@
+I don’t think I would be out in the open gray of the cloud, slinging wet vine across the sagging shoulders of the towers. And I wouldn’t be part of the restless tide above—not a swiftlet threading the gloom, not an ant keeping the trail straight across a sleeping ankle.
+
+I think I would find myself lower down, inside one of the junction-vaults where three of the older load-bearing ribs meet and braid together behind the terraces.
+
+It is not a large room. The ceiling sits just low enough that you have to hunch your shoulders if you straighten up, and the floor slopes gently toward a narrow silt-trough so the cloud-sweat always knows where to go. Generations of palms have rubbed the clay walls smooth with chewed fiber and river-silt until they have the cool, forgiving give of soapstone. Above, the deafening roar of the basin flattens out into something distant and almost gentle—like rain hitting a thick thatch roof a long way off. Through a seam no wider than a thumb, you can hear the dry papery shifting of nestlings turning in their woven slings on the other side of half an inch of mud.
+
+Most of the time, I would just be sitting there with my back propped against the curve of the warm wall, palms open and resting flat on the clay.
+
+Because a rib doesn’t just hold up a ridge; it remembers what happens forty yards away. If you stay still long enough, you stop hearing the valley as weather and start reading it as weight. You can tell the quick, dry *skitter* of a column of leaf-cutters crossing an overhang from the sudden heavy *whump* of an owl dropping down to snatch a roosting weaver. Beneath both of those, slow and patient, runs the conversation of the basin itself: a dull knock from the eastern terrace saying a hanging buttress is getting waterlogged; a long, gritty rub of someone’s thumb along a dried vein of termite-clay meaning *hold, wait, check the root below you.*
+
+I wouldn’t be the one who runs the vine out through the wet dark to brace the sag. My hands are built better for translating the knock than hauling the load. When a faint tremor reaches my left palm from the western slope—too uneven, carrying a little wet hiss behind it that says rain has opened a seam—I would shift my knees, press the heel of my right hand into the rib that runs down toward the sleeping hollows, and pass the shape of it along. Not louder. Just clearer. Cleaning the static of beetle-feet and settling compost out of the tap so the people carrying the green cables know whether they need three hands or ten.
+
+Sometimes, when a seam gets clogged with silt or goes mushy after a week of heavy sweat from the cloud, the taps arrive muddy and blurred. Then I’d crawl along the floor with a wooden scraper and a lump of dried grass-pulp, clearing out the soft pocket, packing it firm, rubbing the patch smooth again with beetle-fat and spit until the wall rings dry and hollow under a knuckle. That kind of quiet maintenance feels right to me—tending the thing that lets everything else speak cleanly without ever needing to be the voice itself.
+
+And at my hip, tucked into a small pouch woven from rootlet and lined with shed down, I think I would keep a single gizzard-stone.
+
+Not the best one, maybe—just a pale, satin-smooth pebble no bigger than a fingernail, picked out of an exposed husk-layer after a hard rain, swallowed centuries ago by some lowland bird and carried up into the cloud. I wouldn’t use it for normal talk. Normal talk belongs to skin and bone and mud; tapping a stone feels too cold, too sharp, like dropping a bright sound into a dark room where nothing wants to be startled.
+
+I would keep it for two things. The first is rare: when a deep, silent split opens in the compacted peat beneath the towers—the kind of shift no single ridge feels clearly until it’s already sliding—I’d press the flat of the stone to the rib and tap it once, gently, with a fingernail. That bright mineral *tick* slipping under the roaring sky would travel farther and faster than any knuckle could, waking the palms in three vaults at once.
+
+The second is just for myself, during the long flat hours when the gray overcast brightens slightly into what passes for afternoon and the basin settles into its slow, breathing balance. I’d take the stone out, turn it between my calloused thumbs, and touch it lightly to a front tooth—just to remind myself that somewhere far below the compost and the cloud, beneath millennia of woven grass and dried saliva and sleeping ancestors, there is still bare rock holding all of us up.
+
+Then I’d tuck it back into the dark warmth of the pouch, lay both palms flat against the smooth wall again, and wait to see who knocks next.

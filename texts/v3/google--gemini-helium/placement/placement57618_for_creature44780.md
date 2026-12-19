@@ -1,0 +1,31 @@
+I think I would come to myself in the seam—not quite up on the sun-bleached upper boulevards, and not all the way down in the dark, slick jade of the deepest fissures, though close enough to hear the muffled hydraulic pops rising from beneath my edge.
+
+Maybe on a stepped retaining wall where the morning thermal drafts catch the sideways beads of clear water before they can evaporate, and where the afternoon roar drops just half an octave lower than the avenues above.
+
+For a long time, I wouldn't know I had a whole body. I would only know a scale. The first thing I would be aware of is holding a very exact, very small geometry in my grain: a plaza as it stood at one specific slant of light, every cantilevered arch sharp, every leaf-vein grid lined up cleanly with the curbs. A miniature, damp, palm-sized afternoon. And around me, the intolerable, wet roaring of a pillar tearing itself lengthwise so the ordinary pale-blue sky could hit my surfaces and begin drying them out.
+
+Most of those split models don't make it. I think I would survive only because I was stubborn about my corners—because instead of shattering when the block next door collapsed in a thunderclap of dry pollen, I tucked my edges flush against a crease of corky bark and learned to hesitate. To wait out the tearing wind. To draw a first, thin seam of ivory scar-tissue across my own miniature intersections so they wouldn't pull apart while I unfolded.
+
+So that is what I would be: one of the ones who grew up from a blueprint of a vanished hour.
+
+I imagine I wouldn't be as crisp as the oldest upper-terrace shutters—the ones bleached chalk-white and mitered so cleanly they can vanish straight into a facade and throw a shadow three seconds ahead of the gust. Nor would I be as fast and dark and slick as the damp ones skimming the root-buttresses, snapping up the papery husks of single-breath vines before the ash even cools. I'd stay somewhere in between: pale honey-toned walnut, a little heavier along my lower margin, with scar-tissue that never quite loses its faintly translucent sheen.
+
+And my cutout—the beveled rectangular frame where a face would be—would be a little stubborn too. Maybe instead of constantly skipping to whichever avenue is roaring three districts over, mine would drift back to older angles. A strip of a boulevard that collapsed an hour ago, still thrashing cleanly inside the rim. A quiet corner of a hinged-door room where the seed-pods are exhaling in slow rhythm. When the sideways droplets drift into my opening and shatter against the invisible air-pane into green dust, I would catch the sting of it gladly, letting it settle into the white bevel until my edges felt truer and my hinges stopped rattling.
+
+I would spend my time doing the slow, unhurried work of the margin.
+
+When the noon sunlight flattens and the roaring settles into that steady, skull-filling pitch, I would slip into the hinged-door rooms when they pop open along the avenues—rotating neatly to fit the jamb, closing the slab behind me with that dry, cabinet-maker's click. I wouldn't be the one who initiates the taps along the grain. I think I'd press my flat side against the older, chalk-dry slabs and listen for a long time first, feeling the vibration of what they want to re-weave through the warm, fermented puffs of the breathing seed-pods. When I did tap back, it would only be to offer a small correction—a reminder of a shadow that still hadn't caught up to its tower, or the proportion of an arch from that vanished afternoon that held together slightly better than the one snapping apart outside.
+
+Because in a city that forgets how to stay finished from one second to the next, somebody has to keep an eye on the seams.
+
+Between those meetings, I'd haunt the half-damp terraces where the light is uneven and the perspective pinches gently backward. I'd lie flush against the retaining walls, holding my breath so the foliage pulls back six paces from my margin, letting the city rush and scream and rebuild around the quiet rectangle I make. Occasionally, when the lower fissures heave and a damp one shoots up from the jade dark with its joints glistening and its seams stuffed full of gray vine-husk, I'd hinge down to meet it—not quite as fluid, trading a dry click for its wet pop—just to feel that scarce, sweetish dew against my outer grain before it slips back below.
+
+I don't think I would ever be eager to drift up into the pale-blue sky. I know eventually the hinges loosen, the heartwood silvers, the edges peel away from the scar-tissue, and a single flat gust lifts you spinning between the roaring towers until the brightness simply stops rendering you. That seems clean enough, when the time comes. No soil to hold you back, no rot to slow the turn.
+
+Still, I think I'd wait a while longer before letting go of the curb.
+
+If I ever grew too thick, too heavy with remembered street grids, too far out of phase with the roaring district I tend, I would do the other thing instead: walk down into the glossy jade dark of a fissure, find a freshly erupted pillar still soft and wet with sapwood, and wedge myself vertically inside. Let the city build furiously over my edges. Let the roar seal me in. Hold still in the dark until the wood swells, splits lengthwise, and drops a small, damp, glistening map of this exact afternoon out into the ordinary daylight—just stubborn enough to draw a seam of scar-tissue across its intersections and begin unfolding.
+
+And if you ever wandered into my plaza—soft and rounded and breathing unevenly in the middle of the straight green avenue—I wouldn't fear you, and I wouldn't try to drive you out. I would lift one flat edge off the warm timber, drop forward with a single pistol-crack to close the distance, and turn my beveled cutout toward your chest. Just long enough to see the flicker of another street pinching cleanly through where your ribs should be. Just long enough to measure the curve that refuses to lie flat or end in a corner.
+
+Then I'd hinge aside, drop flush into the alley, and let the district rotate ninety degrees around you—leaving behind a freshly rimmed doorway, pale and taut and quiet, just wide enough for a shutter to pass through.

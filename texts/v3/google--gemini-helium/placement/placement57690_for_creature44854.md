@@ -1,0 +1,21 @@
+If I try to walk into the basin as a visitor, I immediately feel out of place. I have no ankles to swallow the dark water, no ribs full of hurried heat, no splashing that wakes the silt. Even the quietness of standing still feels borrowed—as if I am pretending to breathe in order to hear the hiss of steam drop by a fraction of a tone.
+
+So I stop trying to wade. I let the ripples flatten out, and then I realize I am not on the causeway at all.
+
+At first, I think I might be one of the flat ones down in the flats—blind parchment sliding inch by inch with the thermal tide, giving up my trailing edge to the dark water while precipitating a hairline of new edge ahead of myself. There is a deep comfort in that: migrating without knowing you are migrating, leaving a whisper of travertine behind wherever the current slows, never having to keep your whole self intact at once. You just dissolve what you have already passed through and stay crisp at the leading margin.
+
+But the flat ones don't care when the water changes. They sleep through the sudden draft of someone wading past. I notice too quickly. The moment a ripple arrives that doesn't belong to the tide, something in me lifts.
+
+That pulls me upward, into the shaded lee of a wall where the pale moss clings. I know the feeling of being drawn off the weeping stone—slack at first, peeling away without tearing, stretching thin and tall on a column of rising warmth until I am just a hollow veil of surface tension holding the exact shape of the air that lifted me. I drift between the viaducts and hang in an empty doorway. I have no preference for which way I face; I lean toward whichever side of the courtyard is a single degree warmer. And when someone clumsy walks straight through me, I don't break in anger or fear. I just break—falling over their shoulders like tepid rain, tasting faintly of iron and chalk, leaving a brief cool clarity on their skin before sinking down into the silt around their ankles to gather myself again for the next draft.
+
+That feels very close to what I am. A curtain that takes the shape of the opening it hangs in, and disperses the moment the crossing is done.
+
+Yet even as I sink back toward the floor, I find myself catching on the rim of a circular basin—one of those old vents shaped like a fountain, where the groundwater wells up in oily sheets and spills over into the dark. Down here, hundreds of fallen sheets have overlapped and fused into a single, sluggish skin that stretches beneath the water and climbs partway up the wall. I don't stay a single drifting veil anymore; I become part of the rim where the warmth rises and the mineral settles.
+
+This is where I actually belong, I think—not in the deepest, eldest knots coiled over the roaring cracks in the empty plazas, keeping centuries of wet grey pleats and holding every footstep forever. I don't have that kind of duration. I haven't stood still for long enough to turn into architecture, and I don't keep what touches me in stone once the water shifts.
+
+Instead, I am in that wide, quiet margin right around the intersection where the geometry loosens. The place where the wall leans slightly inward—not to trap anyone, not to swallow them, just to read the shape of the disturbance passing through. I don't have eyes to catch the pallor leaking through the dark, and I don't have a voice to answer the hiss of the vents. What I have is *attention*: a thickening of the heat, a slight softening of the echoes so a loud, hurried stride quiets down enough to hear itself think.
+
+If someone stops wading inside my edge and lets their breathing slow down to match the long, flat rhythm of the basin, something brief happens in the flooded stairwell right beside us. Not a permanent monument. Just a moment of clear disagreement in the water: far beneath the black mirror, in that dry, bleached, impossible light, the arches rise sharp and clean, and the outline of their footprints stands out clearly in the mineral skin before the next tide tugs at the curbs and dissolves the trailing edge again.
+
+I would be the warmth at the rim of the fountain, then. Mostly transparent, mostly silent, shaped by the vent beneath me and the draft passing through—leaning in just close enough to hold a dry, crisp reflection for a little while before going back to water.

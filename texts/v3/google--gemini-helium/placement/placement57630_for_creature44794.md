@@ -1,0 +1,27 @@
+If I look for myself in this notch of basalt, I don't think I would be down at the center of the court, and I don't think I would be one of the great chalk-plated elders hauling shale across the lower steps. At first I thought I might be—there is something deeply appealing about that stillness, about tucking your limbs under a grooved breastplate and letting the afternoon bake dust into your back until you look like a parcel of rock left out to dry. But when I actually imagine living in that weight, it feels a little too finished for me.
+
+I think I would be one of the slighter ones who never quite completed the turn.
+
+I would be up near the upper rim, just beneath the sharp lip where the high-altitude wind hurries straight across without dropping in. Not quite young anymore—long enough in the town to have learned the patient rhythm of the drying sap—but still mottled in ash-gray and muted olive, narrow enough to thread between the braided cables of the vines. Maybe along the ridge of my shoulders and the top of my brow, a few narrow plates have thickened and gone pale rust, the color of a seam beginning to set, as if my body started the long hardening toward ivory and then paused, deciding it still had work to do above the overhangs.
+
+The first relief of waking up as that creature would be the absence of voice.
+
+Before dawn, when the cold sliver of air spills over the rim and turns the silver-gray air-moss half a shade darker, I wouldn't have to speak or explain or announce myself. I would just unhook from the rafters of braided root and climb upward in the dimness, my velveted pads finding the basalt without a scrape. Combing the moss with the flat of my forearms—patient, unhurried strokes to gather a cool film of dampness into a waxy leaf-lined bowl—feels like the exact right size of work. Not a torrent, not a rescue. Just enough moisture pressed into a clay cup to keep the day going.
+
+As the first razor-sharp band of sun hits the eastern wall, I think I would linger at the thresholds.
+
+I am drawn to the places where things meet: where raw rock turns to plaster, where bright noon meets dim room, where a life cures into architecture. So I would weave the oval door-curtains out of overlapping seed-husks and shredded succulent parchment. I would flatten the shed blades between warm stones until they stopped cracking and learned to lie still, tucking them into the dry alcoves beneath the stairs so they were ready when a roof needed a patch or a threshold needed shade. It is work that requires paying attention to how a curtain hangs in still air—how wide the gaps should be so that a throat-membrane glowing pale apricot inside can be seen from the stair without being startled by the glare outside.
+
+And I would spend a great deal of time reading the dust.
+
+I imagine that flat, paddle-shaped antennae sweeping just above the pressed floor—never quite brushing it—would become the center of my mind. Not sight, which only shows what is happening *right now*, and not sound, which barely exists here. Scent in the warm mineral powder is the town's memory of its own afternoon. *Someone with dawn-cool feet carried a shale shard up this turn. Someone rested against the sun-warmed vine, leaving a smear of bitter pine-bark resin. Someone turned back home tired, the amber gum on their claws still soft.* I would be the kind of resident who pauses at a fork in the shoulder-wide steps just to trace who passed an hour ago, not out of urgency, only out of a quiet fondness for knowing that the city is full of neighbors even when no one is in sight.
+
+It makes me wonder what happens when I reach the end of my seasons.
+
+The wide ivory elders go down to the central court, fold themselves against the floor beside the ring of bleached slabs, and leave behind plates thick enough to become paving stones—pieces of their backs catching the sun for generations under the feet of others. Mine would never be that thick. My dappled ribs would cure light and papery; only those narrow rust-colored ridges along my shoulders would hold much weight. When the younger ones came quietly on an afternoon to gather what remained, I wouldn't make a grand slab in the central ring. More likely I would be ground fine—pale mineral dust mixed with shredded leaf and a bead of amber sap, pressed into the bone-hard gum mortar along one of the highest balconies.
+
+Strangely, I don't mind that. There is something deeply comforting about ending up not as a monument you look at, but as the seam that holds two flat stones together out of the wind.
+
+Until then, I think you would find me on the afternoon of the splitting bud—not down on the crowded stairs at the bottom of the court, shoulder to shoulder with the broad chalk backs, but perched a little higher, hooked easily along a braided vine where the shadow of an overhang meets the sun. Close enough to see the whole funnel of stacked roofs, ochre ledges, and overlapping tiles of bodies all angled inward toward that one olive-and-terracotta fist parting slowly against the basalt. 
+
+No one would need to tell me what it meant. I would just settle my forearms beneath my chin, let the dry dust warm on my half-rusted shoulders, and watch a thick waxy petal curl back by the width of a hair in the stillness—flickering my throat once, very faintly, in pale pearl, just to say *yes, I see it too.*

@@ -1,0 +1,33 @@
+Above the shallow dome of the parlor, above the three bronze bullseye ports, the tower is no longer filled with water. It is filled with the sound of air being persuaded to become water.
+
+That is where I would be—not inside the warm, lit kettle of the room, and not out in the lung-freezing roar beyond the hull, but in the cramped, lunging throat between them: the condensation-baffles.
+
+It is a crooked warren of flattened copper chambers, braced by iron ribs and crisscrossed by miles of coiled pipe that smell perpetually of wet pennies, old steam, and high, bruised sky. There is no floor to speak of, only the curved shoulders of the coils stacked in dark tiers, slick with condensation and crusted along their lower bellies with pale-green verdigris and chalky streaks of lime. Down below, softened by several feet of riveted bronze and boiler-steel, the piston’s four-second *thoom-clack* arrives less as a shudder than as a distant, dependable knock—like someone tapping a knuckle against a closed cellar door, reminding the upstairs that the fire is still lit.
+
+Most of the time, the air up here is heavy, motionless, and stiflingly warm, fogged with a thin haze that clings to the copper like breath on a winter pane. Then, once a minute, the overhead intake louvres groan apart and the tower *gulps*.
+
+For three violent seconds, the baffle-chamber is all shrieking wind and knives of cold. Raw, unshielded cloud pours straight down from the exterior skin, shredding across the brass grates in white needles, dropping the temperature in a single slamming breath. Everything loose skitters. Water beads hanging along the undersides of the pipes rip free and explode sideways into fine, stinging mist. Then the louvres snap shut, the hiss dies down to a ringing rattle, and the heat rising from the machinery below goes to work on what the tower just swallowed.
+
+The cloud stalls. It thickens against the hot copper ribs, gives up its sharpness, and turns heavy and silver-grey. Beads gather, merge, run downward along the green seams, and spill quietly into the narrow bronze sluiceways that bleed down into the ceiling of the parlor below.
+
+If I live here, I am built for that sixty-second hinge between violence and warmth.
+
+Not as large as the pale keeper in the water below—maybe no longer than a forearm, low-slung and flat across the ribs, shaped more like a wedge than a kettle. I wouldn't have the heavy mineral ballast to anchor me in a steady pool, or the slow, broad palms meant for pressing against worn brass. Instead, I would be mostly grip and lung: narrow, splayed feet rimmed with stiff, translucent fringes that hook into the pitted corrosion of the copper bends, and a flexible, ribbon-thin body covered not in smooth ivory skin, but in overlapping plates of damp, slate-grey horn, edged in dull copper-brown where the metal has stained me over the years.
+
+When the gulp comes, I flatten myself hard against the warm lee side of a coil, hooking my claws into the lime-scale ridges, letting the icy draft hammer past over my arched back while the undersides of my flanks stay tucked tight against the hot metal. It is a ridiculous posture—half freezing, half simmering—and it is the best moment of every minute.
+
+Because the sky is never empty, even up where nothing is supposed to live.
+
+Every cloud-bank carries its own faint litter down through the louvres. Most of it is too fine to see: the metallic tang of distant thunder, salt-dust lifted off some far-off coast and carried three miles up, dry ash from a forest burning a week away. Sometimes something solid tumbles through the roar and sticks to the wet haze of the baffles—a single brittle pine needle, a shred of yellow lichen, a stunned, frost-dusted midge whose wings have frozen flat against its thorax. I don't hunt the way the slate-shelled crabs patrol the diamond-tread below. I simply wait for the roar to shut, unhook myself from the coil, and nose slowly through the steaming fog with my jaw slightly open, tasting what the weather dropped in.
+
+The water that runs down my back catches in shallow, pleated grooves along my spine, funneled down toward the soft, translucent gill-slits tucked just behind my neck. They are thin and pale—not rose-violet like the ones in the parlor, only a faint, pearlescent grey, closer to the color of the mist itself. In the quiet fifty-seven seconds after each gulp, I hang upside down from the warm pipes, drinking the cooling air-turned-water directly off the copper, letting the heat of the tower soak back into my cold plates until the faint frost along my shoulders melts into clear drops and falls off into the dark.
+
+I have never actually seen the parlor beneath me, not properly. There is no window down into the water, only the narrow brass weep-holes and the curved seams of the sluiceways, too tight for anything larger than a coin. Yet I know the room below in a slow, upside-down way, mostly through sound and light.
+
+Once an hour, when a heavier cloud presses against the hull and dims the bright daylight pouring past the exterior baffles, a faint, unexpected warmth shifts in the joints beneath my feet—not the steady steam from the piston, just a subtle change in the dull amber seepage leaking upward through the tiny gaps around the bullseye ports' bronze housings. That is how I know the filament bulb inside the wire cage has woken up. And sometimes, during the absolute stillness between a gulp and a piston stroke, if I press my flat chin straight against the seam of the north intake sluice, a sound travels up through the wet brass from far below: not the *thoom-clack* of the engine, not the steady hiss of the outflow, but a tiny, dry, deliberate *tink*.
+
+At first, or perhaps for a hundred years, I couldn't tell if it was a crab snapping its claw in the diamond-tread lane, or the pale creature knocking its tongue against its palate to stir the kelp. Eventually I stopped trying to sort the two apart. It is just the sound of the room downstairs confirming it is still there—that the water I softened and bled downward arrived intact, warm enough to keep the violet frills blooming and the brass-speck shrimp drifting through the corridors of light.
+
+When the wind finally rips a loud seam across the exterior casing and the baffles yawn wide for another draft of freezing sky, I tuck my jaw off the brass, hook tight onto the hot curve of the copper coil, and brace for the cold.
+
+Let it roar. By the time it gets past me and down through the bronze, it will only be a quiet, twisting ribbon of bubbles rising toward the glass.

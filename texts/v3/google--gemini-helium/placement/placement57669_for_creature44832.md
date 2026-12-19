@@ -1,0 +1,25 @@
+I would not start on the rim. Up there the air only hits you as glare and punishment, a wall of noise trying to flatten your skull. I think I would wake into this world already halfway down the pack, wedged easily into a pinch where three weeping corridors meet, where the sun has bounced off wet calcite three times and cooled into that steady, shadowless blue-grey.
+
+My heels would know the spot before my eyes opened—splayed hard against a greasy seam of limestone, hips braced against the steady laminar push of wind so I didn’t have to spend effort standing. There would be no surprise in the roar. Pressing the flat of my left palm to the ribbed flank beside my shoulder, the valley wouldn't sound like chaos at all; it would feel solid, mapped out by pitch and depth, the deep sluice humming steadily somewhere far below my soles while ten thousand narrow throats above held their bright, brassy chord without dipping.
+
+What surprises me, sitting with this place, is that I wouldn't want to be one of the hunters folded into the milky joints along the high seams, waiting half a morning to sweep a braided net over a diving bird. That stillness is coiled for a single downward strike. The stillness I recognize in myself is different—wider, patient in another direction.
+
+I think I would be one who works at the *junctions*, where the chords overlap and the old wind splits.
+
+Not old enough to be stiff at the ledges, though not newborn in the feathered bowls either—settled into the long, unhurried middle of the valley’s rhythm. My hands would carry the faint iron-rust stain at the broad knuckles and the cold, beveled edges of flint-thick nails from scraping shaded stone, and tucked flat against my forearm, braced against the ribs, I would carry a shaved pane of translucent gypsum—pale, wet, clear enough to see the blue-grey grain of a shoulder through it, worn smooth at the grip by years of the same thumb resting in the same shallow dent.
+
+If someone came up the corridor, I wouldn't turn to face them. I’d feel the tiny shift in the rock first: a fractional darkening in the lower register, a weight where no weight had been a minute ago. Then a shoulder baffling a wet flute half a step away, carving a clean, round gap out of the high hiss.
+
+That part—speaking by taking a sliver of the thunder away—is where I feel myself most sharply in this world. I would answer by lifting the flat of the gypsum pane half an inch into the laminar current, tilting it just enough to bend a single steady pitch sideways down the pack. Not shouting, not adding anything that wasn't already moving through the valley. Just folding a tiny corridor of absence into the chord, holding a wet palm open to read the warm edges of the silence coming back. A dark ladder of dropped notes. A question shaped like a breath held in a narrow throat.
+
+Between those exchanges, I would tend the slow things.
+
+The shaded lower basins where the deep blue bounce-light never quite dies, waiting on the pale, greasy-smooth wash to thicken over months until it peels back in colorless strips. The fragile travertine lips—checking them with the pad of a finger to make sure the groundwater still splits into its same two silver ribbons, easing the celadon shells loose without chipping a rim. And every so often, climbing higher to inspect the mortar of shell and iron-rust clay around the mouth of a baffled hollow, smoothing a hairline crack where the high laminar wind had begun to leak a sliver of hiss back into the sleeping dark.
+
+And sometimes, descending into the tightest, coldest slots at the bottom of the pack, where the light is almost pure slate-blue and the milky calcite water runs thickest.
+
+There are older ones standing there, wedged upright between the fluted pillars, their faces turned into the wind. They don't need anything from me—the basin keeps its promise on its own—but I would stop beside them anyway, resting my palm flat against the crusted ridge of a collarbone where the mineral has begun to seal the throat. I would check the sliver of gypsum angled above their shoulders to make sure the weeping trickle still strikes the center of the forehead, still splits cleanly down the ribs, never drifting off-line.
+
+Sometimes, if one of them is newly stood, the chest isn't tuned yet. The wind catches awkwardly inside the wet hollow and comes out as a ragged, fluttering edge against the steady brass around it. I wouldn't rush it. I’d just stay there for a while, wedged quiet in the blue seep, listening through my jaw and the soles of my feet as the salt-pale stone slowly thickens, feeling the note settle, rounder and steadier, until I could no longer tell which part of the chord belonged to the rock and which part belonged to the one who had stopped moving.
+
+When I finally stepped back out of the seam and let the roar heal seamless behind me, I would carry that note in the bones of my palm—just another tiny, unhurried contour in a valley that holds everything together by never letting go of its sound.

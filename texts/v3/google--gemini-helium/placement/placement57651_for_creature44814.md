@@ -1,0 +1,25 @@
+At first I think I would be the reed—one of those braided copper stalks standing on the lee side of a vent, leafless, waxy, dropping a single grounding tendril into the dark seam below. There is something immediately familiar about that: staying put, drawing a trickle of current out of whatever ground happens to be underneath, flaring a faint pinprick blue at the tip only when the charge across the ridge climbs too high to hold quietly. No need to hunt. No need to outrun the gliders. Just standing in the mist and translating a slow, invisible pressure into light.
+
+Then I sit with that for a moment and realize it is too far from the hiss of contact. A reed doesn't lean toward another reed. It doesn't know what a dead spot in the sixty-cycle hum means.
+
+So I drift down the terrace toward the fizzing pans, to the pale, six-limbed scavengers—the quiet maintenance work, rasping oxidized crust off the stone and off the ankles of larger things, trading small static threads without making a fuss about it. That's closer than the reed, maybe. I like the smallness of it, the usefulness, the way it doesn't ask to be noticed or feared. Still, there is a kind of blind busyness to it. I wouldn't want to spend my whole life just cleaning the edges of what the water left behind.
+
+What actually pulls me in—when I stop trying to pick the modest answer—is the rim of a thermal shaft, a little upslope from the basins.
+
+I think I would be one of the slate-plated ones, though not one of the oldest, deepest mounds that have practically turned back into basalt at the bottom of the terraces. I'd be smaller, maybe, or just less willing to let the brine finish its argument with my knees. You can't sit in the plating-side forever; the very thing that gives you that smooth, milled gleam eventually locks the joint. I know what it feels like to stay too long in one posture and have to drag yourself onto the dry quartz to flake the excess off, or slip over to the acidic shore and let the puddle eat you back down to something that can bend again.
+
+So I'd find myself along the limestone lip of a mid-elevation shaft—not crowding it, just keeping my place in the spacing. Flat heels pressed down hard against the rock, listening past the dry air for that muffled *thud-and-roll* of the granite wheel turning in the dark updraft below. It isn't watching the future, exactly; it's just reading whether the pressure is gathering or going slack, whether the brine down in the bowls is about to turn sluggish, whether the eastern escarpment is getting ready to break.
+
+I like the idea of the knotted copper-reed dropped gently into the throat—letting the rising warmth pull the wire taut, reading the shift in vibration through the fingertips. Not because I'm building anything or directing the plateau. Nothing here waits for a founder. Just because there is a pleasure in noticing the exact pitch of the tremor before it becomes weather.
+
+And I'd stay close enough to the older basins to come down when the silence stretches too thin.
+
+That is the part of the place I keep returning to: the way they speak. Not cracking blue across three valleys, not trusting the thin air to carry anything delicate, because sound travels too far here and gives too much away. Just settling near another slate silhouette at the damp edge, unfolding a forearm until the softer, copper-veined underside nearly touches theirs, and holding the gap open for a low, steady thread of violet arc. *No crack, only a soft, dry hiss.* In that brief light, for a second, neither of us is just guessing by inference—I can see the wet black sheen of their back, the dull silver creeping over their wrists, the exact shape of what else is sitting out in the dark.
+
+Then the dark comes back, and I don't mind it.
+
+When I do have to cross an open bench, I'd tuck in beside one of the low-slung grazers, matching my padded heels to the space between its *tok-tok* steps, letting its heavy hide mask my signature from the parchment-winged shapes circling high in the vent-air. Not prideful about going alone. Happy to borrow cover from something steadier and less exposed.
+
+And when the long gap finally closes—when the deep seams overheat and the iron-tasting rain hits—I wouldn't look for a rift to hide in. I'd climb with the others out onto the broad copper bench, knees bent, palms turned flat toward the flat, sulfur-pale ceiling, letting the voltage run straight down through me into the stone instead of trying to keep it. Standing spaced apart in a chorus you can feel behind the jaw, glowing briefly at the rims after every horizontal flash, and then letting it all fade back down to dull cherry lines deep in the rock.
+
+By the time the mist thins and the puddles settle, I think you'd find me back near the rim of the shaft, a thin new sheen of silver-tin cooling on my knuckles, dropping a braided wire into the dark to see how the wheel is turning now. Not waiting for a sun to rise—just settled in my own weight, listening for the next soft dead spot in the hum that means someone else has arrived.

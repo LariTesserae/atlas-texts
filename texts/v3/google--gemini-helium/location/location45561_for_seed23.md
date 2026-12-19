@@ -1,0 +1,37 @@
+The glare arrives before the shape of the place does.
+
+High on the bleached shoulder of a mountain, tucked into a stone scoop barely the size of a town square, the light has nowhere to go. It bounces off every wet facet, off the thin blue-white sky, off the mist of suspended ice needles hanging knee-deep over the basin. There is no softness to it. Shadows beneath the overhangs are cut like black ink, while the surfaces in the open burn flat white and pale turquoise. You can only look at the place sideways, squinting through the narrow slits of bone or leather goggles, and even then the eye waters almost instantly—the tears turning tacky on the cheekbone in the subzero cold.
+
+The air is bitterly cold, cold enough that skin goes stiff in seconds, yet the entire basin is dripping wet.
+
+Every ledge glistens. Dark, soapy slate runs with slow curtains of clear water that refuses to freeze solid. It is heavy with dissolved salt and cold mineral oil seeping up from deep beneath the ridge, staying liquid far below zero, moving with a thick, syrupy sheen across the ancient rock. Only when something strikes it—a gust of wind, a dropped stone, a darting foot—does it flash instantly into jagged, feathery sheets of white rime. A breath later, under the pounding overhead glare and the ceaseless push of fresh brine from below, the frost sags, turns translucent, and slumps back into running water.
+
+The rock underneath has been there long enough to forget its own edges. Centuries of this wet-and-freeze cycling have hollowed the bowl into smooth, scalloped shelves, deep curved gutters, and thumb-wide runnels that weave down toward a shallow, churning sink at the center. Nothing here is raw or newly split; every corner is rounded, greasy with age, stained rust-orange and verdigris in banded stripes.
+
+Packed tight into that small, weathered hollow is a frantic, layered town.
+
+It is built entirely by hand, from what was already lying on the ridge: stacked piers of dark wet slate, lintels of split bone, timber frames warped by moisture and lashed together with black sinew and braided hair. There are no straight avenues and no wide plazas. The dwellings, cisterns, drying-frames, and sluice-boxes sit almost touching, stacked four and five tiers high against the curving walls of the basin. Narrow plank walkways—many of them no wider than a boot—cantilever out over the running channels, sagging under the weight of constant traffic. Every gap between the stones is caulked with gray silt, grease, and torn strips of hide.
+
+It is built for movement, not permanence, and nothing stays put for long.
+
+In any given minute, three or four separate crews are pulling a retaining wall apart, prying wet slates loose with charred wooden wedges and hammered copper chisels, while another line of figures hauls fresh stone up from the sink to wedge into a breach ten paces away. Wooden sluice-gates—simple paddles notched into grooved stone—are slammed down, lifted, and angled differently every few breaths to keep the surging brine from drowning the lower burrows. Translucent curtains of frost form across a doorway and are immediately chipped out in jagged panes, stacked neatly beside the threshold to melt back into the basin’s supply.
+
+And all of it happens in an eerie, muffled hush.
+
+The thin high-altitude air does not carry noise well, and the thick pillows of wet rime hanging from every eave swallow what little escapes. There is no shouting, no hammering of iron on iron, no barking of orders, no creak of engines. Standing on the lip of the bowl and looking down into the blinding anthill of activity, the place feels like a feverish dream played with the sound turned off. Only when you step down among the wet alleys do the tiny, crisp noises separate themselves from the silence: the *shhk* of slate sliding over glistening stone, the dry tick of wood against frozen rope, the soft, sudden hiss when a splash of brine crystallizes mid-air, the hushed breath of hundreds of bodies moving fast through cold air.
+
+The basin is crowded with far more than its builders.
+
+The builders themselves are hunched, wide-shouldered figures wrapped in oiled furs and patched hides that shed the relentless wet, their faces hidden behind slit-eyed masks of bleached horn. They move in brisk, practiced relays, leaning into one another's shoulders on the narrow ledges without pausing, passing flat stones, wet bundles of woven reed-cloth, and heavy ceramic crocks filled with dark mineral sludge. They do not speak to one another; a tap on the elbow, a raised knuckle, a chalky slash across a wet pillar is enough to redirect a dozen hands.
+
+Woven right through the same crowded alleys—under the walkways, along the wet gutters, across the stacked roofs—is an astonishing swarm of beasts.
+
+Sleek, pale-furred creatures the size of badgers, with broad, rubbery hind feet and flattened noses, jostle along the sluice-walls in dense ribbons, pausing only to nose loose pockets of greasy silt from the stone seams. Overhead, hundreds of compact, slate-gray birds with waxy, water-beaded feathers wheel tightly within the walls of the bowl, never drifting far past the glare of the ridge, diving silently into the churning center-pool to snatch up translucent, wriggling shapes and shoot back up to the bone-rafters.
+
+In the water itself, the crowd is thicker still. The deep brine-channels teem with pale, flat-bodied swimmers—things halfway between salamanders and armored water-beetles, six-limbed, blind or nearly blind, with translucent carapaces that catch the white sky like wet mica. They climb the vertical stone slabs in churning carpets, hauling strands of slimy, colorless algae up out of the sink and packing it into the crevices of the dams. Whenever a crust of flash-frozen rime forms over a channel, dozens of them shove upward against it from beneath, cracking it into floating tiles that spin away down the slope.
+
+There is almost no green anywhere. The only plants able to hold a grip in the bright, freezing wet are crusts of brittle orange lichen clinging to the dry underside of the highest overhangs, and the pale, rubbery threads of algae pulsing in the brine-sluices. Even those are constantly torn free by the surging water, harvested by the swimmers and the furred grazers alike, and regrown just as fast on the sunlit stone beneath.
+
+What makes the place feel truly strange is the rhythm of the water itself—how the whole basin behaves as though it is slightly out of phase with ordinary winter. Down in the shallow central sink, the heavy brine does not merely flow; it heaves in slow, silent boils, swelling into glossy domes the width of a table before collapsing sideways into tangled eddies. With each surge, the level rises half a hand-span across the lower tiers of the town. Doors are pinned shut in a blur of hands, sluice-paddles drop in rapid wave-like sequence from the south wall to the north, swimmers spill over the curbs in silver-white ribbons, and the birds lift off the rafters all at once in a single flashing cloud—then settle back down three seconds later as the dome deflates and the brine draws back into the cracked floor.
+
+Everything in this small, bright hollow is wet, frozen, ancient, and furiously alive. It survives not by resisting the cold or waiting out the surge, but by moving faster than the ice can close over it, rebuilding its stone edges silently, breath by breath, under a sun too bright to bear.

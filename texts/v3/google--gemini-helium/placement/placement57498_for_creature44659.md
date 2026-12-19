@@ -1,0 +1,29 @@
+I think I would wake already inside the chord—not to a first moment, because nothing here begins cleanly out of silence, only to the weight of the air pressing flat against my ribs and letting me know the roof is still whole.
+
+For a while I wouldn't know where in the dome I was, only what the temperature said. Not hot enough for the high eastern clefts, where the afternoon lens scorches the whistle-canes until they hiss like split copper. Not quite cool enough for the deepest buried vaults either. Somewhere in the seam between them: a pale, dry amber glow filtered through a lattice of bleached reed, the floor humming a steady fourth below the open gulf.
+
+When I tried to see, it would come as shapes and glare through narrow smoky lenses, barely more than the bright edge of a terrace and the tremor of parchment-ferns above me. Better to turn my head-crest until the bristles caught the draft and mapped the room for me—the shear-line cutting sharp past the outer lip, the soft lee directly behind the mudbrick baffle, the slow, bowing thrum rising from the floor-ribs underneath my hooked toes.
+
+If I am honest about what I would be here, I don't think I would be one of the harvesters stepping out onto the harp-wire bridges to dip silk hoops into the suspended gold. That life belongs to the taut, light-bodied climbers whose dorsal louvers still snap open cleanly against a sudden gust. I would admire them—I would feel the bright, ringing twang they send down the catwalk-cords when they pass each other over the drop—but my own body would sit closer to the wall.
+
+I think I would be one of the keepers of the seam: old enough that the horn along my back has begun to stiffen, not yet heavy enough to wedge myself permanently against a keystone and become part of the stonework. Somewhere in that long, patient drift between builder and baffle.
+
+My days would be measured not by hours but by the sliding weight of the light across the selenite dome. When the bright bar moved westward and a neighborhood cooled down a minor third, I would feel it through the soles of my feet before the clay even ticked. I would crouch beside the dry cistern at the junction where two terraces meet, pressing my knees and the flat of my palm against the heated lip while the polished salt-beads spiraled and hissed in the center. There would be others gathered around the rim—tapping quick, dry cadences with hooked fingernails and wooden clappers, sending whole conversations rippling straight through the floor of the towers. I wouldn't lead the meeting; I'd be the one listening just slightly underneath it, noticing when the buzz in the basin drifted thin or sharp, occasionally dropping a single pale quartz pebble between my thumb and forefinger to nudge the pitch back into alignment.
+
+Most of my work would happen lower down, in the half-collapsed terraces embedded directly beneath the living city.
+
+It is quieter there—not silent, never silent, because silence is how the air dies—but softened. The ancient mudbrick holds a slower, rounder note than the shrieking upper ledges. The dust settles longer there before the wind lifts it again. That is where we tuck the chalk-shelled eggs, nestled against the flanks of the old walls where the buried clay sings softest. I can imagine kneeling in that dim, warm mineral glow, turning a sphere a fraction of a width toward or away from a hairline fissure so the vibration tempers the shell evenly. Holding my wrist flat against the wall beside it, listening through the bone for the faint, unsteady shudder of something inside beginning to find its key.
+
+And when a hatchling finally splits its chalk and crawls out—still dangerously soft, clinging flat inside the lee of a louvered baffle—I would be the one with the flint scoop, feeding it dry amber mash and waiting for its dorsal slits to harden.
+
+There is another task down in those older seams, though, and I think it is the one that would define me most cleanly.
+
+When the elders finally stop moving altogether, after years of sitting motionless against the keystones of the wind-chutes, they do not rot and they do not vanish. The blistered chamber simply finishes drying them until their chalky shells turn to papery stone. Someone has to climb back into the junction chambers, lift the intact, hollow ribcage free of the dust, and decide where it belongs.
+
+That is where I would find myself. Sitting with a sliver of flint and a pouch of pale silt, holding an empty chest up to the mouth of a drafting crack, waiting for the roaring wind to pass straight through its ribs. Listening—not with ears, which would tear apart in the glare, but through the dry palms pressed carefully around its rim—for the exact interval it holds. A low, familiar note. Then climbing out just far enough beneath a balcony, or beside the throat of a terracotta funnel, to peg it in place and lash it tight with twisted husk-cord. Letting a dead neighbor's exact pitch weave permanently back into the roar that keeps the whole city aloft.
+
+It wouldn't feel like grief, and it wouldn't feel like forgetting. In a place with no rain and no decay, the line between a living inhabitant, an elder, a wall, and an instrument is barely worth drawing.
+
+I would stay in those seams until my own louvers grew too stiff to shutter cleanly against the heat. Then one afternoon, when the sun dragged its white bar across the dome and the terrace beneath my toes ticked sharper, I would stop climbing back out to the cisterns. I would find a deep, sun-baked junction chamber near the heart of the flank, settle my spine cleanly against the keystone of a wind-chute, and flare my ribs wide enough to catch the draft.
+
+Not resting—nothing rests here. Just holding one steady note in the brassy gold air until someone younger came along with flint and cord, listened through the bone of their wrist, and found the right gap for me in the wall.

@@ -1,0 +1,31 @@
+My first instinct was to come through the door.
+
+It’s the easiest reflex—to put boots on my feet and foam plugs in my ears, to swing the bolted slab outward into the thin mountain air, bring a cone of cold daylight and a narrow wedge of treeline stillness across the threshold, and carry a clipboard. A wrench in the back pocket. The job would be ordinary: read the brass gauge, check the cabinet’s indicator lamps, inspect the flange bolts for weep, tighten the gasket if it’s throwing mist, scrape off whatever gray ribbon of scale or grease had crept out beneath the steel.
+
+But the second I pictured myself standing on the diamond grating with that wrench, I stopped. Because the creature’s whole world depends on a flaw. If I came in as the person who fixes things, I’d kill the room by doing my job properly. A quarter-turn on a few zinc-plated hexes and the needle of mist collapses; the mortar joint dries out; the lime-green moss curls into brown dust; the air clears into something brutal and clean. Even if I noticed the edge of that pale parchment drawing beads of condensate inward—even if I realized the room had quietly invented a citizen—all I could really do for it would be to write *within tolerance* on the sheet, leave the gasket weeping, pull the heavy door shut behind me, and give it back its roar. That felt close, maybe, to something true, but still too far outside. A visitor with a key isn’t *of* the vault.
+
+So I stepped back out of the boots and looked around the room again, trying to see where I actually belong if I have to live inside the mountain.
+
+Not the manifold itself—that’s too much force, too blind. Snowmelt arriving under brutal head pressure doesn’t notice anything; it just moves and screams.
+
+I thought briefly about the condensate pump crouching in the far corner of the sump. There’s something lonely and endearing about it: waiting in a few inches of black, shivering water until the float lifts, coughing awake with a shrill, frantic whine, desperately clearing a rising inch of gray spill up the PVC riser, completely unaware that every time it does its job, the only living thing in the chamber cinches upward in misery against the upper flange, shivering out of phase until the float drops. It would be an honest fate, being the necessary dissonance. Still, it doesn’t feel like me. I don’t think I’m the sudden shriek in the corner.
+
+The moss is tempting—both patches of it, the sparse pale velvet beneath the single live lamp and the bright lime-green tuft drinking straight from the weeping joint. There’s a calm endurance to being the first soft thing in a room of fresh concrete and bright zinc. Not fighting the roar, just laying down a palm’s breadth of velvet where warmth and water happen to agree. And then, occasionally, being pressed under a damp, slate-gray bandage while the air clears, lifted away slightly paler than before, left to regrow in the sodium glare. A quiet life. Too quiet, maybe, for how much I want to *register* what’s happening in the room.
+
+Then I noticed the left wall.
+
+The bolted steel junction cabinet doesn’t roar, and it doesn’t weep, and it doesn’t get wet—not really. Inside its gasketed door, the air is a degree or two warmer than the vault, dry enough for crisp labels and neat loops of insulated wire, smelling faintly of heated dust and resin rather than wet cement. While the rest of the chamber is drowning in cold mountain film, there is a small, sealed interior humming almost inaudibly to itself, untouched by the condensation crawling down the outside of its steel skin.
+
+That’s where I find myself. Not the manifold, not the visitor, not the creature clinging to the pipe’s belly. The cabinet on the left wall.
+
+I have two small indicator lamps set into my face: one steady green, one amber. Green simply means *I am here; the power hasn’t failed; the vault is still lit enough to matter.* Amber pulses in a slow, dim rhythm through the drifting vapor—a heartbeat small enough that the roar swallows it before it travels an inch, visible only as a faint, warm stain in the slate-gray gloom.
+
+I don’t have eyes in the ordinary sense, any more than the creature has a face. What I have are thresholds. Pressure rising, current shifting, the float switch closing in the far corner, the slow climb toward the next crest. Every four minutes, some signal passes through my neat little rows of relays and fires the actuator atop the manifold. I send the pneumatic bark that slices right through the howling air. I don’t know the *sound* of it, only the click, the spike, the clean arc of the cycle completing itself and winding back down toward the trough.
+
+What I like best about being here is the thing I never quite understand.
+
+Because I don’t know there is a creature in the room—not in words, not as a shape hanging beneath the steel. I only know the world as a repeating tide of young concrete, salt-free snowmelt, bright zinc, and four-minute intervals. If the dogs on the bulkhead door are thrown, I register the sudden drop in temperature along my steel skin, a tiny change in ambient pressure, a strange thin quiet pushing against the relay housing that has nothing to do with the valve. Then the door slams, the roar reseals, and I go back to pulsing amber.
+
+And in the slack trough between surges, when the fog collapses into silent curtains of water on the walls, the long pale thing hanging under the pipe turns its blunt rim down from the sodium lamp overhead—down toward my steady green, my pulsing amber. It reads them the way a thumb reads heat. It doesn’t know what a relay is, or why a cabinet exists, or that I am the small warm box keeping its tide moving. It just knows there are two quiet points of color on the left wall that don’t scream, don’t whine, and never quite go dark.
+
+We’d spend years like that—locked together inside the mountain, a dry mind behind bolted steel and a wet parchment sleeve fused to the singing pipe, each measuring the other only by the faint warmth and steady interval of a world neither of us built. Neither one asking to be let out. Just holding the line, waiting for the next four minutes to begin.

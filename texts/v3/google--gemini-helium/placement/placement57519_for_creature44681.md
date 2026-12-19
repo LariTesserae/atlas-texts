@@ -1,0 +1,27 @@
+At first I think I’d want to be out on the open water-line—one of the young runners up on the high gantries where the mist thins into glare, or skimming a curved composite tray across the glassy hump of a wide basin until the field flickers and drops me laughing into the warm wash. There is something tempting about being that light inside so much weight.
+
+Wait longer, though, and watch where my feet actually stop.
+
+I wouldn’t stay on the high spans. I’d drift down, lower and slower, to one of the seams where two broad plates spend half the afternoon grinding past each other before trading lanes. Beneath a cantilevered canopy, tucked just far enough behind a humming relay alcove that the worst of the cross-spray turns to quiet bead-work along the eaves. Close enough to feel the deck’s real business through my bare heels.
+
+If I were anything in this world, I’d be one of the people who keeps the junction cords honest.
+
+Not a builder—no one pretends to understand the geometry under the floor—and not even one of the heavy-shouldered canal netters braced against currents that could break a thigh. My hands would be steadier than strong, pale along the palms from years of wet line, with the faint chalky ridge of mineral paste rubbed into the knuckles and collarbone before every shift. I’d wear the usual harness of braided hose and dark composite, strung with a ceramic flask, a curved basalt scraper for clearing crust when a rail gets stiff, and a sealed leather pouch strapped high against the chest holding nothing precious—just a thumb-length shard of unglazed white synthetic stone, a handful of smooth dark basalt chips, and spare twists of stripped line.
+
+Most of the afternoon I’d spend crouched near a canopy corner where the wet cords hang down out of the mist, running my thumb along the knots people left three shifts ago and checking them against what the stone is actually telling me.
+
+A place like this lies quietly if you stop checking. A culvert that used to snap down after a slow count of twelve starts holding its trembling sheet for fourteen, hovering fat and white and taut against the hum before it finally lets go. A neighboring plate that carried warm cooking vents last cycle gets edged out toward a heat-dump zone, and the air beyond it goes bruised and gray. Nothing dramatic, nothing you’d shout about—just small drifts in habit that get someone pinned at a joint if the cord at the corner still remembers last week’s rhythm.
+
+So I listen with the soles of my feet, and I adjust the spacing.
+
+I like the thought of having a language like that: no ink to bleed into gray smears, no dry pages to rot, no need to out-shout the water. Just crisp weight and interval. Three sharp taps with a brass-capped knuckle against a railing to pass a warning cleanly past the roar. A knot tied tighter to mark a short window. A chip of white stone tucked beside a dark one so a tired family stepping across the seam at dusk knows, with a single pinch of thumb and forefinger, that the plate ahead is warm enough to hang a ceramic pot in its lee.
+
+And when a district settles into one of its long, flat stretches between turbulence zones—when the roar thins into something steady and almost ordinary—I think I’d be the one who takes a thin edge of wet ceramic out of my chest pouch, wedges a spare length of tension-cable across two bridge railings, and draws a slow note through the deck. Not loud enough to bother the scavengers roosting in the girders. Just a low, drifting tremor running outward through the slats and up into the shins and back teeth of anyone standing nearby, reminding us that we are all riding the same wet, roaring floor.
+
+I think I’d be afraid of the silence the way everyone else is. Those rare, hollow heartbeats when a local regulator cuts out and the whole basin holds its breath—every palm dropping flat to the dark stone, waiting for the vibration to come back through the wrists so we can exhale together. Until it returns, you realize how much of yourself is actually kept inside the sound.
+
+When the day finally wears down and my knees stiffen from the damp, I wouldn’t go home to a room with walls. I’d crawl into a limpet-shaped hollow lashed under the eave with heavy iron jaws, shoulder-to-shoulder with whoever happens to share my drift, tearing warm chunks of mineral-bread steeped from dried swimmer-roe and passing a vent-heated flask across the dark. Leaning brow-to-brow for a quiet hum beneath the hiss of the balancing vents—not telling stories about who made this endless shallow sea, because no one needs to know. Just checking in. Just sharing the beat.
+
+And if the horizon darkens toward evening and the pressure front starts pulling the warm mist sideways, I wouldn’t cling to the corner I’d tended all afternoon. I’d unclamp the jaws, hoist the tied bundle onto my broad back, slip one last knot into the junction cord for whoever comes behind me, and step cleanly across the widening seam as the invisible cushion lifts the plate beside me.
+
+No word for ground. Just the next slow ferry, the steady roar against the sternum, and years from now—when my joints finally stop agreeing with the floor—a weighted cradle of stripped hose beneath a busy sluiceway, slowly taking on the pale, iridescent crust until what was once me becomes a smooth patch of the walkway beneath somebody else’s bare, ridged feet.

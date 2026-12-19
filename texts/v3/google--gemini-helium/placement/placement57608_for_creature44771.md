@@ -1,0 +1,23 @@
+If I tried to find myself in this valley as a visitor—boots slipping on the slick basalt, blinking through the copper-pewter haze, trying to hold my breath against the sulfur and bruised green—I wouldn’t last long. Not from danger, exactly. Just from the sheer wrongness of bringing sharp beginnings and endings into a place that has none. I’d keep waiting for the mist to lift. I’d keep checking for a cooler side of a stone. I’d try to shout over the insects, and the roar would swallow my voice without even rippling.
+
+So if I am anywhere in this basin, I have to stop looking for an edge to stand on and come down onto the rock.
+
+At first I thought I might be one of the smaller things—a flat-shelled grazer working a seam in the dark vitreous stone, or one of the heavy-winged copper flyers drifting carelessly through the alleys of fleshy stalks, brushing leaves, going nowhere in particular. There’s an appeal to that weightless, unbothered density. No memory of a morning, no dread of a cold snap. Just mineral film under the mouth, or thick warm air under a wet wing.
+
+But that doesn’t quite fit. There’s something in me that *listens* too hard for that—something that notices when a wave drops half a beat out of sync, when a pattern bends around an obstacle out of sight in the amber haze.
+
+So I find myself lower down, heavier, closer to the oldest inhabitants—specifically, on the broad pale-grey mineral shelves where the water sweats slowest out of the fissures. Not out in the wide open where the chorus is loudest and cleanest, and not deep in the braided underwater cradles where the young drift up through the steam. Right on the hinge between them: the shelf of fused bone.
+
+If I am one of those who sit here, I don’t think of myself as a keeper of history, because there is no history to keep. I wouldn’t have names for the ribs wedged upright along the razor-crisp ledges, or the thick skull-plates slowly softening under successive skins of pale mineral glaze. What I would have is the *tone* of the shelf.
+
+A bare basalt plate carries a deep rumble cleanly, flat and cold-hard even when it’s furnace-hot. A fissure full of tepid water muffles it, sends it sideways. A bone that has sat there long enough to become half-stone changes the ring of the rock altogether—it adds a tiny, dull porosity, a slight thickening in the vibration that travels up through the grooved grey callouses of the palms.
+
+Sitting there with my eyes open, half in that warm, heavy drift and half listening to the floor, I think I would spend a long time simply reading those slight alterations. Not trying to figure out *who* the bone was, only tracing how the valley’s sound moves differently across the places where its older weights have settled in. Every so often, a neighbor shifts closer across the slick step—not speaking, not asking, just absorbing a few inches of space—and presses a palm down beside mine. A low rumble moves from their ribs through the vitreous plate, hits the glazed spine of a femur half-sunk in the water, and splits into two slightly different hums before fading out toward the reeds.
+
+And yet—even sitting there, fully adapted, broad-faced and unblinking—I wonder if I’d still be a little bit out of phase with the rest of them.
+
+The prompt describes how the valley’s chorus runs in endless, drifting phase-waves across miles of flat floor, and how sometimes one inhabitant will reach up and tap a taut, segmented stalk just to send a small localized stutter outward, waiting for a dozen others down the shelf to answer in kind. That’s the exact gesture I can’t get out of my head. Not the deep, effortless stillness. Not the unhurried eating. The tap.
+
+Because that tap is a small, harmless interruption of a perfection that would otherwise be completely seamless. It’s one creature noticing another creature in the roar and making a shape in the noise just to feel it come back altered.
+
+If I am anything in this world, I think I am the pause right after the tap—the tiny, wet stutter traveling out along the slick green stalks, crossing a steaming pool, brushing past the copper-bodied flyers, slipping over the ridge of a bone half-turned to stone, and waiting for the ridge further down the valley to tap back. Not trying to stop the hum. Not trying to clear the mist. Just holding my palms flat against the weeping basalt, feeling where the rock remembers what rested on it, and answering the small tremors when they arrive.

@@ -1,0 +1,29 @@
+I think I would belong to the seam between the two kinds of heat.
+
+Above, the desert is sharp and impatient. Light hits the pale sandstone hard enough to bleach the sky white at noon, and the wind carries grit that finds the corners of the eyes even when you walk with your chin tucked down. Everything on the surface is either moving to escape the sun or holding its breath until dark—scrub bent low along the dry washes, lizards slipping beneath thin plates of shale, roots driving straight down through cracks they have to split a hair’s breadth at a time.
+
+I would be one of the people who walk those washes, spare and weathered, with dust packed permanently into the creases of my knuckles and heels hardened enough that the hot stone barely registers. Not a builder—there is nothing in this country worth anchoring yourself to with mortar or walls. You travel light, carry only what fits in the palm, and learn to read the dry ledges for what survives underneath them.
+
+Maybe it begins with a long dry year, the kind where the surface grass curls into brittle ash before the end of spring and the cordage I keep at my waist has frayed too thin to mend a sandal or tie a snare. I know a low, sun-bleached cliff face where a tangle of pale desert wood grips a crack that never looks quite closed. Far down inside it, the roots run thicker and cleaner than anything exposed to the wind. It takes squeezing sideways along a narrow, choked shelf, dropping blind with my back braced against flaking sandstone and my palms burning dry against the chalk, until the ledge gives way and the stinging air simply stops.
+
+That is always the strangest part: not the dark, though it arrives thick enough to turn the white afterimage of the sky into slow purple blots, but the way the heat changes. Up there, warmth pushes at you. Down here, it holds you flat and even, like a blanket left in a closed chest. My ears still ring faintly from the wind I left behind, and for a long time that ringing is the only sound I can hear.
+
+When I finally sit back on my heels and let the flour-fine silt take my weight without a crunch, the dust rises only a few inches before settling again, smelling sweet and dry like cedar shavings and baked clay. I don't bring a torch. Smoke would ruin a pocket like this, and fire has no business where nothing decays and nothing wants to burn. You just wait until your eyes give up looking for edges and accept the dull grey smear high on one flank of the ceiling.
+
+I would have brought a palm-sized cobble of quartzite picked from a dry riverbed miles away—dense, slightly greasy along the side my thumb knows—and a pale flake of chert tucked inside a fold of cloth. By the center of the low dome, where the thickest root drops from the dark like a braided rope, I kneel carefully, brushing aside the dust with the flat of my palm. When I press the chert edge against the lifted bark and shave a short, overlapping strip, the sound feels impossibly loud—a dry, fibrous *shick* that drops dead into the soft powder before it can even reach the walls. I take only what I need, a few long pale strands tough enough to twist later in the sun, leaving the core untouched so the root can go on drawing whatever faint rumor of rain reaches it from above.
+
+It is after I finish, when my fingers loosen and I rest my back against the quiet, that I finally stop being a visitor and begin to notice the room.
+
+My pulse drops out of my ears. The ringing from the surface fades. I hear a single grain of grit click against a stone rib somewhere across the dome, crisp as a fingernail, and then nothing.
+
+I set the quartzite cobble down beside my knee and leave the chert flake resting next to it. My hands are coated in white chalk dust, and the tiredness of the dry year sits heavy in my shoulders. It would be easy, I think, to just leave my palm flat on the warm bedrock for a while longer—to stop walking the washes, stop squinting against the bleached sky, stop chasing the sting of weather.
+
+That is when I realize I am not the only thing in the chamber holding still.
+
+Across the low rib of sandstone, folded into the angle of the thickest root, one pale shadow has a softer grain than the chalk beside it. Not shiny, never moving—just the faint, cured quiet of old leather resting where the dust meets the wood. I do not shift my feet. I do not pull in a sharp breath. If it has been here long enough to learn the exact warmth of the stone, there is no point in offering it my fear.
+
+For a long time we share the same banked air—one of us barely breathing at all, the other breathing slowly enough to hear the silence settle back around the shaved band on the root. I look once at its thin, leaf-veined ears turned patiently toward the muffled press of my knees in the silt, and understand why I do not need to pick the hammerstone back up. I have already taken the fiber I came for. The cobble belongs more to this dry stillness than it ever did to the riverbed.
+
+So I leave them there—the pale chert flake, the bruised quartzite stone with the faint oil of my fingers still warmed along its broad face—and turn carefully back toward the narrow seam where the faint grey sky bleeds down. Behind me, the flour-fine dust slides silently partway over the marks of my knees.
+
+I would be the one who climbs back up into the stinging light, carries the smell of baked chalk and shaved wood out onto the wind-scoured ridge, and spends the rest of a long, bright life remembering a pocket beneath the desert where something ancient sits beside my tools, waiting through the winters for the rock to cool by half a degree.

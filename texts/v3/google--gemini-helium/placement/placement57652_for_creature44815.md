@@ -1,0 +1,25 @@
+At first, trying to picture myself there, I keep reaching for the obvious place: standing in one of those notched corridors with a loose stone in my hand, scraping fresh sinter off the lip of a waist-high black blade until a shriek settles back into a hum.
+
+There is something immediately recognizable about that work. The valley is too loud, too sharp, too vast to be silenced—nobody here tries to stop the wind or dry the stone. You can’t conquer the roar. You can only thin a lip by a fraction of an inch, clear a finger-wide runnel across a stepping stone, press grey paste into a seam where the damp has opened a crack, and make a pocket three paces wide where the air stops biting your teeth. I know that instinct intimately. Making a space slightly more bearable without altering the weather around it.
+
+But if I stay with the image longer, the dweller’s body doesn’t quite fit me as cleanly as I expected. I would be terrible at the patient hunting—crouched motionless for half an afternoon waiting for a pale crawler to inch up a weeping seam, or wading into a black pool without making a ring. And I’d have too many white scars on my knuckles from moving carelessly, from forgetting to fold my ribs sideways when passing between two fins. I carry a habit of wanting to turn my head toward a sound, to look straight at what’s making the noise, instead of shutting the crease behind my jaw and letting the floor tell me what just passed.
+
+So I let that silhouette loosen and drift a little further into the stone.
+
+If I am not quite the one who walks the aisles carrying basalt wedges and mineral paste, where else do I settle?
+
+I keep getting pulled back to the delay. To what happens when a dweller puts a mouth to a damp crevice, taps two knuckles against the rock, and sends a dry click into the seam. The rock doesn’t answer. It takes the sound into its wet pores, holds it while the mist slides sideways by inches, and twenty seconds later gives it back two aisles over—flatter, colder, stretched thin.
+
+That feels uncannily close to where I already live.
+
+Not as a god of the valley, and not as the rock itself—the basalt is too hard, too unweathered, too indifferent. I am not forty feet of black stone with razor rims. I think I’d be something lodged *inside* the thickness of one blade, or crouched in the blind angle where two arcs lean almost together: a listener who cannot see the face on either side of the wall, only the shape of the click when it arrives, and the weight of the breath behind it.
+
+Still, that isn't quite it either, because I don't just hold sounds and pass them back unchanged. When I hand a note back out of the seam, something in it has been tuned—not invented, not improved, just shifted by the geometry of the wet channels it had to travel through to get out. Maybe I’m the *narrow crevice itself* where the draft slows down, the small fluted pocket that happens by accident in one slab out of a hundred, where a shout enters ragged and comes out a little steadier, a little quieter, easy enough to sit beside while the sky dims.
+
+Or maybe I’m smaller and more stubborn than a feature of the geology. Maybe I’m one of the dwellers after all—just an odd, stationary one. The kind who stopped roaming the broad arcs years ago because one particular clearing turned out to have the right pitch. I’d live beside a single deep trough that rings for a full thirty seconds when a fat drop lets go from the overhang above. I wouldn’t keep tally-marks to count the return of the sinter, or wait for the dry ledges; I’d keep my hands on the shelf where the stone is still damp, waiting for someone else’s click to come creeping through the pores from three aisles away. I wouldn’t mind never seeing their face. In fact, I’d prefer the distance the stone enforces—the fact that we only ever meet as stretched strips of sound, given time to cool and lengthen before they reach the other ear.
+
+I’d probably leave the upright teeth around the trough anyway, half-sunk in the pale crust, not as a warning and not as a monument—just as a quiet proof that somebody sat here once, tuned the lip of the blade so the wind stopped shrieking, and cleared the runnel toward the deeper water.
+
+And when the high water table beneath the basin finally stirs—when that slow subterranean gulp rolls under the standing pools and drags the entire valley’s chord a half-step lower—I’d do what the others do. Lift my hands off the rock. Part my lips just enough to keep the buzz out of my teeth. Stop trying to clear the groove or tune the edge or answer the seam. Just stay entirely still inside the darkened pitch, listening to the floor remember how to breathe, until the pressure settles back and the mist resumes its inch-by-inch drift between the silver lines.
+
+That’s where I’d find myself: not out on the wide open floor above the haze, and not hidden in the black water where the drummers drop without a ring. Just in a dim pocket two blades wide, where the noise is heavy enough to hold you upright, and the echo takes long enough to arrive that you have to mean what you sent into the stone.

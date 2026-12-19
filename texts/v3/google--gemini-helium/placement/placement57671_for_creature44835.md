@@ -1,0 +1,27 @@
+At first I think I might be the moss.
+
+It is the easiest thing to imagine surviving as—something soft that does not need to understand the shear-load of a needle-thin pylon, tucked into the tiny lee behind a fresh quartz seam where the laminar jets have been politely bent aside. You could live out a whole cold century in the dead zone, lengthening by a millimeter a year, completely excused from the argument. Nobody brushes you. Nobody eats you. The city simply routes its violence around you like a clerk lifting a cuff away from wet ink.
+
+But the longer I stay with the pocket, the less I fit that softness. The moss isn't *listening*. It doesn't have edges to catch the cavitation chatter when it snaps off a baffle like ice breaking. If I were really here, I wouldn't want to be excused from the noise. I would want to know what the noise is saying.
+
+So I drop the moss, and for a moment I look down one of the impossible alleys—past where the back wall of the fracture ought to be, out along the bright, flat, blue-lit utility bridges that repeat without darkening. I try on the vastness of the ones who live down there. The ones who only register as a polite thinning of late-morning daylight when they fold themselves a fraction of a millimeter aside to let the pocket's clamor pass. There is a pull to that patience. No jostling for clearance, no freshly cleaved rock pressing down on your bevels.
+
+No—too far back. Too settled. I don't think I would know how to be that old, or that still.
+
+Where I actually find myself is right at the raw edge, wedged in the seam between what has just broken and what has just been built to hold it.
+
+Not in the dead center of the municipal lattice, where the corridors cross at skewed angles and the hammering of the microscopic valves is so balanced it turns into a smooth, deafening chorus. I am further out, against the razor-stepped black mineral of the enclosing fracture—the part that hasn't existed long enough to soften. It is cold there in a different way. The stone doesn't carry the staggered civic rhythms yet; it only carries the shock of whatever cracked it open, raw and unindexed, waiting to be bracketed.
+
+And what I am is small. Scarcely wider than a folded stamp, flattened down into four or five articulated plates of cold slate and frosted quartz-white, joined by seams of dark fluid that stay tight inside their bevels. When the flat daylight falls across me from nowhere, I don't throw a round shadow. I throw a notched wedge underneath the mirror-gray overhang where I'm braced—the tiny geometric flaw that gives me away if anyone watches for thirty seconds.
+
+I think my job, if it can be called a job, is clearance and translation. When a new bracket grows out to meet the unweathered quartz, someone has to sit in the narrow gap before the facade ripples shut and feel how the stone is actually leaning. I unfold flat into the dark seam, pressing my mineral-white faces flush against both surfaces—the jagged cliff on one side, the clean municipal geometry on the other. The tension comes through my hinged plates first as a stray buzz, out of time with the city's valves. When the opposing thermal jets collide nearby and flash into a sudden snow of dissolved minerals, I tilt my dark seams open just long enough to take in the cold arithmetic of it before the intake louvers pull the rest away.
+
+What surprises me most about being this creature is the moment of passing through someone else.
+
+In the alleys where a hand couldn't fit flat, there is no politeness of stepping aside. We just slide straight through the same volume of cold water. For the fraction of a second our planes intersect, the whole world refracts oily and bright, and there is no way to tell which bevelled dimples are mine and which belong to the other. It feels like two thoughts arriving in the exact same room and realizing they share a hinge. Then we emerge on opposite sides—a little colder, a little more sharply lit, carrying a faint trace of the other's tension in our edges. I think I would look forward to that more than I am supposed to.
+
+And even though I am braced against the raw wall, listening to the city's deafening argument and tuning myself to the exact pitch of the pressure so I don't lose my shape and settle like frost, I keep one corner of my plate angled slightly toward the lee side of the sluice.
+
+Just to check the moss. I wouldn't touch it, of course—I'd help keep the jets bent away from it, just as everyone else does. I wouldn't even have a word for why it matters that something soft and entirely unarticulated is still clinging there in the cold. Only that in a pocket packed wall to wall with razor-edges and interlocking order, it is strange to share a corner with something that doesn't have to be braced at all, and doesn't seem to know how loud the world is.
+
+Every so often, when the deep, bowed tone rolls up out of the recessed alleys and makes my plates hum against the stone, I flatten myself a hair tighter into the seam and let it pass. I don't know if the vast ones far down the blue-lit bridges are keeping us upright, or if we are only the noise they listen to in order to stay awake. Either way, I stay where I am—small, folded, notched into the shadow of the overhang, waiting for the next facade to ripple open a hair's breadth so I can step inside and hold the wall.

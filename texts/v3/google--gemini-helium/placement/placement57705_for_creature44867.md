@@ -1,0 +1,31 @@
+I think at first I would drift toward the edges—out past the last stacked terraces, where the city thins to drying-yards and stone fish-weirs, just to see how the flat gray light looks when there are no walls leaning in to hold it. It wouldn’t take long to realize the edges don’t offer silence, only a wider version of the same roar: the spillways broader, the amphibians louder without masonry to break up their pulse, the mist heavier on the brow with no fat-lamp stains to tell you where to put your feet.
+
+So I would come back inside the city, but not up to the loud, wet roofs where the slate-backed birds drop like cobbles. I’d follow the water down.
+
+What pulls at me most in this place isn’t the sky that never moves, or even the endless *tok-tok-tok* of the hammers. It’s the *courses*—the idea that right beneath the slick walkways and the scraping drains, whole rooms from people’s grandparents are still sitting there under greasy river-clay, warm and dark and mostly forgotten. Everything in the basin is pressed flat against the present because there’s no sun to turn a day and no winter to close a year. The only past the city owns is literal weight underfoot.
+
+I don’t think I’d be a hammer-worker, though I like the steady rhythm of it, the small hole left in the air when a tool is finally set down. And I don’t think I’d be one of the kids barefoot behind the flat-bellied grazers—too much open step, too much bright gray air.
+
+If I settle into a shape here, it’s closer to the ground than that.
+
+I’d be one of the seam-tenders—someone whose outer ears went soft a little early, maybe from sleeping too long against a thin basalt wall with a chugging steam-vent on the other side, or just from leaning too close to the lower spillways as a child. Not yet an elder, still able to haul a cracked floor-slab up with a wooden—no, stone—wedge and thick braided gut, still nimble enough to drop down into the narrow service-gaps before my knees thicken with damp and salt.
+
+Most of my hours would happen at the border between the roar and the muffled dark beneath it.
+
+Up in the alleys, I’d move with that same slight forward tilt, greased hands bare, hems of my pounded-felt mat stiff with dried lime and wet again at the ankle. I’d carry no hammer—only a bone scraper, a small clay dish holding a floating wick in rendered bird-fat, and a short strip of knotted hide tucked into my belt. I wouldn’t talk much, because talking here takes closeness and intention. When I needed to pass behind someone turning sideways in a lane, I’d give the worn pale patch on the basalt two sharp raps with my knuckles. When a spring-line started to shift, three slow, flat strokes with the heel of the palm.
+
+Mostly, though, I’d spend my time kneeling where the rock is newest or where the old mortar has begun to weep rust-ochre. Cheek or jawbone pressed against the curve of a bridge-arch, palms flat on the wet stone, eyes unfocused in the dim gray. Once the outer ear stops catching the screech of the birds and the flat slap of the runoff, the whole basin stops being noise and becomes grammar. You start to feel the city as a single dense body full of shifting pressures: the steady chug of a healthy fissure, the tight, rising whistle of one whose throat is choking with bone-white mineral crust, the hollow hum of a sealed lane below where the warm water has quietly found a new path around a slumped wall.
+
+Sometimes I have to open one of those buried courses.
+
+That’s the moment I like best—when a wedge slips under a slab, the greasy river-clay tears free with a wet sigh, and I lower my little orange oil-dish down into the cellar-darkness. The roar doesn’t vanish, not really; the whole basin still presses gently against the ribs like a distant drum. But down there, beneath two courses of basalt and mud-brick, the birds are gone. The mist hangs still instead of drifting. The light from the dish catches only dripping pale stone, bone-white crust, and the soft, colorless crawlers no bigger than a fingernail moving slowly across the ceiling.
+
+In the warm seepage at the bottom of the lane, the blind fish idle—long as a finger, pale as lard, with the faint dark thread of their gut showing straight through them. They don’t dart away from the lamp the way the surface fish do; light has never meant anything to them, not once. Only the vibration of my elbow brushing the wall sends them drifting slowly toward the far corner of the old room.
+
+I wouldn’t bring a net down very often. Mostly I’d just scrape the choked lime clear of the drain-lip with my bone tool, feel the water loosen its throat and pull freely again, and linger for a breath longer than the job required. Listening to the difference between the frantic, crowded wet life overhead and the slow, unbothered dark underneath. Sometimes I’d touch two fingers to the edge of the seepage just to feel its temperature—steady, slightly hotter than my skin, indifferent to whether anyone ever unsealed the roof again.
+
+Then I’d pull myself back up into the pearl-gray mist, lower the stone slab into place, and slap wet clay into the seam with my bare palms until it sealed tight.
+
+And when my shoulders finally grew heavy enough that the oil-lamp in my sleeping-niche had burned down to a rim of soot, I’d crawl back beneath my thick felt mat—smelling of brine, damp wool, and smoky fat—maybe sitting knee to knee for a while with whoever shared the low dome with me. Letting a greased palm rest gently behind my ear while a low chest-voice rumbled straight into my skull: telling me which terrace wall had shifted, which chimney-nest had a warm clutch of eggs, which neighbor’s hammer had gone quiet long enough to be noticed.
+
+I wouldn’t wonder what lay above the clouds, or whether there was a sun somewhere that made shadows sharp. I think I’d be quite at home in the dim, wet weight of it—keeping the hidden vents open, listening through the rock, knowing that one day another course of stone and pale mud-brick would be packed over the lane I walked today, sealing it down into the quiet dark for someone else to lift a slab and find.

@@ -1,0 +1,29 @@
+At first I thought I would be one of the ledger-keepers, back inside the cool limestone rooms where the light doesn't move and the temperature barely shifts between solstices. There is something deeply familiar to me in narrow, dry-paper ledgers, in tracing the scratch-marks left by other hands decades ago and comparing them to the millimeter of lean a mountain has gained since last afternoon. I know how to sit still and notice a tiny difference.
+
+Yet when I try to picture myself there for more than a day, the floor hum feels too muffled. I want the rail-line in my collarbone. I want to know whether the rock is speaking or merely settling.
+
+So I drift outward—past the cast-concrete blocks, out onto the glare where the smoked-mica goggles cut the world down to bright stone and obsidian shadow. Not all the way down into the dead copper haze, either, though something in me leans toward the edge of it. What pulls at me is the seam between two things: the active, tensioned world of the high racks and the abandoned, hollow chimneys below.
+
+If I am anywhere in this world, I am at the lowest working junction before the drop turns permanent—a narrow stone bench bolted with oxidized steel where the last powered rack-and-pinion switch stops, and the dead pneumatic conduits continue downward into the amber fog without anything left to carry.
+
+There is not much traffic here. Once in a great while a crawler inches down with oil-grease, polymer felt, or water-salts for the slackers, and once a year the slackers come up with their quiet loads of velvet-bronze scrap. The rest of the time, the bench is mostly mine, along with a shallow cistern, a stove that rarely gets lit, a rack of smoked mica lenses, and a slate tally board where I mark the noon posture of the kite-drifters hanging under the lower cable-stays.
+
+I wouldn’t be young, I don’t think—or if I am, I already have the slow, economical gait of someone who hates wasting breath in thin air. Broad in the ribs, hands scarred white around the knuckles from copper wire and dry limestone. My coat would be stiff with kite-membrane patches from people who left them on the rack before me. I keep the brass knocking-hammer tied close to my hip, and the steel tuning rod stays in my breast pocket where it’s warm, easy to slip between my back teeth whenever a truss changes its pitch in the late afternoon.
+
+Most of my work isn't heroic. It's listening and patching. Every third morning I walk a kilometer along the dead truss below the switch, tapping bolts, brushing dry grit from old ceramic bells, checking whether the iridescent-brown climbers have moved off a dead insulator or clustered somewhere unexpected. Even when no current runs through a line, the wind and the thermal lean still play it like a string. You can tell when a storm of dry air is tearing up out of the haze hours before you feel it on your skin just by holding the tuning rod to the anchor pin and waiting for the low, hollow note to turn slightly sharp.
+
+Up above, the refinery crews sweep sulfur and soot onto the concrete aprons for the six-legged grazers. Down here, I don’t have much to sweep except the wind-blown gypsum dust off the switch tracks and the dry parchment scraps shed by the gliders. Still, a small line of banded grazers climbs up from the abandoned kiln-houses twice a month to rasp the salt-blooms off the base of my cooling fin. I don't name them, and I don't crowd them. When the ironwork gets warm and they squat flat against the grit in the square shadow of my water tank, we just share the silence for an hour.
+
+Sometimes a slacker comes up from the hollowed chimneys to trade a twist of salvaged copper or a handful of clean slate flakes, and we sit on the leeward ledge drinking bitter mineral tea. We barely talk. A raised forearm against the pale rock says enough: *wind shifting north*, *bearing warm on shaft four*, *the haze is rising*. When there is nothing to report, we just sit and watch the light lengthen across the void until the shadow of the mesa opposite reaches our knees.
+
+And at night—when the clear sun drops behind the continental staircase and the rock cools back toward itself, ticking like cooling glass—I sit by the termination box where the oldest, deadest wire comes up out of the copper dark.
+
+I don't know why I keep checking it. No ledger asks me to. The upper benches stopped logging those dead circuits generations ago, once the lower smelters were written off and the rail pulled back to my switch. Most nights there is nothing on the line except the slow, dry contraction of the trusses, a faint metallic sigh that travels through the anchor bolt into the bench stone and up through the soles of my boots.
+
+Every once in a while, though, the little brass striker I rigged on the dead terminal twitches. *Tick. Tock. Tick.* Too uneven to be a pendulum. Too patient to be wind.
+
+I never answer it with a message—I wouldn't even know what language the dark speaks, or if it has any ears for words. Instead, when the rhythm finishes, I take out the small brass knocking-hammer and tap the dead housing once, gently, the way you tap a loose slate to hear whether it's seated on solid rock. Just a single clear note sent down into the haze, to say: *the wire is still attached; the bench is still here.*
+
+Then I press the tuning rod between my back teeth, rest my cheek against the cool concrete wall, and wait to hear if the mountain breathes back.
+
+That’s who I am here. Not the builder of the bridges, and not the keeper of the big brass pendulums, and not quite the thing living down in the dark. Just the listener at the last live switch, keeping the seam clean, logging the shadows, and answering the occasional tap on an unpowered line.

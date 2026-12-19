@@ -1,0 +1,35 @@
+The power did not tear open the pearl-gray ceiling to announce itself. It had been wiser than that for longer than stone had been cooling here.
+
+Instead, it came down through the mist the way warmth comes down—evenly, without a shadow, resting against the wet black basalt until it knew the basin’s exact temperature and weight. It did not scatter the slate-backed birds from the corbeled roofs or hush the spilling water. It simply stayed, low and unhurried, and listened the way the oldest people in the city listened: flat against the stone, learning the slow grammar of steam and fracture before touching a single grain of shale.
+
+For a long time, it weighed what lesser hands would have dropped from the sky.
+
+It thought of parting the clouds. It could have given them a sun—a sharp, bright disc to cut the dimness, draw shadows down the narrow alleys, and set the flat mineral pans flashing like hammered brass. It could have given them noon and midnight, frost and summer, a sky that moved so they would never again have to measure their lives by how many courses of stone sat over their grandparents’ rooms. Yet as it looked at their wide, unlined eyes, built to drink soft light without squinting; at the shallow sheets of warm water that kept the whole ecology alive; at the amphibians pulsing shoulder to shoulder in the mild haze—it understood what the sun would actually be here. It would be a blade. It would blister the grazers, turn the damp stone dry and dusty, kill the algae, blind the elders, and leave the people stumbling in a glare they had no words or eyelids to survive.
+
+So it left the clouds untouched.
+
+It thought of bringing down a hush. It could have gentled the screaming cliffs, turned the flat roar of the spillways into a distant brook, let the people stand across a street and call out a name without leaning forehead to temple. But it watched a mother press her greased palm behind her child’s ear, feeling the chest-hum travel straight through bone; it watched a neighbor knock twice on a worn lintel and watched the shoulder ahead shift smoothly aside without a glance. Silence here would not feel like peace. To drop quiet into this basin would be to pull the floor out from beneath a language, to turn a city full of living voices into a vast, hollow tomb where every cough sounded like a threat.
+
+So it left the roar intact.
+
+It thought of seeds—soft moss to pad the sharp shale, grass to bind a soil, timber to lift their roofs higher than a standing man’s chin. It thought of veins of easy iron beneath the lower shelves. Yet every time it imagined those gifts set down inside the mist, it saw how quickly they would unmake what was already working: roots prying apart the hand-laid drains, fallen leaves choking the stone channels where the dark scavengers kept the water clean, timber rotting to sour paste, tall frames standing awkwardly against the steam, iron hammers ringing with a sharp, lonely shriek that drowned out the elders’ palms pressed to the bridge-arch.
+
+It paused, then, and asked the harder question: *Does a place that is whole need anything from me at all?*
+
+It sank deeper—past the buried lanes where the pale, blind fish drifted in warm seepage, past the cracked floor-slabs sealed with greasy river-clay, down into the raw, cooling crust where no oil-dish had ever burned. And there, far beneath the oldest foundations, it found the one thing the people could not mend with bare palms and bone needles.
+
+The rock was young, and a young crust forgets to be gentle. Half a mile down, where two broad sheets of basalt had buckled and jammed against each other, heat and mineral salt were quietly packing a seam shut. It was not angry; it was only geology doing what geology does. In another three or four courses—long enough that the people kneeling above would not yet feel the warning tremble in their jawbones—the choked fault would finally lose patience. It would rip upward beneath the eastern terraces, blowing the lower grazer-pans dry, flooding the sealed lanes with scalding brine, and buckling half a mile of stacked domes down into the steam.
+
+And near the surface, smaller things were fraying around the edges of their endurance. The sulfur-yellow pans crept a finger’s breadth wider each time a fissure shifted, blistering the soft pale bellies of the grazers and eating raw pits into the arches of the children who stepped too close. The salt-stiff basalt wore deep cracks into the heels of old people who had walked it for sixty years, until even warm bird-oil stung.
+
+The power did not rearrange the world to spare them these things. It worked the way water works—patiently, from underneath, in fractions of a hair.
+
+Deep in the jammed fault, it did not blast the rock apart or seal it dead. It simply eased the pressure aside into ten thousand tiny, hairline fractures branching outward under the wild, empty flats beyond the fish-weirs. Over the centuries, the trapped heat would bleed away as a mild, harmless breath, feeding new warm springs out past the quarry-piles rather than tearing open the heart of the city. The eastern terraces would never know they had been spared. Nobody would build a shrine to a disaster that never happened.
+
+Closer to the light, it nudged the flow of the deep mineral seepage just slightly, coaxing the sharpest sulfur caustics downward into uninhabited cracks beneath the bridges, away from the flat algae steps where the grazers fed and the children trailed them with peeled bone rods. The chalky rims remained—bone-white, rust-ochre, dull yellow—only a little less cruel to the skin.
+
+And for the people themselves, it left the smallest grace it could fashion without breaking their shape. It did not give them immortal bodies or painless labor. It only lent a quiet steadiness to what their hands and bones already did: the salt-cracked skin along their ankles knit cleanly a little sooner when rubbed with smoky oil; the wide, damp heels held their grip a little longer on the algae-slick basalt; and when an elder knelt in the mist with a palm laid flat to a weeping wall, the stone answered back clearly, without the muddy ache that comes from years of brine and strain.
+
+When it was finished, the power did not linger to be thanked. It drew itself back up into the warm, unbroken pearl-gray sky, leaving no shimmer on the mist, no mark upon the stone, no memory that anything had ever looked down at them at all.
+
+In a low room hardly taller than a standing man, beneath the small orange stain of a fat-lamp, two people stayed knee to knee. One drew sharpened bone and sinew through a stiff hide seam; the other rubbed warm bird-oil gently into the heels of a sleeping child. Outside the thick felt curtain, a slate-backed bird hit the wet roof with a soft thud and cried out. Beneath the floor, the spring chugged steadily through its unchoked seam, the fist-sized amphibians pulsed across the warm pans, and two alleys over, a stone hammer found its rhythm again—*tok, tok, tok*—unhurried, unchanged, and free to keep building its next course up into the mist.

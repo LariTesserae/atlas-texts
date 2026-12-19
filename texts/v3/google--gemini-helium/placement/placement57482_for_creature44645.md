@@ -1,0 +1,29 @@
+If I arrive in this basin, I do not come down from the lighter water as a diver or a witness. There is no point in arriving with eyes or breath to spare; the water here would strip both of them away inside a heartbeat. I would have to wake already pressed into the floor, already adjusted to the weight of the murk—so cold and crowded with pulverized shale that the space between one moment and the next feels less like time passing than like silt settling.
+
+At first, I am not sure I am a body at all. I might just be the seam where two stones meet and refuse to shift.
+
+No—that is too neat, too still. If I listen closely to the dark, what pulls me forward isn't the stillness of granite. It's the *click*. That faint, dry sound traveling sideways through the wedged pavement from somewhere miles out of sight, after the western surge has dropped its ash and the basin holds its breath. I feel it not with ears, which would be useless here, but along the flat, pale underside of my chest, where the marl and shell-grit push back against my ribs.
+
+So I have ribs. And I am flat. Not as broad or ancient as the great slate-backed ones that let the basin bury them to the brow, though built from the same rough argument: stay low, give the current no lip to pry up, turn yourself into a continuation of the floor.
+
+I think I am smaller than they are—younger, maybe, or simply a lighter kind of thing that never learned to hoard ballast under its flanks. I do not have calcified slats of bone to tuck flat stones beneath. My skin is thinner, closer in color to the wet ash than to old slate, scarred with pale scrapes where a rolling pebble caught me off guard and spun me a foot downstream before I could hook my pads back into the gravel. When the brine slams down from the western slope, I cannot just lower my chin and wait it out like a boulder. I have to find a lee.
+
+And that is where I actually find myself: not out in the open pavement, and not alone in some empty trough, but wedged tight into the low, uneven collar of a sleeper's left flank.
+
+At first I don't recognize the shoulder beside me as living. Why would I? It has no smell different from the floor—the same ancient lime-dust, the same thin mats of dark kelp holdfast gripping its seams, the same packed sand crammed hard into the creases between its plates. Only when the storm drops into that pressurized hush, and the water stops roaring sideways over us, do I notice that the wall of stone pressed against my side is *breathing*.
+
+It is almost too slow to count as motion. A dull, massive heaviness swells against my ribs, holds for a long while, then eases back by a hair's breadth as a thin trickle of denser water exhales from somewhere up ahead near its jaw. It is barely faster than the floor itself cooling down. Yet next to it, the loose cobbles feel dead, brittle, eager to give way.
+
+Because I am small enough to slip into the tight pockets between its borrowed stones, I share the shelter it spent decades packing together. Right beside my shoulder sits a flat, dark slab of marl tilted edge-first into the grit. Just past my chin, wedged upright where the sand packs hardest, is the flattened cobble with the notch worn clean around its waist—the one a stubborn strand of kelp has tied tight against the sleeper's bony ridge.
+
+I don't know what a sinker is. I have no picture of cordage, or a boat, or a hand holding flint against bone in some place where light hits the water clean and sharp. If my blunt nose pushes against that notch during the slackening between surges, all I register is that the stone has a waist. A place where grit catches better, where the blind current twists and loses its bite for half a finger's width. To me, it is the best piece of dark in the whole basin—not because anything made it, simply because it refuses to roll.
+
+I think, as I stay there, that this is what I am in this world: not the builder of the shelter, and not the storm that tears it open, and not even one of the great quiet anchors that hold a patch of floor against centuries of scour. I am something that lives along the *edges* of what holds—a small, patient listener pressed into the lee of someone else's ballast.
+
+Sometimes, when the current stays gentle for a long breath, I work myself an inch or two along the sleeper's armored seam, bracing my blunt little forelimbs into the shell-grit, tasting the ash with the sparse filaments under my jaw. If I am lucky, a shred of milled weed or a splinter of softened bone has drifted into the pocket behind that notched stone and got caught there. I eat it grit and all, slowly, listening with my whole flat belly to the floor.
+
+Now and then, far off across the buried trough, another dry *click* travels straight through the cobbles and into the sleeper's flank—and from the sleeper's flank straight into mine. Maybe a second weight has just settled down. Maybe a stone finally slipped from someone's rim and rolled until a new notch caught it. I never go looking to find out. Out in the open murk there is no horizon, only the folding brine waiting to lift anything too light and fling it blindly against the slumped canyon walls.
+
+So I stay where I am. Wait out the next heavy drop from the west. When the avalanche hits and the dark turns violent, knocking dull *tocks* out of every pebble along the slope, I pull my chin down flat against the floor, press my shoulder tight against the notched cobble, and let the great broad ribcage beside me take the brunt of the ash.
+
+It doesn't know I'm here. Or maybe it knows the way it knows the flint shard along its shoulder—just one more small shape wedged into the seam that happens not to slide when the dark turns restless.

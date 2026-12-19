@@ -1,0 +1,33 @@
+It arrived without altering the light.
+
+That was its first kindness, though nobody down on the concrete runnels would have thought to notice. A basin this flat and bright does not forgive a shadow that doesn't belong to a chimney or a passing rook; anything grander than a cloud would have set the starlings shrieking out of rhythm. So the power simply sat along the razor-sharp northern lip, invisible as the morning mist, and listened through forty full strokes of the cylinders.
+
+Ten minutes. Enough time to learn the shape of the room.
+
+It heard the north tower drop its weight and fill the slate box with a long, flat brass chord; heard the east tower answer before the first echo had fully bruised itself against the opposite cliff; heard the thin, humming trough of transformer-buzz, dripping tin, and tiny, mocking rook-whistles tucked neatly into the seams between. Down inside the green meadow, it watched a man in a waxed canvas coat pour tea in the lull, set the tin cup down just as the next roar rattled the ground beneath his boots, and wait out a stubborn bolt with his forehead resting calmly against a warm copper pipe.
+
+The first impulse of kindness—the clumsy kind, the kind that sees sharp stone and loud iron and assumes someone is suffering—was to hush it. To lay a palm over the brass bells and give the forty people a soft, quiet valley with a proper river winding through the middle. To round off the raw, bleeding cliffs and fill the empty gaps with neighbors and market stalls so the city would finally match its enameled street signs.
+
+It stayed its hand, and watched longer.
+
+It saw a tender pause on a catwalk to press a gloved thumb between another man's shoulder blades—no shouting, no need. It saw the emerald moss sitting in jam jars on every chalky windowsill, faithfully keeping watch over the radiator pipes. It saw the fat olive-black frogs barking right back at the steam-runs, and the pale-grey pleated shapes along the cliff fractures rippling from end to end every time the stone rang, drinking in the chord like cool rain.
+
+If it hushed the basin, the forty would stop sleeping well. The silence would press in from the dark slate walls until they felt buried. The rooks would lose half their vocabulary. The wall-folk would dry out and curl away from the dead rock like lichen torn from a wall.
+
+If it filled the meadow with crowds, the breathing room—the very thing that let iron, moss, bird, and man share one box without choking each other—would vanish in a season.
+
+If it smoothed the cliffs and weathered the concrete ahead of time, it would steal the basin's youth before the basin had finished learning what it was.
+
+So it did not remake the place. It only waited until dusk, when the flat daylight finally lifted out of the slate box and the tall streetlamps clicked on with a low, collective sigh, and looked closely for the small, quiet places where a young thing might accidentally break.
+
+First, it touched the deep fractures behind the sheer northern wall. Not to seal them—the wall-folk needed the bleeding seams, and the moss needed the cool, persistent dampness—and not to dull the razor edges that bounced the sound so cleanly. It simply eased a fraction of the brittle tension out of the stone itself, deep where frost works its slow wedge through winter nights. The cliffs would still weep, still gather bright, heavy beads along the pleated backs of the pale things clinging there. They just would not shear away in a sudden black sheet onto the rail-cart track below.
+
+Second, it stood beside the bank of reed-like brass valves on Block One and listened to the chord not as noise, but as carpentry. Inside the tremendous, chest-rattling swell, there was one tiny, ragged overtone—a sliver of metal burr left by a hurried foundry pour years ago, pitched just high enough to catch behind the eyes of newcomers and give them headaches shaped like wet corridors. With no more force than a fingernail flicking dust from a wire, it smoothed that single edge of the valve-tongue. The next stroke shook the meadow just as fiercely. The glass in the slatted brass shutters buzzed just as faithfully. The rooks still answered three octaves too high. Only now, the chord sat in the ribcage clean and whole, without biting.
+
+Third, it gave nothing to the machines that would make them stop needing hands. It left the fresh mill scale to take its time blooming into rust, left the bolts that needed tightening, left the leaky seams that needed watching. A town without work for forty quiet people would stop being theirs. Instead, in the low plain of pale grass just outside the rectangular rim, it nudged the wind slightly—barely a degree—so that on certain bright, cool mornings, the muffled fifteen-second pulse carried half a mile further than it used to. Not far enough to draw a crowd or a developer or a curious mayor. Only far enough that once every two or three years, someone already tired of soft, ordinary silence—a young woman from a coastal fog-station, a deafeningly lonely pump-tender between jobs—might stop dead in the pale grass, tilt their head, and hear something breathing beneath the earth in a rhythm their chest already recognized.
+
+Last, before it stood up to leave, it knelt by the damp concrete apron of the rail-cart track and reached a slow, gentle attention into the shaded slit where the wall-folk clung thickest. It did not ask them what they were. It did not pull them into the light or introduce them to the men in waxed canvas coats. It simply traced the long, velvety pleats of their backs through the next stroke of the east tower, noticing how the vibration ran through them—and in the deep rock behind their gripping pads, it left the faintest, most patient trace of warmth, scarcely a degree above the cold slate. Just enough to carry them through the hardest January freezes, when the puddles in the runnels turned crisp as window-glass and the boiler mist froze white on the horsetails.
+
+It rose off the northern lip without a sound.
+
+Down below, the ironwork cooled under the glowing streetlamps. In a mezzanine room behind a boiler flue, an old tender looked up from his braided wool rug, frowned faintly at the moss jar on his sill, and then decided he liked the way the north tower sounded tonight—couldn't have said why, only that the brass felt a touch warmer in the back of his teeth. Along the sheer black cliff, a pale ribbon of shadow rippled once from end to end, shifted half an inch deeper into its seam, and waited for the next fifteen seconds to begin.
