@@ -2,7 +2,7 @@
 
 Every endpoint folder in this repository, grouped by model family for browsing. Grouping is a convenience; the folder name (the requested endpoint) is the authority. See `SCHEMA.md` for what an endpoint means and the evidence grades.
 
-- **199** source folders · **222,598** texts
+- **199** source folders · **222,599** texts
 
 ## aion-2.0  ·  1,147 texts
 
@@ -1142,8 +1142,8 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 |---|---:|---|---|---|---|
 | `us.openai.gpt-6-sol` | 250 | 2026-09-22 | regard·250 | house-tag | event-observed 250 |
 
-## unresolved  ·  517 texts
+## unresolved  ·  518 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
-| `source-unresolved` | 517 | 2026-05-16→2026-10-06 | creature·254, location·250, placement·5, regard·8 | unresolved | unresolved 517 |
+| `source-unresolved` | 518 | 2026-05-16→2026-12-19 | creature·254, location·250, placement·6, regard·8 | unresolved | unresolved 518 |

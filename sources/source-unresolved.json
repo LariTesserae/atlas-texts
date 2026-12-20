@@ -3,15 +3,15 @@
   "requested_endpoint": null,
   "endpoint_granularity": "unresolved",
   "date_first": "2026-05-16",
-  "date_last": "2026-10-06",
-  "texts": 517,
+  "date_last": "2026-12-19",
+  "texts": 518,
   "by_type": {
     "location": 250,
     "creature": 254,
     "regard": 8,
-    "placement": 5
+    "placement": 6
   },
   "evidence_grades": {
-    "unresolved": 517
+    "unresolved": 518
   }
 }
