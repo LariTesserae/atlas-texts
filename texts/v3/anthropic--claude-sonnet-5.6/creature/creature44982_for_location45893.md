@@ -1,0 +1,25 @@
+The first one you would meet is hard to see because it is waiting. It is a spider, female, the third to hold the corner of the exhaust slot since May and the first to have been born beside it. Her mother built webs the ordinary way, patiently, spoke by spoke, and lost every one. This one spins in instalments. She lays a thread in the seventeen quiet seconds, clamps down, lays another. She has never made anything that took longer than a breath of the mountain, and she doesn't know that such things can be made. Her web is small, thick and ugly, and it holds.
+
+The springtails are harder to speak of one at a time. A single springtail lives for some months, so there are animals on this moss that hatched in the roar of the autumn rains, at fourteen seconds, and are now old in a slow season. For them the world has grown long. They come out on the hiss, graze, and are ready to flatten well before anything happens. Then they stand braced in the silence with their forked tails cocked under them. The young ones, hatched since the frosts, find this ridiculous, insofar as a springtail finds anything, and go on eating until late. In a thaw it is the young who are blown off the wall.
+
+The wren doesn't live here. She would tell you that, if she told anyone anything. She lives outside, where the trouble is: the short days, the owl, the nine hours of light in which to find enough to last fifteen of dark. This is only somewhere she goes. But she has begun to sing on the beach at intervals of nineteen seconds, and another wren, who has never been inside, finds something wrong with her and will probably not have her in spring.
+
+Then there is the one in the mud.
+
+It began as separate filaments, each doing its own small business of passing charge from the dark below to the oxygen above. They crossed. Where they crossed, current leaked from one to another. Every nineteen seconds the pocket beneath them squeezed the mud, and the fog above delivered its little violet load, and the filaments that happened to be ready at that moment fed better than the ones that weren't. All summer the ready ones grew. Now there is a white felt across the floor of the pool, thinner than the skin on milk, and a pulse runs through it from the northern corner to the southern wall, and the pulse sets out at about the sixteenth second.
+
+That is, it sets out before the thud.
+
+This is the only thing in the chamber that does. The others respond. The spider feels the groan and grips; the springtails hear it and stop. The felt in the mud has no ears and nothing to grip with, and it moves first, stiffening its mats against a blow that hasn't arrived. It is expecting something. It is perhaps the smallest possible amount of expecting that there can be, one expectation, held by a few grams of bacteria, about one subject.
+
+And it can be wrong. When the frost came down hard three nights ago, the felt fired at sixteen seconds and nothing followed. It fired again at thirty-five. Nothing. The stroke came at fifty-two, into mats that had gone slack, and tore a strip the length of your finger away from the southern wall. Since then the pulse has been searching. It goes out, hesitates, goes out. If you could hear it, it would sound like someone in a dark house saying *now?* and then, after a while, *now?*
+
+The strip that tore off went out with the amphipods through the crooked passage. It is lying on a stone in the inlet, in the grey water, under no particular schedule. It is still pulsing. It will do so for most of a day.
+
+One of the valve stones has a flat worn into its underside that wasn't there in September, and on perhaps one stroke in two hundred it rocks before it seats. The felt feels this. It is pressed against that stone more closely than anything else alive, and it has begun, faintly, to fire twice on those strokes. It has no way to know what the rocking means. Still, it is the first in the chamber to have noticed.
+
+When the stone goes, the spider will spin a long web, badly at first. The springtails will graze whenever they please. The wren will come and go without listening, and may forget she ever had to. Within a week nothing on the walls will show that there was a stroke, except the way the moss hangs, and new growth will correct that.
+
+In the mud, for some while, in the still water, with the drips falling anyhow all around it, something will go on stiffening itself every nineteen seconds against a blow. It will be spending food it can't easily replace. The filaments that give up the count will do better than those that keep it, and the white felt will thin from its edges inward, until somewhere near the middle there is a last patch about the width of a thumbnail, still getting ready.
+
+Tonight, though, the pocket is filling. The frost has eased a little, and water is moving in the joints again. At the sixteenth second the pulse goes out from the northern corner, and waits, and at the nineteenth, for the first time in three days, the floor jumps.

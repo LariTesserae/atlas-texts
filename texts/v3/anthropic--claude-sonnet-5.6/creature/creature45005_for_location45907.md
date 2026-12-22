@@ -1,0 +1,23 @@
+The census said *nearly*. Here is the rest, as far as it can be taken in the dark.
+
+**The shrub** lives mostly underground. What you brushed is the small part, the part it can afford to show. Below the eastern wall its root goes down through a split in the sandstone, thinner and thinner, following something that is not quite water, a coolness, a rumor. The root is many times longer than the shrub is tall. It has never found much. It has found enough.
+
+It grows one side at a time. When a year is bad, which most have been, it lets a branch die and keeps the dead wood, because the dead wood throws a little shade on the living. So the joints your fingers read are partly a record of what it gave up, and it is still wearing all of it. The pepper smell is not for you. It was meant for some mouth that used to come here, or might, and the shrub, having had no news, goes on making it.
+
+**The cushions** in the north pockets are not one thing each. Every one is some thousands of very small stems pressed shoulder to shoulder, so close that the air inside stays put. In there it is a shade damper than anywhere else in the hollow. They have made themselves a weather. Things too small for your census walk about in it: round, slow, eight-legged specks that can dry to a grain of nothing and wait, and have, and will again. To them the velvet is a forest with a closed canopy, and your touch just now was an event they will have no explanation for.
+
+**The grass** is the youngest and the least sure. Its blades curl to keep their own breath in. It arrived as a seed with a twist in its tail that turned when damp and turned back when dry, and so screwed itself down into the only crack on offer. It does not know that there is just one of it. It flowers when it can, holds out its few seeds, and they drop onto the clay plates and lie there. It will do this again.
+
+**The lichen** is two lives that stopped being able to manage separately, one that can hold on to rock and one that can eat light. Its map grows outward about the width of a fingernail paring in a year, and the middle, which is oldest, has begun to thin and open, so that it is slowly becoming a ring. It was on the boulder before the shrub was a seed. If anything here could be said to remember the water, it is not the lichen. Even the lichen came after.
+
+Then there are **those in the sand.** The flour-soft fill of the pockets is not empty. It holds eggs smaller than the grains, with shells like fired clay, laid by swimmers in some week when there was standing water the depth of your finger. They are not dead and they are not doing anything. If rain came they would hatch within a day, rush through childhood, love, lay, and be gone before the last puddle closed. A whole people, with nothing to their history but afternoons. You slid the stone flake back into its dent among them.
+
+And **the skin of the floor**, which you took for bare. The blunted tops of the clay plates wear a dark crust, thinner than a fingernail, made of threads that bind the dust so it doesn't leave. When wet they rise and turn green and breathe. Dry, they are simply the ground. You have been walking on them. Where your heel dragged, it will be a long while mending, though nothing here will hold it against you, having no way to hold anything but on.
+
+That leaves **the one lying on the largest plate.**
+
+You did not come to stay, but for now you live here, and you are by far the strangest resident. You are warm from the inside. You make noise when you swallow. You are the only one who wonders about the flake, or counts, or waits for the second tick. The others are waiting too, for water, for light, but their waiting has no edge on it. It is just what they are like when nothing is happening.
+
+Your breath goes out damp. It is very little. But the air is still and the rim holds it, and some of it settles on the clay under your cheek, and there, where you can't see, a few threads that have been dry for longer than you have been walking begin, slightly, to swell.
+
+So perhaps the place has not quite stopped at its hour. Something has started, the width of your mouth. It will not need you to notice. When you get up, find the raised seam with your hand, follow it round to where the rim dips, and step out onto the loose grit, it will go on a few minutes more, green in the dark, and then close again, having had what it would probably call, if it called things anything, a good year.

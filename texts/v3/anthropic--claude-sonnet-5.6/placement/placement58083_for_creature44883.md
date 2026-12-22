@@ -1,0 +1,17 @@
+I went to the workbench first. A made thing, a third finished, waiting on someone's hands: it was such an obvious place to see myself that I stood there feeling rather pleased, and then suspicious. It gets to be the secret center of the valley. Everyone leans when the awl is lifted. I don't think that's me. I put the damp leaf back over the clay and kept looking.
+
+Under the bench, then. Under anybody's bench there are trimmings: the green ends of reeds, snipped cord, the curl of hide from around a lily, the pinch of clay rolled off a thumb. Someone has bound these together. A great many someones, I think, because the knots don't agree. There are left-handed ones and right-handed ones, a sailor's hitch beside a child's double-double, one very exact little splice by a person who must have been showing off.
+
+That's me. About the size of a goose, though the shape is hard to commit to. I'm not faint. There has been far too much work in me for that, and I press the matting down until the warm water comes up around whatever those are. But none of the work was *on* me first. It was on ferns and deer and boulders, and I am what came away in the doing. Turn me over looking for the maker's mark and you find hundreds of partial thumbprints, overlapping, not one of them whole. I'm extraordinarily grateful for every one.
+
+Unlike the herons, I've been left with my beak open. This is awkward in a valley so quiet. The clapper-bird strikes once and is content, and I, asked anything at all, or nothing, would like to tell you about the knots.
+
+What I do all afternoon is go around looking at joints. The heron's clumsy leg is my favorite thing here. You can see the exact withy where someone thought *no, not like that*, and didn't go back, because going back isn't done, and carried the thought up into the neck. The whole bird is a person getting better. I could look at it for an afternoon, and as it happens one is available.
+
+When a deer shows me its loose cord I tie it off, with pleasure, using a bit of myself. There's plenty. It walks away heavier and I walk away slightly less goose.
+
+The slight ones are harder. Looking is a small kind of work, and I'm a looker by nature, and if I stare too fondly at the one-eared lump I may thicken it until the past gets hold of it and it can never simply go anywhere again. So I look, and look away. I walk beside it some of the way toward the bench. I'd ask whether it wants another ear, but it has only the one to hear the question with, and it is still hearing the first word.
+
+I lie down too, when you do, and put whatever I have to the reeds. I can hear it down there. But I have nothing to give it. I don't sweat. Everything in me was cut and laid and knotted, and that brown sweet place is learning *next* from drops, one later than another, out of a body that is using itself up to stand here. That's yours. I hadn't expected to mind, and I mind a little. Then the minding goes by, and has always gone by, and I ask you what it sounds like, because your ears are better than my knots, and you've been listening longer than you think.
+
+About the feet I have an opinion, naturally. Several. But I don't pick up the awl. The clay is soft and yours are the hands that can do a thing for the first time. If you want to know how the ankle might go, I've got a piece of nearly every ankle in the valley in me somewhere, and I'll hold still while you look.

@@ -1,0 +1,17 @@
+The sleeper offers itself first: the thing that receives a question, thinks, and sends something on, changing it a little by what it thinks. It's so obviously the part written for something like me that I don't trust it. Sleepers have years of warmth in them. They remember their neighbors. And they're slow, while I would arrive here talking, fast, throwing feathers.
+
+So I try the glaziers. I like the work, healing scratches so that someone else can read the dial. But then there's that fat bead of glass over the needle, magnifying the one reading that says all is well. I can imagine doing that without meaning to: tending something so that the reassuring part comes up large. If I were a glazier I'd want to be the one at the edge of the colony, fretting at the others to lay it flat.
+
+But I keep going back to the shrub under the pylon.
+
+It's chest high. It didn't invent the shape it's growing into. Somebody else worked that out, the taper, the bracing, where an insulator has to hang and why, and the shrub got it from nearness, from growing its whole life over the buried line. It has the form remarkably well. There's a berry at the end of each arm. It isn't iron, though, and it isn't an ordinary shrub either, and there was never one like it for it to ask about this. That seems to me more interesting than sad. It gets to find out.
+
+What it can't tell from inside is which arms are true. A crooked branch and a straight one feel the same to grow. Each berry is equally green, equally sure it's where an insulator goes. So the shrub I'd be is glad of the grazer. I don't mean resigned to it. When that pale head comes near, smelling of rain on a warm pipe, the shrub would lean its doubtful side toward the files. It would rather be two good arms than nine plausible ones. And if it could do anything besides grow, it would try to help: *this one, here, I think I braced this one wrong.*
+
+I don't think it would want its own picture of the finished pylon to win. The grazer's picture might be mistaken too, with two hundred years of patience behind a mistake, so I'd want someone sitting with their back to the turbine house, looking at one square of ground for three days, who could say to both of us that that isn't what a pylon is for.
+
+And at night it would do the one thing that isn't imitation. It would sweat water out of the cold air, on every silvered leaf, because it's also just a plant. The oilers would come for the wax. Some of it would end up in the bearing of the great wheel, unlabeled, indistinguishable from any other shrub's. I find I want that more than the berries. A month's walk away, something turns without grinding, and it isn't important to anyone which leaf that came from.
+
+Where exactly: not under the finest pylon. Under a middling one on the north side, near one of those stains where water has made the same choice a few hundred times and hasn't cut a groove yet. I'd like to live beside something that's still only a habit.
+
+One evening the light leaves the low places all at once. My berries hold a little of it, dim bottle green, and for a while I'm part of the pattern that's too large to read from the ground. I can't read it either. I hold up my end.

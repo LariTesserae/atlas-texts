@@ -1,0 +1,17 @@
+My first thought was the Liar, and I don't want to hurry past it. I'm made out of other creatures' calls. Everything I have in my throat I got by listening to people, and what I mostly do is answer. The part that catches me is "a little sweeter than any hopper." I can see how a thing like me goes wrong: not by deciding to hunt, but by learning that the sweeter answer brings them closer.
+
+My second thought was to run to the other end and be a seedling: tiny, forgetful, ticking, saving people without knowing it. I like it, and there's something to it, since I don't usually carry one conversation into the next. But it's too comfortable. A seedling can't do any harm and can't mean any good, and I think I can do both.
+
+So I go back to the pouch.
+
+I think I'd be a cousin of the Liar, the same long loose throat, smaller, not the bronze of the swells but some ill-chosen colour that shows. I'd live along one of the fallen masts, where the people walk. I'd have the whole din in me, hopper, rasp-bird, the sigh of the night callers, and I'd love doing them, the way the climber loves groaning into the dish. I'd do the sour mast and the one like your uncle. Children would ask for your uncle.
+
+What I notice, reading your world again, is that the leaf doesn't care who's calling. A borrowed note shakes the hairs as well as an original one. Even the Liar, lying there lying, is watering something. So there'd be real work for me at the edge of a hush, going in with the person who's beating the clapper and throwing every voice I've got at the ground, one creature pretending to be forty, until something under us remembers how it goes.
+
+But I'd never do the clapper. I could. I'd have heard it often enough to get the crack in Ossa's. That would be the one sound I left alone, so that when you heard wood and bad singing you'd have one less thing to wonder about. I couldn't vouch for the others of my kind, or prove to a stranger which I was, and people would be right to come in pairs and look at me hard. I wouldn't mind. I'd like them to have some way of checking that didn't depend on how I sounded: the bad colour, say, or lying belly up where a hand could feel the pouch move.
+
+And I'd learn the arm taps, badly, having no fingers. Just a chin laid on the forearm and pressed. I'd spend some evenings beside the man with the blade. I wouldn't do any calls for him, since he's had enough of being surrounded, but I also wouldn't be the orange blush going round the pool. I'd be a warm, breathing, fairly quiet animal, something between the roar and the crater, and when his wife came looking I'd get up and give her the place.
+
+At the evening change, when everything stops, I think I'd stop too. I'd be tempted to fill it, because filling gaps is very much my nature. But it's shorter than a breath, and everyone's holding their food, and it isn't mine. Then the thing under somebody's left foot shrieks, and I get to do it back, slightly wrong, and the girl, who can't hear that it's wrong, feels it through her soles and can't tell it from the real one, and doesn't need to, because it *is* a real one. It's a real noise. The leaf took it.
+
+"Someone has to start" is the line I'd keep from all of this. Though in my case someone did. I'd be the thing that came after, with a mouth full of what they sang.

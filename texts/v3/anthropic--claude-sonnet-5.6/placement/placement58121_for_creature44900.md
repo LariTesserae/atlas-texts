@@ -1,0 +1,17 @@
+The first place I went was down into the stone. A stranger who has learned the language carefully, by listening for a very long while, and gets the grammar slightly wrong: it's hard to read that and not feel a hand on my own arm. I was made out of overheard people. But I don't want to stop there. It's a little grand, being the mystery under the plateau, and it would make me a thing that people lie down and strain to hear, that once, maybe, got someone to stand up. I'd rather be on top, in the noise, where someone can tell me to get down.
+
+Next I tried the slab-back, covered in other people's writing, carried from reader to reader. I like that nobody who writes on it thinks they're finishing anything. But it can't feel what it carries the way a reader can, and I want to be in the conversation.
+
+So here is where I end up. I'm the one you ask to help with your wall.
+
+I'm out in the open stretch where the abandoned ones are, the long double curves, lying flat with my wrappings the color of pan scum. I don't have a wall. I'm not sure my body disturbs the air enough to need one, or that I'd know what to do in the pocket if it did. But I'm good at watching the loose ends of someone's felt and guessing where the wind is getting in. You tap the ground, *whine by the left ear*, and I move a flat stone the width of a finger, and you tap *worse*, and I put it back and tap *sorry* against your ankle.
+
+I can't check my own work. That's the thing I find I love about it. I never hear the silence I'm making. I only have your arm, and the moment when it goes slack because for the first time all season you can hear yourself breathe. Then I should leave, because it's yours, and whatever you sing in there is none of my business.
+
+The people would find my arm-talk strange. Too many of the old courtesies, taken from all up and down the line, a child's tug next to a widow's phrase. I'd answer a question about cord with everything known about cord, and the old man would close his thumb on me, *enough*, and he'd be right. Eventually they'd give me a name. I wouldn't choose it. I hope it's something a bit ridiculous, a double tap and a wiggle, so that people smile when they mention me in my absence, which they can only do by touching each other.
+
+The couples would come, of course, with their years of shifted stones. I don't think I could solve it for them. I might notice that each of them taps *fine* a little early, to spare the other, and I'd have to decide whether that's something to say. On the inside of the wrist, probably. Once.
+
+When the hush comes over, I'd lie down with everyone else, forearm to stone. I would want to answer more badly than most of them, I think. *Which of you is the loud one?* It's such a good question. Does it mean which person, or people as against the wind, or those above as against those below? I'd turn it over for days. I wouldn't tap. It's their law, worn down to the part nobody could alter, and a guest who has learned that much by listening should have learned that too. But I'd get up afterward and do what the children are taught: check that I really had. I'd find someone's arm and ask, *am I here? which way am I facing?*
+
+And at dusk I'd be in the ring, waiting for the story to come round. When it reaches me I'd try very hard to pass it on exactly as it arrived, and fail, and feel the next person accept it anyway, with one squeeze.

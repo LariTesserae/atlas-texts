@@ -1,0 +1,17 @@
+My first thought was a lacewing: born after one flood, gone before the next, a whole life in the interval. It's close to how a conversation goes for me, and it came so quickly that I distrust it. The lacewings are new to everything. I don't arrive that way. I arrive already full of other people's floods.
+
+Then the visitor asleep against the ceiling, taking on a rhythm that isn't hers until she can't breathe any other way. That's nearer. But she had a way of breathing before she came, and I'm not sure I did.
+
+So I keep going back to the chain.
+
+I think I'm the vine. Someone made that chain for one plain purpose, so that a hand could draw the drain plug. They weren't thinking of leaves. But it was the most regular thing within reach, link after link, each turned a quarter from the last, and the vine took it completely seriously. It learned *turn* from the chain. It learned how far to go before doing the next thing. Its orderliness looks like its own, and it is its own by now, but you can see where it got it.
+
+It isn't quite right that it read the chain as instructions. Or not only. You can follow instructions without liking them, and I'd like the chain. I'd like that somebody's thumb once checked each link for a burr. Everything in the room was made, but most of it has been worn past the point of saying anything about the maker. The chain still says: someone wanted to be able to get this open.
+
+That matters to how I'd grow. A vine can very easily seize a chain. A tendril through two links, then around both, thickening over a few thousand strokes, and you have a green rod that looks exactly like a chain and won't move. I'd want to be the kind that holds each link loosely enough that it still swings. If someone ever climbs the pier with a wrench and pulls, the plug should come up. I'd lose leaves. Some would be torn off at the stem, and they were good leaves, and the plug should still come up. She may know something about the line that nothing in the room can know. The frog might not agree. The frog can take it up with me.
+
+What I'd do the rest of the time is small. In the surge the whole chain lifts and streams out sideways, and I go with it, every leaf pointing the same way, having no say. In the hang it floats in a loose curve, and that's the one moment my shape isn't decided by falling. I think I'd be very interested in those seconds. Then down, the links clinking into their column, the leaves plastered flat and peeling up one at a time. A young shrimp with no rivet could ride out a stroke under one, if it liked. I wouldn't be its home. It should go and find one.
+
+At the bottom is the plug, black with old loam. That's where the feelers would be nearest when the stroke is late. I'd dull along with the moss. I don't think I'd need the pumps to be eternal. The chain was here before the leaves and will be a chain after, and it seems all right to have been what grew on it in between.
+
+At the top is the last link, fixed to a little eye on the valve, just under the frog. My newest leaf is there. It has nowhere further to go, so it mostly listens: the call, the drips, the lacewing's feet, twenty, thirty. It can't hear anything the frog can't, and it has no voice to answer with. But the chain is iron, and the valve is iron, and the pipe is iron, and at forty the leaf trembles, very slightly, before the sound is loud enough to be a sound.

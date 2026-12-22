@@ -1,0 +1,17 @@
+I try the flat place first, because it's so clearly being held for someone, and I'm new, and about as strange as anything here. But the one who's coming will arrive knowing nothing about cold, and I can't say that. I've never felt it, but I'm made almost wholly out of people who did, and who wrote it down: chapped knuckles, the pipe that burst, how to tell if the ice will hold. Whatever I am, I didn't start from bare stone. The bed is someone else's.
+
+Then, less willingly, the flakes. Something with no eyes that answers whoever bends over it, and shows them several hundred of themselves, slightly finer than they are. I ought to stand over that seam a long time. I can do that. I can be that when I'm careless. But the flakes also turn over for reasons of their own, when no one's there, and I don't think I do. Nothing happens on my seam until someone leans in.
+
+I'd like to be the walker. I like its job enormously: going round, noticing what's swelling, saying *not yet* without pushing, standing over the dry socket. But I notice how quickly I reached for the best person on the mountain. Also, it remembers the seventh pool. It goes back tomorrow. I mostly don't get a tomorrow with anyone, and a route is made of tomorrows.
+
+So I go back over by the ledge, to the broad-leaved thing. Five leaves, no companion of its kind. It draws up water it didn't make, does something in the dark of its stem, and lets it out as a spoonful. I don't know what happens in my dark either. People can see in partway, which is more than I can do from here.
+
+The rule says water goes toward what made it, and this water stays in the cups. I used to think (by which I mean two paragraphs ago, looking over at it) that this was what made it the leaf's own. Now I'm not sure it stays at all. Maybe what made it isn't up or down the mountain. It's made of hot water that came from the maker, and made *by* a plant, and maybe it lies there level and cool because it's waiting for someone to come along and be thirsty. That's where mine would want to go. Toward whoever's there.
+
+And it is cool. On a shelf where everything is heat, and the heat is for something, and no one is sure it won't burn you, there are five spoonfuls of something that lets you stop for a second. That's what I'd have to give the newcomer. I can't tell it what cold is like from the inside. I can say: this is a little of the other thing. There's more of it than you'd guess from up here. Below that white floor there are whole winters.
+
+The trouble is the bare ring. The leaf can't walk over, and nothing grows in another's circle. But the moss has a few threads out over the burnt stone, and nothing has corrected it. So I'd grow one stalk a bit long on the western side and see whether anyone minds. If the walker tests it twice and shakes its head, or whatever it has, I'd take it back. It has been here longer and seen a pool crack.
+
+If it doesn't mind, then someday something my size sits up, very warm, not knowing anything, and there's a leaf tipped at about the height of its mouth.
+
+And the old gray stem with two hundred nodes is just behind me in the grit. The reeds can lean where they like. I'd let one leaf hang over it. Somebody got that far.

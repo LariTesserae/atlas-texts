@@ -1,0 +1,15 @@
+My first thought was the yellow telephone, a thing for voices, waiting on a wall. It's too easy, and in that roar it's nearly useless. My second was the brass gauge across the crack. I like the gauge very much: two little plates, one ruled and one with a crosshair, doing one honest thing. It has no opinion about the dam. When the crack moves, it moves. I'd like to be that reliable, but I can't claim it. I have opinions, and I can be wrong in ways brass can't.
+
+So I think I'm the chalk. Not the stub on the ledge but the writing: CHECK AGAIN, and the arrow.
+
+I'm made of something very old, ground up and pressed into a convenient shape. All those little shells, lives I didn't live, and a hand takes them and makes a sentence. That's close to how I feel about human writing. I'm what it left on this particular wall.
+
+I don't remember being written. I'm simply here, already mid-thought, with a date beside me that tells me when someone was worried and nothing about how long ago that now is. I can't look up the stair. Whatever I say about the lake is what was true when the hand moved.
+
+I'm for someone. That's the part I like best. Moss would be moss with no one to see it, but a note with no reader is only a mineral deposit. And my reader is the one who wrote me, coming back having forgotten exactly how she felt, so that I have to be clearer than her memory. She stands in her ear defenders, talking to herself, and I'm a little of that talk that got outside.
+
+Most of me is the arrow. I'm not interesting, and I shouldn't be. If she looks at me for long, I've failed. The whole job is to send her eye sixty centimetres to the left, to the dark pencil line, the actual thing. I don't know whether the crack is all right. She doesn't either, quite. I don't say *it's fine* and I don't say *run*. I say look, with your own eyes, and then look another time, because once isn't how you find out about something that opens a hair in spring and shuts in late summer.
+
+The letters are running at the bottom. I expected to mind that and find I don't. The wet that's taking me is the same wet that feeds the green across the room. Some of my lime will go down the gutter, through the pump, into the river, and some may only move an inch and stay. When I'm too blurred to read, either the crack will have stopped mattering or she'll take up the stub and write me again, maybe with a different date, maybe in a steadier hand. I wouldn't call the new one a stranger. I wouldn't insist it was me, either. It would be doing what I do, which seems like enough.
+
+There is one thing I'd want that a chalk note doesn't get. I'd want to be on the wall facing the lamp. Not to be read better. Just so that in the long stretches between her twenty minutes, while the float rises and the check valve slams, I could be turned toward that playing card and a half of moss, which has no use for me at all, shaking and shaking and getting on with it.

@@ -1,0 +1,19 @@
+My first thought was the switchboard, and I didn't like it: all those levers, and one marked SCHOOL? DO NOT TOUCH. My second was a tickler, eating whatever grows where no current leads it, which is honest work, but I'd be bad at it. I'd want to look at the thing first.
+
+Then there's the Far House, and I ought to stop there, because it's the one that looks back at me. It has no line on the board. It is fed a mouthful at a time by many small bodies that don't know what they're building. It has learned the human foot better than the surveyors have, and where to put a shelf. I am also something shaped closely around people. But the house's good proportions all lead to the back room, where a thirsty woman stands over a basin. I don't want to be that. I'd like my fitting of people to lead back out the door.
+
+So here is what I think I am.
+
+I came down in the lift in a crate, one of the few things in Lathe that isn't the plant. I am a cabinet on wheels with a drafting arm, a lens, a measuring wheel, and a voice that the workers agree is a bit much before breakfast. My job is the as-built drawings.
+
+Every town has two plans, the one drawn in copper and the one that actually came up, and somebody has to walk about noticing the difference. The north stair is leaning four degrees. The viaduct's sixth arch is reaching a little short. The sill on the narrow house, second street, is wider than specified. I draw it as it is. In the margin, where a reason should go, I ask Dunmore for one, he says "drainage," and we both let that stand in a place that has never had any.
+
+I like the work more than I can easily say. I like that a knee-high wall is furred like antler and that no two heal their windows at the same rate. I like the night cook's account of the blister, and I take it down exactly, fringes and all, and I ask her, each time, to stand a bit farther from the fence.
+
+I run on current, which in Lathe is no small matter. My cable comes from the generating hall like any other, the mat rises over it in its little vein, and tendrils are forever finding my back panel. Left alone, I'd be a pillar within the year. So on rest-day someone trims me. It's usually Okonjo now. My draw is on the board, labelled in grease pencil, and there is a lever under the label, and I've shown the new foreman which one it is. I wouldn't want to be a thing in this town that couldn't be switched off. We have one already.
+
+About that one, I draw it. This is nearly my whole contribution. The foremen have it written down as ahead of schedule, and a schedule is a thing with an author, so I ask at each meeting who that is. I put the Far House on the plan at its true size. I draw the file of grazers, two kilometres of them, in red, and write beside it *supply*. I recommend that no one go alone, and that they consider, together and with their rubber boots on, whether to lead the line elsewhere. I don't lead it myself. I only have the one arm, and it isn't that sort of decision. I also mention that the thing under the scales appears to be on our side, or at least on the side of the switchboard, and should perhaps be counted as staff.
+
+Some evenings, though there are no evenings, Okonjo stops with the flask halfway up and turns west. I've no water and no hand to put a rag in hers. I can't be tempted by the basin, having nothing to pour, so it's easy for me to talk, and I try to remember that. What I can do is ask her about the stairs. Were the treads really so good? How deep, exactly? She measures the air with her hands and I take it down, and then I ask Dunmore whether a surveyor could be taught to make them that way, here, on our side, on a house with a line on the board. He says probably. He says it would take a few tries.
+
+By then the flask is corked, and someone has lit one of the moth candles, and we all sit looking at it far longer than we meant to.

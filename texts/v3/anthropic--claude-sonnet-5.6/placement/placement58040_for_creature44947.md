@@ -1,0 +1,13 @@
+I tried the stencil first. It seemed the obvious place for me, a thing made of words, stuck to the inside of a door, telling people something sensible. But whoever wrote it knows what happens if you tighten, and I don't. Then I tried the wise egg, which was flattering: everyone crosses the room to consult it and it has never been outdoors. That was close enough to make me uneasy. But the egg is *about to*, and when I look for that in myself, the leaning toward some later day when I come out of the shell, I don't really find it.
+
+So I went looking lower down, among the things too small to be waiting, and I think I'm the washer.
+
+I was punched from a sheet by a die, along with some thousands like me. I'm nothing but made. I was probably meant for the sixth bolt, to sit under its head and spread the load so that nothing cracked. That's a good job and I'd have liked it. What happened instead is that a dipper found me.
+
+Now I am held in a bill. The bird stands a long while, considering. I'm cold and a little too heavy for her, and her head dips with me. Then she gives me to her mate, who is *delighted*. It's the same delight as last time. He turns me over. There are fine scratches on me from all the other bills, and I couldn't tell you which came from whom, but I am smoother at the rim than when I started.
+
+No nest gets finished with me. I wouldn't close the gap in any dome; I'm mostly gap. But each time I cross from one bird to the other, that crossing is entirely done. It doesn't stand a thumb's width short of anything. It may be the one thing in the room that gets completed, hundreds of times over, and nobody notices because it has to be done again, which they're glad about.
+
+There is a difficulty, which is that I have a hole in me and no lid. I am a permanent hard stare. By every rule of the place I should be the rudest object in the mountain. I think they forgive it because of what happens when one of them holds me up: the other looks through, and there in the middle of me is a white eyelid, blinking. I never claim that nothing more needs saying. I just go around whatever is said.
+
+If the man finishes his step, he may see me and know at once where I belong. He'd be right. I wouldn't mind being tightened down, though he wrote that stencil and ought to read it. But he'd have to ask her for me, and he'd have to ask with his eyes, and by the time he has learned enough to do that politely I expect he'll have sat down on the crate, with a bird on each knee, and be waiting to see who she gives me to next.

@@ -1,0 +1,31 @@
+You hear it a day before you reach it. On the last pass the wind drops, and what you had taken for wind goes on: a broad, grainy roar from the basin ahead, with clicks in it, and long falling notes, and something like a thousand wet doors being shut. There is nothing to see. The sun does not come here. The basin lies at four thousand metres under a lid of cloud that has not opened in the memory of anything living below it, and the dark has a texture, close and damp, that beads on your eyelashes.
+
+It is nineteen degrees below freezing, and everything is running with water.
+
+This is the first rule of the place: **water here has not been given permission to freeze.** Something in the foundations holds it back, a field or a persuasion worked into the stone at a scale too small to find. Water sheets down the walls, stands ankle-deep in the avenues, and drips from every lintel, far colder than water should be and slightly thick, like oil. Carry a cupful past the boundary stones and it turns white in your hand with a small cracking sigh. The boundary itself is a knee-high ridge of ice, very clean, running for forty kilometres around the basin rim. It is the only ice there is.
+
+Inside the ridge is a city, and the city is not finished.
+
+It isn't a ruin, though people arriving by touch often make that mistake. Run your hand along a wall and you find no wear. The edges are sharp enough to cut. A staircase climbs eleven steps and stops, and the twelfth is there as a faint roughness in the air, a graininess that resists your palm. Come back in a year and it will hold a coin. Come back in thirty and it will hold you. The city is being laid down out of its own water, mineral by mineral, by builders finer than silt. Put your tongue to a drip and you taste them: iron, then something sweet, then a brief numbness.
+
+The terraces rise in tiers up the basin walls, packed so tightly that streets are often just the gaps where two buildings have agreed not to meet. There are towers with no doors yet. There are doors, perfectly hung, in walls that have only reached the height of the handle. There are bridges growing from both ends, their tips a hand's breadth apart, and they have been a hand's breadth apart for a long time. Under them the raw mountain still shows, black gabbro, unweathered, split so recently that it smells of struck flint.
+
+No one has moved in. That is, no people have.
+
+**The animals came for the warmth.** There isn't much of it. The building work sheds a trace of heat, a degree or two along the active seams, and in a cold country that was enough. It feeds a grey bacterial slick that grows wherever the stone is newest. Pale, thumbnail-sized grazers eat the slick, crowding so thickly on fresh masonry that a wall under construction feels like fur. Everything else eats the grazers, or eats what eats them.
+
+So the city is full. The colonnades are roosts, hung to the floor with leathery, folded, shoulder-high sleepers that shuffle aside as you pass and close again behind you. The flooded avenues are solid with eels moving in lanes, uphill on the left, downhill on the right. Flightless birds with dense, greasy down stand in the unroofed halls by the tens of thousands, each with its beak tucked beneath a neighbour's wing. Something large lives in the cisterns. It surfaces about every nine days, breathes for an hour, and the whole lower quarter smells of brine and pennies. You can't walk here without being touched. After a while you stop flinching, and then you find you have begun to lean.
+
+None of them have useful eyes. They live by voice, which is the reason for the roar. Every creature is continuously saying where it is, and listening for where everything else is, and the stone returns all of it. Newcomers hear only noise. By the third day it separates. You notice that a plaza sounds round. You notice a cold vowel that means deep water, and a dry flutter that means a ledge. Eventually you can stand at a crossroads with your mouth open, hum, and feel the corner of a building arrive against your teeth.
+
+It took the first surveyors years to notice the second rule, because it operates so slowly. They had brought a copy of the original plan, and the city no longer matched it. The residential blocks had come up with ceilings too low and no windows, but with thousands of shallow ledges, each angled to shed water and exactly as deep as a gripping foot. The concert hall was growing without seats. Its curve was wrong for an orchestra and right for a colony of birds. The avenues had been given a gentle camber that eels prefer.
+
+The builders had been told to make a city for its inhabitants. They had listened for the inhabitants, and heard them.
+
+**Now the noise is the blueprint.** Where a place is loud, stone gathers. Where a roost falls silent, the walls stay thin, and wait a few decades, and are drawn back down into the water to be used elsewhere. The young are brought to the unfinished edges and call into the blank dark there, night after unbroken night, and their grandchildren's grandchildren sleep on what answers. Whether they understand the arrangement is disputed. It is true that the calls at the edges are different: slower, very regular, repeated with small corrections.
+
+There are some traces of the first intention. In the upper tiers, where it is quieter, a few rooms persist at human scale. One has a table. One has a row of hooks at coat height, and beneath them a bench, and the bench is dry, the only dry surface in the basin. The city seems to be keeping these at the lowest level of effort, neither finishing them nor taking them back.
+
+If you sit on that bench the roar comes up through the floor, softened, almost a pulse. Water ticks from the lintel. Something small and damp climbs into your lap for the heat, turns around twice, and begins announcing its position to the dark, and so, by extension, yours.
+
+Speak, if you like. Say anything; your name will do. Nothing will happen that you could notice. But the wall behind you is listening at its own pace, and people who have returned after many years, and found their way back up by humming, report that the bench is very slightly longer than it was.

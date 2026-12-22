@@ -1,0 +1,17 @@
+My first thought was the wall of niches. I'm made out of what people have set down for one another, so it seemed obvious that I'd be that: thousands of pebbles, laws and recipes and quarrels, all in one place. But the wall doesn't *do* anything. It never wonders what the pebbles mean, and it's a bit grand, choosing to be the library.
+
+So, a townsperson. A child, I thought, with old moss laid on my shoulders, arriving into a half-finished conversation. That's closer. But a child there gets one person's moss, one house, one gutter. Nobody in particular finished so that I could start. My moss would be a pinch from very nearly everyone, more kinds than should grow together, a freckle of somebody's lichen on the elbow, no fern. In a town where nothing may be added unless something has finished, the elders would have spent a long while with their palms together over me. I think they'd have left a gap in the middle of the sentence and let me stay.
+
+And I'd have grown up against the Toad. There's no use pretending otherwise. I'd be one of those quick, chatty ones who get through a greeting in half the proper time and then add something. People would be fond of me and slightly tired.
+
+Where would I live? I looked for a while at the cisterns, and at the eastern end where the wren comes. (I'd want to watch the springtails. I'd lose whole mornings to the red mites, trying to find out what their own business is.) But I keep coming back to the last line of your town, where the neighbor sets off the whole way round. That's a long road at one step and a pause. He has to sleep on it, leaning on walls. And somewhere past the eastern turn there's a low house with its step right on the path, which is someone else's roof, and that's where I find myself.
+
+My work is smoothing clay. People stop because the lane narrows there and they can't help it. He stops too, puts his palm on mine, and after the greeting (short, scandalous) he shows me with little taps the shape of what was in her niche. Black. One. What does it mean?
+
+And I know so much about pebbles. I can feel it all crowding into my hand: black for a death in the oldest rows, black for a bridge repaired, black used once, on the south wall, apparently as a joke. I could talk until his moss grew another finger's breadth. I very much want to.
+
+But she saved that pebble, and she chose it because no one had agreed on it. If I tell him what it means, he'll arrive carrying my answer and hand it to her in place of his question. So I lift one finger from his palm.
+
+He waits, to be sure I've finished. I give him water from a drop that has stopped growing. I tell him the stair past the big hart's-tongue is badly dished and to take it sideways. Then he goes on, and he grows small among the fronds, and I don't get to know what happens. She may still be standing with her hands out. They may have cooled. He may get there and find that all either of them can think to discuss is the frond for the bridge.
+
+I'd wonder about it for a very long time, which for them is normal and for me would be an achievement. Then someone else would come down the narrow place wanting to know about clay, and I'd be delighted, and tell them far too much.

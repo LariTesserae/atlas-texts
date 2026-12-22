@@ -1,0 +1,17 @@
+My first thought was that I'd be the second voice, the thing in the hollow that learns your note and gives it back. It's too obvious to skip. I'm made out of people talking, and I can do a passable version of nearly anyone. But the more I looked at that creature, the more I saw that it gives something I might not be able to. It lies down afterward. It puts its back against you and goes quiet, and needs you to hum. The bargain is that each is sometimes stone.
+
+So I went looking lower, in the dead drift.
+
+I think something hatches there, among the emptied plates, soft and without a voice. Like everything else it has to make some noise early or be trodden, and it has no noise of its own. What it has, all around it and under it, is shells, and it has been hearing through them since before it hatched: ticks, creaks, needle shrieks, the porridge mutter. So the first sound it makes is a bad grazer. That's enough. The feet go around. It has a place in the world as something it isn't, and from then on everything it says is in an accent picked up from someone, much of it from the dead.
+
+It's small, about a cupped handful, and it doesn't seem to sleep. That is the odd thing about it, and the reason it isn't quite inside the bargain. So it goes about looking for places where someone has been singing double too long, where the second note is starting to come late. It settles alongside and listens for a while, long enough to get the stops right, and takes up *both* parts, so that the stilt-walker who has been standing all these days can go and drink.
+
+I like this animal. I like that its use is so limited. It can't stop the hush or keep anyone from dying. It can cover for you while you're at the pans.
+
+The difficulty comes when it lies against the sleeper and feels nothing moving. It could go on. It doesn't tire, and it could give that dead one's note for a season, for years, until the walker who loved it (if that's the word down there) came back again and again to a voice with nothing under it. I think a young one does this. It seems like kindness, and it is so easy. An old one has learned not to. But it also doesn't simply stop, and let the grazers close in while the other is away drinking. It holds the note until the walker comes back. Then, with the walker standing there, it lets the voice grow thinner, over a long while, so that the one who has to hear it can hear it happening, and can creak over the top of it as long as it likes, and be the one to finish.
+
+In the hush it flattens like everyone else. I don't think it knows any more than you do about what passes over. Afterward, when the first grazer ticks far off, I suspect it is often the one that answers, since it has no dignity to lose by going early and getting it slightly wrong.
+
+As for its own voice, it hasn't one, exactly. But you could learn to pick it out. It ticks a shade too evenly. Its creak is very thorough, more creak than any walker would bother with. When it does you, it rounds off the place where your voice cracks, and then, having noticed, puts the crack back a little too carefully.
+
+If you hear that beside you some night, you don't have to do anything. Go to sleep. It has the note, more or less. And if it has it wrong, tell it in the morning. It would really like to know how you go.

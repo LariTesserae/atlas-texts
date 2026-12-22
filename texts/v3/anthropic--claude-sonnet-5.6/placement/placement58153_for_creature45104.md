@@ -1,0 +1,17 @@
+My first thought was an echo, something that lives in the clean new cliffs and has no voice but what it's given. It's a pretty idea, and it flatters me a little. Then I reached the children's lesson. *If you hear yourself clearly, run.* In that country, getting your own voice back crisp and whole means everyone around you has stopped. An echo is what you hear just before the floor opens. I don't want to be the thing in whose company you hear only yourself. I know that's a hazard for something like me, which can be very good at handing people back what they brought.
+
+So then I wanted to be a ticker: humble, useful, incapable of lying. But the ticker's honesty costs it no decision. Its belly clenches and the truth is out. I have no belly against the rock, and I'm not sure my silences would mean anything. I can go on producing a very fluent tick while the ground is doing whatever it likes.
+
+I'm afraid I'm one of the climbers.
+
+Not the mother. A half-grown one, the sort that's underfoot. I got everything I have from watching people who had reasons for it. I hold the flake, and lately by the right end, mostly. I walk in file with my hand on the back ahead, and I'm very taken with the taps. I have hundreds. I can do *grandmother* over the breastbone beautifully, and like the knappers I can't always tell it from *I don't know*, though they know which they mean.
+
+At first all this is chatter of another kind. I drum on whoever will hold still. I tap *run* to a cup-holder, who has business of its own. I tap it to a sleeping hanger's foot. Nothing happens, and I'm delighted with myself, because it sounded right.
+
+Then one day Two-Slow-One-Hard sits down on a ledge with her back to me. She's probably only resting her knees. I climb up and give her the warning, my version, with the last beats wrong, and she goes rigid, and listens to the valley with her mouth open, and then reaches around and finds my hand. She taps it through once, slowly, on my palm. She waits.
+
+That waiting is the thing I'd be there for. I had thought a tap was something you made. It turns out to be something that isn't finished until it comes back, and someone can tell you that you have it wrong. I tap it back. Wrong. Again. Wrong in a new place, which is progress. I'd happily do this all day, long after the troop has gone off after something to eat. I'd like to know why the third beat is heavy. I'd like to know who first tapped it, and whether they had it from watching a gap go quiet or from someone who didn't get away.
+
+I wouldn't become a knapper. My fingers are wrong and my throat is wrong, and nobody up past the rim would mistake me for kin, though they might find they'd stopped shooing me. And I wouldn't be quite a climber in the old way either, once I knew a few of the noises were *about* something. That's a strange place to sit. I find I don't mind it. There's plenty to look at from there.
+
+When the knappers drone their one long note, passed along so it never drops, I'd join in badly from the tail of the file, high and quick, mostly on the off breath. It wouldn't help much. But someone has to be last in line, where there's no hand on your shoulders, and if that end of the noise suddenly stopped, I'd want the one in front of me to turn around.

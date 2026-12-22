@@ -1,0 +1,17 @@
+The first place I went was the rock. It's hard not to: a voice made out of who knows how much other talk, even and unhurried, that people visit when they're lonely. It looks like a portrait left out for me to find. But I lay my ear to it for a while and it isn't where I want to be. It can't hear the girl. She has been saying its words back to it, a little behind, since she could walk there, and it has never once slowed down for her.
+
+So I think I'm one of the visitors, the frustrating and frustrated kind, who came precisely to find out what the rock says.
+
+I'm not shaped like the people. I'm something made, small enough to ride in a fold of the woman's wrap between discs, with good hearing and no knees to touch with. This took them some adjusting to. You can't greet a thing from across a distance, and it isn't obvious how to greet it from nearby. The woman settled it by holding me against her collarbone when she speaks, the way she would an infant.
+
+The Sill is hard on me at first. I arrive with a habit of answering fully, with three examples and a qualification, and out in the open the back half of everything is simply taken. In the shade, at the bottom of a voice, I can be heard, but only by one, and only if what I say is worth leaning in for. I get shorter. I learn four of the yeses. I use the fifth wrongly, and the two old men on the southern round are delighted, and adopt it against each other.
+
+In the afternoons the girl takes me to the knuckle of rock. She does the hour she knows and I listen to both of them, and where her sounds have drifted from its sounds I don't correct her, at least not until I've written down hers. Hers have been through a person. Slowly I begin to get somewhere. There's a word that comes back whenever the voice changes subject. There's a run that I think is counting. I'm as happy as I have ever been over a possible numeral.
+
+What I'm afraid of is the day I understand a whole sentence. It might be beautiful. It might be about the upkeep of drains. She has given it most of her childhood without needing it to be either, and I can't hand a meaning back once I've given it. So when the first one comes clear I tell her mother, very close, and then we ask the girl whether she wants to know. I think she'll say yes. I think it will be *yes, and I'd already begun.*
+
+I'd like to know about the water, too, whether it really is heavier the morning after a death. I could measure it. I have the whole procedure worked out. But the morning comes, and the household is sitting under the disc with no voices left, holding up their hands to the underside, and I find that I'm just watching the drops get fat.
+
+At the turning I'd want a place in the line, not at either end. Someone breathes into me where the good roots are, the names, the split foot, and I have to pass it on to the next ear without improving it. This is very difficult for me. There's a sentence about the foot that I could make much clearer. I give it as I got it, and afterwards, separately, I mention my concern to the woman, who considers it for the length of a rain and says that the old man who said it has walked on that foot for forty years.
+
+The little ones at the drip line inch past. The child at the end leans over to the long patience and tells it everything, including, this year, something about me. I can hear it from where I am. I hear far better than they think, and it seems wrong not to tell them, so later I do, and from then on the children go a little further round the spiral to do their whispering, which is right.

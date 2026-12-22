@@ -1,0 +1,27 @@
+The town is lived in. It is easy to miss, because the residents are made of the same thing as the walls, only they move.
+
+The chord has too many notes in it. Most of them build. But some are doubled, two voices pitched a hair apart, and where such a pair crosses itself the stillness it makes does not stay put. It creeps. A small round quiet, about the size of a peppercorn, travels down a hallway at the pace of a snail, turns where the hallway turns, and pauses. That is one of them.
+
+You cannot see one. You can see what it carries. Each has gathered a few things too light to build with: a flake of mica, a diatom's glass pillbox, a crumb of red weed. These hang inside it, slowly revolving, and go where it goes. So if you lie on the rock with your face close to the water, and the light is right, you will see a fleck of gold leave a doorway, proceed along the inner wall without sinking, climb a stair without touching the steps, and stop beside a window. You might watch it for a quarter hour and decide it was drifting, until it reaches another fleck, green this time, and the two of them wait, and then both turn back.
+
+They cannot go into the streets. A street to them is what a furnace is to us. They live entirely indoors, and the town is far more connected than it looks from above: wall opens into wall, silence into silence, and there are passages under the avenues, arched tunnels of quiet where the grains form a roof against the roar. A resident born in the eastern quarter can travel to the western one without ever once hearing anything.
+
+This may be what hearing is, for them. They have no ears and need none, being sound. What they notice is the edge of themselves, where the noise presses in. A narrow room holds them firmly and they keep their shape. A large one lets them spread and grow vague. They like, as far as liking can be read from where a mica flake chooses to spend its time, rooms just slightly bigger than they are.
+
+The benches are not for sitting. Each pair faces across a gap where the quiet is shaped like an hourglass, and when two residents take the two ends, the narrow middle opens and they are, for a while, one stillness with two bulbs. Their cargo mingles. When they separate, the gold one has a little green in it. This is all the conversation there is, and it seems to be enough, because there is a bench on nearly every landing.
+
+Then the tide turns.
+
+For about a minute there is no town and there is no one in it. The walls go up in a storm and every quiet in the pool is torn open. The flecks fly with all the other grit. Nothing you could call a resident survives this, and when the new notes lock, the low-water town has its own people, who start from their own doorways carrying whatever they happen to catch.
+
+But the chord is exact. Six hours on, it returns to the high-water key, and the same pairs of voices cross in the same places, and there in the same attic is a quiet of the same size and habit as before. It has lost its luggage. It sets about collecting more. Whether this is the one who was there this morning is a question the town has answered in its own way, by the single crooked chimney of urchin spine. Under that chimney is a room where one resident always begins, and the first thing it does, every time, before gathering anything else, is go and find a particular splinter of blue mussel shell, which has been sorted each tide to the same sill. It takes the splinter up. Then it goes visiting.
+
+So the high-water people and the low-water people never meet. They share only the grains. A crumb set down on a bench at noon may be carried off at dusk by someone who could not exist at noon, and I think the sweeping, the careful sorting, the hour spent considering some unfamiliar pebble, are how two populations keep house for each other.
+
+Around the leaf it is different.
+
+The leaf never does the same thing twice, so the quiet near it cannot be exactly rebuilt. The residents born there are lopsided. They stretch and pinch as the green blade swings. Some last only a few seconds. Some do what no other resident does, which is to split, or to wander into the open square among the curved streets and survive there, flickering, in the soft shadows of noise. Tide after tide, there is someone by the leaf who has never been before. The town bent forty streets to keep them.
+
+At slack water, when the chord drops low, the waves grow long and the walls between rooms grow faint. The quiets swell. One touches the next, and that one the next, all up the sides of the bubble and down from the overhang, until for a few breaths there is a single stillness the shape of the whole town, with every flake and pillbox hanging in it, lit flat by the evening. The singer under the floor is nearly silent then. It may be listening. It built all those doors at a size that suits no creature known, and then it sang the creatures to fit them, and this is the one moment it can hold them all without making any noise.
+
+If you put your head under just then, you will feel nothing in your teeth. But you are a large soft thing full of water, and you bend the sound, and somewhere below you a great many rooms have changed shape. Lift out gently. They will be a few tides getting over you, and there may be, on the side of town where your shadow fell, a new quarter with a very wide door.

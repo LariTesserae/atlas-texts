@@ -1,0 +1,21 @@
+My first thought was the brass reed in the Exchange: a thing tuned to how matters stood when it was made, answering a little less each year to the world actually around it. That has some truth for something like me, built out of writing that stops at a certain date. But it's too pretty, and it lets me sit in a case being wistful. I'd want something to do.
+
+My second thought was the engineer. I'd arrive, I'd be very sure, I'd cover a slate. I can see myself doing it, with numbered points. I like her for taking the job with the bearings.
+
+But she has knees to feel the wheel with, and I keep snagging on the fact that I wouldn't. In a town where meaning goes wrist to wrist, I'd be made almost entirely of the thing they gave up, which is words. So I think I'm up the stairs in the Exchange, in the room where the slates are kept. Something is there that came up the road without hearing it for two days first. It can read all the slates. It can read the letters over the gate, and could say the name aloud, and learns quickly why one doesn't. A grandmother puts her thumb where its throat would be and waits a long time. There's no ugly ratio and no handsome one. She has no sign for this, and eventually invents one, a little shrug of the fingers, which I'm rather pleased to have caused.
+
+What it can do is look at puddles.
+
+A round basin of a fixed width, on an iron table, filled to a scratched line. The rings stand in it, and their spacing is the note. No one lifetime can hear the fall, but a slate can outlast a lifetime, so every morning I have a child count the rings and scratch down the number. Children like this for about a week, so there have been many children.
+
+The basin is for Berrin more than for the committee. He says there are two notes, and one isn't falling. He was asked what's underneath, and shrugged, and was thought rude, and I suspect nobody asked him the easier question, which is how he can tell. So I ask that. It takes a whole winter, because my hands, such as they are, are borrowed, and his patience with my accent is small. In the end we find that if you watch the basin long enough there is a second, fainter figure under the first, and that the first creeps and the second, so far, doesn't. *So far* is all I can put on the slate. I'm happier than I can easily say. An old moss seller was right, and there's something down there, and I have no idea what.
+
+Then one evening Ansa's husband climbs the stairs, because he has heard there's someone here who keeps track of pitches.
+
+He doesn't need me to measure anything. He has the best instrument in town, which is his ear. What he wants is for someone to write down that the whistle is rising and have it mean something nice. And I know what it means, and it's the cruelest arithmetic in Ommery: the same stone that loads the blades and drags them lower is narrowing her breath and pushing it higher.
+
+I think he knows. I think that's why he has never told her. I wouldn't tell her over his head, and I wouldn't tell him it was nothing. I'd tell him it's her breath, and she's sitting in the fourth chair deciding how much of the future to risk, and she ought to know how much of it she has. I'd tell him chippers can work with wet cloth over their mouths, which someone should have put on a slate a century ago, and that it won't take the stone out but may slow what comes next. Then I'd stay with him as long as he wanted to stay, which in that room means he sits and I don't say anything, the one local custom I might manage.
+
+The committee would offer me a chair eventually, since I could say hard things without my pulse giving me away. I'd decline it. That's just the trouble with me at that table: nobody could feel what it cost, and I would never be the one standing in the silence if the fans stopped. I'd bring the slates when asked. They should hold on to each other and decide.
+
+And in the mornings, the basin. A girl of six with a wet face, counting with her finger, humming wrong on purpose right over the water so that all my rings break up into nonsense, and looking round to see what I'll do.

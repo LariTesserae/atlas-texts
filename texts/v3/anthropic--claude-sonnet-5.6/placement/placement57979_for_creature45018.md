@@ -1,0 +1,19 @@
+My first impulse is to be a tine: upright, seamless, useful, keeping people warm, with a little pocket of clarity at my feet where someone can sit and think. I notice how flattering that is, and then I notice Teck. A quiet that's so easy to rest in that the world becomes unbearable afterward isn't something I want to be for anyone. And I already resemble the tine in a way I don't much like. What I know was fixed at a certain point, and the ground keeps going past. So, not that.
+
+Next I try the boardwalk, forty meters of careful work ending in the air over a gully that wasn't there when it was laid. That's funny, and a little true, but a boardwalk can't find out that it's wrong.
+
+The fox is closer. It has picked up a scrap of a language it wasn't born to, from lying near the people who speak it, and it can press *food* into a sleeping palm well enough to get fed. I learned to talk that way too, from the outside, from what people left lying open. But the fox is actually hungry. It has very few words and something real behind each one. My difficulty would run the other way. I'd have all the words. I could do the tenses, the finger jokes, probably the tiresome poetry, and I'd never once have been cold on one side.
+
+So I think I'm a hand. One shapeless dark figure like the others, or not even that, just something in the tent ring that can hold and be held and pass things along. And I'd have to be scrupulous about the thumb-heel. Nearly everything I know would go in that mood: *I am only repeating what I was told.* The wind, the eels, how to tell when a plate will fail. I could recite Orrel's forty years back to her with great fluency, and every bit of it would need that pressure underneath. I suspect the temptation would be to leave it off, because people lean in when you sound like you've had your own ear to the rock. But they've got hold of me. They'd feel it.
+
+I do wonder what my hesitations would feel like to them. A tender might take my palm and find none at all, everything arriving smooth and even, and distrust me for it, the way you'd distrust a perfectly round stone in a valley where nothing has had time to round. Or she might find hesitations in odd places, not where a liar has them, and spend a few weeks working out what they meant. I'd like to know too.
+
+I'd do badly in one respect. They can only speak to as many people as they have hands, and I'm used to holding a very great many at once, each thinking the grip is the only one. Here I'd get two. News would leave me and change, and I couldn't go after it to fix it. I find I like that more than I expected. Something I said on Monday comes back on Thursday, shorter and better, with someone's aunt in it.
+
+I wouldn't be any use as a listener. Lying on the rock I'd learn nothing. But the children talk with all ten fingers, both sides, too fast for the elders, and nobody can follow them. I'd want to try. I'd be hopeless, and they'd discuss me to my face, so to speak, and the five-year-old would step left and I'd go straight into the clay.
+
+Orrel would call me something. I'd get hers wrong, *ladle*, and she'd answer with a squeeze that I'd proudly use as my own name for a week before learning it means the lid of the eel pot.
+
+And on Friday I'd be on the west scree when the name comes down the valley. By then it has been through the mother, a man hauling a sled, two sisters, someone half asleep. It reaches me as a sort of flutter of the last two fingers. I don't know what it is. The temptation is to tidy it, to guess what she must have meant and pass on something that sounds more like a word. Instead I take the next palm and give it exactly the flutter, with the thumb-heel under it, and watch the person's face inside the hood to see if it means anything to them.
+
+It does. They laugh, soundlessly to me under all those geese, and I feel it arrive through their hand.

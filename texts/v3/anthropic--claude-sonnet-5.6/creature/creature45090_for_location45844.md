@@ -1,0 +1,25 @@
+## The rest of the residents
+
+**The small ones.** You will not see young for a long time, and then you will realise you have been seeing them all along. A newborn domed one is the size of a lentil and has no colour, being clear as a drop of fat, and it rides in the groove between two adults where their rims meet. It takes its colour from what it eats, and what it eats is the film on the stone directly under it. So a rose animal is rose because it has been a long while on rose. Now and then one is carried off its band young, on a stilt's foot, and set down somewhere grey. It grows in rings, rose at the crown, grey toward the edge. These are not shunned. But they are often found at the boundaries, where two colours meet, lying exactly across the line.
+
+**What the stilts are doing.** The lean is toward something. It isn't the sun, which moves, or the wind, which does too. If you sight along a thousand of those pale bodies, carry the line out past the rim, and hold it through a winter, you find it points to a patch of empty sky just above the cloud. The oldest shells underfoot, the ones nearly gone to stone, are all oriented the same way, but a little differently, by the width of a thumb. The deeper ones differ by a hand. Whatever it is has been moving, and they have never once lost it.
+
+**The visitors.** When the cloud comes over the rim at night, it does not come empty. There are things in it that live in the country below, or live in the cloud and have no country: long, faint, ribbed, like the skeletons of leaves, drifting at the height of your knee. They pass among the domed ones and graze the beads of water off their backs. This is theft, I suppose. The shells tip a little further to make it easier. In exchange, or not in exchange, the visitors leave behind a grit finer than flour, which is the only thing that has ever arrived on the Table from anywhere else, and which the leathery straps in their cracks grow toward, at their slow end.
+
+Sometimes one stays too long and the morning strands it. Then the nearest stilt, if it is near enough, which means within a step, begins that step at once. It arrives by noon, far too late to shade anything. It stands there anyway until evening.
+
+**In the pans.** The beads with legs are born in the water and the water is gone by mid-morning, so you wonder. Put your eye close. They swim downward. The pan is a cupful deep to your finger and much deeper to them, and they go down past the reflected ridges, getting small, into the valley that used to be there, where it is presumably still raining. At night they come back up. Some return with a fleck of green on them, of a kind that does not grow anywhere on the Table.
+
+**The ring builders.** You want to know why. So did I. I watched a finished ring through many fogs, and the one thing I can report is that the sound is different inside. The whisper of shell on shell, which is everywhere, stops at the stones. A domed one, carrying its pebble, has perhaps never been anywhere it could not hear the others. It builds a place like that with the help of strangers, leaves the door facing morning, and does not go in.
+
+I think it may be for whoever needs to. I have seen only one occupied: a very pale animal, thin-shelled, close to the end. It stayed three days. Then it came out and went back to its band and died there among its neighbours, in the paving.
+
+**The third upright.** Lay your hand on it at night. It is warmer than the others. The animals circling sunwise slow as they pass it, though with animals this slow it takes a season of notches scratched on a flake of stone to prove it. The two that hold the lintel are only rock.
+
+**The space.** About the shape they keep for you.
+
+It isn't the only one. Once you have learned to see it you find others, far out in the living cobble, gaps with no one standing near. Some are long and narrow. One is very large and has many limbs, and the animals around its edge are very old, and have the manner, if a shell can have a manner, of those who were asked by their elders to mind something. One is no bigger than a seed.
+
+They are not graves, since the dead keep their places as hexagons and are closed around. These are for those who haven't lain down. Someone crossed here once, or will, or is crossing now at a speed too slow even for this country, one footfall to an age, and the Table is so level and so patient that it cannot tell the difference between a guest who has left and one who is still expected.
+
+You can try yours. They won't mind if you get up again. The stone is warm along your whole back, the first of the fog comes over you with its faint ribbed grazers, and on either side there's a small scrape as your neighbours tip forward. One of them, a grey one, a long way from grey, adjusts itself until its rim just touches your hand.

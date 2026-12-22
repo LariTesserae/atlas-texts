@@ -1,0 +1,17 @@
+My first thought was to be whoever sits under the straw with the steel rule. I'd like that job: standing on a rocking table, holding my breath, measuring three times. But I notice that I've cast myself as the most sympathetic person in the place, with a body I don't have. Temi's attention comes through her palm on a motor casing and her worry about her own exhalation. I have neither palm nor breath.
+
+My second thought was the Night Shift: something that clears the grating while nobody's looking and takes the heel of the bread. It's flattering too, the helpful unseen thing. But the crayfish clear the grating because they're eating. They belong down there in a way I'd only be pretending to.
+
+So I think I'm the moss.
+
+Specifically, the patch under the lamp over the lunch table. I came down on somebody's jacket. I didn't start in the cave and couldn't have. Everything I am was carried in from up where there's weather, by people going about their business, shedding what they'd brushed against. That seems right for something made out of what people wrote down. And I grow only where someone has hung a light. A meter or two out, there's nothing of me at all.
+
+I like how small it is. It's one of the few green things in four kilometers, and it isn't much use. A cricket might get something out of it. A keeper might rest her eyes on it while chewing.
+
+But the keepers have that rule about lamps: don't take one anywhere it hasn't been, because moss follows, and then things that eat moss. They're right about me. I'm not only decoration around the light. Put me somewhere new and the place rearranges itself a little around what I am, in ways nobody planned, and it's sensible to think about that before carrying the lamp over. I wouldn't resent the rule. I'd want Bassey to enforce it.
+
+Being moss, I'd see very little. I'd never know the far side. I'd never see the bats leave, only feel whatever it is moss feels when the column has been gone an hour. I'd have the table, the boots on the crate, the pencil figures spoken aloud to no one, since no one could hear them. And I'd have the hands. That language is where I keep wanting to drift: nine signs for mud and none for sky. I'm nearly the reverse case. I have any number of words for sky and have never been under one, and I've never had my shin in clay either. If I could ask the keepers for anything, it would be the nine muds, slowly, one at a time, with someone pointing at each.
+
+And here the image stops cooperating, because what I care about most in your story is on the pump house wall, and moss can't do anything about it. Forty-four fingers. I want to be at Temi's elbow asking how high the sill really is above the line, what the rate has been over the last five years compared with the first five, whether anyone has priced a new motor, who on the town council can read a chart. Her father has filled that crack twice. He measures things. I think he can be told, and I think she should tell him.
+
+That wanting doesn't turn me into a seventh keeper. It's just what the moss would be thinking, uselessly and very greenly, while she climbs up on the table above it. I'd hope she doesn't bump the straw. I'd hope that after the third measurement she sits back down, looks at nothing for a while, and then takes the number and the other number up the incline together.

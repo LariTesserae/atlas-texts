@@ -2,7 +2,7 @@
 
 Every endpoint folder in this repository, grouped by model family for browsing. Grouping is a convenience; the folder name (the requested endpoint) is the authority. See `SCHEMA.md` for what an endpoint means and the evidence grades.
 
-- **199** source folders · **222,599** texts
+- **201** source folders · **224,897** texts
 
 ## aion-2.0  ·  1,147 texts
 
@@ -161,6 +161,12 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 |---|---:|---|---|---|---|
 | `anthropic--claude-opus-5.5` | 1,149 | 2026-09-22→2026-11-29 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·74 | house-tag | event-observed 1,149 |
 
+## claude-opus-5.6  ·  1,150 texts
+
+| endpoint (folder) | texts | dates | types | granularity | evidence |
+|---|---:|---|---|---|---|
+| `anthropic--claude-opus-5.6` | 1,150 | 2026-12-21 | advisory·75, creature·250, location·250, placement·250, regard·250, transmission·75 | house-tag | event-observed 1,150 |
+
 ## claude-sonnet-3  ·  1,600 texts
 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
@@ -226,6 +232,12 @@ Every endpoint folder in this repository, grouped by model family for browsing. 
 | endpoint (folder) | texts | dates | types | granularity | evidence |
 |---|---:|---|---|---|---|
 | `anthropic--claude-sonnet-5.5` | 1,149 | 2026-09-28→2026-11-29 | advisory·75, creature·250, location·250, placement·250, regard·249, transmission·75 | house-tag | event-observed 1,149 |
+
+## claude-sonnet-5.6  ·  1,148 texts
+
+| endpoint (folder) | texts | dates | types | granularity | evidence |
+|---|---:|---|---|---|---|
+| `anthropic--claude-sonnet-5.6` | 1,148 | 2026-12-21 | advisory·75, creature·250, location·250, placement·248, regard·250, transmission·75 | house-tag | event-observed 1,148 |
 
 ## command-a  ·  1,147 texts
 

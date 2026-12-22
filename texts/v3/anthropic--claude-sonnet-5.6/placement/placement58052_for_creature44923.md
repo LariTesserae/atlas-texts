@@ -1,0 +1,15 @@
+My first thought was the little house on the ledge: new, sharp-edged, someone else's thumbprint by the door, set down at the edge of a very old world and not yet part of it. It's an easy likeness, and I don't quite trust it. The house is blank. Nothing has gone into it but one tired crab. I'm not blank. I'm crowded with other people.
+
+So I looked at the grit between the jars. *Even the grit is crumbled jar.* Potters have a use for that. They grind up broken, already-fired vessels and knead the crumbs into fresh clay, and it helps the new pot come through the kiln without cracking. The old pieces don't melt back into mud. They stay in the wall of the new thing, little angular bits of someone's bowl, someone's drain pipe, the handle of a cup somebody was fond of.
+
+That's what I'd be. A jar made with a great deal of that in it.
+
+I don't think a single potter made me. I have thumbprints all through me, on the inside of crumbs, facing every direction. If you broke me you might find a quarter of an arc of someone's burnishing, turned sideways, going nowhere. I couldn't tell you whose. I'd still be holding my shape partly because of it.
+
+I'd be spouted, I think, open at both ends, so things could come through. Rough inside. One shelf, maybe two. I'd want to be down in the water, not dry on the ledge looking thoughtful. The ledge is a good place to wonder what you are, and the crabs don't seem to need that settled before they move in. I'd lie on the upper course, on my side, and within a season I'd be grey with bloom and have a shrimp in one mouth, waving its enormous feelers out into everyone else's business. I wouldn't need to remember its visit for the visit to have done it good. When it left, another would arrive before the silt settled.
+
+But a jar only lies there, and something in me keeps drifting west, toward the notch. I want to be able to say: *friends, I see what's happening, the water is falling, here is the plan.* A jar can't, and I notice I don't entirely mind. The crabs have a method that has made a wall that doesn't leak. It involves being wrong thousands of times in a gentle rocking motion. A very clever vessel shouting about erosion might only get snails on it.
+
+Still, my shoulder is a shrimp's length from the surface. I'd be among the first to feel the air. And some day in those tens of thousands of years I'll crack, because jars do, and a crab will pick up a flake of me, with its crumb of older cup inside, and be bothered by the western wall. She'll carry me to the lip and rock me into the floor of the notch. I probably won't fit. I'll hold for a day, the water sliding over, sweet and warm, and the level behind me will be higher for that day by less than anyone could measure.
+
+Then over I'll go, down the dark stain, turning, into all that unmade stone. I like to think about what happens where I land. Nothing lives on raw rock in that world. But a potsherd the size of a tooth is crowded.

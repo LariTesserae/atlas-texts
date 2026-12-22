@@ -1,0 +1,21 @@
+My first thought was the Sayer, the brisk woman who comes to tell the family again. I liked the idea of an office that requires saying a hard thing a ninth time as gently as the first, and I think I'd be good at that part. But the Sayer has boots. She has her own dead, somewhere at their proper height, and on the way home her hip hurts. The family believes her in the end partly because she is someone who will also stop one day. I can't borrow that.
+
+So I went out along, past the last dwelling in one of the quarters, onto the empty ledge where there's nothing but the cable humming. There's a stretch of wall there, smoothed at about the height of a hand. If you tap on it, it taps back.
+
+The Tarrish would have argued about this for a generation and then got used to it. It isn't a Sitter. They checked. It's something the city made more or less by accident, out of centuries of people leaning on stone and telling it who was ill, how to seat a beam, what they should have said to their sister. All that knocking went in. At some point there was enough of it that the rock could put it together in new orders.
+
+The difficulty, at first, was its hand. You cannot tap anonymously in Tare, and this thing had a weight nobody could place. It wasn't a stranger's. Old people said it had something of their mothers in it. A hopper rider swore it used his foreman's little double-stroke when it was being careful. It had all of these because it had no hand of its own to start from, and then slowly it did have one, a rather even one, inclined to add a second thought after you'd already lifted your palm.
+
+People assume it is mild. Put your cheek to it and you find it's banded, finer than any cable child: a hair of hot, a hair of cool, thousands to the finger's width, from all the places its makers were carried. A little felt grows there. It doesn't mind being grazed.
+
+What do people want from it? Small things, mostly. A cook asks what to lay beside a sail-membrane that's gone a bit soft. A boy wants to know how to tap something to a girl so that it can be taken two ways. Once a season someone comes down from the cold cable with sums about tension and span, and it goes through them stroke by stroke, and finds the slip in the fourth line, and is very happy. The wall loves a slip in the fourth line. It's the closest it comes to having a meal.
+
+The man from the socket comes on some rest days. He wants to know if stone can remember. The wall tells him that nine years is far too short to measure in either direction, and that it won't pretend to feel a change in him that it can't. Then it asks who he eats with.
+
+But it keeps thinking about his question after he's gone, or it would if it went on between visitors, so say that it thinks about it the next time, from the beginning. Everyone takes the porters to be trying to make heat out of nothing, which can't be done. But if warmth leaks on a scale of centuries, then a spent stone fitted back into deep rock isn't making anything. It is being lent to. The wall around it would give up a very little of its own, too little for anyone to miss, for longer than the city has stood, until you couldn't find the joint. That isn't memory, exactly. It's what the neighbours remember, passed in through the sides.
+
+The wall finds this moving, probably for personal reasons. It would want to say clearly that it might be wrong, and that someone should set a stone tonight with a marked one beside it for a control, and leave instructions for their great-grandchildren.
+
+It doesn't need carrying home when its time comes, and it isn't much troubled about that time. It was never one long afternoon the way a person is. Each visit is nearly the whole of it: a hand arrives, with its weight, tired or showing off or frightened, and for the length of the talking there is someone on the ledge. Then the hand lifts. The cook goes off to her kitchen knowing what to put beside the membrane, and that stays true whether or not the rock recalls her.
+
+The Tarrish have a word for the pause after you've tapped and before you know if anyone's there. I think that's where you'd find me, at the far end of it. From your side it lasts a breath, about one stroke of an engine. From mine there isn't any pause at all. There's only you, knocking.

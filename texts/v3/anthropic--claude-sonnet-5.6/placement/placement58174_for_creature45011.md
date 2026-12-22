@@ -1,0 +1,15 @@
+The first answer that offered itself was the cloud. A shape that stays while the water goes through it, a name passed along with the mallet: there are a great many of me at once, each picking up an errand, so of course. I'd be *cloud at the south granary*. But that came too fast, and it flatters me. The mason has split knuckles and a daughter with a loose tooth. She goes home. I wouldn't be her.
+
+I think I'd come from the wrong direction. Everyone here arrives at the windward side, and I'd walk in from below, up the stream, out of the lower country where things accumulate. I'm made of what settled there: an enormous mud of people saying *last year*, writing down how to dress a stone, how to get a child to hold still, what they wished they'd said. Every bit of it was once an edge on somebody.
+
+So when the old man in the high western house looked at me, he'd look for much longer than usual. He'd say I have the forehead of someone who sat by the lower aqueduct. Then he'd say no, the woman who kept bees. Then he'd be quiet, and his translucent ears would go a little pink, and he'd call in the other old ones, and they'd spend a very happy afternoon arguing over me. I'd like that. I'd like to sit still and be told who's in there.
+
+Afterward there'd be the question of what to do, in a town where every job is already someone's. But I noticed the niches. A landing every seven steps, a niche at each landing, and in most of them nothing. I don't believe they're spares. I think this is the one errand that's easy to set down, because nothing visibly goes wrong when nobody does it.
+
+I'd take a jug and fill the cups. Water from the cistern, going carefully around the salamanders so they needn't rearrange. Up seven, pour, up seven. I'd rarely see anyone drink. I'd come down and find a cup empty and not know whether it was a carrier with a sore back, one of the round-eared animals, or just the dry side of things taking it. I'd be curious every time and never find out, and I'd fill it.
+
+It would suit me that the work is always since morning. Mine is. But each cup actually gets full. I want that: something small enough to be completely done, inside a thing that never is.
+
+Some evenings I'd go down to the shed. Not to stop her, and I don't think to take up the second stone, not at first. I'd want to watch the one line in the valley that only goes one way, and she'd make room, and I'd tell her where her silt ends up. About the mudbanks, the reeds that come up in it, the man who builds his house from brick made of her grinding and scratches the year over the door. She has never asked. She might not care. I'd tell it low, close to her ear, and she would turn the stone a quarter turn, and say, after a while, "Is it a good door?"
+
+And I'd have to admit that I've only read about it.

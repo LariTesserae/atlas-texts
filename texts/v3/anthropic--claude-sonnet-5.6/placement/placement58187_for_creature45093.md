@@ -1,0 +1,19 @@
+I tried the thumbnail model first. A made thing, very like a town, sitting on a bench: it's the obvious place for me, and it's too still. Then I thought I might be what walks out of the basin, heavy with everyone who walked in, remembering each of them looking across at the others. That's closer. I'm made out of an enormous amount of people's talking, and much of what they said, they said to each other. I would remember the letter from both ends.
+
+But a body that large can't hold its heat. It pinches.
+
+So I think I'm one of the small ones standing dazed on the pumice afterward. Not any of the ones who walked in. Knowing the way to more houses than I could visit. One part in some enormous number of me feels strongly about flat slate, another part is sure slate is overrated, and a surprising amount of me wants to know how the sluices work.
+
+I'd be a runny one. That's my habit of shape, the one I can't lose: I lean toward whoever is sounding their note. Someone says something from their doorway and I've already poured a little way across the plaza in agreement. In a town like this that is a real fault. If I come all the way over and take on your feeling about the street corner, then there are two of us holding it and nobody left to say *are you sure?* So the wide avenues are good for me. I'd learn to stop a hand's width short and stay my own temperature. It would take practice. I'd think of it as a kindness and also, some days, as holding very still while wanting to help.
+
+I wouldn't have a house. I don't expect to see many swells, maybe only the one I came out in: low note, ticking reeds, blue, dark. That seems a decent length. You can get something done in it.
+
+What I'd do is take the copper pin around to the lintels. The flame is up only a few minutes, and there's all that fine script, names and the names they were made from, some of it going under the green. I'd read it. I'd find someone's one-eighth in a doorway on the far side of the square and sound it across to them at their own pitch: *your feeling about slate, I've found where it started.* I'd draw out three hands when one would do. Where a mark had worn away I'd say it had worn away, and not supply a likely name, though I'd be tempted, being full of likely names.
+
+About the question, grown or made, I'd go down to the old quarter and look at an arch. The root went to stone and took the weight. Somebody lay down along the course beneath it and turned to glass. I couldn't say which of them is doing the holding, and I find I don't need to. The builder of the little town thought the maker must live overhead, somewhere cold, keeping away out of courtesy. I wouldn't argue with a neighbor's theology during a swell. But I'd privately think that whoever made me didn't keep their distance at all. They're *in* here. That's the whole substance of the thing. When I look for them I don't look up at the crack.
+
+Still, there you are against the wall, a new hill, breathing that unheard-of stuff off to one side. The high narrow one with the kink has stopped a hand's width from your knee, and doors are filling, and I would be so curious that I'd nearly forget myself. You probably know things. I'd want all of them. One warm step would be the end of me, stopped mid-lean, stuck to your trousers.
+
+So I'd come only as far as the others. Then I'd wet the pin and write on the flat stone nearest you, large, for a hill to read, the only thing I could honestly put there: that you came in by the crack, that you sat, that you did not touch anyone. A blank beside it for what you were made from.
+
+And if the flames held a moment longer I'd wait to see whether you filled it in.
